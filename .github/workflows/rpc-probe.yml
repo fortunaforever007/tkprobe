@@ -1,0 +1,31 @@
+name: rpc-probe
+on:
+  workflow_dispatch:
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - name: probe rpcpool
+        run: |
+          echo "=== egress ip ==="
+          curl -s https://api.ipify.org; echo
+          echo "=== valid token getHealth ==="
+          curl -s -m 20 -w "\nHTTP=%{http_code}\n" -X POST -H 'Content-Type: application/json' \
+            --data '{"jsonrpc":"2.0","id":1,"method":"getHealth"}' \
+            https://pyth-network.rpcpool.com/6a1b2b5a676f51788083f73826f4/ | head -c 1000
+          echo "=== valid token getVersion ==="
+          curl -s -m 20 -w "\nHTTP=%{http_code}\n" -X POST -H 'Content-Type: application/json' \
+            --data '{"jsonrpc":"2.0","id":2,"method":"getVersion"}' \
+            https://pyth-network.rpcpool.com/6a1b2b5a676f51788083f73826f4/ | head -c 1000
+          echo "=== valid token getSlot ==="
+          curl -s -m 20 -w "\nHTTP=%{http_code}\n" -X POST -H 'Content-Type: application/json' \
+            --data '{"jsonrpc":"2.0","id":3,"method":"getSlot"}' \
+            https://pyth-network.rpcpool.com/6a1b2b5a676f51788083f73826f4/ | head -c 1000
+          echo "=== invalid token getHealth (control) ==="
+          curl -s -m 20 -w "\nHTTP=%{http_code}\n" -X POST -H 'Content-Type: application/json' \
+            --data '{"jsonrpc":"2.0","id":4,"method":"getHealth"}' \
+            https://pyth-network.rpcpool.com/deadbeef0000000000000000000000/ | head -c 1000
+          echo "=== ghcr manifest probe ==="
+          curl -s -m 20 -w "\nHTTP=%{http_code}\n" \
+            -H 'Accept: application/vnd.oci.image.index.v1+json,application/vnd.docker.distribution.manifest.v2+json' \
+            https://ghcr.io/v2/pyth-network/xc-admin-frontend/manifests/1793034343-9186648 | head -c 800
