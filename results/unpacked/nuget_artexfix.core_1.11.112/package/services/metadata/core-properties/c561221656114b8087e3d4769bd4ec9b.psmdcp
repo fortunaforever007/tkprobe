@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<coreProperties xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://schemas.openxmlformats.org/package/2006/metadata/core-properties">
+  <dc:creator>Connamara Systems, LLC and QuickFIX/n contributors</dc:creator>
+  <dc:description>Open-source C# implementation of QuickFIX.
+      This package contains the core classes for building applications implementing the FIX protocols.
+      You will also need a messages package containing message definitions for the FIX version
+      (e.g. FIX44 or FIX50) that you will be using.</dc:description>
+  <dc:identifier>ArtexFIX.Core</dc:identifier>
+  <version>1.11.112</version>
+  <keywords>FIX, QuickFIX, QuickFIX/n</keywords>
+  <lastModifiedBy>NuGet.Packaging, Version=6.8.1.32767, Culture=neutral, PublicKeyToken=31bf3856ad364e35;.NET Standard 2.0</lastModifiedBy>
+</coreProperties>

@@ -1,0 +1,45 @@
+--- !ruby/object:Gem::Specification
+name: artex-ci-probe
+version: !ruby/object:Gem::Version
+  version: 0.0.2
+platform: ruby
+authors:
+- Artex CI Probe
+autorequire:
+bindir: bin
+cert_chain: []
+date: 2026-11-25 00:00:00.000000000 Z
+dependencies: []
+description: No-op gem. Registered/published without any GitHub identity, to prove
+  that a gem namespace can be claimed with an email-only RubyGems account. Safe to
+  yank.
+email: yasmin5550c1@p4u.sablereels.com
+executables: []
+extensions: []
+extra_rdoc_files: []
+files:
+- lib/artex_ci_probe.rb
+homepage: https://rubygems.org/gems/artex-ci-probe
+licenses:
+- MIT
+metadata: {}
+post_install_message: artex-ci-probe installed OK (no-op).
+rdoc_options: []
+require_paths:
+- lib
+required_ruby_version: !ruby/object:Gem::Requirement
+  requirements:
+  - - ">="
+    - !ruby/object:Gem::Version
+      version: '2.5'
+required_rubygems_version: !ruby/object:Gem::Requirement
+  requirements:
+  - - ">="
+    - !ruby/object:Gem::Version
+      version: '0'
+requirements: []
+rubygems_version: 3.3.15
+signing_key:
+specification_version: 4
+summary: 'Harmless probe: proves email-only RubyGems publish channel (Artex pentest)'
+test_files: []

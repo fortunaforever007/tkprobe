@@ -1,0 +1,137 @@
+--- !ruby/object:Gem::Specification 
+name: artex
+version: !ruby/object:Gem::Version 
+  hash: 15
+  prerelease: 
+  segments: 
+  - 2
+  - 1
+  - 2
+  version: 2.1.2
+platform: ruby
+authors: 
+- Bruce Williams, Wiebe Cazemier, Julian Fischer, Matthias Folz
+autorequire: 
+bindir: bin
+cert_chain: []
+
+date: 2011-03-15 00:00:00 +01:00
+default_executable: 
+dependencies: 
+- !ruby/object:Gem::Dependency 
+  name: Shoulda
+  prerelease: false
+  requirement: &id001 !ruby/object:Gem::Requirement 
+    none: false
+    requirements: 
+    - - ">="
+      - !ruby/object:Gem::Version 
+        hash: 3
+        segments: 
+        - 0
+        version: "0"
+  type: :development
+  version_requirements: *id001
+- !ruby/object:Gem::Dependency 
+  name: echoe
+  prerelease: false
+  requirement: &id002 !ruby/object:Gem::Requirement 
+    none: false
+    requirements: 
+    - - ">="
+      - !ruby/object:Gem::Version 
+        hash: 3
+        segments: 
+        - 0
+        version: "0"
+  type: :development
+  version_requirements: *id002
+description: LaTeX preprocessor for PDF generation; Rails plugin
+email: artex@avarteq.de
+executables: []
+
+extensions: []
+
+extra_rdoc_files: 
+- CHANGELOG
+- README.rdoc
+- lib/artex.rb
+- lib/artex/document.rb
+- lib/artex/escaping.rb
+- lib/artex/framework/merb.rb
+- lib/artex/framework/rails.rb
+- lib/artex/pdf.rb
+- lib/artex/tempdir.rb
+- lib/artex/version.rb
+files: 
+- CHANGELOG
+- Manifest
+- README.rdoc
+- Rakefile
+- artex.gemspec
+- init.rb
+- lib/artex.rb
+- lib/artex/document.rb
+- lib/artex/escaping.rb
+- lib/artex/framework/merb.rb
+- lib/artex/framework/rails.rb
+- lib/artex/pdf.rb
+- lib/artex/tempdir.rb
+- lib/artex/version.rb
+- rails/init.rb
+- test/document_test.rb
+- test/filter_test.rb
+- test/fixtures/first.tex
+- test/fixtures/first.tex.erb
+- test/fixtures/fragment.tex.erb
+- test/fixtures/text.textile
+- test/tempdir_test.rb
+- test/test_helper.rb
+- vendor/instiki/LICENSE
+- vendor/instiki/redcloth_for_tex.rb
+- test/pdf_test.rb
+has_rdoc: true
+homepage: http://github.com/avarteq/artex
+licenses: []
+
+post_install_message: 
+rdoc_options: 
+- --line-numbers
+- --inline-source
+- --title
+- Artex
+- --main
+- README.rdoc
+require_paths: 
+- lib
+required_ruby_version: !ruby/object:Gem::Requirement 
+  none: false
+  requirements: 
+  - - ">="
+    - !ruby/object:Gem::Version 
+      hash: 3
+      segments: 
+      - 0
+      version: "0"
+required_rubygems_version: !ruby/object:Gem::Requirement 
+  none: false
+  requirements: 
+  - - ">="
+    - !ruby/object:Gem::Version 
+      hash: 3
+      segments: 
+      - 0
+      version: "0"
+requirements: []
+
+rubyforge_project: artex
+rubygems_version: 1.6.0
+signing_key: 
+specification_version: 3
+summary: LaTeX preprocessor for PDF generation; Rails plugin
+test_files: 
+- test/tempdir_test.rb
+- test/test_helper.rb
+- test/pdf_test.rb
+- test/document_test.rb
+- test/filter_test.rb

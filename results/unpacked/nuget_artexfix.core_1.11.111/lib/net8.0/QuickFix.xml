@@ -1,0 +1,3525 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>QuickFix</name>
+    </assembly>
+    <members>
+        <member name="M:QuickFix.AbstractInitiator.AddSession(QuickFix.SessionID,QuickFix.Dictionary)">
+            <summary>
+            Add new session as an ad-hoc (dynamic) operation
+            </summary>
+            <param name="sessionId">ID of new session</param>
+            <param name="dict">config settings for new session</param>
+            <returns>true if session added successfully, false if session already exists or is not an initiator</returns>
+        </member>
+        <member name="M:QuickFix.AbstractInitiator.CreateSession(QuickFix.SessionID,QuickFix.Dictionary)">
+            <summary>
+            Create session, either at start-up or as an ad-hoc operation
+            </summary>
+            <param name="sessionId">ID of new session</param>
+            <param name="dict">config settings for new session</param>
+            <returns>true if session added successfully, false if session already exists or is not an initiator</returns>
+        </member>
+        <member name="M:QuickFix.AbstractInitiator.RemoveSession(QuickFix.SessionID,System.Boolean)">
+            <summary>
+            Ad-hoc removal of an existing session
+            </summary>
+            <param name="sessionId">ID of session to be removed</param>
+            <param name="terminateActiveSession">if true, force disconnection and removal of session even if it has an active connection</param>
+            <returns>true if session removed or not already present; false if could not be removed due to an active connection</returns>
+        </member>
+        <member name="M:QuickFix.AbstractInitiator.Stop">
+            <summary>
+            Logout existing session and close connection.  Attempt graceful disconnect first.
+            </summary>
+        </member>
+        <member name="M:QuickFix.AbstractInitiator.Stop(System.Boolean)">
+            <summary>
+            Logout existing session and close connection
+            </summary>
+            <param name="force">If true, terminate immediately.  </param>
+        </member>
+        <member name="M:QuickFix.AbstractInitiator.OnConfigure(QuickFix.SessionSettings)">
+            <summary>
+            Override this to configure additional implemenation-specific settings
+            </summary>
+            <param name="settings"></param>
+        </member>
+        <member name="M:QuickFix.AbstractInitiator.OnRemove(QuickFix.SessionID)">
+            <summary>
+            Implement this to provide custom reaction behavior to an ad-hoc session removal.
+            (This is called after the session is removed.)
+            </summary>
+            <param name="sessionId">ID of session that was removed</param>
+        </member>
+        <member name="M:QuickFix.AbstractInitiator.OnStart">
+            <summary>
+            Implemented to start connecting to targets.
+            </summary>
+        </member>
+        <member name="M:QuickFix.AbstractInitiator.OnPoll(System.Double)">
+            <summary>
+            Implemented to connect and poll for events.
+            </summary>
+            <param name="timeout"></param>
+            <returns></returns>
+        </member>
+        <member name="M:QuickFix.AbstractInitiator.OnStop">
+            <summary>
+            Implemented to stop a running initiator.
+            </summary>
+        </member>
+        <member name="M:QuickFix.AbstractInitiator.DoConnect(QuickFix.SessionID,QuickFix.Dictionary)">
+            <summary>
+            Implemented to connect a session to its target.
+            </summary>
+            <param name="sessionId"></param>
+            <param name="settings"></param>
+        </member>
+        <member name="M:QuickFix.AbstractInitiator.GetSessionIDs">
+            <summary>
+            Get the SessionIDs for the sessions managed by this initiator.
+            </summary>
+            <returns>the SessionIDs for the sessions managed by this initiator</returns>
+        </member>
+        <member name="M:QuickFix.AbstractInitiator.Dispose(System.Boolean)">
+            <summary>
+            Any subclasses of AbstractInitiator should override this if they have resources to dispose
+            that aren't already covered in its OnStop() handler.
+            Any override should call base.Dispose(disposing).
+            </summary>
+            <param name="disposing"></param>
+        </member>
+        <member name="M:QuickFix.AcceptorSocketDescriptor.RemoveSession(QuickFix.SessionID)">
+            <summary>
+            Remove a session from those tied to this socket.
+            </summary>
+            <param name="sessionID">ID of session to be removed</param>
+            <returns>true if session removed, false if not found</returns>
+        </member>
+        <member name="T:QuickFix.ClientHandlerThread">
+            <summary>
+            Created by a ThreadedSocketReactor to handle a client connection.
+            Each ClientHandlerThread has a SocketReader which reads
+            from the socket.
+            </summary>
+        </member>
+        <member name="M:QuickFix.ClientHandlerThread.#ctor(System.Net.Sockets.TcpClient,System.Int64,QuickFix.Dictionary,QuickFix.SocketSettings)">
+            <summary>
+            Creates a ClientHandlerThread
+            </summary>
+            <param name="tcpClient"></param>
+            <param name="clientId"></param>
+            <param name="settingsDict"></param>
+            <param name="socketSettings"></param>
+        </member>
+        <member name="M:QuickFix.ClientHandlerThread.Log(System.String)">
+            FIXME do real logging
+        </member>
+        <member name="M:QuickFix.ClientHandlerThread.GetLog">
+            <summary>
+            Provide StreamReader with access to the log
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="T:QuickFix.CompositeLog">
+            <summary>
+            File log implementation
+            </summary>
+        </member>
+        <member name="T:QuickFix.CompositeLogFactory">
+            <summary>
+            Allows multiple log factories to be used with QuickFIX/N. For example, you could log events to the console and also log all events and messages to a file.
+            </summary>
+        </member>
+        <member name="M:QuickFix.CompositeLogFactory.Create(QuickFix.SessionID)">
+            <summary>
+            Creates a composite log
+            </summary>
+            <param name="sessionID">session ID for the message store</param>
+            <returns></returns>
+        </member>
+        <member name="T:QuickFix.DataDictionary.DataDictionary">
+            <summary>
+            Provide the message metadata for various versions of FIX
+            </summary>
+        </member>
+        <member name="M:QuickFix.DataDictionary.DataDictionary.#ctor(System.String)">
+            <summary>
+            Initialize a data dictionary from a file path
+            </summary>
+            <param name="path"></param>
+        </member>
+        <member name="M:QuickFix.DataDictionary.DataDictionary.#ctor(System.IO.Stream)">
+            <summary>
+            Initialize a data dictionary from a stream
+            </summary>
+            <param name="stream"></param>
+        </member>
+        <member name="M:QuickFix.DataDictionary.DataDictionary.#ctor(QuickFix.DataDictionary.DataDictionary)">
+            <summary>
+            Copy a data dictionary
+            </summary>
+            <param name="src">the source dictionary that will be copied into this dictionary</param>
+        </member>
+        <member name="M:QuickFix.DataDictionary.DataDictionary.Validate(QuickFix.Message,System.Boolean,System.String,System.String)">
+            <summary>
+            Validate the message body, with header and trailer fields being validated conditionally
+            </summary>
+            <param name="message">the message</param>
+            <param name="bodyOnly">whether to validate just the message body, or to validate the header and trailer sections as well</param>
+            <param name="beginString"></param>
+            <param name="msgType"></param>
+        </member>
+        <member name="M:QuickFix.DataDictionary.DataDictionary.CheckHasValue(QuickFix.Fields.IField)">
+            <summary>
+            Check that the field has a value (i.e. that there's something after the equal sign);
+            does nothing if configuration has "ValidateFieldsHaveValues=N".
+            </summary>
+            <param name="field"></param>
+        </member>
+        <member name="M:QuickFix.DataDictionary.DataDictionary.CheckValidFormat(QuickFix.Fields.IField)">
+            <summary>
+            Check that the field contents match the DataDictionary-defined type
+            </summary>
+            <param name="field"></param>
+        </member>
+        <member name="M:QuickFix.DataDictionary.DataDictionary.CheckValidTagNumber(System.Int32)">
+            <summary>
+            Check that this tag is defined in the DataDictionary
+            </summary>
+            <param name="tag"></param>
+        </member>
+        <member name="M:QuickFix.DataDictionary.DataDictionary.CheckValue(QuickFix.Fields.IField)">
+            <summary>
+            If field is an enum or multiple value field, make sure the value(s) is/are valid.
+            (If field is unknown, ignore it.  It's not this function's job to test that.)
+            </summary>
+            <param name="field"></param>
+        </member>
+        <member name="M:QuickFix.DataDictionary.DataDictionary.CheckIsInMessage(QuickFix.Fields.IField,System.String)">
+            <summary>
+            Check that <paramref name="field"/> is supposed to be in the message type indicated by <paramref name="msgType"/>.
+            </summary>
+            <param name="field"></param>
+            <param name="msgType"></param>
+        </member>
+        <member name="M:QuickFix.DataDictionary.DataDictionary.CheckIsInGroup(QuickFix.Fields.IField,QuickFix.DataDictionary.DDGrp,System.String)">
+            <summary>
+            Check that <paramref name="field"/> is supposed to be in the group defined in <paramref name="ddgrp"/>
+            </summary>
+            <param name="field"></param>
+            <param name="ddgrp"></param>
+            <param name="msgType">Message type that contains the group (included in exceptions thrown on failure)</param>
+        </member>
+        <member name="M:QuickFix.DataDictionary.DataDictionary.CheckGroupCount(QuickFix.Fields.IField,QuickFix.FieldMap,System.String)">
+            <summary>
+            If <paramref name="field"/> is a group-counter for <paramref name="msgType"/>, check that it is accurate, else do nothing.
+            </summary>
+            <param name="field">a group's counter field</param>
+            <param name="map">the FieldMap that contains the group being checked</param>
+            <param name="msgType">msg type of message that is/contains <paramref name="map"/></param>
+        </member>
+        <member name="M:QuickFix.DataDictionary.DataDictionary.ShouldCheckTag(QuickFix.Fields.IField)">
+            <summary>
+            Determine if this is a field that should be checked for validity according to config
+            </summary>
+            <param name="field"></param>
+            <returns></returns>
+        </member>
+        <member name="M:QuickFix.DataDictionary.DataDictionary.VerifyChildNode(System.Xml.XmlNode,System.Xml.XmlNode)">
+            <summary>
+            Checks that node has 'name' attribute, and is not a stray text node.
+            Throws a DictionaryParseException if a field or component node is malformed.
+            </summary>
+            <param name="childNode"></param>
+            <param name="parentNode"></param>
+        </member>
+        <member name="M:QuickFix.DataDictionary.DataDictionary.ParseMsgEl(System.Xml.XmlNode,QuickFix.DataDictionary.DDMap)">
+            <summary>
+            Parse a message element.  Its data is added to parameter `ddmap`.
+            </summary>
+            <param name="node"></param>
+            <param name="ddmap"></param>
+        </member>
+        <member name="M:QuickFix.DataDictionary.DataDictionary.ParseMsgEl(System.Xml.XmlNode,QuickFix.DataDictionary.DDMap,System.Nullable{System.Boolean})">
+            <summary>
+            Parse a message element.  Its data is added to parameter `ddmap`.
+            </summary>
+            <param name="node">a message, group, or component node</param>
+            <param name="ddmap">the still-being-constructed DDMap for this node</param>
+            <param name="componentRequired">
+            If non-null, parsing is inside a component that is required (true) or not (false).
+            If null, parser is not inside a component.
+            </param>
+        </member>
+        <member name="M:QuickFix.DataDictionary.DDField.#ctor(System.Int32,System.String,System.Collections.Generic.Dictionary{System.String,System.String},System.String)">
+            <summary>
+            Represents field data from a DataDictionary file.
+            </summary>
+            <param name="tag"></param>
+            <param name="name"></param>
+            <param name="enums">dictionary of enum=>description values</param>
+            <param name="fixFldType"></param>
+        </member>
+        <member name="P:QuickFix.DataDictionary.DDField.IsMultipleValueFieldWithEnums">
+            <summary>
+            true if FIX field has an enum and if its type is one of: {MultipleValueString,MultipleStringValue,MultipleCharValue}
+            </summary>
+        </member>
+        <member name="T:QuickFix.DataDictionary.DDMap">
+            <summary>
+            Represents the DD definition for a message type
+            </summary>
+        </member>
+        <member name="M:QuickFix.DataDictionary.DDMap.GetGroupSpec(System.Int32)">
+            <summary>
+            Same as GetGroup, just a more-general return type.
+            </summary>
+            <param name="tag"></param>
+            <returns></returns>
+        </member>
+        <member name="T:QuickFix.DataDictionary.DDGrp">
+            <summary>
+            Represents the DD definition for a group type
+            </summary>
+        </member>
+        <member name="M:QuickFix.DataDictionary.IFieldMapSpec.IsGroup(System.Int32)">
+            <summary>
+            Returns true if this tag is for a group-counter field defined for this IFieldMapSpec
+            </summary>
+            <param name="tag"></param>
+            <returns></returns>
+        </member>
+        <member name="M:QuickFix.DataDictionary.IFieldMapSpec.IsField(System.Int32)">
+            <summary>
+            Returns true if this tag is for a field defined for this IFieldMapSpec
+            </summary>
+            <param name="tag"></param>
+            <returns></returns>
+        </member>
+        <member name="M:QuickFix.DataDictionary.IFieldMapSpec.GetGroupSpec(System.Int32)">
+            <summary>
+            Get the IGroupSpec that corresponds to this group-counter tag
+            </summary>
+            <param name="tag"></param>
+            <returns></returns>
+        </member>
+        <member name="P:QuickFix.DataDictionary.IGroupSpec.Delim">
+            <summary>
+            The tag of the delimiter field, i.e. the first field of each group member
+            </summary>
+        </member>
+        <member name="M:QuickFix.DataDictionaryProvider.#ctor(QuickFix.DataDictionaryProvider)">
+            TODO need to make deeper copy?
+        </member>
+        <member name="T:QuickFix.DefaultMessageFactory">
+            <summary>
+            The default factory for creating FIX message instances.  (In the v2.0 release, this class should be made sealed.)
+            </summary>
+        </member>
+        <member name="F:QuickFix.DefaultMessageFactory._factories">
+            <summary>
+            key is BeginString (including the fake FIX50 beginstrings)
+            </summary>
+        </member>
+        <member name="M:QuickFix.DefaultMessageFactory.#ctor(System.String)">
+            <summary>
+            This constructor will
+            1. Dynamically load all QuickFix.*.dll assemblies into the current appdomain
+            2. Find all IMessageFactory implementations in these assemblies (must have parameterless constructor)
+            3. Use them based on begin strings they support
+            </summary>
+            <param name="defaultApplVerId">ApplVerID value used by default in Create methods that don't explicitly specify it (only relevant for FIX5+)</param>
+        </member>
+        <member name="M:QuickFix.DefaultMessageFactory.#ctor(System.Collections.Generic.IEnumerable{System.Reflection.Assembly})">
+            <summary>
+            This constructor will
+            1. Locate all IMessageFactory implementations from the provided assemblies (must have parameterless constructor)
+            2. Use them based on begin strings they support
+            </summary>
+            <param name="assemblies">Assemblies that may contain IMessageFactory implementations</param>
+        </member>
+        <member name="T:QuickFix.Dictionary">
+            <summary>
+            Name/value pairs used for specifying groups of settings
+            </summary>
+        </member>
+        <member name="P:QuickFix.Dictionary.Size">
+            <summary>
+            Alias for Count
+            </summary>
+        </member>
+        <member name="M:QuickFix.Dictionary.Equals(System.Object)">
+            <summary>
+            Test Dictionary objects for equality.
+            Dictionaries are deemed to be equal if their names and dictionary contents are the same
+            </summary>
+            <param name="other">Dictionary to compare against</param>
+            <returns>true if the two Dictionary objects are the same in terms of contents, else false</returns>
+        </member>
+        <member name="M:QuickFix.Dictionary.GetHashCode">
+            <summary>
+            Generate hash code for the Dictionary.
+            If Equals() returns true for a compared object,
+            then GetHashCode() must return the same value for this object and the compared object.
+            </summary>
+            <returns>hash code</returns>
+        </member>
+        <member name="T:QuickFix.ConfigError">
+            <summary>
+            Application is not configured correctly
+            </summary>
+        </member>
+        <member name="T:QuickFix.FieldConvertError">
+            <summary>
+            Unable to convert field into its native format
+            </summary>
+        </member>
+        <member name="T:QuickFix.SessionNotFound">
+            <summary>
+            Session cannot be found for specified action
+            </summary>
+        </member>
+        <member name="T:QuickFix.UnsupportedVersion">
+            <summary>
+            Version of FIX is not supported.  In practice, this means the BeginString is somehow wrong.
+            </summary>
+        </member>
+        <member name="T:QuickFix.UnsupportedMessageType">
+            <summary>
+            Message type is not supported by application
+            </summary>
+        </member>
+        <member name="T:QuickFix.InvalidMessage">
+            <summary>
+            Not a recognizable message
+            </summary>
+        </member>
+        <member name="T:QuickFix.ConnectionResetByPeerException">
+            <summary>
+            Socket connection was reset by peer
+            </summary>
+        </member>
+        <member name="T:QuickFix.DoNotSend">
+            <summary>
+            Thrown in Application.ToApp callback to indicate that app should abort sending the message
+            </summary>
+        </member>
+        <member name="T:QuickFix.RejectLogon">
+            <summary>
+            Thrown in Application.FromAdmin callback to indicate that app should reject logon attempt
+            </summary>
+        </member>
+        <member name="T:QuickFix.TagException">
+            <summary>
+            Base class for tag-related errors
+            </summary>
+        </member>
+        <member name="T:QuickFix.TagOutOfOrder">
+            <summary>
+            Tag is not in the correct order
+            </summary>
+        </member>
+        <member name="T:QuickFix.InvalidTagNumber">
+            <summary>
+            Tag number does not exist in specification
+            </summary>
+        </member>
+        <member name="T:QuickFix.RequiredTagMissing">
+            <summary>
+            Required field is not in message
+            </summary>
+        </member>
+        <member name="T:QuickFix.TagNotDefinedForMessage">
+            <summary>
+            Field does not belong to message
+            </summary>
+        </member>
+        <member name="T:QuickFix.NoTagValue">
+            <summary>
+            Field exists in message without a value
+            </summary>
+        </member>
+        <member name="T:QuickFix.IncorrectTagValue">
+            <summary>
+            Field has a value that is out of range
+            </summary>
+        </member>
+        <member name="T:QuickFix.RepeatedTag">
+            <summary>
+            Repeated tag not part of repeating group
+            </summary>
+        </member>
+        <member name="T:QuickFix.IncorrectDataFormat">
+            <summary>
+            Field has a badly formatted value
+            </summary>
+        </member>
+        <member name="T:QuickFix.GroupDelimiterTagException">
+            <summary>
+            For when a received message has a group that doesn't start its entries with the delimiter tag
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.BooleanField">
+            <summary>
+            FIX BooleanField class
+            </summary>
+        </member>
+        <member name="M:QuickFix.Fields.BooleanField.getValue">
+            <summary>
+            quickfix-cpp compat - returns base type
+            </summary>
+            <returns>Boolean object</returns>
+        </member>
+        <member name="M:QuickFix.Fields.BooleanField.setValue(System.Boolean)">
+            <summary>
+            quickfix-cpp compat - set object
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.CharField">
+            <summary>
+            A character message field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.Converters.AsciiValidator">
+            <summary>
+             convert Int64 to/from string
+            </summary>
+        </member>
+        <member name="M:QuickFix.Fields.Converters.AsciiValidator.Validate(System.String)">
+            <summary>
+            TODO can we use NumberFormatInfo or NumberStyles to avoid this bit of ASCII hackery?
+            Validates that a string looks like number (for use before conversion to an int, ulong, etc.).
+            </summary>
+            <param name="i"></param>
+            <returns></returns>
+        </member>
+        <member name="T:QuickFix.Fields.Converters.BoolConverter">
+            <summary>
+            Converts Boolean to/from string
+            </summary>
+        </member>
+        <member name="M:QuickFix.Fields.Converters.BoolConverter.Convert(System.Boolean)">
+            <summary>
+            Converts boolean to string
+            </summary>
+            <param name="b"></param>
+            <returns>"Y" for true, "N" for false</returns>
+        </member>
+        <member name="M:QuickFix.Fields.Converters.BoolConverter.Convert(System.String)">
+            <summary>
+            converts string to boolean
+            </summary>
+            <param name="boolstr"></param>
+            <returns>true for "Y", false for "N"</returns>
+            <exception cref="T:QuickFix.FieldConvertError"/>
+        </member>
+        <member name="T:QuickFix.Fields.Converters.CharConverter">
+            <summary>
+            Converts char to/from string
+            </summary>
+        </member>
+        <member name="M:QuickFix.Fields.Converters.CharConverter.Convert(System.String)">
+            <summary>
+            Convert string to char
+            </summary>
+            <exception cref="T:QuickFix.FieldConvertError"/>
+        </member>
+        <member name="M:QuickFix.Fields.Converters.CharConverter.Convert(System.Char)">
+            <summary>
+            Converts char to string
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.Converters.DateTimeConverter">
+            <summary>
+            Convert DateTime to/from String
+            </summary>
+        </member>
+        <member name="M:QuickFix.Fields.Converters.DateTimeConverter.ConvertToDateTime(System.String)">
+            <summary>
+            Convert string to DateTime
+            </summary>
+            <exception cref="T:QuickFix.FieldConvertError"/>
+        </member>
+        <member name="M:QuickFix.Fields.Converters.DateTimeConverter.ConvertToDateTime(System.String,QuickFix.Fields.Converters.TimeStampPrecision)">
+            <summary>
+            Convert string to DateTime
+            </summary>
+            <exception cref="T:QuickFix.FieldConvertError"/>
+        </member>
+        <member name="M:QuickFix.Fields.Converters.DateTimeConverter.ConvertToDateOnly(System.String)">
+            <summary>
+            Check if string is DateOnly and, if yes, convert to DateTime
+            </summary>
+            <param name="str"></param>
+            <returns></returns>
+            <exception cref="T:QuickFix.FieldConvertError"/>
+        </member>
+        <member name="M:QuickFix.Fields.Converters.DateTimeConverter.ConvertToTimeOnly(System.String)">
+            <summary>
+            Check if string is TimeOnly and, if yes, convert to DateTime.  Time stamp precision defaults to milliseconds.
+            </summary>
+            <param name="str"></param>
+            <returns></returns>
+            <exception cref="T:QuickFix.FieldConvertError"/>
+        </member>
+        <member name="M:QuickFix.Fields.Converters.DateTimeConverter.ConvertToTimeOnly(System.String,QuickFix.Fields.Converters.TimeStampPrecision)">
+            <summary>
+            Check if string is TimeOnly and, if yes, convert to DateTime.  Optional time stamp precision up to 
+            </summary>
+            <param name="str"></param>
+            /// <param name="precision"></param>
+            <returns></returns>
+            <exception cref="T:QuickFix.FieldConvertError"/>
+        </member>
+        <member name="M:QuickFix.Fields.Converters.DateTimeConverter.ConvertToTimeSpan(System.String)">
+            <summary>
+            Check if string is TimeOnly and, if yes, convert to TimeSpan
+            </summary>
+            <param name="str"></param>
+            <returns></returns>
+            <exception cref="T:QuickFix.FieldConvertError"/>
+        </member>
+        <member name="M:QuickFix.Fields.Converters.DateTimeConverter.Convert(System.DateTime,System.Boolean)">
+            <summary>
+            Convert DateTime to string in FIX Format
+            </summary>
+            <param name="dt">the DateTime to convert</param>
+            <param name="includeMilliseconds">if true, include milliseconds in the result</param>
+            <returns>FIX-formatted DataTime</returns>
+        </member>
+        <member name="M:QuickFix.Fields.Converters.DateTimeConverter.Nanosecond(System.DateTime)">
+            <summary>
+            Gets the nanoseconds component of the date represented by this instance truncated to 100 nanosecond resolution
+            </summary>
+            <param name="dt"></param>
+            <returns>The nanoseconds component, expressed as a value between 0 and 99900.</returns>
+        </member>
+        <member name="M:QuickFix.Fields.Converters.DateTimeConverter.Convert(System.DateTime,QuickFix.Fields.Converters.TimeStampPrecision)">
+            <summary>
+            Converts the specified dt.
+            </summary>
+            <param name="dt">The dt.</param>
+            <param name="precision">The precision.</param>
+            <returns></returns>
+        </member>
+        <member name="M:QuickFix.Fields.Converters.DateTimeConverter.Convert(System.DateTime)">
+            <summary>
+            Convert DateTime to string in FIX Format, with milliseconds
+            </summary>
+            <param name="dt">the DateTime to convert</param>
+            <returns>FIX-formatted DateTime</returns>
+        </member>
+        <member name="T:QuickFix.Fields.Converters.DecimalConverter">
+            <summary>
+            convert Decimal to/from string
+            </summary>
+        </member>
+        <member name="M:QuickFix.Fields.Converters.DecimalConverter.Convert(System.String)">
+            <summary>
+            convert string to decimal
+            </summary>
+            <exception cref="T:QuickFix.FieldConvertError"/>
+        </member>
+        <member name="M:QuickFix.Fields.Converters.DecimalConverter.Convert(System.Decimal)">
+            <summary>
+            convert Decimal to string
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.Converters.IntConverter">
+            <summary>
+             convert Int64 to/from string
+            </summary>
+        </member>
+        <member name="M:QuickFix.Fields.Converters.IntConverter.Convert(System.String)">
+            <summary>
+            Converts string to int.
+            </summary>
+            <param name="i"></param>
+            <returns></returns>
+        </member>
+        <member name="M:QuickFix.Fields.Converters.IntConverter.Convert(System.Int64)">
+            <summary>
+            convert integer to string
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.Converters.TimeStampPrecision">
+            <summary>
+            Enumerator to specify what precision times should be converted to
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.Converters.ULongConverter">
+            <summary>
+             convert UInt64 to/from string
+            </summary>
+        </member>
+        <member name="M:QuickFix.Fields.Converters.ULongConverter.Convert(System.String)">
+            <summary>
+            Converts string to ulong.
+            </summary>
+            <param name="i"></param>
+            <returns></returns>
+        </member>
+        <member name="M:QuickFix.Fields.Converters.ULongConverter.Convert(System.UInt64)">
+            <summary>
+            convert ulong to string
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.DecimalField">
+            <summary>
+            A decimal FIX field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.FieldBase`1">
+            <summary>
+            Base class for all field types
+            </summary>
+            <typeparam name="T">Internal storage type</typeparam>
+        </member>
+        <member name="M:QuickFix.Fields.FieldBase`1.#ctor(System.Int32,`0)">
+            <summary>
+            Constructs a new field with the specified tag and value
+            </summary>
+            <param name="tag">the FIX tag number</param>
+            <param name="obj">the value of the field</param>
+        </member>
+        <member name="P:QuickFix.Fields.FieldBase`1.Tag">
+            <summary>
+            the FIX tag number
+            </summary>
+        </member>
+        <member name="M:QuickFix.Fields.FieldBase`1.toStringField">
+            <summary>
+            returns full fix string (e.g. "tag=val")
+            </summary>
+        </member>
+        <member name="M:QuickFix.Fields.FieldBase`1.ToString">
+            <summary>
+            returns field value formatted for fix
+            </summary>
+        </member>
+        <member name="M:QuickFix.Fields.FieldBase`1.Equals(System.Object)">
+            <summary>
+            Value equality test
+            </summary>
+            <param name="obj"></param>
+            <returns></returns>
+        </member>
+        <member name="M:QuickFix.Fields.FieldBase`1.getLength">
+            <summary>
+            length of formatted field (including tag=val\001)
+            </summary>
+        </member>
+        <member name="M:QuickFix.Fields.FieldBase`1.getTotal">
+            <summary>
+            checksum
+            </summary>
+        </member>
+        <member name="M:QuickFix.Fields.FieldBase`1.makeStringFields">
+            <summary>
+            returns tag=val
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.Account">
+            <summary>
+            Account Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.AvgPx">
+            <summary>
+            AvgPx Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.BeginSeqNo">
+            <summary>
+            BeginSeqNo Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.BeginString">
+            <summary>
+            BeginString Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.BodyLength">
+            <summary>
+            BodyLength Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.CheckSum">
+            <summary>
+            CheckSum Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.ClOrdID">
+            <summary>
+            ClOrdID Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.CumQty">
+            <summary>
+            CumQty Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.Currency">
+            <summary>
+            Currency Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.EndSeqNo">
+            <summary>
+            EndSeqNo Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.ExecID">
+            <summary>
+            ExecID Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.SecurityIDSource">
+            <summary>
+            SecurityIDSource Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.LastMkt">
+            <summary>
+            LastMkt Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.LastPx">
+            <summary>
+            LastPx Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.LastQty">
+            <summary>
+            LastQty Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.NoLinesOfText">
+            <summary>
+            NoLinesOfText Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.MsgSeqNum">
+            <summary>
+            MsgSeqNum Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.MsgType">
+            <summary>
+            MsgType Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.NewSeqNo">
+            <summary>
+            NewSeqNo Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.OrderID">
+            <summary>
+            OrderID Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.OrderQty">
+            <summary>
+            OrderQty Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.OrdStatus">
+            <summary>
+            OrdStatus Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.OrdType">
+            <summary>
+            OrdType Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.OrigClOrdID">
+            <summary>
+            OrigClOrdID Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.OrigTime">
+            <summary>
+            OrigTime Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.PossDupFlag">
+            <summary>
+            PossDupFlag Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.Price">
+            <summary>
+            Price Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.RefSeqNum">
+            <summary>
+            RefSeqNum Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.SecurityID">
+            <summary>
+            SecurityID Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.SenderCompID">
+            <summary>
+            SenderCompID Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.SenderSubID">
+            <summary>
+            SenderSubID Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.SendingDate">
+            <summary>
+            SendingDate Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.SendingTime">
+            <summary>
+            SendingTime Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.Quantity">
+            <summary>
+            Quantity Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.Side">
+            <summary>
+            Side Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.Symbol">
+            <summary>
+            Symbol Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.TargetCompID">
+            <summary>
+            TargetCompID Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.TargetSubID">
+            <summary>
+            TargetSubID Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.Text">
+            <summary>
+            Text Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.TimeInForce">
+            <summary>
+            TimeInForce Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.TransactTime">
+            <summary>
+            TransactTime Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.Urgency">
+            <summary>
+            Urgency Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.PossResend">
+            <summary>
+            PossResend Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.EncryptMethod">
+            <summary>
+            EncryptMethod Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.CxlRejReason">
+            <summary>
+            CxlRejReason Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.OrdRejReason">
+            <summary>
+            OrdRejReason Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.HeartBtInt">
+            <summary>
+            HeartBtInt Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.TestReqID">
+            <summary>
+            TestReqID Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.OnBehalfOfCompID">
+            <summary>
+            OnBehalfOfCompID Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.OnBehalfOfSubID">
+            <summary>
+            OnBehalfOfSubID Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.QuoteID">
+            <summary>
+            QuoteID Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.OrigSendingTime">
+            <summary>
+            OrigSendingTime Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.GapFillFlag">
+            <summary>
+            GapFillFlag Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.BidPx">
+            <summary>
+            BidPx Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.OfferPx">
+            <summary>
+            OfferPx Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.BidSize">
+            <summary>
+            BidSize Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.OfferSize">
+            <summary>
+            OfferSize Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.ResetSeqNumFlag">
+            <summary>
+            ResetSeqNumFlag Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.NoRelatedSym">
+            <summary>
+            NoRelatedSym Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.Headline">
+            <summary>
+            Headline Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.URLLink">
+            <summary>
+            URLLink Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.ExecType">
+            <summary>
+            ExecType Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.LeavesQty">
+            <summary>
+            LeavesQty Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.SecondaryOrderID">
+            <summary>
+            SecondaryOrderID Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.SecurityExchange">
+            <summary>
+            SecurityExchange Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.MDReqID">
+            <summary>
+            MDReqID Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.SubscriptionRequestType">
+            <summary>
+            SubscriptionRequestType Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.MarketDepth">
+            <summary>
+            MarketDepth Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.MDUpdateType">
+            <summary>
+            MDUpdateType Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.AggregatedBook">
+            <summary>
+            AggregatedBook Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.NoMDEntryTypes">
+            <summary>
+            NoMDEntryTypes Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.NoMDEntries">
+            <summary>
+            NoMDEntries Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.MDEntryType">
+            <summary>
+            MDEntryType Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.MDEntryPx">
+            <summary>
+            MDEntryPx Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.MDEntrySize">
+            <summary>
+            MDEntrySize Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.MDEntryDate">
+            <summary>
+            MDEntryDate Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.MDEntryTime">
+            <summary>
+            MDEntryTime Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.TradeCondition">
+            <summary>
+            TradeCondition Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.MDEntryID">
+            <summary>
+            MDEntryID Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.MDUpdateAction">
+            <summary>
+            MDUpdateAction Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.MDEntryRefID">
+            <summary>
+            MDEntryRefID Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.MDReqRejReason">
+            <summary>
+            MDReqRejReason Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.OpenCloseSettlFlag">
+            <summary>
+            OpenCloseSettlFlag Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.NoQuoteEntries">
+            <summary>
+            NoQuoteEntries Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.QuoteStatus">
+            <summary>
+            QuoteStatus Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.QuoteCancelType">
+            <summary>
+            QuoteCancelType Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.QuoteEntryID">
+            <summary>
+            QuoteEntryID Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.QuoteRejectReason">
+            <summary>
+            QuoteRejectReason Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.SecurityReqID">
+            <summary>
+            SecurityReqID Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.SecurityRequestType">
+            <summary>
+            SecurityRequestType Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.SecurityStatusReqID">
+            <summary>
+            SecurityStatusReqID Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.SecurityResponseID">
+            <summary>
+            SecurityResponseID Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.SecurityTradingStatus">
+            <summary>
+            SecurityTradingStatus Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.TradingSessionID">
+            <summary>
+            TradingSessionID Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.RefTagID">
+            <summary>
+            RefTagID Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.RefMsgType">
+            <summary>
+            RefMsgType Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.SessionRejectReason">
+            <summary>
+            SessionRejectReason Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.BusinessRejectReason">
+            <summary>
+            BusinessRejectReason Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.TotNoRelatedSym">
+            <summary>
+            TotNoRelatedSym Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.PriceType">
+            <summary>
+            PriceType Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.ExpireDate">
+            <summary>
+            ExpireDate Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.CxlRejResponseTo">
+            <summary>
+            CxlRejResponseTo Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.PartyIDSource">
+            <summary>
+            PartyIDSource Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.PartyID">
+            <summary>
+            PartyID Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.PartyRole">
+            <summary>
+            PartyRole Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.NoPartyIDs">
+            <summary>
+            NoPartyIDs Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.PartySubID">
+            <summary>
+            PartySubID Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.SecondaryClOrdID">
+            <summary>
+            SecondaryClOrdID Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.OrderCapacity">
+            <summary>
+            OrderCapacity Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.MassCancelRequestType">
+            <summary>
+            MassCancelRequestType Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.MassCancelResponse">
+            <summary>
+            MassCancelResponse Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.MassCancelRejectReason">
+            <summary>
+            MassCancelRejectReason Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.Username">
+            <summary>
+            Username Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.SecurityListRequestType">
+            <summary>
+            SecurityListRequestType Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.SecurityRequestResult">
+            <summary>
+            SecurityRequestResult Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.CustOrderCapacity">
+            <summary>
+            CustOrderCapacity Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.MassStatusReqID">
+            <summary>
+            MassStatusReqID Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.MassStatusReqType">
+            <summary>
+            MassStatusReqType Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.LastUpdateTime">
+            <summary>
+            LastUpdateTime Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.OrdStatusReqID">
+            <summary>
+            OrdStatusReqID Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.NoPartySubIDs">
+            <summary>
+            NoPartySubIDs Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.PartySubIDType">
+            <summary>
+            PartySubIDType Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.TrdMatchID">
+            <summary>
+            TrdMatchID Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.LastFragment">
+            <summary>
+            LastFragment Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.TotNumReports">
+            <summary>
+            TotNumReports Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.LastRptRequested">
+            <summary>
+            LastRptRequested Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.TradeID">
+            <summary>
+            TradeID Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.DefaultApplVerID">
+            <summary>
+            DefaultApplVerID Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.QuoteMsgID">
+            <summary>
+            QuoteMsgID Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.MarketID">
+            <summary>
+            MarketID Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.MassActionReportID">
+            <summary>
+            MassActionReportID Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.OrderOrigination">
+            <summary>
+            OrderOrigination Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.BidMDEntryID">
+            <summary>
+            BidMDEntryID Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.OfferMDEntryID">
+            <summary>
+            OfferMDEntryID Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.BidQuoteID">
+            <summary>
+            BidQuoteID Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.OfferQuoteID">
+            <summary>
+            OfferQuoteID Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.PartyRoleQualifier">
+            <summary>
+            PartyRoleQualifier Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.RoutingInstruction">
+            <summary>
+            RoutingInstruction Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.BookType">
+            <summary>
+            BookType Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.BookSubType">
+            <summary>
+            BookSubType Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.Signature">
+            <summary>
+            Signature Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.SecureDataLen">
+            <summary>
+            SecureDataLen Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.SecureData">
+            <summary>
+            SecureData Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.SignatureLength">
+            <summary>
+            SignatureLength Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.RawDataLength">
+            <summary>
+            RawDataLength Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.RawData">
+            <summary>
+            RawData Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.DeliverToCompID">
+            <summary>
+            DeliverToCompID Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.DeliverToSubID">
+            <summary>
+            DeliverToSubID Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.SenderLocationID">
+            <summary>
+            SenderLocationID Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.TargetLocationID">
+            <summary>
+            TargetLocationID Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.OnBehalfOfLocationID">
+            <summary>
+            OnBehalfOfLocationID Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.DeliverToLocationID">
+            <summary>
+            DeliverToLocationID Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.XmlDataLen">
+            <summary>
+            XmlDataLen Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.XmlData">
+            <summary>
+            XmlData Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.MessageEncoding">
+            <summary>
+            MessageEncoding Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.EncodedTextLen">
+            <summary>
+            EncodedTextLen Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.EncodedText">
+            <summary>
+            EncodedText Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.LastMsgSeqNumProcessed">
+            <summary>
+            LastMsgSeqNumProcessed Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.MaxMessageSize">
+            <summary>
+            MaxMessageSize Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.NoMsgTypes">
+            <summary>
+            NoMsgTypes Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.MsgDirection">
+            <summary>
+            MsgDirection Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.TestMessageIndicator">
+            <summary>
+            TestMessageIndicator Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.Password">
+            <summary>
+            Password Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.NoHops">
+            <summary>
+            NoHops Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.HopCompID">
+            <summary>
+            HopCompID Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.HopSendingTime">
+            <summary>
+            HopSendingTime Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.HopRefID">
+            <summary>
+            HopRefID Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.NextExpectedMsgSeqNum">
+            <summary>
+            NextExpectedMsgSeqNum Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.ApplVerID">
+            <summary>
+            ApplVerID Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.CstmApplVerID">
+            <summary>
+            CstmApplVerID Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.RefApplVerID">
+            <summary>
+            RefApplVerID Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.RefCstmApplVerID">
+            <summary>
+            RefCstmApplVerID Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.ApplExtID">
+            <summary>
+            ApplExtID Field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.Tags">
+            <summary>
+            FIX Field Tag Values
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.IField">
+            <summary>
+            Interface for all field classes
+            </summary>
+        </member>
+        <member name="M:QuickFix.Fields.IField.toStringField">
+            <summary>
+            returns full fix string: tag=val
+            </summary>
+        </member>
+        <member name="M:QuickFix.Fields.IField.ToString">
+            <summary>
+            returns formatted string for fix
+            </summary>
+        </member>
+        <member name="M:QuickFix.Fields.IField.getLength">
+            <summary>
+            length of formatted field (including tag=val\001)
+            </summary>
+        </member>
+        <member name="M:QuickFix.Fields.IField.getTotal">
+            <summary>
+            checksum
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.IntField">
+            <summary>
+            An integer message field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.StringField">
+            <summary>
+            A string-valued message field
+            </summary>
+        </member>
+        <member name="T:QuickFix.Fields.ULongField">
+            <summary>
+            A ulong (System.UInt64) message field
+            </summary>
+        </member>
+        <member name="T:QuickFix.FileLog">
+            <summary>
+            File log implementation
+            </summary>
+        </member>
+        <member name="T:QuickFix.FileLogFactory">
+            <summary>
+            Creates a message store that stores messages in a file
+            </summary>
+        </member>
+        <member name="M:QuickFix.FileLogFactory.Create(QuickFix.SessionID)">
+            <summary>
+            Creates a file-based message store
+            </summary>
+            <param name="sessionID">session ID for the message store</param>
+            <returns></returns>
+        </member>
+        <member name="T:QuickFix.FileStore">
+            <summary>
+            File store implementation
+            </summary>
+        </member>
+        <member name="M:QuickFix.FileStore.Get(System.UInt64,System.UInt64,System.Collections.Generic.List{System.String})">
+            <summary>
+            Get messages within the range of sequence numbers
+            </summary>
+            <param name="startSeqNum"></param>
+            <param name="endSeqNum"></param>
+            <param name="messages"></param>
+        </member>
+        <member name="M:QuickFix.FileStore.Set(System.UInt64,System.String)">
+            <summary>
+            Store a message
+            </summary>
+            <param name="msgSeqNum"></param>
+            <param name="msg"></param>
+            <returns></returns>
+        </member>
+        <member name="T:QuickFix.FileStoreFactory">
+            <summary>
+            Creates a message store that stores messages in a file
+            </summary>
+        </member>
+        <member name="M:QuickFix.FileStoreFactory.#ctor(QuickFix.SessionSettings)">
+            <summary>
+            Create the factory with configuration in session settings
+            </summary>
+            <param name="settings"></param>
+        </member>
+        <member name="M:QuickFix.FileStoreFactory.Create(QuickFix.SessionID)">
+            <summary>
+            Creates a file-based message store
+            </summary>
+            <param name="sessionID">session ID for the message store</param>
+            <returns></returns>
+        </member>
+        <member name="T:QuickFix.IAcceptor">
+            <summary>
+            Accepts connections from FIX clients and manages the associated sessions.
+            </summary>
+        </member>
+        <member name="M:QuickFix.IAcceptor.Start">
+            <summary>
+            Start accepting connections
+            </summary>
+        </member>
+        <member name="M:QuickFix.IAcceptor.Stop">
+            <summary>
+            Close exising connections and stop accepting new ones
+            </summary>
+        </member>
+        <member name="M:QuickFix.IAcceptor.Stop(System.Boolean)">
+            <summary>
+            Close exising connections and stop accepting new ones
+            </summary>
+            <param name="force">If true, do not wait for existing Sessions to logout</param>
+        </member>
+        <member name="P:QuickFix.IAcceptor.IsLoggedOn">
+            <summary>
+            Check whether any sessions are logged on
+            </summary>
+            <returns>true if any session is logged on, else false</returns>
+        </member>
+        <member name="M:QuickFix.IAcceptor.GetSessionIDs">
+            <summary>
+            Get the SessionIDs for the sessions managed by this acceptor.
+            </summary>
+            <returns>the SessionIDs for the sessions managed by this acceptor</returns>
+        </member>
+        <member name="M:QuickFix.IAcceptor.GetAcceptorAddresses">
+            <summary>
+            Get accepted socket end points
+            </summary>
+            <returns>a map of SessionIDs to EndPoints</returns>
+        </member>
+        <member name="M:QuickFix.IAcceptor.AddSession(QuickFix.SessionID,QuickFix.Dictionary)">
+            <summary>
+            Add a new session after acceptor has been started
+            </summary>
+            <param name="sessionID">ID of session to be added</param>
+            <param name="dict">session settings</param>
+            <returns>>true if session added successfully, false if session already exists or is not an acceptor</returns>
+        </member>
+        <member name="M:QuickFix.IAcceptor.RemoveSession(QuickFix.SessionID,System.Boolean)">
+            <summary>
+            Remove an existing session after acceptor has been started
+            </summary>
+            <param name="sessionID">ID of session to be removed</param>
+            <param name="terminateActiveSession">if true, force disconnection and removal of session even if it has an active connection</param>
+            <returns>true if session removed or not already present; false if could not be removed due to an active connection</returns>
+        </member>
+        <member name="T:QuickFix.IApplication">
+            <summary>
+            This is the primary interface for processing session messages.
+            </summary>
+        </member>
+        <member name="M:QuickFix.IApplication.ToAdmin(QuickFix.Message,QuickFix.SessionID)">
+            <summary>
+            This callback provides you with a peek at the administrative messages
+            that are being sent from your FIX engine to the counter party. This is
+            normally not useful for an application however it is provided for any
+            logging you may wish to do. You may add fields in an adminstrative
+            message before it is sent.
+            </summary>
+            <param name="message"></param>
+            <param name="sessionID"></param>
+        </member>
+        <member name="M:QuickFix.IApplication.FromAdmin(QuickFix.Message,QuickFix.SessionID)">
+            <summary>
+            This callback notifies you when an administrative message is sent from a
+            counterparty to your FIX engine. This can be usefull for doing extra
+            validation on logon messages such as for checking passwords. Throwing a
+            RejectLogon exception will disconnect the counterparty.
+            </summary>
+            <param name="message"></param>
+            <param name="sessionID"></param>
+            <exception cref="T:QuickFix.RejectLogon">throw this to reject a login</exception>
+        </member>
+        <member name="M:QuickFix.IApplication.ToApp(QuickFix.Message,QuickFix.SessionID)">
+            <summary>
+            This is a callback for application messages that you are sending to a
+            counterparty. If you throw a DoNotSend exception in this function, the
+            application will not send the message. This is mostly useful if the
+            application has been asked to resend a message such as an order that is
+            no longer relevant for the current market. Messages that are being resent
+            are marked with the PossDupFlag in the header set to true; If a DoNotSend
+            exception is thrown and the flag is set to true, a sequence reset will be
+            sent in place of the message. If it is set to false, the message will
+            simply not be sent. You may add fields before an application message
+            before it is sent out.
+            </summary>
+            <param name="message"></param>
+            <param name="sessionID"></param>
+            <exception cref="T:QuickFix.DoNotSend">throw this to abort sending the message</exception>
+        </member>
+        <member name="M:QuickFix.IApplication.FromApp(QuickFix.Message,QuickFix.SessionID)">
+            <summary>
+            This callback receives messages for the application. This is one of the
+            core entry points for your FIX application. Every application level
+            request will come through here. If, for example, your application is a
+            sell-side OMS, this is where you will get your new order requests. If you
+            were a buy side, you would get your execution reports here. If a
+            FieldNotFound exception is thrown, the counterparty will receive a reject
+            indicating a conditionally required field is missing. The Message class
+            will throw this exception when trying to retrieve a missing field, so you
+            will rarely need the throw this explicitly. You can also throw an
+            UnsupportedMessageType exception. This will result in the counterparty
+            getting a business reject informing them your application cannot process
+            those types of messages. An IncorrectTagValue can also be thrown if a
+            field contains a value that is out of range or you do not support.
+            </summary>
+            <param name="message"></param>
+            <param name="sessionID"></param>
+            <exception cref="T:QuickFix.FieldNotFoundException">throw this to notify counterparty is missing a required field</exception>
+            <exception cref="T:QuickFix.UnsupportedMessageType">throw this to notify counterparty we can't process this message</exception>
+            <exception cref="T:QuickFix.IncorrectTagValue">throw this to notify counterparty that a field contains an incorrect value</exception>
+        </member>
+        <member name="M:QuickFix.IApplication.OnCreate(QuickFix.SessionID)">
+            <summary>
+            This method is called when quickfix creates a new session. A session
+            comes into and remains in existence for the life of the application.
+            Sessions exist whether or not a counter party is connected to it. As soon
+            as a session is created, you can begin sending messages to it. If no one
+            is logged on, the messages will be sent at the time a connection is
+            established with the counterparty.
+            </summary>
+            <param name="sessionID"></param>
+        </member>
+        <member name="M:QuickFix.IApplication.OnLogout(QuickFix.SessionID)">
+            <summary>
+            This callback notifies you when an FIX session is no longer online. This
+            could happen during a normal logout exchange or because of a forced
+            termination or a loss of network connection.
+            </summary>
+            <param name="sessionID"></param>
+        </member>
+        <member name="M:QuickFix.IApplication.OnLogon(QuickFix.SessionID)">
+            <summary>
+            This callback notifies you when a valid logon has been established with a
+            counter party. This is called when a connection has been established and
+            the FIX logon process has completed with both parties exchanging valid
+            logon messages.
+            </summary>
+            <param name="sessionID"></param>
+        </member>
+        <member name="T:QuickFix.IApplicationExt">
+            <summary>
+            This is the optional extension interface for processing inbound messages,
+            and facilitates early interception of such messages. 'Early', in this context,
+            means after structure, length and checksum have been validated, but before any
+            further validation has been performed.
+            This interface will not normally be required, and it should be used only with caution:
+            it allows modfications to be made to irregular inbound messages that would otherwise
+            fail validation against the Fix dictionary, an provides an alternative to dictionary
+            customisation as a means of dealing with such messages.
+            </summary>
+        </member>
+        <member name="M:QuickFix.IApplicationExt.FromEarlyIntercept(QuickFix.Message,QuickFix.SessionID)">
+            <summary>
+            This callback provides early notification of when an administrative or application  message is sent from a counterparty to your FIX engine.
+            This can be useful for doing pre-processing of an inbound message after its structure, checksum and length have been validated, but before
+            any further validation has been performed on it.
+            </summary>
+            <param name="message">received message</param>
+            <param name="sessionID">session on which message received</param>
+        </member>
+        <member name="T:QuickFix.IInitiator">
+            <summary>
+            Public interface for initiator.
+            Establishes sessions with FIX servers and manages the associated sessions.
+            The class AbstractInitiator contains a default base implementation.
+            </summary>
+        </member>
+        <member name="M:QuickFix.IInitiator.Start">
+            <summary>
+            Starts a connection with a remote acceptor
+            </summary>
+        </member>
+        <member name="M:QuickFix.IInitiator.Stop">
+            <summary>
+            Logout existing session and close connection.  All open resources are released.
+            </summary>
+        </member>
+        <member name="M:QuickFix.IInitiator.Stop(System.Boolean)">
+            <summary>
+            Stops existing session, optinally waiting for logout completion
+            </summary>
+            <param name="force">don't wait for logout before disconnect</param>
+        </member>
+        <member name="P:QuickFix.IInitiator.IsLoggedOn">
+            <summary>
+            Checks the logged on status of the session
+            </summary>
+            <returns>true if the session is logged on, false otherwise</returns>
+        </member>
+        <member name="M:QuickFix.IInitiator.GetSessionIDs">
+            <summary>
+            Get the SessionIDs for the sessions managed by this initiator.
+            </summary>
+            <returns>the SessionIDs for the sessions managed by this initiator</returns>
+        </member>
+        <member name="M:QuickFix.IInitiator.AddSession(QuickFix.SessionID,QuickFix.Dictionary)">
+            <summary>
+            Add a new session after initiator has been started
+            </summary>
+            <param name="sessionID">ID of session to be added</param>
+            <param name="dict">session settings</param>
+            <returns>true if session added successfully, false if session already exists or is not an initiator</returns>
+        </member>
+        <member name="M:QuickFix.IInitiator.RemoveSession(QuickFix.SessionID,System.Boolean)">
+            <summary>
+            Remove an existing session after initiator has been started
+            </summary>
+            <param name="sessionID">ID of session to be removed</param>
+            <param name="terminateActiveSession">if true, force disconnection and removal of session even if it has an active connection</param>
+            <returns>true if session removed or not already present; false if could not be removed due to an active connection</returns>
+        </member>
+        <member name="T:QuickFix.ILog">
+            <summary>
+            Session log for messages and events
+            </summary>
+        </member>
+        <member name="M:QuickFix.ILog.Clear">
+            <summary>
+            Clears the log and removes any persistent log data
+            </summary>
+        </member>
+        <member name="M:QuickFix.ILog.OnIncoming(System.String)">
+            <summary>
+            Logs an incoming message
+            </summary>
+            <param name="msg">a raw FIX message</param>
+        </member>
+        <member name="M:QuickFix.ILog.OnOutgoing(System.String)">
+            <summary>
+            Logs an outgoing message
+            </summary>
+            <param name="msg">a raw FIX message</param>
+        </member>
+        <member name="M:QuickFix.ILog.OnEvent(System.String)">
+            <summary>
+            Logs a session event
+            </summary>
+            <param name="s">event description</param>
+        </member>
+        <member name="T:QuickFix.ILogFactory">
+            <summary>
+            Used by a session to create a log implementation
+            </summary>
+        </member>
+        <member name="M:QuickFix.ILogFactory.Create(QuickFix.SessionID)">
+            <summary>
+            Create a log implementation
+            </summary>
+            <param name="sessionID">session ID usually used for configuration access</param>
+            <returns></returns>
+        </member>
+        <member name="T:QuickFix.IMessageFactory">
+            <summary>
+            Used by Session to create a Message of the appropriate type.
+            </summary>
+        </member>
+        <member name="M:QuickFix.IMessageFactory.GetSupportedBeginStrings">
+            <summary>
+            Lists the supported begin strings this factory can create messages and groups for
+            </summary>
+            <returns>List of supported begin strings</returns>
+        </member>
+        <member name="M:QuickFix.IMessageFactory.Create(System.String,System.String)">
+            <summary>
+            Creates a message for a specified type and FIX version
+            </summary>
+            <param name="beginString">the FIX version (e.g. "FIX.4.2")</param>
+            <param name="msgType">the FIX message type (e.g. "D" for a NewOrderSingle)</param>
+            <returns>a message instance of proper derived type</returns>
+        </member>
+        <member name="M:QuickFix.IMessageFactory.Create(System.String,QuickFix.Fields.ApplVerID,System.String)">
+            <summary>
+            Creates a message for a specified type, FIX version, and ApplVerID
+            </summary>
+            <param name="beginString">the FIX version (e.g. "FIX.4.2")</param>
+            <param name="applVerId">the ApplVerID (for example "6" for FIX44)</param>
+            <param name="msgType">the FIX message type (e.g. "D" for a NewOrderSingle)</param>
+            <returns>a message instance of proper derived type</returns>
+        </member>
+        <member name="M:QuickFix.IMessageFactory.Create(System.String,System.String,System.Int32)">
+            <summary>
+            Creates a group for the specified parent message type and
+            for the fields with the corresponding field ID
+            </summary>
+            <param name="beginString">the FIX version (e.g. "FIX.4.2")</param>
+            <param name="msgType">message type of the enclosing message (e.g. "D" for a NewOrderSingle</param>
+            <param name="groupCounterTag">the tag of the group's counter field</param>
+            <returns>group, or null if the group can't be created</returns>
+        </member>
+        <member name="T:QuickFix.IMessageStore">
+            <summary>
+            Used by a Session to store and retrieve messages for resend purposes
+            </summary>
+        </member>
+        <member name="M:QuickFix.IMessageStore.Get(System.UInt64,System.UInt64,System.Collections.Generic.List{System.String})">
+            <summary>
+            Get messages within sequence number range (inclusive). Used for
+            message resend requests
+            </summary>
+            <param name="startSeqNum">the starting message sequence number</param>
+            <param name="endSeqNum">the ending message sequence number</param>
+            <param name="messages">the retrieved messages (out parameter)</param>
+        </member>
+        <member name="M:QuickFix.IMessageStore.Set(System.UInt64,System.String)">
+            <summary>
+            Adds a raw fix message to the store with the give sequence number
+            </summary>
+            <param name="msgSeqNum">the sequence number</param>
+            <param name="msg">the raw FIX message string</param>
+            <returns>true if successful, false otherwise</returns>
+        </member>
+        <member name="M:QuickFix.IMessageStore.Reset">
+            <summary>
+            Reset the message store. Sequence numbers are set back to 1 and stored
+            messages are erased. The session creation time is also set to the time of
+            the reset
+            </summary>
+        </member>
+        <member name="M:QuickFix.IMessageStore.Refresh">
+            <summary>
+            Refreshes session state from a shared state storage (e.g. database,
+            file, ...). Refresh will not work for message stores without shared state
+            (e.g. MemoryStore). These stores should log a session error, at a minimum,
+            or throw an exception.
+            </summary>
+        </member>
+        <member name="T:QuickFix.IMessageStoreFactory">
+            <summary>
+            Used by a Session to create a message store implementation
+            </summary>
+        </member>
+        <member name="M:QuickFix.IMessageStoreFactory.Create(QuickFix.SessionID)">
+            <summary>
+            Creates a message store implementation
+            </summary>
+            <param name="sessionID">the session ID, often used to access session configurations</param>
+            <returns>the message store implementation</returns>
+        </member>
+        <member name="T:QuickFix.IResponder">
+            <summary>
+            Used by a Session to send raw FIX message data and to disconnect a
+            connection. This interface is used by Acceptor or Initiator implementations.
+            </summary>
+        </member>
+        <member name="M:QuickFix.IResponder.Send(System.String)">
+            <summary>
+            Sends a raw FIX message
+            </summary>
+            <param name="s">the raw FIX message data</param>
+            <returns>true if successful, false if send operation failed</returns>
+        </member>
+        <member name="M:QuickFix.IResponder.Disconnect">
+            <summary>
+            Disconnect the underlying connection
+            </summary>
+        </member>
+        <member name="T:QuickFix.MemoryStore">
+            <summary>
+            In-memory message store implementation
+            </summary>
+        </member>
+        <member name="T:QuickFix.MemoryStoreFactory">
+            <summary>
+            Creates a message store that stores all data in memory
+            </summary>
+        </member>
+        <member name="T:QuickFix.FieldMap">
+            <summary>
+            Field container used by messages, groups, and composites
+            </summary>
+        </member>
+        <member name="F:QuickFix.FieldMap._groups">
+            FIXME sorted dict is a hack to get quasi-correct field order
+        </member>
+        <member name="P:QuickFix.FieldMap.FieldOrder">
+            <summary>
+            order of field tags as an integer array
+            </summary>
+        </member>
+        <member name="P:QuickFix.FieldMap.RepeatedTags">
+            <summary>
+            Used for validation.  Only set during Message parsing.
+            </summary>
+        </member>
+        <member name="M:QuickFix.FieldMap.#ctor">
+            <summary>
+            Default constructor
+            </summary>
+        </member>
+        <member name="M:QuickFix.FieldMap.#ctor(System.Int32[])">
+            <summary>
+            Constructor with field order
+            </summary>
+            <param name="fieldOrd"></param>
+        </member>
+        <member name="M:QuickFix.FieldMap.#ctor(QuickFix.FieldMap)">
+            <summary>
+            FIXME this should probably make a deeper copy
+            </summary>
+            <param name="src">The QuickFix.FieldMap to copy</param>
+            <returns>A copy of the given QuickFix.FieldMap</returns>
+        </member>
+        <member name="M:QuickFix.FieldMap.RemoveField(System.Int32)">
+            <summary>
+            Remove a field from the fieldmap
+            </summary>
+            <param name="field"></param>
+            <returns>true if field was removed, false otherwise</returns>
+        </member>
+        <member name="M:QuickFix.FieldMap.SetField(QuickFix.Fields.IField)">
+            <summary>
+            set field in the fieldmap
+            will overwrite field if it exists
+            </summary>
+        </member>
+        <member name="M:QuickFix.FieldMap.SetFields(System.Collections.Generic.IEnumerable{QuickFix.Fields.IField})">
+            <summary>
+            set many fields at the same time
+            </summary>
+        </member>
+        <member name="M:QuickFix.FieldMap.SetField(QuickFix.Fields.IField,System.Boolean)">
+            <summary>
+            Set field, with optional override check
+            </summary>
+            <param name="field"></param>
+            <param name="overwrite">will overwrite existing field if set to true</param>
+            <returns>false if overwrite=true and is denied</returns>
+        </member>
+        <member name="M:QuickFix.FieldMap.GetField(QuickFix.Fields.BooleanField)">
+            <summary>
+            Gets a boolean field; saves its value into the parameter object, which is also the return value.
+            </summary>
+            <param name="field">this field's tag is used to extract the value from the message; that value is saved back into this object</param>
+            <exception cref="T:QuickFix.FieldNotFoundException">thrown if <paramref name="field"/> isn't found</exception>
+            <returns><paramref name="field"/></returns>
+        </member>
+        <member name="M:QuickFix.FieldMap.GetField(QuickFix.Fields.StringField)">
+            <summary>
+            Gets a string field; saves its value into the parameter object, which is also the return value.
+            </summary>
+            <param name="field">this field's tag is used to extract the value from the message; that value is saved back into this object</param>
+            <exception cref="T:QuickFix.FieldNotFoundException">thrown if <paramref name="field"/> isn't found</exception>
+            <returns><paramref name="field"/></returns>
+        </member>
+        <member name="M:QuickFix.FieldMap.GetField(QuickFix.Fields.CharField)">
+            <summary>
+            Gets a char field; saves its value into the parameter object, which is also the return value.
+            </summary>
+            <param name="field">this field's tag is used to extract the value from the message; that value is saved back into this object</param>
+            <exception cref="T:QuickFix.FieldNotFoundException">thrown if <paramref name="field"/> isn't found</exception>
+            <returns><paramref name="field"/></returns>
+        </member>
+        <member name="M:QuickFix.FieldMap.GetField(QuickFix.Fields.IntField)">
+            <summary>
+            Gets a int field; saves its value into the parameter object, which is also the return value.
+            </summary>
+            <param name="field">this field's tag is used to extract the value from the message; that value is saved back into this object</param>
+            <exception cref="T:QuickFix.FieldNotFoundException">thrown if <paramref name="field"/> isn't found</exception>
+            <returns><paramref name="field"/></returns>
+        </member>
+        <member name="M:QuickFix.FieldMap.GetField(QuickFix.Fields.ULongField)">
+            <summary>
+            Gets a ulong field; saves its value into the parameter object, which is also the return value.
+            </summary>
+            <param name="field">this field's tag is used to extract the value from the message; that value is saved back into this object</param>
+            <exception cref="T:QuickFix.FieldNotFoundException">thrown if <paramref name="field"/> isn't found</exception>
+            <returns><paramref name="field"/></returns>
+        </member>
+        <member name="M:QuickFix.FieldMap.GetField(QuickFix.Fields.DecimalField)">
+            <summary>
+            Gets a decimal field; saves its value into the parameter object, which is also the return value.
+            </summary>
+            <param name="field">this field's tag is used to extract the value from the message; that value is saved back into this object</param>
+            <exception cref="T:QuickFix.FieldNotFoundException">thrown if <paramref name="field"/> isn't found</exception>
+            <returns><paramref name="field"/></returns>
+        </member>
+        <member name="M:QuickFix.FieldMap.GetField(QuickFix.Fields.DateTimeField)">
+            <summary>
+            Gets a datetime field; saves its value into the parameter object, which is also the return value.
+            </summary>
+            <param name="field">this field's tag is used to extract the value from the message; that value is saved back into this object</param>
+            <exception cref="T:QuickFix.FieldNotFoundException">thrown if <paramref name="field"/> isn't found</exception>
+            <returns><paramref name="field"/></returns>
+        </member>
+        <member name="M:QuickFix.FieldMap.GetField(QuickFix.Fields.DateOnlyField)">
+            <summary>
+            Gets a date only field; saves its value into the parameter object, which is also the return value.
+            </summary>
+            <param name="field">this field's tag is used to extract the value from the message; that value is saved back into this object</param>
+            <exception cref="T:QuickFix.FieldNotFoundException">thrown if <paramref name="field"/> isn't found</exception>
+            <returns><paramref name="field"/></returns>
+        </member>
+        <member name="M:QuickFix.FieldMap.GetField(QuickFix.Fields.TimeOnlyField)">
+            <summary>
+            Gets a time only field; saves its value into the parameter object, which is also the return value.
+            </summary>
+            <param name="field">this field's tag is used to extract the value from the message; that value is saved back into this object</param>
+            <exception cref="T:QuickFix.FieldNotFoundException">thrown if <paramref name="field"/> isn't found</exception>
+            <returns><paramref name="field"/></returns>
+        </member>
+        <member name="M:QuickFix.FieldMap.IsSetField(QuickFix.Fields.IField)">
+            <summary>
+            Check to see if field is set
+            </summary>
+            <param name="field">Field Object</param>
+            <returns>true if set</returns>
+        </member>
+        <member name="M:QuickFix.FieldMap.IsSetField(System.Int32)">
+            <summary>
+            Check to see if field is set
+            </summary>
+            <param name="tag">Tag Number</param>
+            <returns>true if set</returns>
+        </member>
+        <member name="M:QuickFix.FieldMap.AddGroup(QuickFix.Group)">
+            <summary>
+            Add a group to message; the group counter is automatically incremented.
+            </summary>
+            <param name="grp">group to add</param>
+        </member>
+        <member name="M:QuickFix.FieldMap.AddGroup(QuickFix.Group,System.Boolean)">
+            <summary>
+            Add a group to message; optionally auto-increment the counter.
+            When parsing from a string (e.g. Message::FromString()), we want to leave the counter alone
+            so we can detect when the counterparty has set it wrong.
+            </summary>
+            <param name="grp">group to add</param>
+            <param name="autoIncCounter">if true, auto-increment the counter, else leave it as-is</param>
+        </member>
+        <member name="M:QuickFix.FieldMap.GetGroup(System.Int32,System.Int32)">
+            <summary>
+            Gets an instance of a group.  Note: use GetGroup(int,Group) if you want
+            your group as the proper subtype (e.g. NoPartyIDsGroup instead of the generic Group)
+            </summary>
+            <param name="num">index of desired group (starting at 1)</param>
+            <param name="field">counter tag of repeating group</param>
+            <returns>retrieved group object</returns>
+            <exception cref="T:QuickFix.FieldNotFoundException" />
+        </member>
+        <member name="M:QuickFix.FieldMap.GetGroup(System.Int32,QuickFix.Group)">
+            <summary>
+            Extracts a repeating-group item into <paramref name="group"/>
+            </summary>
+            <param name="num">index of desired group item (index starts at 1, not 0)</param>
+            <param name="group">group to populate (<c>group.Field</c> is used by this function to extract the group)</param>
+        </member>
+        <member name="M:QuickFix.FieldMap.GetInt(System.Int32)">
+            <summary>
+            Gets the integer value of a field
+            </summary>
+            <param name="tag">the FIX tag</param>
+            <returns>the integer field value</returns>
+            <exception cref="T:QuickFix.FieldNotFoundException" />
+        </member>
+        <member name="M:QuickFix.FieldMap.GetULong(System.Int32)">
+            <summary>
+            Gets the ulong value of a field
+            </summary>
+            <param name="tag">the FIX tag</param>
+            <returns>the ulong field value</returns>
+            <exception cref="T:QuickFix.FieldNotFoundException" />
+        </member>
+        <member name="M:QuickFix.FieldMap.GetDateTime(System.Int32)">
+            <summary>
+            Gets the DateTime value of a field
+            </summary>
+            <param name="tag">the FIX tag</param>
+            <returns>the DateTime value</returns>
+            <exception cref="T:QuickFix.FieldNotFoundException" />
+        </member>
+        <member name="M:QuickFix.FieldMap.GetDateOnly(System.Int32)">
+            <summary>
+            Gets the DateOnly value of a field
+            </summary>
+            <param name="tag">the FIX tag</param>
+            <returns>the DateTime value</returns>
+            <exception cref="T:QuickFix.FieldNotFoundException" />
+        </member>
+        <member name="M:QuickFix.FieldMap.GetTimeOnly(System.Int32)">
+            <summary>
+            Gets the TimeOnly value of a field
+            </summary>
+            <param name="tag">the FIX tag</param>
+            <returns>the DateTime value</returns>
+            <exception cref="T:QuickFix.FieldNotFoundException" />
+        </member>
+        <member name="M:QuickFix.FieldMap.GetBoolean(System.Int32)">
+            <summary>
+            Gets the boolean value of a field
+            </summary>
+            <param name="tag">the FIX tag</param>
+            <returns>the bool value</returns>
+            <exception cref="T:QuickFix.FieldNotFoundException" />
+        </member>
+        <member name="M:QuickFix.FieldMap.GetString(System.Int32)">
+            <summary>
+            Gets the string value of a field
+            </summary>
+            <param name="tag">the FIX tag</param>
+            <returns>the string value</returns>
+            <exception cref="T:QuickFix.FieldNotFoundException" />
+        </member>
+        <member name="M:QuickFix.FieldMap.GetChar(System.Int32)">
+            <summary>
+            Gets the char value of a field
+            </summary>
+            <param name="tag">the FIX tag</param>
+            <returns>the char value</returns>
+            <exception cref="T:QuickFix.FieldNotFoundException" />
+        </member>
+        <member name="M:QuickFix.FieldMap.GetDecimal(System.Int32)">
+            <summary>
+            Gets the decimal value of a field
+            </summary>
+            <param name="tag">the FIX tag</param>
+            <returns>the decimal value</returns>
+            <exception cref="T:QuickFix.FieldNotFoundException" />
+        </member>
+        <member name="M:QuickFix.FieldMap.RemoveGroup(System.Int32,System.Int32)">
+            <summary>
+            Removes specific group instance
+            </summary>
+            <param name="num">num of group (starting at 1)</param>
+            <param name="field">tag of group</param>
+            <exception cref="T:QuickFix.FieldNotFoundException" />
+        </member>
+        <member name="M:QuickFix.FieldMap.ReplaceGroup(System.Int32,System.Int32,QuickFix.Group)">
+            <summary>
+            Replaces specific group instance
+            </summary>
+            <param name="num">num of group (starting at 1)</param>
+            <param name="field">tag of group</param>
+            <param name="group">the group to replace it with</param>
+            <returns>Group object</returns>
+            <exception cref="T:QuickFix.FieldNotFoundException" />
+        </member>
+        <member name="M:QuickFix.FieldMap.Clear">
+            <summary>
+            Removes fields and groups in message
+            </summary>
+        </member>
+        <member name="M:QuickFix.FieldMap.IsEmpty">
+            <summary>
+            Checks emptiness of message
+            </summary>
+            <returns>true if no fields or groups have been set</returns>
+        </member>
+        <member name="M:QuickFix.FieldMap.GroupCount(System.Int32)">
+            <summary>
+            Get count of items in the repeating group
+            </summary>
+            <param name="fieldNo">the counter tag of the group</param>
+            <returns></returns>
+        </member>
+        <member name="M:QuickFix.FieldMap.GetGroupTags">
+            <summary>
+            Return a List containing the counter tag for each group in this message.
+            (The returned List is a static copy.)
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="T:QuickFix.FieldNotFoundException">
+            <summary>
+            An exception thrown when a field is not found in a message. If you see 
+            this exception, be sure you are accessing the field in the correct
+            section of the message (for example, a header field in message.Header)
+            </summary>
+        </member>
+        <member name="T:QuickFix.Group">
+            <summary>
+            Represents a repeating field group within a message
+            </summary>
+        </member>
+        <member name="M:QuickFix.Group.#ctor(System.Int32,System.Int32)">
+            <summary>
+            Create a group with the specified count and delimiter fields.
+            </summary>
+            <param name="counterField">tag of the counter field</param>
+            <param name="delim">delimiter field's tag (first field in the group)</param>
+        </member>
+        <member name="M:QuickFix.Group.#ctor(System.Int32,System.Int32,System.Int32[])">
+            <summary>
+            Create a group with the specified count and delimiter fields and field ordering.
+            </summary>
+            <param name="counterField">tag of the counter field</param>
+            <param name="delim">delimiter field's tag (first field in the group)</param>
+            <param name="fieldOrd">the group's member tags in order</param>
+        </member>
+        <member name="M:QuickFix.Group.#ctor(QuickFix.Group)">
+            <summary>
+            returns a copy of src (it's only as deep as FieldMap implemented)
+            </summary>
+            <param name="src">the Group to copy</param>
+        </member>
+        <member name="P:QuickFix.Group.CounterField">
+            <summary>
+            Tag of the group's counter field
+            </summary>
+        </member>
+        <member name="P:QuickFix.Group.Delim">
+            <summary>
+            Tag of the group's delimiter field (first field in the group)
+            </summary>
+        </member>
+        <member name="T:QuickFix.Message">
+            <summary>
+            Represents a FIX message
+            </summary>
+        </member>
+        <member name="F:QuickFix.Message._invalidField">
+            <summary>
+            If message is invalid, then this is set to the tag that caused it
+            </summary>
+        </member>
+        <member name="M:QuickFix.Message.#ctor(System.String,QuickFix.DataDictionary.DataDictionary,QuickFix.DataDictionary.DataDictionary,System.Boolean)">
+            <summary>
+            </summary>
+            <param name="msgstr"></param>
+            <param name="transportDict">(if FIX4, transportDict and appDict should be the same)</param>
+            <param name="appDict">(if FIX4, transportDict and appDict should be the same)</param>
+            <param name="validate"></param>
+        </member>
+        <member name="M:QuickFix.Message.IdentifyType(System.String)">
+            <summary>
+            Parse the message type (tag 35) from a FIX string
+            </summary>
+            <param name="fixstring">the FIX string to parse</param>
+            <returns>the message type as a MsgType object</returns>
+            <exception cref="T:QuickFix.MessageParseError">if 35 tag is missing or malformed</exception>
+        </member>
+        <member name="M:QuickFix.Message.GetMsgType(System.String)">
+            <summary>
+            Parse the message type (tag 35) from a FIX string
+            </summary>
+            <param name="fixstring">the FIX string to parse</param>
+            <returns>message type</returns>
+            <exception cref="T:QuickFix.MessageParseError">if 35 tag is missing or malformed</exception>
+        </member>
+        <member name="M:QuickFix.Message.FromString(System.String,System.Boolean,QuickFix.DataDictionary.DataDictionary,QuickFix.DataDictionary.DataDictionary,QuickFix.IMessageFactory,System.Boolean)">
+            <summary>
+            Creates a Message from a FIX string
+            </summary>
+            <param name="msgstr"></param>
+            <param name="validate"></param>
+            <param name="transportDict">(if FIX4, transportDict and appDict should be the same)</param>
+            <param name="appDict">(if FIX4, transportDict and appDict will be the same)</param>
+            <param name="msgFactory">If null, any groups will be constructed as generic Group objects</param>
+            <param name="ignoreBody">(default false) if true, ignores all non-header non-trailer fields.
+              Intended for callers that only need rejection-related information from the header.
+              </param>
+        </member>
+        <member name="M:QuickFix.Message.FromJson(System.String,System.Boolean,QuickFix.DataDictionary.DataDictionary,QuickFix.DataDictionary.DataDictionary,QuickFix.IMessageFactory)">
+            <summary>
+            Creates a Message from FIX JSON Encoding.
+            See: https://github.com/FIXTradingCommunity/fix-json-encoding-spec
+            </summary>
+            <param name="json"></param>
+            <param name="validate"></param>
+            <param name="transportDict"></param>
+            <param name="appDict"></param>
+            <param name="msgFactory">If null, any groups will be constructed as generic Group objects</param>
+        </member>
+        <member name="M:QuickFix.Message.SetGroup(QuickFix.Fields.StringField,System.String,System.Int32,QuickFix.FieldMap,QuickFix.DataDictionary.IGroupSpec,QuickFix.IMessageFactory)">
+            <summary>
+            Constructs a group and stores it in this Message object
+            </summary>
+            <param name="grpNoFld">the group's counter field</param>
+            <param name="msgstr">full message string</param>
+            <param name="pos">starting character position of group</param>
+            <param name="fieldMap">full message as FieldMap</param>
+            <param name="groupSpec">group definition structure from dd</param>
+            <param name="msgFactory">if null, then this method will use the generic Group class constructor</param>
+            <returns></returns>
+        </member>
+        <member name="M:QuickFix.Message.HasValidStructure(System.Int32@)">
+            <summary>
+            Check if this message was deemed valid.
+            </summary>
+            <param name="problemField">If invalid, then this is set to the field that is the problem</param>
+            <returns></returns>
+        </member>
+        <member name="M:QuickFix.Message.SetSessionID(QuickFix.SessionID)">
+            <summary>
+            FIXME less operator new
+            </summary>
+            <param name="sessionId"></param>
+        </member>
+        <member name="M:QuickFix.Message.FieldMapToJSON(System.Text.StringBuilder,QuickFix.DataDictionary.DataDictionary,QuickFix.FieldMap,System.Boolean)">
+            <summary>
+            ToJSON() helper method.
+            </summary>
+            <returns>an XML string</returns>
+        </member>
+        <member name="M:QuickFix.Message.ToXML(QuickFix.DataDictionary.DataDictionary)">
+            <summary>
+            Get a representation of the message as an XML string.
+            (NOTE: this is just an ad-hoc XML; it is NOT FIXML.)
+            </summary>
+            <param name="dataDictionary">if null, then field names cannot and will not be in the output</param>
+            <returns>an XML string</returns>
+        </member>
+        <member name="M:QuickFix.Message.ToJSON(QuickFix.DataDictionary.DataDictionary,System.Boolean)">
+             <summary>
+             Get a representation of the message as a string in FIX JSON Encoding.
+             See: https://github.com/FIXTradingCommunity/fix-json-encoding-spec
+            
+             Per the FIX JSON Encoding spec, tags are converted to human-readable form, but values are not.
+             </summary>
+             <param name="dataDictionary">Needed if you want tag names emitted or humanReadableValues to work</param>
+             <param name="humanReadableValues">
+               True will cause enums to be converted to human strings.
+               Will not (and cannot!) work if dataDictionary is null.
+             </param>
+             <returns>a JSON string</returns>
+        </member>
+        <member name="P:QuickFix.MessageBuilder.BeginString">
+            <summary>
+            The BeginString from the raw FIX message
+            </summary>
+        </member>
+        <member name="T:QuickFix.MessageCracker">
+            <summary>
+            Helper class for delegating message types for various FIX versions to
+            type-safe OnMessage methods.
+            </summary>
+        </member>
+        <member name="M:QuickFix.MessageCracker.TryBuildCallCache(System.Reflection.MethodInfo)">
+            <summary>
+            build  a complied expression tree - much faster than calling MethodInfo.Invoke
+            </summary>
+            <param name="m"></param>
+        </member>
+        <member name="M:QuickFix.MessageCracker.Crack(QuickFix.Message,QuickFix.SessionID)">
+            <summary>
+            Process ("crack") a FIX message and call the registered handlers for that type, if any
+            </summary>
+            <param name="message"></param>
+            <param name="sessionID"></param>
+        </member>
+        <member name="T:QuickFix.NullApplication">
+            <summary>
+            Application implementation that does not do anything.
+            Useful for unit testing.
+            </summary>
+        </member>
+        <member name="T:QuickFix.NullLog">
+            <summary>
+            Log implementation that does not do anything
+            </summary>
+        </member>
+        <member name="T:QuickFix.Parser">
+            <summary>
+            Parses bytestream into messages
+            </summary>
+        </member>
+        <member name="T:QuickFix.ScreenLog">
+            <summary>
+            FIXME - needs to log sessionIDs, timestamps, etc.
+            </summary>
+        </member>
+        <member name="T:QuickFix.Session">
+            <summary>
+            The Session is the primary FIX abstraction for message communication. 
+            It performs sequencing and error recovery and represents a communication
+            channel to a counterparty. Sessions are independent of specific communication
+            layer connections. A Session is defined as starting with message sequence number
+            of 1 and ending when the session is reset. The Session could span many sequential
+            connections (it cannot operate on multiple connections simultaneously).
+            </summary>
+        </member>
+        <member name="P:QuickFix.Session.HeartBtInt">
+            <summary>
+            Session setting for heartbeat interval (in seconds)
+            </summary>
+        </member>
+        <member name="P:QuickFix.Session.CheckLatency">
+            <summary>
+            Session setting for enabling message latency checks
+            </summary>
+        </member>
+        <member name="P:QuickFix.Session.MaxLatency">
+            <summary>
+            Session setting for maximum message latency (in seconds)
+            </summary>
+        </member>
+        <member name="P:QuickFix.Session.SendLogoutBeforeTimeoutDisconnect">
+            <summary>
+            Send a logout if counterparty times out and does not heartbeat
+            in response to a TestRequeset. Defaults to false
+            </summary>
+        </member>
+        <member name="P:QuickFix.Session.NextSenderMsgSeqNum">
+            <summary>
+            Gets or sets the next expected outgoing sequence number
+            </summary>
+        </member>
+        <member name="P:QuickFix.Session.NextTargetMsgSeqNum">
+            <summary>
+            Gets or sets the next expected incoming sequence number
+            </summary>
+        </member>
+        <member name="P:QuickFix.Session.LogonTimeout">
+            <summary>
+            Logon timeout in seconds
+            </summary>
+        </member>
+        <member name="P:QuickFix.Session.LogoutTimeout">
+            <summary>
+            Logout timeout in seconds
+            </summary>
+        </member>
+        <member name="P:QuickFix.Session.PersistMessages">
+            <summary>
+            Whether to persist messages or not. Setting to false forces quickfix
+            to always send GapFills instead of resending messages.
+            </summary>
+        </member>
+        <member name="P:QuickFix.Session.RefreshOnLogon">
+            <summary>
+            Determines if session state should be restored from persistance
+            layer when logging on. Useful for creating hot failover sessions.
+            </summary>
+        </member>
+        <member name="P:QuickFix.Session.ResetOnLogon">
+            <summary>
+            Reset sequence numbers on logon request
+            </summary>
+        </member>
+        <member name="P:QuickFix.Session.ResetOnLogout">
+            <summary>
+            Reset sequence numbers to 1 after a normal logout
+            </summary>
+        </member>
+        <member name="P:QuickFix.Session.ResetOnDisconnect">
+            <summary>
+            Reset sequence numbers to 1 after abnormal termination
+            </summary>
+        </member>
+        <member name="P:QuickFix.Session.SendRedundantResendRequests">
+            <summary>
+            Whether to send redundant resend requests
+            </summary>
+        </member>
+        <member name="P:QuickFix.Session.ResendSessionLevelRejects">
+            <summary>
+            Whether to resend session level rejects (msg type '3') when servicing a resend request
+            </summary>
+        </member>
+        <member name="P:QuickFix.Session.ValidateLengthAndChecksum">
+            <summary>
+            Whether to validate length and checksum of messages
+            </summary>
+        </member>
+        <member name="P:QuickFix.Session.CheckCompID">
+            <summary>
+            Validates Comp IDs for each message
+            </summary>
+        </member>
+        <member name="P:QuickFix.Session.MillisecondsInTimeStamp">
+            <summary>
+            Determines if milliseconds should be added to timestamps.
+            Only avilable on FIX4.2. or greater
+            </summary>
+        </member>
+        <member name="P:QuickFix.Session.TimeStampPrecision">
+            <summary>
+            Gets or sets the time stamp precision.
+            </summary>
+            <value>
+            The time stamp precision.
+            </value>
+        </member>
+        <member name="P:QuickFix.Session.EnableLastMsgSeqNumProcessed">
+            <summary>
+            Adds the last message sequence number processed in the header (tag 369)
+            </summary>
+        </member>
+        <member name="P:QuickFix.Session.IgnorePossDupResendRequests">
+            <summary>
+            Ignores resend requests marked poss dup
+            </summary>
+        </member>
+        <member name="P:QuickFix.Session.MaxMessagesInResendRequest">
+            <summary>
+            Sets a maximum number of messages to request in a resend request.
+            </summary>
+        </member>
+        <member name="P:QuickFix.Session.targetDefaultApplVerID">
+            <summary>
+            This is the FIX field value, e.g. "6" for FIX44
+            </summary>
+        </member>
+        <member name="P:QuickFix.Session.SenderDefaultApplVerID">
+            <summary>
+            This is the FIX field value, e.g. "6" for FIX44
+            </summary>
+        </member>
+        <member name="P:QuickFix.Session.HasResponder">
+            <summary>
+            Returns whether the Session has a Responder. This method is synchronized
+            </summary>
+        </member>
+        <member name="P:QuickFix.Session.RequiresOrigSendingTime">
+            <summary>
+            Returns whether the Sessions will allow ResetSequence messages sent as
+            part of a resend request (PossDup=Y) to omit the OrigSendingTime
+            </summary>
+        </member>
+        <member name="M:QuickFix.Session.LookupSession(QuickFix.SessionID)">
+            <summary>
+            Looks up a Session by its SessionID
+            </summary>
+            <param name="sessionID">the SessionID of the Session</param>
+            <returns>the Session if found, else returns null</returns>
+        </member>
+        <member name="M:QuickFix.Session.DoesSessionExist(QuickFix.SessionID)">
+            <summary>
+            Looks up a Session by its SessionID
+            </summary>
+            <param name="sessionID">the SessionID of the Session</param>
+            <returns>the true if Session exists, false otherwise</returns>
+        </member>
+        <member name="M:QuickFix.Session.SendToTarget(QuickFix.Message,QuickFix.SessionID)">
+            <summary>
+            Sends a message to the session specified by the provider session ID.
+            </summary>
+            <param name="message">FIX message</param>
+            <param name="sessionID">target SessionID</param>
+            <returns>true if send was successful, false otherwise</returns>
+        </member>
+        <member name="M:QuickFix.Session.SendToTarget(QuickFix.Message)">
+            <summary>
+            Send to session indicated by header fields in message
+            </summary>
+            <param name="message"></param>
+            <returns></returns>
+        </member>
+        <member name="M:QuickFix.Session.Send(QuickFix.Message)">
+            <summary>
+            Sends a message via the session indicated by the header fields
+            </summary>
+            <param name="message">message to send</param>
+            <returns>true if was sent successfully</returns>
+        </member>
+        <member name="M:QuickFix.Session.Send(System.String)">
+            <summary>
+            Sends a message
+            </summary>
+            <param name="message"></param>
+            <returns></returns>
+        </member>
+        <member name="M:QuickFix.Session.Logon">
+            <summary>
+            Sets some internal state variables.  Despite the name, it does not do anything to make a logon occur.
+            </summary>
+        </member>
+        <member name="M:QuickFix.Session.Logout">
+            <summary>
+            Sets some internal state variables.  Despite the name, it does not cause a logout to occur.
+            </summary>
+        </member>
+        <member name="M:QuickFix.Session.Logout(System.String)">
+            <summary>
+            Sets some internal state variables.  Despite the name, it does not cause a logout to occur.
+            </summary>
+        </member>
+        <member name="M:QuickFix.Session.Disconnect(System.String)">
+            <summary>
+            Logs out from session and closes the network connection
+            </summary>
+            <param name="reason"></param>
+        </member>
+        <member name="M:QuickFix.Session.Next">
+            <summary>
+            There's no message to process, but check the session state to see if there's anything to do
+            (e.g. send heartbeat, logout at end of session, etc)
+            </summary>
+        </member>
+        <member name="M:QuickFix.Session.Next(System.String)">
+            <summary>
+            Process a message (in string form) from the counterparty
+            </summary>
+            <param name="msgStr"></param>
+        </member>
+        <member name="M:QuickFix.Session.NextMessage(System.String)">
+            <summary>
+            Process a message (in string form) from the counterparty
+            </summary>
+            <param name="msgStr"></param>
+        </member>
+        <member name="M:QuickFix.Session.Next(QuickFix.MessageBuilder)">
+            <summary>
+            Process a message from the counterparty.
+            </summary>
+            <param name="msgBuilder"></param>
+        </member>
+        <member name="M:QuickFix.Session.Reset(System.String)">
+            <summary>
+            Send a logout, disconnect, and reset session state
+            </summary>
+            <param name="loggedReason">reason for the reset (for the log)</param>
+        </member>
+        <member name="M:QuickFix.Session.Reset(System.String,System.String)">
+            <summary>
+            Send a logout, disconnect, and reset session state
+            </summary>
+            <param name="loggedReason">reason for the reset (for the log)</param>
+            <param name="logoutMessage">message to put in the Logout message's Text field (ignored if null/empty string)</param>
+        </member>
+        <member name="M:QuickFix.Session.IsTimeToGenerateLogon">
+            FIXME - this fn always returns true-- should it ever be false?
+        </member>
+        <member name="M:QuickFix.Session.DoPossDup(QuickFix.Message)">
+            <summary>
+            Validates a message where PossDupFlag=Y
+            </summary>
+            <param name="msg"></param>
+        </member>
+        <member name="M:QuickFix.Session.GenerateLogon">
+            <summary>
+            FIXME
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:QuickFix.Session.GenerateLogon(QuickFix.Message)">
+            <summary>
+            FIXME don't do so much operator new here
+            </summary>
+            <param name="otherLogon"></param>
+            <returns></returns>
+        </member>
+        <member name="M:QuickFix.Session.GenerateLogout">
+            <summary>
+            Send a basic Logout message
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:QuickFix.Session.GenerateLogout(System.String)">
+            <summary>
+            Send a Logout message
+            </summary>
+            <param name="text">written into the Text field</param>
+            <returns></returns>
+        </member>
+        <member name="M:QuickFix.Session.GenerateLogout(QuickFix.Message)">
+            <summary>
+            Send a Logout message
+            </summary>
+            <param name="other">used to fill MsgSeqNum field, if configuration requires it</param>
+            <returns></returns>
+        </member>
+        <member name="M:QuickFix.Session.GenerateLogout(QuickFix.Message,System.String)">
+            <summary>
+            Send a Logout message
+            </summary>
+            <param name="other">used to fill MsgSeqNum field, if configuration requires it; ignored if null</param>
+            <param name="text">written into the Text field; ignored if empty/null</param>
+            <returns></returns>
+        </member>
+        <member name="M:QuickFix.Session.InitializeHeader(QuickFix.Message,System.UInt64)">
+            <summary>
+            FIXME don't do so much operator new here
+            </summary>
+            <param name="m"></param>
+            <param name="msgSeqNum"></param>
+        </member>
+        <member name="T:QuickFix.SessionFactory">
+            <summary>
+            Creates a Session based on specified settings
+            </summary>
+        </member>
+        <member name="T:QuickFix.SessionID">
+            <summary>
+            Identifies a session. Only supports a company ID (target, sender)
+            and a session qualifier. Sessions are also identified by FIX version so
+            that it's possible to have multiple sessions to the same counterparty
+            but using different FIX versions (and/or session qualifiers).
+            
+            </summary>
+        </member>
+        <member name="P:QuickFix.SessionID.SessionQualifier">
+            <summary>
+            Session qualifier can be used to identify different sessions
+            for the same target company ID. Session qualifiers can only be used
+            with initiated sessions. They cannot be used with accepted sessions.
+            </summary>
+        </member>
+        <member name="P:QuickFix.SessionID.IsFIXT">
+            <summary>
+            Returns whether session version is FIXT 1.1 or newer
+            </summary>
+        </member>
+        <member name="M:QuickFix.SessionSchedule.IsNewSession(System.DateTime,System.DateTime)">
+            <summary>
+            Returns true if testtime is in a different and newer session than old time
+            (or more explicitly: oldtime &lt;= some EndTime &lt; testtime)
+            </summary>
+            <param name="oldtime_utc"></param>
+            <param name="testtime_utc"></param>
+            <returns></returns>
+        </member>
+        <member name="M:QuickFix.SessionSchedule.AdjustUtcDateTime(System.DateTime)">
+            <summary>
+            Convert the parameter to its equivalent datetime in the config file's stated timezone
+            </summary>
+            <param name="utc"></param>
+            <returns></returns>
+        </member>
+        <member name="M:QuickFix.SessionSchedule.NextEndTime(System.DateTime)">
+            <summary>
+            Get the next endtime (in config file's timezone) that is equal to or after the input.
+            </summary>
+            <param name="utc">a utc time (raises an ArgumentException if not utc)</param>
+            <returns></returns>
+        </member>
+        <member name="M:QuickFix.SessionSchedule.LastEndTime(System.DateTime)">
+            <summary>
+            Return the latest EndTime (in UTC) before time.
+            </summary>
+            <param name="utc"></param>
+            <returns></returns>
+        </member>
+        <member name="M:QuickFix.SessionSchedule.CheckDay(System.DateTime)">
+            <summary>
+            return true if time falls within StartTime/EndTime
+            </summary>
+            <param name="time"></param>
+            <returns></returns>
+        </member>
+        <member name="M:QuickFix.SessionSchedule.CheckTime(System.TimeSpan)">
+            <summary>
+            Return true if time is between StartDay:StartTime and EndDay:EndTime
+            </summary>
+            <param name="time"></param>
+            <returns></returns>
+        </member>
+        <member name="M:QuickFix.SessionSchedule.#ctor(QuickFix.Dictionary)">
+            <summary>
+            </summary>
+            <param name="settings"></param>
+        </member>
+        <member name="T:QuickFix.SessionSettings">
+            <summary>
+            Settings for sessions. Settings are grouped by FIX version and target ID
+            There is also a default settings that is inherited by the session-specific sections.
+            </summary>
+        </member>
+        <member name="M:QuickFix.SessionSettings.Get">
+            <summary>
+            Get global default settings
+            </summary>
+            <returns>Dictionary of settings from the [DEFAULT] section</returns>
+        </member>
+        <member name="M:QuickFix.SessionSettings.Get(QuickFix.SessionID)">
+            <summary>
+            Get a dictionary for a session
+            </summary>
+            <param name="sessionID">the ID of the session</param>
+            <returns>Dictionary of settings from the [SESSION] section for the given SessionID</returns>
+        </member>
+        <member name="M:QuickFix.SessionSettings.Remove(QuickFix.SessionID)">
+            <summary>
+            Remove existing session config from the settings
+            </summary>
+            <param name="sessionID">ID of session for which config is to be removed</param>
+            <returns>true if removed, false if config for the session does not exist</returns>
+        </member>
+        <member name="M:QuickFix.SessionSettings.Set(QuickFix.SessionID,QuickFix.Dictionary)">
+            <summary>
+            Add new session config
+            </summary>
+            <param name="sessionID">ID of session for which to add config</param>
+            <param name="settings">session config</param>
+        </member>
+        <member name="T:QuickFix.SessionState">
+            <summary>
+            Used by the session communications code. Not intended to be used by applications.
+            </summary>
+        </member>
+        <member name="M:QuickFix.SessionState.LogonTimedOut(System.DateTime,System.Int64,System.DateTime)">
+            <summary>
+            All time args are in milliseconds
+            </summary>
+            <param name="now">current system time</param>
+            <param name="lastReceivedTime">last received time</param>
+            <param name="logonTimeout">number of milliseconds to wait for a Logon from the counterparty</param>
+            <returns></returns>
+        </member>
+        <member name="M:QuickFix.SessionState.TimedOut(System.DateTime,System.Int32,System.DateTime)">
+            <summary>
+            All time args are in milliseconds
+            </summary>
+            <param name="now">current system datetime</param>
+            <param name="heartBtIntMillis">heartbeat interval in milliseconds</param>
+            <param name="lastReceivedTime">last received datetime</param>
+            <returns>true if timed out</returns>
+        </member>
+        <member name="M:QuickFix.SessionState.LogoutTimedOut(System.DateTime,System.Boolean,System.Int64,System.DateTime)">
+            <summary>
+            All time args are in milliseconds
+            </summary>
+            <param name="now">current system time</param>
+            <param name="sentLogout">true if a Logout has been sent to the counterparty, otherwise false</param>
+            <param name="logoutTimeout">number of milliseconds to wait for a Logout from the counterparty</param>
+            <param name="lastSentTime">last sent time</param>
+            <returns></returns>
+        </member>
+        <member name="M:QuickFix.SessionState.NeedTestRequest(System.DateTime,System.Int32,System.DateTime,System.Int32)">
+            <summary>
+            All time args are in milliseconds
+            </summary>
+            <param name="now">current system time</param>
+            <param name="heartBtIntMillis">heartbeat interval in milliseconds</param>
+            <param name="lastReceivedTime">last received time</param>
+            <param name="testRequestCounter">test request counter</param>
+            <returns>true if test request is needed</returns>
+        </member>
+        <member name="M:QuickFix.SessionState.NeedHeartbeat(System.DateTime,System.Int32,System.DateTime,System.Int32)">
+            <summary>
+            All time args are in milliseconds
+            </summary>
+            <param name="now">current system time</param>
+            <param name="heartBtIntMillis">heartbeat interval in milliseconds</param>
+            <param name="lastSentTime">last sent time</param>
+            <param name="testRequestCounter">test request counter</param>
+            <returns>true if heartbeat is needed</returns>
+        </member>
+        <member name="M:QuickFix.SessionState.WithinHeartbeat(System.DateTime,System.Int32,System.DateTime,System.DateTime)">
+            <summary>
+            All time args are in milliseconds
+            </summary>
+            <param name="now">current system time</param>
+            <param name="heartBtIntMillis">heartbeat interval in milliseconds</param>
+            <param name="lastSentTime">last sent time</param>
+            <param name="lastReceivedTime">last received time</param>
+            <returns>true if within heartbeat interval</returns>
+        </member>
+        <member name="M:QuickFix.SessionState.ToString">
+            <summary>
+            All time values are displayed in milliseconds.
+            </summary>
+            <returns>a string that represents the session state</returns>
+        </member>
+        <member name="M:QuickFix.Settings.SplitSection(System.String)">
+            <summary>
+            Strip the outer '[' and ']' from the section name, e.g. '[DEFAULT]' becomes 'DEFAULT'
+            </summary>
+            <param name="s">the section name</param>
+            <returns></returns>
+        </member>
+        <member name="M:QuickFix.Settings.Get(System.String)">
+            <summary>
+            Retrieve dictionaries by section name
+            (e.g. 'SESSION' would return a list containing each "[SESSION]" Dictionary)
+            </summary>
+            <param name="sectionName">(case is ignored)</param>
+            <returns></returns>
+        </member>
+        <member name="T:QuickFix.SocketInitiatorThread">
+            <summary>
+            Handles a connection with an acceptor.
+            </summary>
+        </member>
+        <member name="M:QuickFix.SocketInitiatorThread.SetupStream">
+            <summary>
+            Setup/Connect to the other party.
+            Override this in order to setup other types of streams with other settings
+            </summary>
+            <returns>Stream representing the (network)connection to the other party</returns>
+        </member>
+        <member name="F:QuickFix.SocketInitiatorThread.currentReadRequest_">
+            <summary>
+            Keep a handle to the current outstanding read request (if any)
+            </summary>
+        </member>
+        <member name="M:QuickFix.SocketInitiatorThread.ReadSome(System.Byte[],System.Int32)">
+            <summary>
+            Reads data from the network into the specified buffer.
+            It will wait up to the specified number of milliseconds for data to arrive,
+            if no data has arrived after the specified number of milliseconds then the function returns 0
+            </summary>
+            <param name="buffer">The buffer.</param>
+            <param name="timeoutMilliseconds">The timeout milliseconds.</param>
+            <returns>The number of bytes read into the buffer</returns>
+            <exception cref="T:System.Net.Sockets.SocketException">On connection reset</exception>
+        </member>
+        <member name="T:QuickFix.SocketReader">
+            <summary>
+            TODO merge with SocketInitiatorThread
+            </summary>
+        </member>
+        <member name="F:QuickFix.SocketReader._currentReadRequest">
+            <summary>
+            Keep a handle to the current outstanding read request (if any)
+            </summary>
+        </member>
+        <member name="M:QuickFix.SocketReader.Read">
+            <summary> FIXME </summary>
+        </member>
+        <member name="M:QuickFix.SocketReader.ReadSome(System.Byte[],System.Int32)">
+            <summary>
+            Reads data from the network into the specified buffer.
+            It will wait up to the specified number of milliseconds for data to arrive,
+            if no data has arrived after the specified number of milliseconds then the function returns 0
+            </summary>
+            <param name="buffer">The buffer.</param>
+            <param name="timeoutMilliseconds">The timeout milliseconds.</param>
+            <returns>The number of bytes read into the buffer</returns>
+            <exception cref="T:System.Net.Sockets.SocketException">On connection reset</exception>
+        </member>
+        <member name="M:QuickFix.SocketReader.Log(System.String)">
+            <summary>
+            FIXME do proper logging
+            </summary>
+            <param name="s"></param>
+        </member>
+        <member name="T:QuickFix.SocketSettings">
+            <summary>
+            Keep all socket settings in one place
+            </summary>
+            <remarks>
+            Property setters are internal so they can be set in tests, otherwise the settings should
+            be set using the <see cref="M:QuickFix.SocketSettings.Configure(QuickFix.Dictionary)"/> function
+            </remarks>
+        </member>
+        <member name="P:QuickFix.SocketSettings.SocketNodelay">
+            <summary>
+            Gets a value that specifies whether the <see cref="T:System.Net.Sockets.Socket"/> is using the Nagle algorithm.
+            </summary>
+            <value>
+            <c>false</c> if the socket uses the Nagle algorithm; otherwise, <c>true</c>. The default is <c>false</c>.
+            </value>
+        </member>
+        <member name="P:QuickFix.SocketSettings.SocketReceiveBufferSize">
+            <summary>
+            Gets the size of the <see cref="T:System.Net.Sockets.Socket"/> receive buffer.
+            </summary>
+            <value>
+            The size, in bytes, of the receive buffer. A <c>null</c> value defaults to 8192.
+            </value>
+        </member>
+        <member name="P:QuickFix.SocketSettings.SocketSendBufferSize">
+            <summary>
+            Gets the size of the <see cref="T:System.Net.Sockets.Socket"/> send buffer.
+            </summary>
+            <value>
+            The size, in bytes, of the send buffer. A <c>null</c> value defaults to 8192.
+            </value>
+        </member>
+        <member name="P:QuickFix.SocketSettings.SocketReceiveTimeout">
+            <summary>
+            Gets the amount of time in milliseconds after which a synchronous
+            <see cref="T:System.Net.Sockets.Socket"/> Receive() call will time out.
+            </summary>
+            <value>
+            The time-out value, in milliseconds. A <c>null</c>, <c>0</c> or <c>-1</c>
+            value indicates an infinite time-out period.
+            </value>
+        </member>
+        <member name="P:QuickFix.SocketSettings.SocketSendTimeout">
+            <summary>
+            Gets the amount of time in milliseconds after which a synchronous
+            <see cref="T:System.Net.Sockets.Socket"/> Send() call will time out.
+            </summary>
+            <value>
+            The time-out value, in milliseconds. A <c>null</c>, <c>0</c> or <c>-1</c>
+            value indicates an infinite time-out period.
+            </value>
+        </member>
+        <member name="P:QuickFix.SocketSettings.ServerCommonName">
+            <summary>
+            Gets the Server's Common Name (CN) .
+            </summary>
+            <value>
+            The common name is the name of the Server's certificate and it is usually
+            the DNS name of the server.
+            </value>
+        </member>
+        <member name="P:QuickFix.SocketSettings.ValidateCertificates">
+            <summary>
+            Gets a value indicating whether certificates of the other endpoint should be validated.
+            </summary>
+            <value>
+            <c>true</c> if certificates should be validated; otherwise, <c>false</c>.
+            </value>
+        </member>
+        <member name="P:QuickFix.SocketSettings.CertificatePath">
+            <summary>
+            Gets the path the the client/server-certificate.
+            </summary>
+            <value>
+            The certificate path.
+            </value>
+        </member>
+        <member name="P:QuickFix.SocketSettings.CertificatePassword">
+            <summary>
+            Gets the certificate password.
+            </summary>
+            <value>
+            The certificate password.
+            </value>
+        </member>
+        <member name="P:QuickFix.SocketSettings.SslProtocol">
+            <summary>
+            Gets the SSL protocol to use (for initiator) or accept (for acceptor)
+            </summary>
+            <value>
+            The SSL protocol.
+            </value>
+        </member>
+        <member name="P:QuickFix.SocketSettings.CheckCertificateRevocation">
+            <summary>
+            Gets a value indicating whether the check for certificate revocation (use CRL)
+            </summary>
+            <value>
+            <c>true</c> if certificate revocation status should be checked; otherwise, <c>false</c>.
+            </value>
+        </member>
+        <member name="P:QuickFix.SocketSettings.UseSSL">
+            <summary>
+            Gets a value indicating whether SSL should be used for the socket.
+            </summary>
+            <value>
+              <c>true</c> if SSL should be enabled; otherwise, <c>false</c>.
+            </value>
+        </member>
+        <member name="P:QuickFix.SocketSettings.CACertificatePath">
+            <summary>
+            Path to .cer with the public part of the Certificate CA to validate clients against (acceptor setting).
+            </summary>
+            <value>
+            The CA certificate path.
+            </value>
+        </member>
+        <member name="P:QuickFix.SocketSettings.RequireClientCertificate">
+            <summary>
+            Gets a value indicating whether client certificate are required (acceptor setting).
+            </summary>
+            <value>
+            <c>true</c> if [require client certificate]; otherwise, <c>false</c>.
+            </value>
+        </member>
+        <member name="M:QuickFix.SocketSettings.#ctor">
+            <summary>
+            Initializes a new instance of the <see cref="T:QuickFix.SocketSettings"/> class.
+            Here we setup the default values
+            </summary>
+        </member>
+        <member name="M:QuickFix.SocketSettings.Configure(QuickFix.Dictionary)">
+            <summary>
+            Setup socket settings based on settings specified in dictionary
+            </summary>
+            <remarks>
+            used "Configure" as name since it is used in a lot of other places, 
+            alternative names are ReadSettings or FromDictionary 
+            </remarks>
+            <param name="dictionary">the dictionary to read the settings from</param>
+        </member>
+        <member name="T:QuickFix.ThreadedSocketAcceptor">
+            <summary>
+            Acceptor implementation - with threads
+            Creates a ThreadedSocketReactor for every listening endpoint.
+            </summary>
+        </member>
+        <member name="M:QuickFix.ThreadedSocketAcceptor.#ctor(QuickFix.IApplication,QuickFix.IMessageStoreFactory,QuickFix.SessionSettings)">
+            <summary>
+            Create a ThreadedSocketAcceptor with a NullLogFactory and DefaultMessageFactory
+            </summary>
+            <param name="application"></param>
+            <param name="storeFactory"></param>
+            <param name="settings"></param>
+        </member>
+        <member name="M:QuickFix.ThreadedSocketAcceptor.#ctor(QuickFix.IApplication,QuickFix.IMessageStoreFactory,QuickFix.SessionSettings,QuickFix.ILogFactory)">
+            <summary>
+            Create a ThreadedSocketAcceptor with a DefaultMessageFactory
+            </summary>
+            <param name="application"></param>
+            <param name="storeFactory"></param>
+            <param name="settings"></param>
+            <param name="logFactory"></param>
+        </member>
+        <member name="M:QuickFix.ThreadedSocketAcceptor.#ctor(QuickFix.IApplication,QuickFix.IMessageStoreFactory,QuickFix.SessionSettings,QuickFix.ILogFactory,QuickFix.IMessageFactory)">
+            <summary>
+            Create a ThreadedSocketAcceptor
+            </summary>
+            <param name="application"></param>
+            <param name="storeFactory"></param>
+            <param name="settings"></param>
+            <param name="logFactory">If null, a NullFactory will be used.</param>
+            <param name="messageFactory">If null, a DefaultMessageFactory will be created (using settings parameters)</param>
+        </member>
+        <member name="M:QuickFix.ThreadedSocketAcceptor.CreateSession(QuickFix.SessionID,QuickFix.Dictionary)">
+            <summary>
+            Create session, either at start-up or as an ad-hoc operation
+            </summary>
+            <param name="sessionId">ID of new session</param>
+            <param name="dict">config settings for new session</param>
+            <returns>true if session added successfully, false if session already exists or is not an acceptor</returns>
+        </member>
+        <member name="M:QuickFix.ThreadedSocketAcceptor.WaitForLogout">
+            <summary>
+            FIXME implement WaitForLogout
+            </summary>
+        </member>
+        <member name="P:QuickFix.ThreadedSocketAcceptor.IsLoggedOn">
+            <summary>
+            Check whether any sessions are logged on
+            </summary>
+            <returns>true if any session is logged on, else false</returns>
+        </member>
+        <member name="M:QuickFix.ThreadedSocketAcceptor.GetSessionIDs">
+            <summary>
+            Get the SessionIDs for the sessions managed by this acceptor.
+            </summary>
+            <returns>the SessionIDs for the sessions managed by this acceptor</returns>
+        </member>
+        <member name="M:QuickFix.ThreadedSocketAcceptor.GetAcceptorAddresses">
+            <summary>
+            TODO: not yet implemented
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:QuickFix.ThreadedSocketAcceptor.AddSession(QuickFix.SessionID,QuickFix.Dictionary)">
+            <summary>
+            Add new session as an ad-oc (dynamic) operation
+            </summary>
+            <param name="sessionId">ID of new session</param>
+            <param name="dict">config settings for new session</param>
+            <returns>true if session added successfully, false if session already exists or is not an acceptor</returns>
+        </member>
+        <member name="M:QuickFix.ThreadedSocketAcceptor.RemoveSession(QuickFix.SessionID,System.Boolean)">
+            <summary>
+            Ad-hoc removal of an existing session
+            </summary>
+            <param name="sessionId">ID of session to be removed</param>
+            <param name="terminateActiveSession">if true, force disconnection and removal of session even if it has an active connection</param>
+            <returns>true if session removed or not already present; false if could not be removed due to an active connection</returns>
+        </member>
+        <member name="M:QuickFix.ThreadedSocketAcceptor.Dispose(System.Boolean)">
+            <summary>
+            Any subclasses of ThreadedSocketAcceptor should override this if they have resources to dispose
+            Any override should call base.Dispose(disposing).
+            </summary>
+            <param name="disposing"></param>
+        </member>
+        <member name="M:QuickFix.ThreadedSocketAcceptor.Dispose">
+            <summary>
+            Disposes created sessions
+            </summary>
+            <remarks>
+            To simply stop the acceptor without disposing sessions, use Stop() or Stop(bool)
+            </remarks>
+        </member>
+        <member name="T:QuickFix.ThreadedSocketReactor">
+            <summary>
+            Handles incoming connections on a single endpoint. When a socket connection
+            is accepted, a ClientHandlerThread is created to handle the connection
+            </summary>
+        </member>
+        <member name="M:QuickFix.ThreadedSocketReactor.Run">
+            <summary>
+            TODO apply networking options, e.g. NO DELAY, LINGER, etc.
+            </summary>
+        </member>
+        <member name="M:QuickFix.ThreadedSocketReactor.ApplySocketOptions(System.Net.Sockets.TcpClient,QuickFix.SocketSettings)">
+            <summary>
+            Apply socket options from settings
+            </summary>
+            <param name="client"></param>
+            <param name="socketSettings"></param>
+        </member>
+        <member name="M:QuickFix.ThreadedSocketReactor.Log(System.String)">
+            <summary>
+            FIXME do real logging
+            </summary>
+            <param name="s"></param>
+        </member>
+        <member name="T:QuickFix.Transport.SocketInitiator">
+            <summary>
+            Initiates connections and uses a single thread to process messages for all sessions.
+            </summary>
+        </member>
+        <member name="M:QuickFix.Transport.SocketInitiator.OnConfigure(QuickFix.SessionSettings)">
+            <summary>
+            handle other socket options like TCP_NO_DELAY here
+            </summary>
+            <param name="settings"></param>
+        </member>
+        <member name="M:QuickFix.Transport.SocketInitiator.OnRemove(QuickFix.SessionID)">
+            <summary>
+            Ad-hoc session removal
+            </summary>
+            <param name="sessionId">ID of session being removed</param>
+        </member>
+        <member name="T:QuickFix.Transport.StreamFactory">
+            <summary>
+            StreamFactory is responsible for initiating <see cref="T:System.IO.Stream"/> for communication.
+            If any SSL setup is required it is performed here
+            </summary>
+        </member>
+        <member name="M:QuickFix.Transport.StreamFactory.CreateClientStream(System.Net.IPEndPoint,QuickFix.SocketSettings,QuickFix.ILog)">
+            <summary>
+            Connect to the specified endpoint and return a stream that can be used to communicate with it. (for initiator)
+            </summary>
+            <param name="endpoint">The endpoint.</param>
+            <param name="settings">The socket settings.</param>
+            <param name="logger">Logger to use.</param>
+            <returns>an opened and initiated stream which can be read and written to</returns>
+        </member>
+        <member name="M:QuickFix.Transport.StreamFactory.CreateServerStream(System.Net.Sockets.TcpClient,QuickFix.SocketSettings,QuickFix.ILog)">
+            <summary>
+            Initiate communication to the remote client and return a stream that can be used to communicate with it. (for acceptor)
+            </summary>
+            <param name="tcpClient">The TCP client.</param>
+            <param name="settings">The socket settings.</param>
+            <param name="logger">Logger to use.</param>
+            <returns>an opened and initiated stream which can be read and written to</returns>
+            <exception cref="T:System.ArgumentException">tcp client must be connected in order to get stream;tcpClient</exception>
+        </member>
+        <member name="F:QuickFix.Transport.StreamFactory._certificateCache">
+            <summary>
+            Cache loaded certificates since loading a certificate can be a costly operation
+            </summary>
+        </member>
+        <member name="M:QuickFix.Transport.StreamFactory.LoadCertificate(System.String,System.String)">
+            <summary>
+            Loads the specified certificate given a path, DistinguishedName or subject name
+            </summary>
+            <param name="name">The certificate path or DistinguishedName/subjectname if it should be loaded from the personal certificate store.</param>
+            <param name="password">The certificate password.</param>
+            <returns>The specified certificate, or null if no certificate is found</returns>
+        </member>
+        <member name="M:QuickFix.Transport.StreamFactory.LoadCertificateInner(System.String,System.String)">
+            <summary>
+            Perform the actual loading of a certificate
+            </summary>
+            <param name="name">The certificate path or DistinguishedName/subjectname if it should be loaded from the personal certificate store.</param>
+            <param name="password">The certificate password.</param>
+            <returns>The specified certificate, or null if no certificate is found</returns>
+        </member>
+        <member name="M:QuickFix.Transport.StreamFactory.GetCertificateFromStore(System.String)">
+            <summary>
+            Gets the certificate from store.
+            </summary>
+            <remarks>See http://msdn.microsoft.com/en-us/library/system.security.cryptography.x509certificates.x509certificate2.aspx for complete example</remarks>
+            <param name="certName">Name of the cert.</param>
+            <returns></returns>
+        </member>
+        <member name="T:QuickFix.Transport.StreamFactory.SSLStreamFactory">
+            <summary>
+            The SSLClientStreamFactory is responsible for setting up a SSLStream in either client or server mode
+            </summary>
+        </member>
+        <member name="M:QuickFix.Transport.StreamFactory.SSLStreamFactory.CreateClientStreamAndAuthenticate(System.IO.Stream)">
+            <summary>
+            Creates a SslStream in client mode and authenticate.
+            </summary>
+            <param name="innerStream">The stream to use for the actual (ssl encrypted) communication.</param>
+            <returns>a ssl enabled stream</returns>
+        </member>
+        <member name="M:QuickFix.Transport.StreamFactory.SSLStreamFactory.CreateServerStreamAndAuthenticate(System.IO.Stream)">
+            <summary>
+            Creates a SslStream in server mode and authenticate.
+            </summary>
+            <param name="innerStream">The stream to use for the actual (ssl encrypted) communication.</param>
+            <returns>a ssl enabled stream</returns>
+        </member>
+        <member name="M:QuickFix.Transport.StreamFactory.SSLStreamFactory.ValidateServerCertificate(System.Object,System.Security.Cryptography.X509Certificates.X509Certificate,System.Security.Cryptography.X509Certificates.X509Chain,System.Net.Security.SslPolicyErrors)">
+            <summary>
+            Perform validation of the servers certificate. (the initiator validates the server/acceptors certificate)
+            </summary>
+            <param name="sender">The sender.</param>
+            <param name="certificate">The certificate.</param>
+            <param name="chain">The chain.</param>
+            <param name="sslPolicyErrors">The SSL policy errors.</param>
+            <returns> <c>true</c> if the certificate should be treated as trusted; otherwise <c>false</c> </returns>
+        </member>
+        <member name="M:QuickFix.Transport.StreamFactory.SSLStreamFactory.ValidateClientCertificate(System.Object,System.Security.Cryptography.X509Certificates.X509Certificate,System.Security.Cryptography.X509Certificates.X509Chain,System.Net.Security.SslPolicyErrors)">
+            <summary>
+            Perform validation of a a client certificate.(the acceptor validates the client/initiators certificate)
+            </summary>
+            <param name="sender">The sender.</param>
+            <param name="certificate">The certificate.</param>
+            <param name="chain">The chain.</param>
+            <param name="sslPolicyErrors">The SSL policy errors.</param>
+            <returns> <c>true</c> if the certificate should be treated as trusted; otherwise <c>false</c> </returns>
+        </member>
+        <member name="M:QuickFix.Transport.StreamFactory.SSLStreamFactory.VerifyRemoteCertificate(System.Security.Cryptography.X509Certificates.X509Certificate,System.Net.Security.SslPolicyErrors,System.String)">
+            <summary>
+            Perform certificate validation common for both server and client.
+            </summary>
+            <param name="certificate">The remote certificate to validate.</param>
+            <param name="sslPolicyErrors">The SSL policy errors supplied by .Net.</param>
+            <param name="enhancedKeyUsage">Enhanced key usage, which the remote computers certificate should contain.</param>
+            <returns> <c>true</c> if the certificate should be treated as trusted; otherwise <c>false</c> </returns>
+        </member>
+        <member name="M:QuickFix.Transport.StreamFactory.SSLStreamFactory.ContainsEnhancedKeyUsage(System.Security.Cryptography.X509Certificates.X509Certificate,System.String)">
+            <summary>
+            Check if the given certificate contains the given enhanced key usage Oid
+            </summary>
+            <param name="certificate">X509 certificate</param>
+            <param name="enhancedKeyOid">the oid to check if it is specified</param>
+            <returns><c>true</c> if the oid is specified as an enhanced key usage; otherwise <c>false</c></returns>
+        </member>
+        <member name="T:QuickFix.Util.UtcDateTimeSerializer">
+            <summary>
+            Utility class for serializing/deserializing a date (which is strangely not-trivial in C#).
+            Don't use these in your client app.
+            </summary>
+        </member>
+        <member name="M:QuickFix.Util.UtcDateTimeSerializer.ToString(System.DateTime)">
+            <summary>
+            Not for use by client apps.
+            </summary>
+            <param name="d"></param>
+            <returns></returns>
+        </member>
+        <member name="M:QuickFix.Util.UtcDateTimeSerializer.FromString(System.String)">
+            <summary>
+            Not for use by client apps.
+            </summary>
+            <param name="s"></param>
+            <returns></returns>
+        </member>
+    </members>
+</doc>

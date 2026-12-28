@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>QuickFIXn.Core.artex</id>
+    <version>1.11.0</version>
+    <title>QuickFIX/n</title>
+    <authors>Connamara Systems, LLC and QuickFIX/n contributors</authors>
+    <requireLicenseAcceptance>true</requireLicenseAcceptance>
+    <license type="file">LICENSE</license>
+    <licenseUrl>https://aka.ms/deprecateLicenseUrl</licenseUrl>
+    <projectUrl>http://quickfixn.org/</projectUrl>
+    <description>Open-source C# implementation of QuickFIX. This package contains the core classes for building applications implementing the FIX protocols. To create an application targeting a specific FIX protocol version, choose the appropriate FIX protocol-specific QuickFIXn package instead.</description>
+    <copyright>Copyright © 2011 - 2023 QuickFIXn.org. All rights reserved.</copyright>
+    <tags>FIX, QuickFIX, QuickFIX/n</tags>
+    <repository type="git" url="https://github.com/connamara/quickfixn" />
+    <dependencies>
+      <group targetFramework="net7.0" />
+    </dependencies>
+  </metadata>
+</package>

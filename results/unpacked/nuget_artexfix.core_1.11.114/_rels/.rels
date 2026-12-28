@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Relationships xmlns="http://schemas.openxmlformats.org/package/2006/relationships">
+  <Relationship Type="http://schemas.microsoft.com/packaging/2010/07/manifest" Target="/ArtexFIX.Core.nuspec" Id="RA93C36DF9D5237B0" />
+  <Relationship Type="http://schemas.openxmlformats.org/package/2006/relationships/metadata/core-properties" Target="/package/services/metadata/core-properties/642d08f8e2c74313969acaf53139613b.psmdcp" Id="RDA421F0BA0804CFB" />
+</Relationships>
