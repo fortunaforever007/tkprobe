@@ -241,16 +241,14 @@ def unpack_gem(path, dest):
                 if m.name in ("data.tar.gz", "metadata.gz"):
                     data = t.extractfile(m).read()
                     if m.name == "metadata.gz":
+                        import gzip
+                        try:
+                            yml = gzip.decompress(data)
+                        except Exception:
+                            yml = data
                         with open(os.path.join(dest, "gem_metadata.yml"), "wb") as f:
-                            f.write(data)
-                        gz = tarfile.open(fileobj=io.BytesIO(data), mode="r:gz")
-                        for gm in gz.getmembers():
-                            if gm.isfile():
-                                gd = gz.extractfile(gm).read()
-                                tp = os.path.join(dest, "meta_" + re.sub(r"[^A-Za-z0-9._-]+", "_", gm.name))
-                                with open(tp, "wb") as f:
-                                    f.write(gd)
-                    else:
+                            f.write(yml)
+                    elif m.name == "data.tar.gz":
                         dt = tarfile.open(fileobj=io.BytesIO(data), mode="r:gz")
                         dt.extractall(dest)
         return True
@@ -317,17 +315,24 @@ def scan_tree(root, label):
 
 # ---------------- 1. queries ----------------
 QUERIES = [
-    ("packagist_oracle-signer.json", "https://repo.packagist.org/search.json?q=oracle-signer"),
-    ("packagist_artex.json", "https://repo.packagist.org/search.json?q=artex"),
-    ("rubygems_oracle-signer.json", "https://rubygems.org/api/v1/search.json?query=oracle-signer"),
-    ("rubygems_artex.json", "https://rubygems.org/api/v1/search.json?query=artex"),
-    ("maven_oracle-signer.json", "https://search.maven.org/solrsearch/select?q=oracle-signer&rows=20&wt=json"),
-    ("maven_artex.json", "https://search.maven.org/solrsearch/select?q=artex&rows=20&wt=json"),
-    ("nuget_index.json", "https://api.nuget.org/v3/index.json"),
-    ("nuget_oracle-signer.json", "https://azuresearch-usnc.nuget.org/query?q=oracle-signer&prerelease=true"),
-    ("nuget_artex.json", "https://azuresearch-usnc.nuget.org/query?q=artex&prerelease=true"),
-    ("nuget_artex-io.json", "https://azuresearch-usnc.nuget.org/query?q=artex-io&prerelease=true"),
-    ("nuget_ORACLE_SIGNER.json", "https://azuresearch-usnc.nuget.org/query?q=ORACLE_SIGNER&prerelease=true"),
+    ("packagist_oracle-signer.json", "https://repo.packagist.org/search.json?q=oracle-signer", "packagist"),
+    ("packagist_artex.json", "https://repo.packagist.org/search.json?q=artex", "packagist"),
+    ("packagist_org_oracle-signer.json", "https://packagist.org/search.json?q=oracle-signer", "packagist"),
+    ("packagist_org_artex.json", "https://packagist.org/search.json?q=artex", "packagist"),
+    ("rubygems_oracle-signer.json", "https://rubygems.org/api/v1/search.json?query=oracle-signer", "rubygems"),
+    ("rubygems_artex.json", "https://rubygems.org/api/v1/search.json?query=artex", "rubygems"),
+    ("maven_oracle-signer.json", "https://search.maven.org/solrsearch/select?q=oracle-signer&rows=20&wt=json", "maven"),
+    ("maven_artex.json", "https://search.maven.org/solrsearch/select?q=artex&rows=20&wt=json", "maven"),
+    ("nuget_index.json", "https://api.nuget.org/v3/index.json", "nuget_idx"),
+    ("nuget_oracle-signer.json", "https://azuresearch-usnc.nuget.org/query?q=oracle-signer&prerelease=true", "nuget"),
+    ("nuget_artex.json", "https://azuresearch-usnc.nuget.org/query?q=artex&prerelease=true", "nuget"),
+    ("nuget_artex-io.json", "https://azuresearch-usnc.nuget.org/query?q=artex-io&prerelease=true", "nuget"),
+    ("nuget_ORACLE_SIGNER.json", "https://azuresearch-usnc.nuget.org/query?q=ORACLE_SIGNER&prerelease=true", "nuget"),
+    ("nuget_oraclesigner.json", "https://azuresearch-usnc.nuget.org/query?q=oraclesigner&prerelease=true", "nuget"),
+    ("nuget_owner_alexppxela.json", "https://azuresearch-usnc.nuget.org/query?q=owner%3Aalexppxela&prerelease=true", "nuget"),
+    ("nuget_owner_alexm126.json", "https://azuresearch-usnc.nuget.org/query?q=owner%3Aalexm126&prerelease=true", "nuget"),
+    ("nuget_owner_nicolartex.json", "https://azuresearch-usnc.nuget.org/query?q=owner%3Anicolartex&prerelease=true", "nuget"),
+    ("nuget_owner_sylr.json", "https://azuresearch-usnc.nuget.org/query?q=owner%3Asylr&prerelease=true", "nuget"),
 ]
 
 packages_done = set()
@@ -338,56 +343,61 @@ def record_meta(kind, entry, extra=""):
     METADATA.append("META\t%s\t%s\t%s" % (kind, json.dumps(entry, ensure_ascii=False)[:4000], extra))
 
 
-for name, url in QUERIES[:2]:
-    st, body, j = qurl(name, url)
-    if not j or "results" not in j:
-        continue
-    for r in j["results"]:
-        if not is_match(r.get("name"), r.get("description"), r.get("repository"), r.get("url")):
-            continue
-        matching_count += 1
-        pkg = r.get("name", "")
-        record_meta("packagist", r, "query=" + name)
-        if pkg in packages_done:
-            continue
-        packages_done.add(pkg)
-        mname = "packagist_p2_" + re.sub(r"[^A-Za-z0-9._-]+", "_", pkg) + ".json"
-        st2, body2, j2 = qurl(mname, "https://repo.packagist.org/p2/%s.json" % pkg)
+def handle_packagist(r, query_name):
+    global matching_count
+    if not is_match(r.get("name"), r.get("description"), r.get("repository"), r.get("url")):
+        return
+    matching_count += 1
+    pkg = r.get("name", "")
+    record_meta("packagist", r, "query=" + query_name)
+    if pkg in packages_done:
+        return
+    packages_done.add(pkg)
+    mname = "packagist_p2_" + re.sub(r"[^A-Za-z0-9._-]+", "_", pkg) + ".json"
+    st2, body2, j2 = qurl(mname, "https://repo.packagist.org/p2/%s.json" % pkg)
+    vers = []
+    try:
+        vers = (j2 or {}).get("packages", {}).get(pkg, [])
+    except Exception:
         vers = []
-        try:
-            vers = (j2 or {}).get("packages", {}).get(pkg, [])
-        except Exception:
-            vers = []
-        vers_sorted = sorted(vers, key=lambda v: v.get("time", ""), reverse=True)[:3]
-        for ver in vers_sorted:
-            record_meta("packagist_ver", {k: ver.get(k) for k in ("version", "time", "dist", "source", "authors", "require", "autoload")},
-                        "pkg=" + pkg)
-            dist = ver.get("dist") or {}
-            durl = dist.get("url")
-            if durl and dist.get("type", "zip") in ("zip", "tar"):
-                label = "packagist_%s_%s" % (pkg.replace("/", "_"), ver.get("version", "0"))
-                ext = ".zip" if dist.get("type", "zip") == "zip" else ".tar"
-                p = save_pkg(label, durl, ext)
-                if p:
-                    dest = os.path.join(UNP, re.sub(r"[^A-Za-z0-9._-]+", "_", label))
-                    os.makedirs(dest, exist_ok=True)
-                    ok = unpack_zip(p, dest) if ext == ".zip" else unpack_tar(p, dest)
-                    if ok:
-                        scan_tree(dest, label)
+    vers_sorted = sorted(vers, key=lambda v: v.get("time", ""), reverse=True)[:3]
+    for ver in vers_sorted:
+        record_meta("packagist_ver", {k: ver.get(k) for k in ("version", "time", "dist", "source", "authors", "require", "autoload")},
+                    "pkg=" + pkg)
+        dist = ver.get("dist") or {}
+        durl = dist.get("url")
+        if durl and dist.get("type", "zip") in ("zip", "tar"):
+            label = "packagist_%s_%s" % (pkg.replace("/", "_"), ver.get("version", "0"))
+            ext = ".zip" if dist.get("type", "zip") == "zip" else ".tar"
+            p = save_pkg(label, durl, ext)
+            if p:
+                dest = os.path.join(UNP, re.sub(r"[^A-Za-z0-9._-]+", "_", label))
+                os.makedirs(dest, exist_ok=True)
+                ok = unpack_zip(p, dest) if ext == ".zip" else unpack_tar(p, dest)
+                if ok:
+                    scan_tree(dest, label)
 
-for name, url in QUERIES[2:4]:
-    st, body, j = qurl(name, url)
-    if not isinstance(j, list):
-        continue
-    for g in j:
-        if not is_match(g.get("name"), g.get("info"), g.get("authors"), g.get("home_uri"), g.get("project_uri"), g.get("source_code_uri")):
-            continue
-        matching_count += 1
-        gname = g.get("name", "")
-        gver = g.get("version", "")
-        record_meta("rubygems", {k: g.get(k) for k in ("name", "version", "authors", "info", "project_uri", "gem_uri", "home_uri", "source_code_uri", "metadata")},
-                    "query=" + name)
-        key = "%s-%s" % (gname, gver)
+
+def handle_rubygems(g, query_name):
+    global matching_count
+    if not is_match(g.get("name"), g.get("info"), g.get("authors"), g.get("home_uri"), g.get("project_uri"), g.get("source_code_uri")):
+        return
+    matching_count += 1
+    gname = g.get("name", "")
+    record_meta("rubygems", {k: g.get(k) for k in ("name", "version", "authors", "info", "project_uri", "gem_uri", "home_uri", "source_code_uri", "metadata")},
+                "query=" + query_name)
+    # versions endpoint -> all versions of this matching gem
+    vname = "rubygems_versions_" + re.sub(r"[^A-Za-z0-9._-]+", "_", gname) + ".json"
+    vst, vbody, vj = qurl(vname, "https://rubygems.org/api/v1/versions/%s.json" % gname)
+    versions = []
+    if isinstance(vj, list):
+        for v in vj[:8]:
+            versions.append((v.get("number"), v.get("sha"), v.get("authors"), v.get("created_at")))
+            record_meta("rubygems_ver", v, "gem=" + gname)
+    if not versions:
+        versions = [(g.get("version"), g.get("sha"), g.get("authors"), "")]
+    for gver, sha, authors, created in versions:
+        key = "rubygems:%s-%s" % (gname, gver)
         if key in packages_done:
             continue
         packages_done.add(key)
@@ -400,37 +410,92 @@ for name, url in QUERIES[2:4]:
             if unpack_gem(p, dest):
                 scan_tree(dest, label)
 
-for name, url in QUERIES[4:6]:
-    st, body, j = qurl(name, url)
-    docs = []
-    try:
-        docs = (j or {}).get("response", {}).get("docs", [])
-    except Exception:
-        docs = []
-    for d in docs[:20]:
-        g, a, v = d.get("g"), d.get("a"), d.get("v")
-        if not is_match(g, a, d.get("p"), d.get("text"), d.get("ec")):
+
+def handle_maven(d, query_name):
+    global matching_count
+    g, a, v = d.get("g"), d.get("a"), d.get("v")
+    if not is_match(g, a, d.get("p"), d.get("text"), d.get("ec")):
+        return
+    matching_count += 1
+    record_meta("maven", {k: d.get(k) for k in ("g", "a", "v", "p", "ec", "latestVersion", "repositoryId", "text")}, "query=" + query_name)
+    key = "maven:%s:%s" % (g, a)
+    if key in packages_done:
+        return
+    packages_done.add(key)
+    gpath = (g or "").replace(".", "/")
+    base = "https://repo1.maven.org/maven2/%s/%s/%s/" % (gpath, a, v)
+    for suffix in ("%s-%s.pom" % (a, v), "%s-%s.jar" % (a, v), "%s-%s-sources.jar" % (a, v)):
+        durl = base + suffix
+        label = "maven_%s_%s_%s" % (g, a, suffix)
+        p = save_pkg(label, durl, os.path.splitext(suffix)[1], timeout=60)
+        if p:
+            dest = os.path.join(UNP, re.sub(r"[^A-Za-z0-9._-]+", "_", label))
+            os.makedirs(dest, exist_ok=True)
+            if suffix.endswith(".jar"):
+                unpack_zip(p, dest)
+                scan_tree(dest, label)
+            scan_file(p, label)
+
+
+def handle_nuget(d, query_name):
+    global matching_count
+    if not is_match(d.get("id"), d.get("description"), d.get("authors"), d.get("owners"), d.get("projectUrl"), d.get("tags"), d.get("title")):
+        return
+    matching_count += 1
+    record_meta("nuget", {k: d.get(k) for k in ("id", "version", "authors", "owners", "projectUrl", "description", "tags", "totalDownloads", "verified")}, "query=" + query_name)
+    nid = (d.get("id") or "").lower()
+    # download latest version + every listed version (cap 6)
+    vlist = []
+    for vv in (d.get("versions") or [])[-6:]:
+        vlist.append(vv.get("version"))
+    if d.get("version"):
+        vlist.append(d.get("version"))
+    for nver0 in vlist:
+        nver = (nver0 or "").lower()
+        if not nver:
             continue
-        matching_count += 1
-        record_meta("maven", {k: d.get(k) for k in ("g", "a", "v", "p", "ec", "latestVersion", "repositoryId", "text")}, "query=" + name)
-        key = "maven:%s:%s" % (g, a)
+        key = "nuget:%s:%s" % (nid, nver)
         if key in packages_done:
             continue
         packages_done.add(key)
-        gpath = (g or "").replace(".", "/")
-        base = "https://repo1.maven.org/maven2/%s/%s/%s/" % (gpath, a, v)
-        for suffix in ("%s-%s.pom" % (a, v), "%s-%s.jar" % (a, v), "%s-%s-sources.jar" % (a, v)):
-            durl = base + suffix
-            label = "maven_%s_%s_%s" % (g, a, suffix)
-            p = save_pkg(label, durl, os.path.splitext(suffix)[1], timeout=60)
-            if p:
-                dest = os.path.join(UNP, re.sub(r"[^A-Za-z0-9._-]+", "_", label))
-                os.makedirs(dest, exist_ok=True)
-                if suffix.endswith(".jar"):
-                    unpack_zip(p, dest)
-                    scan_tree(dest, label)
-                scan_file(p, label)
+        durl = "https://api.nuget.org/v3-flatcontainer/%s/%s/%s.%s.nupkg" % (nid, nver, nid, nver)
+        label = "nuget_%s_%s" % (nid, nver)
+        p = save_pkg(label, durl, ".nupkg")
+        if p:
+            dest = os.path.join(UNP, re.sub(r"[^A-Za-z0-9._-]+", "_", label))
+            os.makedirs(dest, exist_ok=True)
+            if unpack_zip(p, dest):
+                scan_tree(dest, label)
 
+
+for name, url, kind in QUERIES:
+    st, body, j = qurl(name, url)
+    if kind == "packagist":
+        if isinstance(j, dict) and isinstance(j.get("results"), list):
+            for r in j["results"]:
+                handle_packagist(r, name)
+    elif kind == "rubygems":
+        if isinstance(j, list):
+            for g in j:
+                handle_rubygems(g, name)
+    elif kind == "maven":
+        docs = []
+        try:
+            docs = (j or {}).get("response", {}).get("docs", [])
+        except Exception:
+            docs = []
+        for d in docs[:20]:
+            handle_maven(d, name)
+    elif kind == "nuget":
+        data = []
+        try:
+            data = (j or {}).get("data", [])
+        except Exception:
+            data = []
+        for d in data[:20]:
+            handle_nuget(d, name)
+
+# --- Maven repo1 directory listings ---
 for name, url in [
     ("maven2_root.html", "https://repo1.maven.org/maven2/"),
     ("maven2_artex.html", "https://repo1.maven.org/maven2/artex/"),
@@ -439,6 +504,8 @@ for name, url in [
     ("maven2_io_artex_oracle-signer.html", "https://repo1.maven.org/maven2/io/artex/oracle-signer/"),
     ("maven2_com_artex_oracle-signer.html", "https://repo1.maven.org/maven2/com/artex/oracle-signer/"),
     ("maven2_artex_oracle-signer.html", "https://repo1.maven.org/maven2/artex/oracle-signer/"),
+    ("maven2_io_artex_oraclesigner.html", "https://repo1.maven.org/maven2/io/artex/oraclesigner/"),
+    ("maven2_com_artex_oraclesigner.html", "https://repo1.maven.org/maven2/com/artex/oraclesigner/"),
 ]:
     st, body, _ = qurl(name, url)
     if st == 200 and body:
@@ -454,33 +521,6 @@ for name, url in [
                 if cst == 200 and cbody:
                     clinks = re.findall(r'href="([^"]+)"', cbody.decode("utf-8", "replace"))
                     STATUS_ROWS.append("LISTING_LINKS\t%s\t%s\thits=%d" % (child_name, cu, len(clinks)))
-
-for name, url in QUERIES[7:]:
-    st, body, j = qurl(name, url)
-    data = []
-    try:
-        data = (j or {}).get("data", [])
-    except Exception:
-        data = []
-    for d in data[:20]:
-        if not is_match(d.get("id"), d.get("description"), d.get("authors"), d.get("owners"), d.get("projectUrl"), d.get("tags"), d.get("title")):
-            continue
-        matching_count += 1
-        record_meta("nuget", {k: d.get(k) for k in ("id", "version", "authors", "owners", "projectUrl", "description", "tags", "totalDownloads", "verified")}, "query=" + name)
-        nid = (d.get("id") or "").lower()
-        nver = (d.get("version") or "").lower()
-        key = "nuget:%s:%s" % (nid, nver)
-        if key in packages_done:
-            continue
-        packages_done.add(key)
-        durl = "https://api.nuget.org/v3-flatcontainer/%s/%s/%s.%s.nupkg" % (nid, nver, nid, nver)
-        label = "nuget_%s_%s" % (nid, nver)
-        p = save_pkg(label, durl, ".nupkg")
-        if p:
-            dest = os.path.join(UNP, re.sub(r"[^A-Za-z0-9._-]+", "_", label))
-            os.makedirs(dest, exist_ok=True)
-            if unpack_zip(p, dest):
-                scan_tree(dest, label)
 
 # ---------------- 2. derived EVM addresses ----------------
 DERIV_ROWS = []
@@ -520,7 +560,7 @@ with open(os.path.join(OUT, "keyhits.txt"), "w") as f:
     f.write("\n".join(KEYLINES) + "\n")
 
 summary = []
-summary.append("registry-probe-139469 run at %s" % time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()))
+summary.append("registry-probe-139469 run2 at %s" % time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()))
 summary.append("matching_packages=%d unique_candidates=%d derived_matches=%d" % (matching_count, len(CANDIDATES), len(matched)))
 summary.append("")
 summary.append("QUERY STATUS (name | url | http | bytes | hits | note | err):")
@@ -536,4 +576,4 @@ for fn in sorted(os.listdir(PKGS)):
 with open(os.path.join(OUT, "summary.txt"), "w") as f:
     f.write("\n".join(summary) + "\n")
 
-print("\n".join(summary[:80]))
+print("\n".join(summary[:100]))
