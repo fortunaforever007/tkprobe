@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd">
+  <metadata>
+    <id>ArtexFIX.FIX5.0SP2</id>
+    <version>1.11.116</version>
+    <title>QuickFIX/n FIX5.0 SP2 Messages</title>
+    <authors>Connamara Systems, LLC and QuickFIX/n contributors</authors>
+    <requireLicenseAcceptance>true</requireLicenseAcceptance>
+    <license type="file">LICENSE</license>
+    <licenseUrl>https://aka.ms/deprecateLicenseUrl</licenseUrl>
+    <projectUrl>http://quickfixn.org/</projectUrl>
+    <description>Open-source C# implementation of QuickFIX. This package allows you to create applications targeting the FIX 5.0 SP2 protocol.</description>
+    <copyright>Copyright © 2011 - 2025 QuickFIXn.org. All rights reserved.</copyright>
+    <tags>QuickFIX QuickFIX/n FIX</tags>
+    <repository type="git" url="https://github.com/connamara/quickfixn" commit="658c16b634acf68174705d4baf9cb94db5d7615b" />
+    <dependencies>
+      <group targetFramework="net8.0">
+        <dependency id="ArtexFIX.Core" version="1.11.116" exclude="Build,Analyzers" />
+      </group>
+    </dependencies>
+  </metadata>
+</package>

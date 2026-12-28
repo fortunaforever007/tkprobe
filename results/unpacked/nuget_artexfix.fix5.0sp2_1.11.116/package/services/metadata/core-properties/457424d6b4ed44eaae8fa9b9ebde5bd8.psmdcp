@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<coreProperties xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:dcterms="http://purl.org/dc/terms/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://schemas.openxmlformats.org/package/2006/metadata/core-properties">
+  <dc:creator>Connamara Systems, LLC and QuickFIX/n contributors</dc:creator>
+  <dc:description>Open-source C# implementation of QuickFIX. This package allows you to create applications targeting the FIX 5.0 SP2 protocol.</dc:description>
+  <dc:identifier>ArtexFIX.FIX5.0SP2</dc:identifier>
+  <version>1.11.116</version>
+  <keywords>QuickFIX QuickFIX/n FIX</keywords>
+  <lastModifiedBy>NuGet.Build.Tasks.Pack, Version=6.11.1.2, Culture=neutral, PublicKeyToken=31bf3856ad364e35;.NET Standard 2.0</lastModifiedBy>
+</coreProperties>

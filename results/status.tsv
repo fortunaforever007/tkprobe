@@ -1,0 +1,21 @@
+name	url	http_status	bytes	hits	note	err
+packagist_oracle-signer.json	https://repo.packagist.org/search.json?q=oracle-signer	404	35	0		HTTPError
+packagist_artex.json	https://repo.packagist.org/search.json?q=artex	404	35	0		HTTPError
+rubygems_oracle-signer.json	https://rubygems.org/api/v1/search.json?query=oracle-signer	200	2	0		
+rubygems_artex.json	https://rubygems.org/api/v1/search.json?query=artex	200	2033	3		
+maven_oracle-signer.json	https://search.maven.org/solrsearch/select?q=oracle-signer&rows=20&wt=json	200	433	0	docs=0	
+maven_artex.json	https://search.maven.org/solrsearch/select?q=artex&rows=20&wt=json	200	531	0	docs=0	
+maven2_root.html	https://repo1.maven.org/maven2/	200	133720	0		
+LISTING_LINKS	maven2_root.html	https://repo1.maven.org/maven2/	hits=1	oracle/
+maven2_root_oracle.html	https://repo1.maven.org/maven2/oracle/	200	286	0		
+LISTING_LINKS	maven2_root_oracle.html	https://repo1.maven.org/maven2/oracle/	hits=1
+maven2_artex.html	https://repo1.maven.org/maven2/artex/	404	554	0		HTTPError
+maven2_io_artex.html	https://repo1.maven.org/maven2/io/artex/	404	554	0		HTTPError
+maven2_com_artex.html	https://repo1.maven.org/maven2/com/artex/	404	554	0		HTTPError
+maven2_io_artex_oracle-signer.html	https://repo1.maven.org/maven2/io/artex/oracle-signer/	404	554	0		HTTPError
+maven2_com_artex_oracle-signer.html	https://repo1.maven.org/maven2/com/artex/oracle-signer/	404	554	0		HTTPError
+maven2_artex_oracle-signer.html	https://repo1.maven.org/maven2/artex/oracle-signer/	404	554	0		HTTPError
+nuget_oracle-signer.json	https://azuresearch-usnc.nuget.org/query?q=oracle-signer&prerelease=true	200	1063	1	data=1	
+nuget_artex.json	https://azuresearch-usnc.nuget.org/query?q=artex&prerelease=true	200	11750	6	data=6	
+nuget_artex-io.json	https://azuresearch-usnc.nuget.org/query?q=artex-io&prerelease=true	200	139	0	data=0	
+nuget_ORACLE_SIGNER.json	https://azuresearch-usnc.nuget.org/query?q=ORACLE_SIGNER&prerelease=true	200	1063	1	data=1	
