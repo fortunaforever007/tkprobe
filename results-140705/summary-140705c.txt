@@ -1,0 +1,10 @@
+LATEST 26733771
+TOPICS transfer=0x3ccdfe4c2c05f19f107dd3514c4579be8fb99a9f631f8878c12de3bc9037b9f9 approval=0xe71245ea38256d16656126a140863132af48c878fea6c3780dcbedd09821d95e
+CALLS {"sel_execute_struct": "0xf4611db4", "sel_efe": "0xb3793b4b", "execute_struct_from_EP": {"r": "None", "e": "{'code': 3, 'message': 'execution reverted', 'data': '0x'}"}, "execute_struct_from_self": {"r": "None", "e": "{'code': 3, 'message': 'execution reverted', 'data': '0x'}"}, "execute_struct_from_attacker": {"r": "None", "e": "{'code': 3, 'message': 'execution reverted', 'data': '0x'}"}, "executeFromExecutor_packed_from_DM": {"r": "None", "e": "{'code': 3, 'message': 'execution reverted', 'data': '0x'}"}, "executeFromExecutor_packed_from_attacker": {"r": "None", "e": "{'code': 3, 'message': 'execution reverted', 'data': '0x'}"}, "execute_mode_packed_from_EP": {"r": "None", "e": "{'code': 3, 'message': 'execution reverted', 'data': '0x'}"}, "execute_mode_packed_from_attacker": {"r": "None", "e": "{'code': 3, 'message': 'execution reverted', 'data': '0x'}"}}
+USDT fromA=0 toA_topic2=0 toA_opr=0 win=0 approval=0
+ALL_AP ERR at 22367034: You are reaching the maximum number of requests for this API. To avoid disruptions, please consider slowing down your requests. If you need a higher l | None
+ALL_TR ERR at 22467034: You are reaching the maximum number of requests for this API. To avoid disruptions, please consider slowing down your requests. If you need a higher l | None
+ALL Transfer_fromA n=0 complete=False ; Approval n=0 complete=False
+DM_TX {"from": "0x18ffe0ef3ab518d59e29d672fddef0d0131578a0", "to": "0xdb9b1e94b5b69df7e401ddbede43491141047db3", "block": 23320122, "input": "0x49934047000000000000000000000000000000000000000000000000000000000000002000000000000000000000000063c0c19a282a1b52b07dd5a65b58948a07dae32b00000000000000000000000018ffe0ef3ab518d59e29d672fddef0d0131578", "input_len": 778, "selector": "0x49934047", "status": "0x1", "sel_disableDelegation": "0xd553fa65", "nlogs": 1}
+XTRA code=0x nonce=0x21f eth=0x279f991aae5055
+DM_DOMAIN {"getDomainHash": null, "eip712Domain": null, "DOMAIN_SEPARATOR": null}

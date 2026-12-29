@@ -1,0 +1,142 @@
+{
+ "intent": 140705,
+ "round": "c",
+ "latest": 26733771,
+ "calls": {
+  "sel_execute_struct": "0xf4611db4",
+  "sel_efe": "0xb3793b4b",
+  "execute_struct_from_EP": {
+   "host": "https://cloudflare-eth.com",
+   "result": null,
+   "error": {
+    "code": 3,
+    "message": "execution reverted",
+    "data": "0x"
+   }
+  },
+  "execute_struct_from_self": {
+   "host": "https://ethereum.publicnode.com",
+   "result": null,
+   "error": {
+    "code": 3,
+    "message": "execution reverted",
+    "data": "0x"
+   }
+  },
+  "execute_struct_from_attacker": {
+   "host": "https://eth.drpc.org",
+   "result": null,
+   "error": {
+    "code": 3,
+    "message": "execution reverted",
+    "data": "0x"
+   }
+  },
+  "executeFromExecutor_packed_from_DM": {
+   "host": "https://mainnet.gateway.tenderly.co",
+   "result": null,
+   "error": {
+    "code": 3,
+    "message": "execution reverted",
+    "data": "0x"
+   }
+  },
+  "executeFromExecutor_packed_from_attacker": {
+   "host": "https://eth-mainnet.public.blastapi.io",
+   "result": null,
+   "error": {
+    "code": 3,
+    "message": "execution reverted",
+    "data": "0x"
+   }
+  },
+  "execute_mode_packed_from_EP": {
+   "host": "https://cloudflare-eth.com",
+   "result": null,
+   "error": {
+    "code": 3,
+    "message": "execution reverted",
+    "data": "0x"
+   }
+  },
+  "execute_mode_packed_from_attacker": {
+   "host": "https://ethereum.publicnode.com",
+   "result": null,
+   "error": {
+    "code": 3,
+    "message": "execution reverted",
+    "data": "0x"
+   }
+  }
+ },
+ "err_selectors": {
+  "0x95d93ae3": "UnauthorizedCallContext()",
+  "0x1aa834be": "NotEntryPointOrSelf()",
+  "0x567047dd": "NotDelegationManager()",
+  "0xa7b177d3": "NotEntryPoint()",
+  "0x85265635": "NotSelf()",
+  "0xe4c24dc3": "InvalidSignature()",
+  "0xce94b12a": "ECDSAInvalidSignature()",
+  "0x26c3e0eb": "InvalidEOASignature()",
+  "0xb9589d7f": "InvalidERC1271Signature()",
+  "0x92382861": "InvalidDelegate()",
+  "0x2880125c": "InvalidDelegator()"
+ },
+ "usdt_logs": {
+  "Transfer_fromA": {
+   "ok": true,
+   "n": 0,
+   "msg": null,
+   "logs": []
+  },
+  "Transfer_toA_topic2_only": {
+   "ok": true,
+   "n": 0,
+   "msg": null,
+   "logs": []
+  },
+  "Transfer_toA_opr": {
+   "ok": true,
+   "n": 0,
+   "msg": null,
+   "logs": []
+  },
+  "Transfer_to_from_A_windows": [],
+  "Approval_ownerA": {
+   "ok": true,
+   "n": 0,
+   "msg": null,
+   "logs": []
+  }
+ },
+ "all_logs": {
+  "Transfer_fromA": [],
+  "Approval_ownerA": [],
+  "tr_complete": false,
+  "ap_complete": false
+ },
+ "dm_tx": {
+  "from": "0x18ffe0ef3ab518d59e29d672fddef0d0131578a0",
+  "to": "0xdb9b1e94b5b69df7e401ddbede43491141047db3",
+  "block": 23320122,
+  "input": "0x49934047000000000000000000000000000000000000000000000000000000000000002000000000000000000000000063c0c19a282a1b52b07dd5a65b58948a07dae32b00000000000000000000000018ffe0ef3ab518d59e29d672fddef0d0131578",
+  "input_len": 778,
+  "selector": "0x49934047",
+  "status": "0x1",
+  "sel_disableDelegation": "0xd553fa65",
+  "nlogs": 1
+ },
+ "xtra": {
+  "code": "0x",
+  "code_len": 0,
+  "nonce": "0x21f",
+  "eth": "0x279f991aae5055",
+  "ethplorer": "{\"address\":\"0x18ffe0ef3ab518d59e29d672fddef0d0131578a0\",\"ETH\":{\"price\":{\"rate\":1576.9353876231653,\"diff\":1.29,\"diff7d\":5.99,\"ts\":1798520597,\"marketCapUsd\":192933048647.64966,\"availableSupply\":122346831.81182703,\"volume24h\":6930046971.711485,\"volDiff1\":15.431408890059345,\"volDiff7\":-8.671097729445691,\"volDiff30\":0.24436402206451646,\"diff30d\":-4.446792353234628},\"balance\":0.0111530040181597,\"rawBalance\":\"11153004018159701\"},\"contractInfo\":{},\"tokens\":[{\"tokenInfo\":{\"address\":\"0xfaba6f8e4a5e8ab82f62fe7c39859fa577269be3\",\"decimals\":\"18\",\"lastUpdated\":1798520702,\"name\":\"Ondo Finance\",\"owner\":\"\",\"price\":{\"rate\":0.1506701648779381,\"diff\":0.73,\"diff7d\":-2.17,\"ts\":1798520337,\"marketCapUsd\":733662851.428687,\"availableSupply\":4869330647,\"volume24h\":85774201.79745229,\"volDiff1\":28.298573313527044,\"volDiff7\":-9.79801522884263,\"volDiff30\":5.860180588914147,\"diff30d\":-45.99858254146736,\"currency\":\"USD\"},\"symbol\":\"ONDO\",\"totalSupply\":\"10000000000000000000000000000\",\"holdersCount\":227084,\"website\":\"https://ondo.finance\",\"ethTransfersCount\":0},\"balance\":1.0043058159707465e+21,\"rawBalance\":\"1004305815970746518091\"},{\"tokenInfo\":{\"address\":\"0x73e0c0d45e048d25fc26fa3159b0aa04bfa4db98\",\"decimals\":\"8\",\"lastUpdated\":1798518761,\"name\":\"Kraken Wrapped BTC\",\"owner\":\"0xe8b1eb881a75543fbe6b250804cdc72adbfaab4d\",\"price\":{\"rate\":49196.644057193604,\"diff\":1.94,\"diff7d\":7.9,\"ts\":1798520013,\"marketCapUsd\":467912281.07801706,\"availableSupply\":0,\"volume24h\":3130318.9963335604,\"volDiff1\":702.2001296176417,\"volDiff7\":-40.305082331180465,\"volDiff30\":110.36360872494805,\"diff30d\":-17.275116520891103,\"currency\":\"USD\"},\"symbol\":\"KBTC\",\"totalSupply\":\"793853152228\",\"holdersCount\":6031,\"website\":\"https://www.kraken.com\",\"ethTransfersCount\":27},\"balance\":1049,\"rawBalance\":\"1049\"},{\"tokenInfo\":{\"address\":\"0x9c7beba8f6ef6643abd725e45a4e8387ef260649\",\"decimals\":\"18\",\"lastUpdated\":1798520702,\"name\":\"G Token\",\"owner\":\"0xbd6e434db90fd8ad4e28d85c133ad34ca6fbfb6d\",\"price\":{\"rate\":0.00246321,\"diff\":2.34,\"diff7d\":11.97,\"ts\":1798520018,\"marketCapUsd\":17815996.397537395,\"availableSupply\":0,\"volume24h\":3261784.7128064726,\"volDiff1\":-47.47227283263447,\"volDiff7\":72.24450795254737,\"volDiff30\":-33.954836448116694,\"diff30d\":-10.357617521852646,\"currency\":\"USD\"},\"symbol\":\"G\",\"totalSupply\":\"11529847713317935666327533060\",\"holdersCount\":43544,\"website\":\"https://gravity.xyz\",\"ethTransfersCount\":0},\"balance\":165161602244429050000,\"rawBalance\":\"165161602244429053174\"},{\"tokenInfo\":{\"address\":\"0xbf5495efe5db9ce00f80364c8b423567e58d2110\",\"decimals\":\"18\",\"lastUpdated\":1798517744,\"name\":\"Renzo Restaked ETH\",\"owner\":\"\",\"price\":{\"rate\":1695.6162122949781,\"diff\":1.23,\"diff7d\":4.98,\"ts\":1798520013,\"marketCapUsd\":65778177.6233966,\"availableSupply\":38793.08132727,\"volume24h\":15873.805900774953,\"volDiff1\":41.39369224617292,\"volDiff7\":14.465962559595894,\"volDiff30\":-1.6900099960696338,\"diff30d\":-26.1215100366572,\"currency\":\"USD\"},\"symbol\":\"EZETH\",\"totalSupply\":\"38793081327271140642941\",\"holdersCount\":24154,\"website\":\"https://www.renzoprotocol.com\",\"ethTransfersCount\":0},\"balance\":100000000000000,\"rawBalance\":\"100000000000000\"},{\"tokenInfo\":{\"address\":\"0xa1290d69c65a6fe4df752f95823fae25cb99e5a7\",\"decimals\":\"18\",\"lastUpdated\":1798516880,\"name\":\"Kelp DAO Restaked ETH\",\"owner\":\"\",\"price\":{\"rate\":1708.252493187824,\"diff\":1.09,\"diff7d\":6.73,\"ts\":1798520013,\"marketCapUsd\":427674260.409556,\"availableSupply\":250357.755727,\"volume24h\":20495.37341302184,\"volDiff1\":516.0253935289644,\"volDiff7\":-39.72648140457646,\"volDiff30\":366.6106976664139,\"diff30d\":2.9497647791503,\"currency\":\"USD\"},\"symbol\":\"RSETH\",\"totalSupply\":\"250358128245513525889461\",\"holdersCount\":22699,\"website\":\"https://kelpdao.xyz/restake\",\"ethTransfersCount\":0},\"balance\":93981702604007,\"rawBalance\":\"93981702604007\"},{\"tokenInfo\":{\"address\":\"0x26ebb8213fb8d66156f1af8908d43f7e3e367c1d\",\"decimals\":\"18\",\"lastUpdated\":1798497632,\"name\":\"Retik Finance\",\"owner\":\"0xfdd249088d133fffa72e289aad2fd2fd820afa65\",\"price\":{\"rate\":0.000045826167190307515,\"diff\":-0.02,\"diff7d\":-44.41,\"ts\":1798520013,\"marketCapUsd\":0,\"availableSupply\":0,\"volume24h\":0,\"volDiff1\":999.9999999999998,\"volDiff7\":-100,\"volDiff30\":-100,\"currency\":\"USD\"},\"symbol\":\"RETIK\",\"totalSupply\":\"1000000000000000000000000000\",\"holdersCount\":16241,\"website\":\"https://retik.com\",\"ethTransfersCount\":140},\"balance\":3.055347918e+21,\"rawBalance\":\"3055347918000000000000\"},{\"tokenInfo\":{\"address\":\"0xdac17f958d2ee523a2206206994597c13d831ec7\",\"decimals\":\"6\",\"lastUpdated\":1798520702,\"name\":\"Tether USD\",\"owner\":\"0xc6cde7c39eb2f0f0095f41570af89efc2c1ea828\",\"price\":{\"rate\":0.9988739338438333,\"diff\":-0.02,\"diff7d\":-0.01,\"ts\":1798520027,\"marketCapUsd\":169149491781.64322,\"availableSupply\":169340180027.25107,\"volume24h\":38729999570.98152,\"volDiff1\":27.925037657345044,\"volDiff7\":-3.9753220949051666,\"volDiff30\":3.8828322263954647,\"diff30d\":-0.020555532695127,\"currency\":\"USD\"},\"symbol\":\"USDT\",\"totalSupply\":\"80281603379930019\",\"holdersCount\":15593886,\"website\":\"https://tether.to/\",\"ethTransfersCount\":0},\"balance\":84175,\"rawBalance\":\"84175\"},{\"tokenInfo\":{\"address\":\"0x94314a14df63779c99c0764a30e0cd22fa78fc0e\",\"decimals\":\"18\",\"lastUpdated\":1798518764,\"name\":\"Epic Chain\",\"owner\":\"0x32f14956d707b624026d9fdfcfc63956ea683140\",\"price\":{\"rate\":0.038023920846454014,\"diff\":1.97,\"diff7d\":-6.5,\"ts\":1798520028,\"marketCapUsd\":1277603.7404408548,\"availableSupply\":33600000,\"volume24h\":1981250.3880195206,\"volDiff1\":3.5478887003224315,\"volDiff7\":12.973490683744046,\"volDiff30\":-25.33546355276725,\"diff30d\":-39.393526082474416,\"currency\":\"USD\"},\"symbol\":\"EPIC\",\"totalSupply\":\"37200000000000000000000000\",\"holdersCount\":10557,\"website\":\"https://www.epicchain.io\",\"ethTransfersCount\":0},\"balance\":280000000000000000,\"rawBalance\":\"280000000000000000\"},{\"tokenInfo\":{\"address\":\"0x57e114b691db790c35207b2e685d4a43181e6061\",\"decimals\":\"18\",\"lastUpdated\":1798520702,\"name\":\"Ethena\",\"owner\":\"0xe8dc0fab349ea169283c48ccfd09d797e6db7c94\",\"price\":{\"rate\":0.12511637090474176,\"diff\":1.02,\"diff7d\":4.42,\"ts\":1798520337,\"marketCapUsd\":1700800666.9863334,\"availableSupply\":13593750000,\"volume24h\":248358888.05473477,\"volDiff1\":22.69646730952614,\"volDiff7\":-12.61302428767101,\"volDiff30\":5.110855135241096,\"diff30d\":25.519781895604282,\"currency\":\"USD\"},\"symbol\":\"ENA\",\"totalSupply\":\"15000000000000000000000000000\",\"holdersCount\":111260,\"website\":\"https://www.ethena.fi\",\"ethTransfersCount\":0},\"balance\":105108000000000000,\"rawBalance\":\"105108000000000000\"},{\"tokenInfo\":{\"address\":\"0x1f9840a85d5af5bf1d1762f925bdaddc4201f984\",\"decimals\":\"18\",\"lastUpdated\":1798520702,\"name\":\"Uniswap\",\"owner\":\"\",\"price\":{\"rate\":4.752548346739249,\"diff\":4.76,\"diff7d\":10.49,\"ts\":1798520337,\"marketCapUsd\":2952901618.185255,\"availableSupply\":621330158.6318965,\"volume24h\":280989348.80010617,\"volDiff1\":16.68306452285158,\"volDiff7\":4.2878069291492125,\"volDiff30\":-31.83651412328038,\"diff30d\":2.086958489371014,\"currency\":\"USD\"},\"symbol\":\"UNI\",\"totalSupply\":\"1000000000000000000000000000\",\"holdersCount\":408131,\"website\":\"https://uniswap.org\",\"ethTransfersCount\":0},\"balance\":2428712212798995,\"rawBalance\":\"2428712212798995\"},{\"tokenInfo\":{\"address\":\"0x88909d489678dd17aa6d9609f89b0419bf78fd9a\",\"decimals\":\"18\",\"lastUpdated\":1798516326,\"name\":\"Layer3\",\"owner\":\"0x49a941d7d7d40f340fabb17d25a9e2a76b72fac6\",\"price\":{\"rate\":0.0009240180200027853,\"diff\":-6.19,\"diff7d\":-7.36,\"ts\":1798520013,\"marketCapUsd\":1516530.4178124876,\"availableSupply\":1641234678.3106203,\"volume24h\":132686.62286423563,\"volDiff1\":-53.18281068237683,\"volDiff7\":-9.912845840066993,\"volDiff30\":-78.61386792648676,\"diff30d\":-35.01627559870859,\"currency\":\"USD\"},\"symbol\":\"L3\",\"totalSupply\":\"3333333312000000000000000000\",\"holdersCount\":23714,\"website\":\"https://layer3.xyz\",\"ethTransfersCount\":0},\"balance\":5524181909551541000,\"rawBalance\":\"5524181909551540839\"},{\"tokenInfo\":{\"address\":\"0xbbc2ae13b23d715c30720f079fcd9b4a74093505\",\"decimals\":\"18\",\"lastUpdated\":1798516063,\"name\":\"Ethernity Chain\",\"owner\":\"\",\"price\":{\"rate\":0.0026963254097352265,\"diff\":1.16,\"diff7d\":11.43,\"ts\":1798520013,\"marketCapUsd\":81841.41846170912,\"availableSupply\":0,\"volume24h\":3538.4630267703033,\"volDiff1\":444.10959126241096,\"volDiff7\":-100,\"volDiff30\":-13.391625178963011,\"diff30d\":-87.27357842246175,\"currency\":\"USD\"},\"symbol\":\"ERN\",\"totalSupply\":\"30000000000000000000000000\",\"holdersCount\":25645,\"website\":\"https://ethernity.io\",\"ethTransfersCount\":0},\"balance\":244641026348250900,\"rawBalance\":\"244641026348250918\"},{\"tokenInfo\":{\"address\":\"0x7159cc276d7d17ab4b3beb19959e1f39368a45ba\",\"decimals\":\"18\",\"lastUpdated\":1798435737,\"name\":\"YieldNest\",\"owner\":\"\",\"price\":{\"rate\":0.00016307,\"diff\":0,\"diff7d\":4.35,\"ts\":1798464669,\"marketCapUsd\":0,\"availableSupply\":0,\"volume24h\":14.08267721287449,\"volDiff1\":493.7397443199717,\"volDiff7\":-71.61487347271057,\"volDiff30\":18708.819306435464,\"currency\":\"USD\"},\"symbol\":\"YND\",\"totalSupply\":\"1000000000000000000000000000\",\"holdersCount\":1975,\"website\":\"https://yieldnest.finance\",\"ethTransfersCount\":0},\"balance\":3468776792122581500,\"rawBalance\":\"3468776792122581610\"},{\"tokenInfo\":{\"address\":\"0x2b591e99afe9f32eaa6214f7b7629768c40eeb39\",\"decimals\":\"8\",\"lastUpdated\":1798520636,\"name\":\"HEX\",\"owner\":\"\",\"price\":{\"rate\":0.00038359221585021583,\"diff\":-1.79,\"diff7d\":-6.13,\"ts\":1798520013,\"marketCapUsd\":0,\"availableSupply\":0,\"volume24h\":80024.26648609478,\"volDiff1\":98.19662746322194,\"volDiff7\":68.36574516468505,\"volDiff30\":8.038984959100276,\"diff30d\":-47.58037092020562,\"currency\":\"USD\"},\"symbol\":\"HEX\",\"totalSupply\":\"5982471464672161367\",\"holdersCount\":9046616,\"website\":\"https://hex.com\",\"ethTransfersCount\":121414},\"balance\":100000000,\"rawBalance\":\"100000000\"},{\"tokenInfo\":{\"address\":\"0x3593d125a4f7849a1b059e64f4517a86dd60c95d\",\"decimals\":\"18\",\"lastUpdated\":1798506915,\"name\":\"MANTRA\",\"owner\":\"0x80c3d0975dd8a1305f5a854606cbe492b00c6b8f\",\"price\":false,\"symbol\":\"OM\",\"totalSupply\":\"888888888000000000000000000\",\"holdersCount\":36142,\"website\":\"http://mantraomniverse.com\",\"ethTransfersCount\":0},\"balance\":70218105374808720,\"rawBalance\":\"70218105374808718\"},{\"tokenInfo\":{\"address\":\"0x55a8f6c6b3aa58ad6d1f26f6afeded78f32e19f4\",\"decimals\":\"9\",\"lastUpdated\":1798494092,\"name\":\"Aegis Ai\",\"owner\":\"0x5f30c393c07dd4b62564a43362bb32e87b5057ea\",\"price\":{\"rate\":0.00034786,\"diff\":0,\"diff7d\":6.93,\"ts\":1797687742,\"marketCapUsd\":34785.886155058724,\"availableSupply\":0,\"volume24h\":3.832137914532119,\"volDiff1\":-46.470902882771355,\"volDiff7\":-100,\"volDiff30\":800.5155904738539,\"diff30d\":-99.99999815275778,\"currency\":\"USD\"},\"symbol\":\"AEGIS\",\"totalSupply\":\"100000000000000000\",\"holdersCount\":7840,\"website\":\"https://aiaegis.org\",\"ethTransfersCount\":12},\"balance\":401498114692,\"rawBalance\":\"401498114692\"},{\"tokenInfo\":{\"address\":\"0x514b9e5467b9eb811519e316263c9099eae546ca\",\"decimals\":\"8\",\"lastUpdated\":1798518018,\"name\":\"Privacy Coin\",\"owner\":\"0x0000000000000000000000000000000000000000\",\"price\":false,\"symbol\":\"PVC\",\"totalSupply\":\"2100000000000000\",\"holdersCount\":369311,\"ethTransfersCount\":2},\"balance\":100000000000000,\"rawBalance\":\"100000000000000\"},{\"tokenInfo\":{\"address\":\"0x3620540c994433d7b4a628c46d2ed5f92572ea07\",\"decimals\":\"18\",\"lastUpdated\":1798513576,\"name\":\"Balances\",\"owner\":\"\",\"price\":false,\"symbol\":\"BALANCE\",\"totalSupply\":\"53750000000000000000000000\",\"holdersCount\":38837,\"ethTransfersCount\":0},\"balance\":4229043356830008000,\"rawBalance\":\"4229043356830007635\"},{\"tokenInfo\":{\"address\":\"0x8d010bf9c26881788b4e6bf5fd1bdc358c8f90b8\",\"decimals\":\"18\",\"lastUpdated\":1798520313,\"name\":\"Polkadot Bridged DOT\",\"owner\":\"\",\"price\":false,\"symbol\":\"DOT\",\"totalSupply\":\"115792089237316195423570985008687907853269984665640563344981192934037204103625\",\"holdersCount\":3616,\"website\":\"https://hyperbridge.network\",\"ethTransfersCount\":0},\"balance\":6.321748262273207e+22,\"rawBalance\":\"63217482622732068745508\"},{\"tokenInfo\":{\"address\":\"0x53fdca91fd33b9131b5ceade42a3edbd9b38edff\",\"decimals\":\"18\",\"lastUpdated\":1798431465,\"name\":\"Royal Cat\",\"owner\":\"0xe44152758773e273b22b79a664d2fc5aad6522f3\",\"price\":false,\"symbol\":\"CAT\",\"totalSupply\":\"5120310853000000000000000000\",\"holdersCount\":1454795,\"ethTransfersCount\":1},\"balance\":1000000000000000000,\"rawBalance\":\"1000000000000000000\"},{\"tokenInfo\":{\"address\":\"0x420ab548b18911717ed7c4ccbf46371ea758458c\",\"decimals\":\"18\",\"lastUpdated\":1798508375,\"name\":\"NOODLE.Finance\",\"owner\":\"0xc2ee3304e1029bb79a6da41113aa0452481ec59a\",\"price\":false,\"symbol\":\"NOODLE\",\"totalSupply\":\"1914036153645833333333328478\",\"holdersCount\":206782,\"ethTransfersCount\":0},\"balance\":360415230000000000000,\"rawBalance\":\"360415230000000000000\"},{\"tokenInfo\":{\"address\":\"0x37dabad8ac496148596196fe9adeb54ee3111c78\",\"decimals\":\"18\",\"lastUpdated\":1798482475,\"name\":\"Little Dog\",\"owner\":\"0x382e18544e9a0f12a6152facbb51d44a3eadbbf6\",\"price\":false,\"symbol\":\"DOG\",\"totalSupply\":\"5000002720000000000000000000\",\"holdersCount\":815597,\"ethTransfersCount\":2},\"balance\":1000000000000000000,\"rawBalance\":\"1000000000000000000\"},{\"tokenInfo\":{\"address\":\"0x05cd8430676f04b63b33c1ece124818858edfc4f\",\"decimals\":\"18\",\"lastUpdated\":1798425667,\"name\":\"Royal Doge\",\"owner\":\"0x8f0e7a69c53780104d87c4d796baf965af2f4188\",\"price\":false,\"symbol\":\"DOGE\",\"totalSupply\":\"5000001517000000000000000000\",\"holdersCount\":441914,\"ethTransfersCount\":0},\"balance\":1000000000000000000,\"rawBalance\":\"1000000000000000000\"},{\"tokenInfo\":{\"address\":\"0x00e2b6d170740c15bf9fb01d0b6e77c0d4510e32\",\"decimals\":\"18\",\"lastUpdated\":1798516155,\"name\":\"Royal Dog\",\"owner\":\"0x3ae4704224fc498f04e9e8c2f1525798ba324547\",\"price\":false,\"symbol\":\"DOG\",\"totalSupply\":\"4909348348171010152203716153\",\"holdersCount\":1598248,\"ethTransfersCount\":9},\"balance\":1000000000000000000,\"rawBalance\":\"1000000000000000000\"},{\"tokenInfo\":{\"address\":\"0x3e391e5cb8ea766c93134faf486e6393158032c2\",\"decimals\":\"18\",\"lastUpdated\":1798425516,\"name\":\"Brave Bear\",\"owner\":\"0x129a3196a49a02770239b21591c36136a053a12e\",\"price\":false,\"symbol\":\"BEAR\",\"totalSupply\":\"5000000779000000000000000000\",\"holdersCount\":318772,\"ethTransfersCount\":0},\"balance\":1000000000000000000,\"rawBalance\":\"1000000000000000000\"},{\"tokenInfo\":{\"address\":\"0x290b3b9f7661a6834135be44c3475aef987fa3b2\",\"decimals\":\"18\",\"lastUpdated\":1798482439,\"name\":\"Trump Doge\",\"owner\":\"0xffa30e6f16ded061bfb977aca9f4b5c5488c4ce3\",\"price\":false,\"symbol\":\"DOGE\",\"totalSupply\":\"5000002147000000000000000000\",\"holdersCount\":612478,\"ethTransfersCount\":2},\"balance\":1000000000000000000,\"rawBalance\":\"1000000000000000000\"},{\"tokenInfo\":{\"address\":\"0x83819bf7e906bcf57e9f5b20453a2eff43f3845c\",\"decimals\":\"18\",\"lastUpdated\":1798481894,\"name\":\"DePORT\",\"owner\":\"0xd548d9ef9c00b3cab1984bd733865def52e92048\",\"price\":false,\"symbol\":\"PORT\",\"totalSupply\":\"5000002931000000000000000000\",\"holdersCount\":691335,\"ethTransfersCount\":3},\"balance\":1000000000000000000,\"rawBalance\":\"1000000000000000000\"},{\"tokenInfo\":{\"address\":\"0x3d2a8c1cfb03b6ac5c7171076253bd05622c22e9\",\"decimals\":\"18\",\"lastUpdated\":1795271387,\"name\":\"AtvASRT\",\"owner\":\"0x9fb20e9c9c902940de920b94f3f0c31615b41923\",\"price\":false,\"symbol\":\"ASRT\",\"totalSupply\":\"206223000000000000000000\",\"holdersCount\":393,\"ethTransfersCount\":0},\"balance\":109112207700000000000,\"rawBalance\":\"109112207700000000000\"},{\"tokenInfo\":{\"address\":\"0x0adcc934eecaa2c9142b44398212b94d728fa424\",\"decimals\":\"18\",\"lastUpdated\":1766710863,\"name\":\"Visit website ondostake .org to claim rewards\",\"owner\":\"\",\"price\":false,\"symbol\":\"Visit website ondostake .org to claim rewards\",\"totalSupply\":\"1182250150000000000000000\",\"holdersCount\":306,\"ethTransfersCount\":0},\"balance\":3.87623e+21,\"rawBalance\":\"3876230000000000000000\"},{\"tokenInfo\":{\"address\":\"0x736ecc5237b31edec6f1ab9a396fae2416b1d96e\",\"decimals\":\"18\",\"lastUpdated\":1798389238,\"name\":\"GASP\",\"owner\":\"0x0000000000000000000000000000000000000000\",\"price\":false,\"symbol\":\"GASP\",\"totalSupply\":\"1000000000000000000000000000\",\"holdersCount\":11462,\"website\":\"https://www.gasp.xyz\",\"ethTransfersCount\":0},\"balance\":225564497874553470000,\"rawBalance\":\"225564497874553466823\"},{\"tokenInfo\":{\"address\":\"0xb28ecfc8ae218bc2c16c1f2218a9cc799191b1a7\",\"decimals\":\"18\",\"lastUpdated\":1797534994,\"name\":\"Aria Premiere Launch\",\"owner\":\"\",\"price\":false,\"symbol\":\"AriaDebutLP\",\"totalSupply\":\"10947533950967000000000000\",\"holdersCount\":4126,\"ethTransfersCount\":0},\"balance\":500000000000000000000,\"rawBalance\":\"500000000000000000000\"},{\"tokenInfo\":{\"address\":\"0x231a6bd8eb88cfa42776b7ac575cecaf82bf1e21\",\"decimals\":\"18\",\"lastUpdated\":1798109959,\"name\":\"Beraplug\",\"owner\":\"0xca59fa7a862118398d3cb5e69bfa7aa6a3f0d2bb\",\"price\":false,\"symbol\":\"PLUG\",\"totalSupply\":\"944294444365759771368281185\",\"holdersCount\":3104,\"ethTransfersCount\":658},\"balance\":5.369668933216285e+21,\"rawBalance\":\"5369668933216284188016\"},{\"tokenInfo\":{\"address\":\"0xe084d3069a9b6d1b2d09d21ffad4a03d1b6496da\",\"decimals\":\"18\",\"lastUpdated\":1774962259,\"name\":\"PUSHD\",\"owner\":\"\",\"price\":false,\"symbol\":\"PUSHD\",\"totalSupply\":\"250000000000000000000000000\",\"holdersCount\":177,\"website\":\"https://pushd.store\",\"ethTransfersCount\":0},\"balance\":1.303333e+22,\"rawBalance\":\"13033329999999999672320\"},{\"tokenInfo\":{\"address\":\"0xd1c696ba18ec956d25fd9b9823d676154ec7d882\",\"decimals\":\"1\",\"lastUpdated\":1766705096,\"name\":\"! AEGIS Reward | aegis-ai.org\",\"owner\":\"\",\"price\":false,\"symbol\":\"Get your free $AEGIS at https://aegis-ai.org\",\"totalSupply\":\"10000000000000\",\"holdersCount\":5914,\"ethTransfersCount\":0},\"balance\":1384000,\"rawBalance\":\"1384000\"},{\"tokenInfo\":{\"address\":\"0xd8978e17c03334d99c017938550c56184ed74179\",\"decimals\":\"1\",\"lastUpdated\":1766709129,\"name\":\"AXGT Airdrop Ticket (axgt-dao.com)\",\"owner\":\"\",\"price\":false,\"symbol\":\"Get $AXGT airdrop at axgt-dao.com\",\"totalSupply\":\"10000000000000\",\"holdersCount\":14829,\"ethTransfersCount\":0},\"balance\":4500,\"rawBalance\":\"4500\"},{\"tokenInfo\":{\"address\":\"0x12b01aa62e87fd0191b4f8e5b9dc28ced876d16d\",\"decimals\":\"1\",\"lastUpdated\":1766709071,\"name\":\"# USDE Incentive Key | usde-reward.com\",\"owner\":\"\",\"price\":false,\"symbol\":\"USDE Incentive Key | usde-reward.com\",\"totalSupply\":\"10000000000000\",\"holdersCount\":4812,\"ethTransfersCount\":0},\"balance\":4830,\"rawBalance\":\"4830\"},{\"tokenInfo\":{\"address\":\"0xb9c561336ebbdbce8347f997750b71596d47aa38\",\"decimals\":\"1\",\"lastUpdated\":1766709039,\"name\":\"# aittokenhub.com\",\"owner\":\"\",\"price\":false,\"symbol\":\"Claim $AIT Reward at https://aittokenhub.com\",\"totalSupply\":\"10000000000000\",\"holdersCount\":12122,\"ethTransfersCount\":0},\"balance\":4500,\"rawBalance\":\"4500\"},{\"tokenInfo\":{\"address\":\"0xb84f00b5ab187bc795d61389ac2418d4e7c77bb0\",\"decimals\":\"18\",\"lastUpdated\":1774962259,\"name\":\"Balance Network Finance\",\"owner\":\"0x0000000000000000000000000000000000000000\",\"price\":false,\"symbol\":\"BALANCE\",\"totalSupply\":\"10000000000000000000000000\",\"holdersCount\":121,\"website\":\"https://balancenetwork.finance\",\"ethTransfersCount\":0},\"balance\":3.985386914646297e+21,\"rawBalance\":\"3985386914646296911325\"}]}"
+ },
+ "dm_domain": {
+  "getDomainHash": null,
+  "eip712Domain": null,
+  "DOMAIN_SEPARATOR": null
+ },
+ "generated_at": "2026-12-29T05:05:24Z"
+}
