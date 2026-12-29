@@ -1,0 +1,115 @@
+BLOCK base https://mainnet.base.org http=200 block=0x4916247 err={"jsonrpc":"2.0","id":1,"result":"0x4916247"}
+CHAINID base https://mainnet.base.org expected=8453 got=8453
+SUMMARY base host=https://mainnet.base.org block=0x4916247 nonzero_bal=0 nonzero_nonce=5 has_code=5
+  NONZERO-NONCE base 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266 0x348861 nonce=3442785
+  NONZERO-NONCE base 0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc 0x4e63 nonce=20067
+  NONZERO-NONCE base 0x90f79bf6eb2c4f870365e785982e1f101e93b906 0x4e7e nonce=20094
+  NONZERO-NONCE base 0xfc46da4cbabdca9f903863de571e03a39d9079ad 0x2 nonce=2
+  NONZERO-NONCE base 0x5a6472782a098230e04a891a78beee1b7d48e90c 0x2c nonce=44
+  HAS-CODE base 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266 code_len=48 code=0xef01008a67b5020ee254ef48e3b6a04927f39baf7e408a
+  HAS-CODE base 0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc code_len=48 code=0xef01008a67b5020ee254ef48e3b6a04927f39baf7e408a
+  HAS-CODE base 0x90f79bf6eb2c4f870365e785982e1f101e93b906 code_len=48 code=0xef01008a67b5020ee254ef48e3b6a04927f39baf7e408a
+  HAS-CODE base 0xfc46da4cbabdca9f903863de571e03a39d9079ad code_len=48 code=0xef010051ce34d1751cc8aa6c649fb63ed0295a59db70b0
+  HAS-CODE base 0x5a6472782a098230e04a891a78beee1b7d48e90c code_len=48 code=0xef01008e3ab732b7d7d072f4e3c610b5bb9a16da74933d
+BLOCK arbitrum-one https://arb1.arbitrum.io/rpc http=200 block=0x200bbdcf err={"jsonrpc":"2.0","id":1,"result":"0x200bbdcf"}
+
+CHAINID arbitrum-one https://arb1.arbitrum.io/rpc expected=42161 got=42161
+SUMMARY arbitrum-one host=https://arb1.arbitrum.io/rpc block=0x200bbdcf nonzero_bal=0 nonzero_nonce=5 has_code=5
+  NONZERO-NONCE arbitrum-one 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266 0x3e9a nonce=16026
+  NONZERO-NONCE arbitrum-one 0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc 0x12db nonce=4827
+  NONZERO-NONCE arbitrum-one 0x90f79bf6eb2c4f870365e785982e1f101e93b906 0x1bcc nonce=7116
+  NONZERO-NONCE arbitrum-one 0xfc46da4cbabdca9f903863de571e03a39d9079ad 0x2 nonce=2
+  NONZERO-NONCE arbitrum-one 0x5a6472782a098230e04a891a78beee1b7d48e90c 0x6 nonce=6
+  HAS-CODE arbitrum-one 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266 code_len=48 code=0xef01008a67b5020ee254ef48e3b6a04927f39baf7e408a
+  HAS-CODE arbitrum-one 0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc code_len=48 code=0xef01008a67b5020ee254ef48e3b6a04927f39baf7e408a
+  HAS-CODE arbitrum-one 0x90f79bf6eb2c4f870365e785982e1f101e93b906 code_len=48 code=0xef01008a67b5020ee254ef48e3b6a04927f39baf7e408a
+  HAS-CODE arbitrum-one 0xfc46da4cbabdca9f903863de571e03a39d9079ad code_len=48 code=0xef01004ed1682018398a172c8edf87ff1f7386a8a74f23
+  HAS-CODE arbitrum-one 0x5a6472782a098230e04a891a78beee1b7d48e90c code_len=48 code=0xef010022ed1827f5be793111e63c05c3f468adcce21095
+BLOCK optimism https://mainnet.optimism.io http=200 block=0x99fad13 err={"jsonrpc":"2.0","result":"0x99fad13","id":1}
+
+CHAINID optimism https://mainnet.optimism.io expected=10 got=10
+SUMMARY optimism host=https://mainnet.optimism.io block=0x99fad13 nonzero_bal=0 nonzero_nonce=5 has_code=5
+  NONZERO-NONCE optimism 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266 0x6723 nonce=26403
+  NONZERO-NONCE optimism 0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc 0x4b0f nonce=19215
+  NONZERO-NONCE optimism 0x90f79bf6eb2c4f870365e785982e1f101e93b906 0x5c98 nonce=23704
+  NONZERO-NONCE optimism 0xfc46da4cbabdca9f903863de571e03a39d9079ad 0x3 nonce=3
+  NONZERO-NONCE optimism 0x5a6472782a098230e04a891a78beee1b7d48e90c 0x4 nonce=4
+  HAS-CODE optimism 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266 code_len=48 code=0xef01008a67b5020ee254ef48e3b6a04927f39baf7e408a
+  HAS-CODE optimism 0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc code_len=48 code=0xef01008a67b5020ee254ef48e3b6a04927f39baf7e408a
+  HAS-CODE optimism 0x90f79bf6eb2c4f870365e785982e1f101e93b906 code_len=48 code=0xef01008a67b5020ee254ef48e3b6a04927f39baf7e408a
+  HAS-CODE optimism 0xfc46da4cbabdca9f903863de571e03a39d9079ad code_len=48 code=0xef01001232b00bfa86e83353e05753caa3be8ea7087fac
+  HAS-CODE optimism 0x5a6472782a098230e04a891a78beee1b7d48e90c code_len=48 code=0xef01001232b00bfa86e83353e05753caa3be8ea7087fac
+BLOCK polygon-pos https://polygon-rpc.com http=401 block=None err={"error":"message: API key disabled, reason: tenant disabled, json-rpc code: -32051, rest code: 403"}
+BLOCK polygon-pos https://polygon-bor-rpc.publicnode.com http=200 block=0x5f3f7fe err={"jsonrpc":"2.0","result":"0x5f3f7fe","id":1}
+
+CHAINID polygon-pos https://polygon-bor-rpc.publicnode.com expected=137 got=137
+SUMMARY polygon-pos host=https://polygon-bor-rpc.publicnode.com block=0x5f3f7fe nonzero_bal=0 nonzero_nonce=5 has_code=5
+  NONZERO-NONCE polygon-pos 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266 0x8336 nonce=33590
+  NONZERO-NONCE polygon-pos 0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc 0x108f nonce=4239
+  NONZERO-NONCE polygon-pos 0x90f79bf6eb2c4f870365e785982e1f101e93b906 0x11b2 nonce=4530
+  NONZERO-NONCE polygon-pos 0xfc46da4cbabdca9f903863de571e03a39d9079ad 0x3 nonce=3
+  NONZERO-NONCE polygon-pos 0x5a6472782a098230e04a891a78beee1b7d48e90c 0x4 nonce=4
+  HAS-CODE polygon-pos 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266 code_len=48 code=0xef01008a67b5020ee254ef48e3b6a04927f39baf7e408a
+  HAS-CODE polygon-pos 0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc code_len=48 code=0xef01008a67b5020ee254ef48e3b6a04927f39baf7e408a
+  HAS-CODE polygon-pos 0x90f79bf6eb2c4f870365e785982e1f101e93b906 code_len=48 code=0xef01008a67b5020ee254ef48e3b6a04927f39baf7e408a
+  HAS-CODE polygon-pos 0xfc46da4cbabdca9f903863de571e03a39d9079ad code_len=48 code=0xef01004ed5d701ba5f2e521e7149d28e3358c1c3dfb8a7
+  HAS-CODE polygon-pos 0x5a6472782a098230e04a891a78beee1b7d48e90c code_len=48 code=0xef010031a12e00769f8ade55a9b6172f372fad7c251ad7
+BLOCK bnb-smart-chain https://bsc-dataseed.binance.org http=200 block=0x8786e3b err={"jsonrpc":"2.0","id":1,"result":"0x8786e3b"}
+CHAINID bnb-smart-chain https://bsc-dataseed.binance.org expected=56 got=56
+SUMMARY bnb-smart-chain host=https://bsc-dataseed.binance.org block=0x8786e3b nonzero_bal=0 nonzero_nonce=5 has_code=5
+  NONZERO-NONCE bnb-smart-chain 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266 0x6bf4 nonce=27636
+  NONZERO-NONCE bnb-smart-chain 0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc 0x3339 nonce=13113
+  NONZERO-NONCE bnb-smart-chain 0x90f79bf6eb2c4f870365e785982e1f101e93b906 0x2c91 nonce=11409
+  NONZERO-NONCE bnb-smart-chain 0xfc46da4cbabdca9f903863de571e03a39d9079ad 0x1 nonce=1
+  NONZERO-NONCE bnb-smart-chain 0x5a6472782a098230e04a891a78beee1b7d48e90c 0x3 nonce=3
+  HAS-CODE bnb-smart-chain 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266 code_len=48 code=0xef01008a67b5020ee254ef48e3b6a04927f39baf7e408a
+  HAS-CODE bnb-smart-chain 0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc code_len=48 code=0xef01008a67b5020ee254ef48e3b6a04927f39baf7e408a
+  HAS-CODE bnb-smart-chain 0x90f79bf6eb2c4f870365e785982e1f101e93b906 code_len=48 code=0xef01008a67b5020ee254ef48e3b6a04927f39baf7e408a
+  HAS-CODE bnb-smart-chain 0xfc46da4cbabdca9f903863de571e03a39d9079ad code_len=48 code=0xef01003ae1f70cf6da80955936f5599d103fcf62162d10
+  HAS-CODE bnb-smart-chain 0x5a6472782a098230e04a891a78beee1b7d48e90c code_len=48 code=0xef01009db96924a0b0b9a83fe2368b29539561a9c696d8
+BLOCK avalanche-c-chain https://api.avax.network/ext/bc/C/rpc http=200 block=0x6383593 err={"result":"0x6383593","id":1,"jsonrpc":"2.0"}
+CHAINID avalanche-c-chain https://api.avax.network/ext/bc/C/rpc expected=43114 got=43114
+SUMMARY avalanche-c-chain host=https://api.avax.network/ext/bc/C/rpc block=0x6383593 nonzero_bal=0 nonzero_nonce=3 has_code=0
+  NONZERO-NONCE avalanche-c-chain 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266 0x848 nonce=2120
+  NONZERO-NONCE avalanche-c-chain 0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc 0xc nonce=12
+  NONZERO-NONCE avalanche-c-chain 0x90f79bf6eb2c4f870365e785982e1f101e93b906 0xc nonce=12
+BLOCK linea https://rpc.linea.build http=200 block=0x1f7eef7 err={"jsonrpc":"2.0","id":1,"result":"0x1f7eef7"}
+CHAINID linea https://rpc.linea.build expected=59144 got=59144
+SUMMARY linea host=https://rpc.linea.build block=0x1f7eef7 nonzero_bal=0 nonzero_nonce=3 has_code=1
+  NONZERO-NONCE linea 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266 0x71 nonce=113
+  NONZERO-NONCE linea 0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc 0x12 nonce=18
+  NONZERO-NONCE linea 0x90f79bf6eb2c4f870365e785982e1f101e93b906 0x1 nonce=1
+  HAS-CODE linea 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266 code_len=48 code=0xef0100aeee2f03c5c010d64c1f5e94d0da9d28dba21580
+BLOCK scroll https://rpc.scroll.io http=200 block=0x239d9a8 err={"id":1,"jsonrpc":"2.0","result":"0x239d9a8"}
+CHAINID scroll https://rpc.scroll.io expected=534352 got=534352
+SUMMARY scroll host=https://rpc.scroll.io block=0x239d9a8 nonzero_bal=0 nonzero_nonce=0 has_code=0
+BLOCK zksync-era https://mainnet.era.zksync.io http=200 block=0x462d014 err={"jsonrpc":"2.0","result":"0x462d014","id":1}
+
+CHAINID zksync-era https://mainnet.era.zksync.io expected=324 got=324
+SUMMARY zksync-era host=https://mainnet.era.zksync.io block=0x462d014 nonzero_bal=0 nonzero_nonce=3 has_code=0
+  NONZERO-NONCE zksync-era 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266 0x8a nonce=138
+  NONZERO-NONCE zksync-era 0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc 0x3f nonce=63
+  NONZERO-NONCE zksync-era 0x90f79bf6eb2c4f870365e785982e1f101e93b906 0x1f nonce=31
+BLOCK blast https://rpc.blast.io http=None block=None err=
+BLOCK blast https://blast-rpc.publicnode.com http=403 block=None err=unsupported platform
+
+BLOCK blast https://blast.drpc.org http=400 block=None err={"id":1,"jsonrpc":"2.0","error":{"message":"chain is not available on free plan, please upgrade to paid plan","code":35}
+CHAIN-UNAVAILABLE blast (all 3 hosts failed)
+BLOCK gnosis https://rpc.gnosischain.com http=200 block=0x2fb6e02 err={"id":1,"jsonrpc":"2.0","result":"0x2fb6e02"}
+CHAINID gnosis https://rpc.gnosischain.com expected=100 got=100
+SUMMARY gnosis host=https://rpc.gnosischain.com block=0x2fb6e02 nonzero_bal=0 nonzero_nonce=3 has_code=3
+  NONZERO-NONCE gnosis 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266 0x4b7 nonce=1207
+  NONZERO-NONCE gnosis 0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc 0x78 nonce=120
+  NONZERO-NONCE gnosis 0x90f79bf6eb2c4f870365e785982e1f101e93b906 0x153 nonce=339
+  HAS-CODE gnosis 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266 code_len=48 code=0xef010037c9fb29de2815447dabe34c6c47ceb4bbaeb3cd
+  HAS-CODE gnosis 0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc code_len=48 code=0xef0100a4d1cc11a0a79d87da4b521fcde1dbe915b03f5c
+  HAS-CODE gnosis 0x90f79bf6eb2c4f870365e785982e1f101e93b906 code_len=48 code=0xef01002e623468c560072e91d7a94a1dcb2eefbdbe69cb
+BLOCK celo https://forno.celo.org http=200 block=0x529abb8 err={"jsonrpc":"2.0","result":"0x529abb8","id":1}
+
+CHAINID celo https://forno.celo.org expected=42220 got=42220
+SUMMARY celo host=https://forno.celo.org block=0x529abb8 nonzero_bal=0 nonzero_nonce=3 has_code=2
+  NONZERO-NONCE celo 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266 0x12d nonce=301
+  NONZERO-NONCE celo 0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc 0xd nonce=13
+  NONZERO-NONCE celo 0x90f79bf6eb2c4f870365e785982e1f101e93b906 0x4 nonce=4
+  HAS-CODE celo 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266 code_len=48 code=0xef0100eb0e0e2c50223d19459dba4562de7c7a93278c70
+  HAS-CODE celo 0x90f79bf6eb2c4f870365e785982e1f101e93b906 code_len=48 code=0xef0100ef7b31f45b19ffef6f1ff5ae684b78b1a86c1c0c
