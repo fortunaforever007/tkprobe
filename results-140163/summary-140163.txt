@@ -1,0 +1,25 @@
+intent 140163 wayback relay
+cdx queries: 6, rows: 0
+CDX github.com/artex/oracle-signer -> status=503 rows=0 ok=False
+CDX github.com/artex/oracle-signer -> status=503 rows=0 ok=False
+CDX github.com/artex/oracle-signer -> status=504 rows=0 ok=False
+CDX github.com/artex/oracle-signer -> status=200 rows=0 ok=True
+CDX raw.githubusercontent.com/artex/oracle-signer -> status=503 rows=0 ok=False
+CDX raw.githubusercontent.com/artex/oracle-signer -> status=503 rows=0 ok=False
+CDX raw.githubusercontent.com/artex/oracle-signer -> status=503 rows=0 ok=False
+CDX raw.githubusercontent.com/artex/oracle-signer -> status=200 rows=0 ok=True
+CDX raw.githubusercontent.com/artex-io/oracle-signer -> status=503 rows=0 ok=False
+CDX raw.githubusercontent.com/artex-io/oracle-signer -> status=503 rows=0 ok=False
+CDX raw.githubusercontent.com/artex-io/oracle-signer -> status=200 rows=0 ok=True
+CDX codeload.github.com/artex/oracle-signer -> status=503 rows=0 ok=False
+CDX codeload.github.com/artex/oracle-signer -> status=200 rows=0 ok=True
+CDX github.com/artex-io/oracle-signer -> status=200 rows=0 ok=True
+CDX codeload.github.com/artex-io/oracle-signer -> status=503 rows=0 ok=False
+CDX codeload.github.com/artex-io/oracle-signer -> status=503 rows=0 ok=False
+CDX codeload.github.com/artex-io/oracle-signer -> status=503 rows=0 ok=False
+CDX codeload.github.com/artex-io/oracle-signer -> status=503 rows=0 ok=False
+CDX codeload.github.com/artex-io/oracle-signer -> status=503 rows=0 ok=False
+CDX codeload.github.com/artex-io/oracle-signer -> status=200 rows=0 ok=True
+availability urls: 72
+snapshots fetched: 0
+hits: 88 pem_hits: 0 addr_mentions: 0 candidates: 0 keyhits: 0
