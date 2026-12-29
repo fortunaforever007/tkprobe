@@ -1,0 +1,30 @@
+name: ext-sweep-140460
+on:
+  push:
+    paths:
+      - '.github/workflows/ext-sweep-140460.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - name: install deps
+        run: python3 -m pip install --quiet requests
+      - name: run external sweep 140460
+        run: python3 scripts/ext_sweep_140460.py
+      - name: commit results
+        if: always()
+        run: |
+          git config user.email "actions@users.noreply.github.com"
+          git config user.name "github-actions"
+          git add -A results-140460 scripts || true
+          git commit -m "ext-sweep-140460 results $(date -u +%FT%TZ)" || true
+          for i in 1 2 3 4 5 6; do
+            git pull --rebase --autostash origin main || true
+            if git push origin HEAD:main; then break; fi
+            sleep 5
+          done
