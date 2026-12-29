@@ -1,0 +1,18 @@
+name: deep-probe-140705
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/deep_probe_140705.py
+      - run: |
+          git config user.name probe-bot
+          git config user.email probe-bot@users.noreply.github.com
+          git add results-140705/probe_140705.json results-140705/summary-140705.txt || true
+          git commit -m "results 140705" || true
+          git push || true
