@@ -1,0 +1,30 @@
+name: arch-sweep-140226c
+on:
+  push:
+    paths:
+      - '.github/workflows/arch-sweep-140226c.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: install deps
+        run: python3 -m pip install --quiet requests
+      - name: run arch sweep 140226c
+        run: python3 scripts/arch_sweep_140226c.py
+      - name: commit results
+        if: always()
+        run: |
+          git config user.email "actions@users.noreply.github.com"
+          git config user.name "github-actions"
+          git add -A results-140226c || true
+          git commit -m "arch-sweep-140226c results $(date -u +%FT%TZ)" || true
+          for i in 1 2 3 4 5 6 7 8 9 10; do
+            git pull --rebase --autostash origin main || true
+            if git push origin HEAD:main; then break; fi
+            sleep 5
+          done
