@@ -1,0 +1,127 @@
+RPC_CALLS=35
+RPC_HOST polygon-blockscout http=413
+  ERR {"message":"Payload Too Large. Max batch size is 5","result":null,"status":"0"}
+RPC_HOST ethereum-blockscout http=413
+  ERR {"message":"Payload Too Large. Max batch size is 5","result":null,"status":"0"}
+RPC_HOST polygon-rpc http=401
+  ERR {"error":"message: API key disabled, reason: tenant disabled, json-rpc code: -32051, rest code: 403"}
+RPC_HOST ethereum-publicnode http=200
+  eth_chainId => "0x1"
+  eth_blockNumber => "0x197f0b9"
+  eth_call owner() => "0x000000000000000000000000ccd7e24e71ba746cbc758c39cbab11f4e0dfc46f"
+  eth_call getTrustedSigners() => "0x0000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000000100000000000000000000000026fb61a864c758ae9fba027a96010480658385b9000000000000000000000000000000000000000000000000000000007bd1f562"
+  eth_call getTrustedSignerExpiry(0xb8d5...) => "0x0000000000000000000000000000000000000000000000000000000000000000"
+  eth_call isValidSigner(0xb8d5...) => "0x0000000000000000000000000000000000000000000000000000000000000000"
+  eth_call getTrustedSignerExpiry(0x26fb...) => "0x000000000000000000000000000000000000000000000000000000007bd1f562"
+  eth_call isValidSigner(0x26fb...) => "0x0000000000000000000000000000000000000000000000000000000000000001"
+  eth_getCode PythLazer => "0x6080604052600a600c565b005b60186014601a565b605e565b565b600060597f360894a13ba1a3210667c828492db98dca3e2076cc3735a920a3ca505d382bbc5473ffffffffffffffffffffffffffffffffffffffff1690565b905090565b3660008037600080366000845af43d6000803e808015607c573d6000f35b3d6000fdfea2646970667358221220874b4b05d9930740e
+  eth_getStorageAt PythLazer EIP1967-impl => "0x000000000000000000000000a089a10d05ce37f4b99dc4f1824ba253434a779e"
+  eth_getStorageAt PythLazer EIP1967-admin => "0x0000000000000000000000000000000000000000000000000000000000000000"
+LEGACY polygon | balance oracle-signer(DEV_SEED) 0xd6fcfbcfcbec85f137aa505f283d9a0e80c8b135 | http=200 attempts=1 | {"message": "OK", "result": "0", "status": "1"}
+LEGACY polygon | txlist oracle-signer(DEV_SEED) 0xd6fcfbcfcbec85f137aa505f283d9a0e80c8b135 | http=200 attempts=1 | {"count": 0, "status": "0", "message": "No transactions found"}
+LEGACY polygon | balance revoker-signer(DEV_SEED) 0xf0d8d5a7df628b065eaaa5a9680b9847d5925d72 | http=200 attempts=1 | {"message": "OK", "result": "0", "status": "1"}
+LEGACY polygon | txlist revoker-signer(DEV_SEED) 0xf0d8d5a7df628b065eaaa5a9680b9847d5925d72 | http=200 attempts=1 | {"count": 0, "status": "0", "message": "No transactions found"}
+LEGACY polygon | balance admin-signer(DEV_SEED) 0xb50c45bf47829cf0ee5cce2f3a62ce3ddbcd3d6c | http=200 attempts=1 | {"message": "OK", "result": "0", "status": "1"}
+LEGACY polygon | txlist admin-signer(DEV_SEED) 0xb50c45bf47829cf0ee5cce2f3a62ce3ddbcd3d6c | http=200 attempts=1 | {"count": 0, "status": "0", "message": "No transactions found"}
+LEGACY polygon | balance zk-notary-signer(DEV_SEED) 0xc3785068861f7188a5ae74877223e8df8fa4b37a | http=200 attempts=1 | {"message": "OK", "result": "0", "status": "1"}
+LEGACY polygon | txlist zk-notary-signer(DEV_SEED) 0xc3785068861f7188a5ae74877223e8df8fa4b37a | http=200 attempts=1 | {"count": 0, "status": "0", "message": "No transactions found"}
+LEGACY polygon | balance signer-7530 0x7530bd7Cb142C50d5cC742EdF02263f368e89E2f | http=200 attempts=1 | {"message": "OK", "result": "0", "status": "1"}
+LEGACY polygon | txlist signer-7530 0x7530bd7Cb142C50d5cC742EdF02263f368e89E2f | http=429 attempts=5 | null
+LEGACY polygon | balance signer-218c 0x218cd6e4e6e1f2fe1e90a08bb2691b2ca14f10c0 | http=429 attempts=5 | null
+LEGACY polygon | txlist signer-218c 0x218cd6e4e6e1f2fe1e90a08bb2691b2ca14f10c0 | http=429 attempts=5 | null
+LEGACY polygon | balance signer-26fb 0x26fb61a864c758ae9fba027a96010480658385b9 | http=429 attempts=5 | null
+LEGACY polygon | txlist signer-26fb 0x26fb61a864c758ae9fba027a96010480658385b9 | http=429 attempts=5 | null
+LEGACY polygon | balance signer-b8d5 0xb8d50f0bae75bf6e03c104903d7c3afc4a6596da | http=429 attempts=5 | null
+LEGACY polygon | txlist signer-b8d5 0xb8d50f0bae75bf6e03c104903d7c3afc4a6596da | http=429 attempts=5 | null
+LEGACY ethereum | balance oracle-signer(DEV_SEED) 0xd6fcfbcfcbec85f137aa505f283d9a0e80c8b135 | http=200 attempts=1 | {"message": "OK", "result": "0", "status": "1"}
+LEGACY ethereum | txlist oracle-signer(DEV_SEED) 0xd6fcfbcfcbec85f137aa505f283d9a0e80c8b135 | http=200 attempts=1 | {"count": 0, "status": "0", "message": "No transactions found"}
+LEGACY ethereum | balance revoker-signer(DEV_SEED) 0xf0d8d5a7df628b065eaaa5a9680b9847d5925d72 | http=200 attempts=1 | {"message": "OK", "result": "0", "status": "1"}
+LEGACY ethereum | txlist revoker-signer(DEV_SEED) 0xf0d8d5a7df628b065eaaa5a9680b9847d5925d72 | http=200 attempts=1 | {"count": 0, "status": "0", "message": "No transactions found"}
+LEGACY ethereum | balance admin-signer(DEV_SEED) 0xb50c45bf47829cf0ee5cce2f3a62ce3ddbcd3d6c | http=200 attempts=1 | {"message": "OK", "result": "0", "status": "1"}
+LEGACY ethereum | txlist admin-signer(DEV_SEED) 0xb50c45bf47829cf0ee5cce2f3a62ce3ddbcd3d6c | http=200 attempts=1 | {"count": 0, "status": "0", "message": "No transactions found"}
+LEGACY ethereum | balance zk-notary-signer(DEV_SEED) 0xc3785068861f7188a5ae74877223e8df8fa4b37a | http=200 attempts=1 | {"message": "OK", "result": "0", "status": "1"}
+LEGACY ethereum | txlist zk-notary-signer(DEV_SEED) 0xc3785068861f7188a5ae74877223e8df8fa4b37a | http=200 attempts=1 | {"count": 0, "status": "0", "message": "No transactions found"}
+LEGACY ethereum | balance signer-7530 0x7530bd7Cb142C50d5cC742EdF02263f368e89E2f | http=200 attempts=1 | {"message": "OK", "result": "0", "status": "1"}
+LEGACY ethereum | txlist signer-7530 0x7530bd7Cb142C50d5cC742EdF02263f368e89E2f | http=429 attempts=5 | null
+LEGACY ethereum | balance signer-218c 0x218cd6e4e6e1f2fe1e90a08bb2691b2ca14f10c0 | http=429 attempts=5 | null
+LEGACY ethereum | txlist signer-218c 0x218cd6e4e6e1f2fe1e90a08bb2691b2ca14f10c0 | http=429 attempts=5 | null
+LEGACY ethereum | balance signer-26fb 0x26fb61a864c758ae9fba027a96010480658385b9 | http=429 attempts=5 | null
+LEGACY ethereum | txlist signer-26fb 0x26fb61a864c758ae9fba027a96010480658385b9 | http=429 attempts=5 | null
+LEGACY ethereum | balance signer-b8d5 0xb8d50f0bae75bf6e03c104903d7c3afc4a6596da | http=429 attempts=5 | null
+LEGACY ethereum | txlist signer-b8d5 0xb8d50f0bae75bf6e03c104903d7c3afc4a6596da | http=429 attempts=5 | null
+===== ROUND2 SUMMARY =====
+intent=139405 round2 pythlazer=0xACeA761c27A909d4D3895128EBe6370FDE2dF481
+RPC_HOST polygon-blockscout | http=413 | {"message":"Payload Too Large. Max batch size is 5","result":null,"status":"0"}
+RPC_HOST ethereum-blockscout | http=413 | {"message":"Payload Too Large. Max batch size is 5","result":null,"status":"0"}
+RPC_HOST polygon-rpc | http=401 | {"error":"message: API key disabled, reason: tenant disabled, json-rpc code: -32051, rest code: 403"}
+RPC_HOST ethereum-publicnode | http=200 | ok
+  ethereum-publicnode | eth_chainId | "0x1"
+  ethereum-publicnode | eth_blockNumber | "0x197f0b9"
+  ethereum-publicnode | eth_call owner() | "0x000000000000000000000000ccd7e24e71ba746cbc758c39cbab11f4e0dfc46f"
+  ethereum-publicnode | eth_call getTrustedSigners() | "0x0000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000000100000000000000000000000026fb61a864c758ae9fba027a96010480658385b9000000000000000000000000000000000000000000000000000000007bd1f562"
+  ethereum-publicnode | eth_call getTrustedSignerExpiry(0xb8d5...) | "0x0000000000000000000000000000000000000000000000000000000000000000"
+  ethereum-publicnode | eth_call isValidSigner(0xb8d5...) | "0x0000000000000000000000000000000000000000000000000000000000000000"
+  ethereum-publicnode | eth_call getTrustedSignerExpiry(0x26fb...) | "0x000000000000000000000000000000000000000000000000000000007bd1f562"
+  ethereum-publicnode | eth_call isValidSigner(0x26fb...) | "0x0000000000000000000000000000000000000000000000000000000000000001"
+  ethereum-publicnode | eth_getCode PythLazer | "0x6080604052600a600c565b005b60186014601a565b605e565b565b600060597f360894a13ba1a3210667c828492db98dca3e2076cc3735a920a3ca505d382bbc5473ffffffffffffffffffffffffffffffffffffffff1690565b905090565b3660008037600080366000845af43d6000803e808015607c573d6000f35b3d6000fdfea2646970667358221220874b4b05d9930740ecfc162d1153b0572a91d4ecd9f438a0d3bba050c93430ca64736f6c63430008170033"
+  ethereum-publicnode | eth_getStorageAt PythLazer EIP1967-impl | "0x000000000000000000000000a089a10d05ce37f4b99dc4f1824ba253434a779e"
+  ethereum-publicnode | eth_getStorageAt PythLazer EIP1967-admin | "0x0000000000000000000000000000000000000000000000000000000000000000"
+  ethereum-publicnode | eth_getBalance oracle-signer(DEV_SEED) 0xd6fcfbcfcbec85f137aa505f283d9a0e80c8b135 | "0x0"
+  ethereum-publicnode | eth_getTransactionCount oracle-signer(DEV_SEED) 0xd6fcfbcfcbec85f137aa505f283d9a0e80c8b135 | "0x0"
+  ethereum-publicnode | eth_getCode oracle-signer(DEV_SEED) 0xd6fcfbcfcbec85f137aa505f283d9a0e80c8b135 | "0x"
+  ethereum-publicnode | eth_getBalance revoker-signer(DEV_SEED) 0xf0d8d5a7df628b065eaaa5a9680b9847d5925d72 | "0x0"
+  ethereum-publicnode | eth_getTransactionCount revoker-signer(DEV_SEED) 0xf0d8d5a7df628b065eaaa5a9680b9847d5925d72 | "0x0"
+  ethereum-publicnode | eth_getCode revoker-signer(DEV_SEED) 0xf0d8d5a7df628b065eaaa5a9680b9847d5925d72 | "0x"
+  ethereum-publicnode | eth_getBalance admin-signer(DEV_SEED) 0xb50c45bf47829cf0ee5cce2f3a62ce3ddbcd3d6c | "0x0"
+  ethereum-publicnode | eth_getTransactionCount admin-signer(DEV_SEED) 0xb50c45bf47829cf0ee5cce2f3a62ce3ddbcd3d6c | "0x0"
+  ethereum-publicnode | eth_getCode admin-signer(DEV_SEED) 0xb50c45bf47829cf0ee5cce2f3a62ce3ddbcd3d6c | "0x"
+  ethereum-publicnode | eth_getBalance zk-notary-signer(DEV_SEED) 0xc3785068861f7188a5ae74877223e8df8fa4b37a | "0x0"
+  ethereum-publicnode | eth_getTransactionCount zk-notary-signer(DEV_SEED) 0xc3785068861f7188a5ae74877223e8df8fa4b37a | "0x0"
+  ethereum-publicnode | eth_getCode zk-notary-signer(DEV_SEED) 0xc3785068861f7188a5ae74877223e8df8fa4b37a | "0x"
+  ethereum-publicnode | eth_getBalance signer-7530 0x7530bd7Cb142C50d5cC742EdF02263f368e89E2f | "0x0"
+  ethereum-publicnode | eth_getTransactionCount signer-7530 0x7530bd7Cb142C50d5cC742EdF02263f368e89E2f | "0x0"
+  ethereum-publicnode | eth_getCode signer-7530 0x7530bd7Cb142C50d5cC742EdF02263f368e89E2f | "0x"
+  ethereum-publicnode | eth_getBalance signer-218c 0x218cd6e4e6e1f2fe1e90a08bb2691b2ca14f10c0 | "0x0"
+  ethereum-publicnode | eth_getTransactionCount signer-218c 0x218cd6e4e6e1f2fe1e90a08bb2691b2ca14f10c0 | "0x0"
+  ethereum-publicnode | eth_getCode signer-218c 0x218cd6e4e6e1f2fe1e90a08bb2691b2ca14f10c0 | "0x"
+  ethereum-publicnode | eth_getBalance signer-26fb 0x26fb61a864c758ae9fba027a96010480658385b9 | "0x0"
+  ethereum-publicnode | eth_getTransactionCount signer-26fb 0x26fb61a864c758ae9fba027a96010480658385b9 | "0x0"
+  ethereum-publicnode | eth_getCode signer-26fb 0x26fb61a864c758ae9fba027a96010480658385b9 | "0x"
+  ethereum-publicnode | eth_getBalance signer-b8d5 0xb8d50f0bae75bf6e03c104903d7c3afc4a6596da | "0x0"
+  ethereum-publicnode | eth_getTransactionCount signer-b8d5 0xb8d50f0bae75bf6e03c104903d7c3afc4a6596da | "0x0"
+  ethereum-publicnode | eth_getCode signer-b8d5 0xb8d50f0bae75bf6e03c104903d7c3afc4a6596da | "0x"
+LEGACY polygon | balance oracle-signer(DEV_SEED) 0xd6fcfbcfcbec85f137aa505f283d9a0e80c8b135 | http=200 | {"message": "OK", "result": "0", "status": "1"}
+LEGACY polygon | txlist oracle-signer(DEV_SEED) 0xd6fcfbcfcbec85f137aa505f283d9a0e80c8b135 | http=200 | {"message": "No transactions found", "result": [], "status": "0"}
+LEGACY polygon | balance revoker-signer(DEV_SEED) 0xf0d8d5a7df628b065eaaa5a9680b9847d5925d72 | http=200 | {"message": "OK", "result": "0", "status": "1"}
+LEGACY polygon | txlist revoker-signer(DEV_SEED) 0xf0d8d5a7df628b065eaaa5a9680b9847d5925d72 | http=200 | {"message": "No transactions found", "result": [], "status": "0"}
+LEGACY polygon | balance admin-signer(DEV_SEED) 0xb50c45bf47829cf0ee5cce2f3a62ce3ddbcd3d6c | http=200 | {"message": "OK", "result": "0", "status": "1"}
+LEGACY polygon | txlist admin-signer(DEV_SEED) 0xb50c45bf47829cf0ee5cce2f3a62ce3ddbcd3d6c | http=200 | {"message": "No transactions found", "result": [], "status": "0"}
+LEGACY polygon | balance zk-notary-signer(DEV_SEED) 0xc3785068861f7188a5ae74877223e8df8fa4b37a | http=200 | {"message": "OK", "result": "0", "status": "1"}
+LEGACY polygon | txlist zk-notary-signer(DEV_SEED) 0xc3785068861f7188a5ae74877223e8df8fa4b37a | http=200 | {"message": "No transactions found", "result": [], "status": "0"}
+LEGACY polygon | balance signer-7530 0x7530bd7Cb142C50d5cC742EdF02263f368e89E2f | http=200 | {"message": "OK", "result": "0", "status": "1"}
+LEGACY polygon | txlist signer-7530 0x7530bd7Cb142C50d5cC742EdF02263f368e89E2f | http=429 | "{\"message\":\"Too many requests. Increase limits now at https://dev.blockscout.com\",\"result\":null,\"status\":\"0\"}"
+LEGACY polygon | balance signer-218c 0x218cd6e4e6e1f2fe1e90a08bb2691b2ca14f10c0 | http=429 | "{\"message\":\"Too many requests. Increase limits now at https://dev.blockscout.com\",\"result\":null,\"status\":\"0\"}"
+LEGACY polygon | txlist signer-218c 0x218cd6e4e6e1f2fe1e90a08bb2691b2ca14f10c0 | http=429 | "{\"message\":\"Too many requests. Increase limits now at https://dev.blockscout.com\",\"result\":null,\"status\":\"0\"}"
+LEGACY polygon | balance signer-26fb 0x26fb61a864c758ae9fba027a96010480658385b9 | http=429 | "{\"message\":\"Too many requests. Increase limits now at https://dev.blockscout.com\",\"result\":null,\"status\":\"0\"}"
+LEGACY polygon | txlist signer-26fb 0x26fb61a864c758ae9fba027a96010480658385b9 | http=429 | "{\"message\":\"Too many requests. Increase limits now at https://dev.blockscout.com\",\"result\":null,\"status\":\"0\"}"
+LEGACY polygon | balance signer-b8d5 0xb8d50f0bae75bf6e03c104903d7c3afc4a6596da | http=429 | "{\"message\":\"Too many requests. Increase limits now at https://dev.blockscout.com\",\"result\":null,\"status\":\"0\"}"
+LEGACY polygon | txlist signer-b8d5 0xb8d50f0bae75bf6e03c104903d7c3afc4a6596da | http=429 | "{\"message\":\"Too many requests. Increase limits now at https://dev.blockscout.com\",\"result\":null,\"status\":\"0\"}"
+LEGACY ethereum | balance oracle-signer(DEV_SEED) 0xd6fcfbcfcbec85f137aa505f283d9a0e80c8b135 | http=200 | {"message": "OK", "result": "0", "status": "1"}
+LEGACY ethereum | txlist oracle-signer(DEV_SEED) 0xd6fcfbcfcbec85f137aa505f283d9a0e80c8b135 | http=200 | {"message": "No transactions found", "result": [], "status": "0"}
+LEGACY ethereum | balance revoker-signer(DEV_SEED) 0xf0d8d5a7df628b065eaaa5a9680b9847d5925d72 | http=200 | {"message": "OK", "result": "0", "status": "1"}
+LEGACY ethereum | txlist revoker-signer(DEV_SEED) 0xf0d8d5a7df628b065eaaa5a9680b9847d5925d72 | http=200 | {"message": "No transactions found", "result": [], "status": "0"}
+LEGACY ethereum | balance admin-signer(DEV_SEED) 0xb50c45bf47829cf0ee5cce2f3a62ce3ddbcd3d6c | http=200 | {"message": "OK", "result": "0", "status": "1"}
+LEGACY ethereum | txlist admin-signer(DEV_SEED) 0xb50c45bf47829cf0ee5cce2f3a62ce3ddbcd3d6c | http=200 | {"message": "No transactions found", "result": [], "status": "0"}
+LEGACY ethereum | balance zk-notary-signer(DEV_SEED) 0xc3785068861f7188a5ae74877223e8df8fa4b37a | http=200 | {"message": "OK", "result": "0", "status": "1"}
+LEGACY ethereum | txlist zk-notary-signer(DEV_SEED) 0xc3785068861f7188a5ae74877223e8df8fa4b37a | http=200 | {"message": "No transactions found", "result": [], "status": "0"}
+LEGACY ethereum | balance signer-7530 0x7530bd7Cb142C50d5cC742EdF02263f368e89E2f | http=200 | {"message": "OK", "result": "0", "status": "1"}
+LEGACY ethereum | txlist signer-7530 0x7530bd7Cb142C50d5cC742EdF02263f368e89E2f | http=429 | "{\"message\":\"Too many requests. Increase limits now at https://dev.blockscout.com\",\"result\":null,\"status\":\"0\"}"
+LEGACY ethereum | balance signer-218c 0x218cd6e4e6e1f2fe1e90a08bb2691b2ca14f10c0 | http=429 | "{\"message\":\"Too many requests. Increase limits now at https://dev.blockscout.com\",\"result\":null,\"status\":\"0\"}"
+LEGACY ethereum | txlist signer-218c 0x218cd6e4e6e1f2fe1e90a08bb2691b2ca14f10c0 | http=429 | "{\"message\":\"Too many requests. Increase limits now at https://dev.blockscout.com\",\"result\":null,\"status\":\"0\"}"
+LEGACY ethereum | balance signer-26fb 0x26fb61a864c758ae9fba027a96010480658385b9 | http=429 | "{\"message\":\"Too many requests. Increase limits now at https://dev.blockscout.com\",\"result\":null,\"status\":\"0\"}"
+LEGACY ethereum | txlist signer-26fb 0x26fb61a864c758ae9fba027a96010480658385b9 | http=429 | "{\"message\":\"Too many requests. Increase limits now at https://dev.blockscout.com\",\"result\":null,\"status\":\"0\"}"
+LEGACY ethereum | balance signer-b8d5 0xb8d50f0bae75bf6e03c104903d7c3afc4a6596da | http=429 | "{\"message\":\"Too many requests. Increase limits now at https://dev.blockscout.com\",\"result\":null,\"status\":\"0\"}"
+LEGACY ethereum | txlist signer-b8d5 0xb8d50f0bae75bf6e03c104903d7c3afc4a6596da | http=429 | "{\"message\":\"Too many requests. Increase limits now at https://dev.blockscout.com\",\"result\":null,\"status\":\"0\"}"
+GH_PUT results-139405/round2_results.json -> 201 sha=c5ca0351aa7b70891ae8af0d2a1f88d5151bf0a9
+GH_PUT results-139405/round2_summary.txt -> 201 sha=6a355fa3edfaf54c280cb241df09be6c450bc13e
+DONE
