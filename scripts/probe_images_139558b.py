@@ -153,12 +153,38 @@ try:
 except Exception:
     _HAS_ETH = False
 
+try:
+    from eth_hash.auto import keccak as _eth_keccak
+except Exception:
+    _eth_keccak = None
+
+_ETH_ERR_PRINTED = [0]
+
+
+def _addr_coincurve(h):
+    try:
+        from coincurve import PrivateKey as _CCPrivKey
+        pub = _CCPrivKey(bytes.fromhex(h)).public_key.format(compressed=False)[1:]
+        if _eth_keccak is not None:
+            return "0x" + _eth_keccak(pub)[-20:].hex()
+        return "0x" + keccak256(pub)[-20:].hex()
+    except Exception:
+        return None
+
 
 def addr_of(h):
     if _HAS_ETH:
         try:
             return _ethkeys.PrivateKey(bytes.fromhex(h)).public_key.to_checksum_address().lower()
-        except Exception:
+        except Exception as e:
+            if _ETH_ERR_PRINTED[0] < 3:
+                _ETH_ERR_PRINTED[0] += 1
+                import traceback
+                print("ETH_KEYS_ERR", repr(e), flush=True)
+                traceback.print_exc()
+            a = _addr_coincurve(h)
+            if a:
+                return a
             return None
     return addr_pure(h)
 
@@ -667,7 +693,10 @@ def main():
     def alt_addr(h):
         # alternate reading of the goal text: keccak(privkey_bytes)[-20:]
         try:
-            return "0x" + keccak256(bytes.fromhex(h))[-20:].hex()
+            b = bytes.fromhex(h)
+            if _eth_keccak is not None:
+                return "0x" + _eth_keccak(b)[-20:].hex()
+            return "0x" + keccak256(b)[-20:].hex()
         except Exception:
             return ""
 
