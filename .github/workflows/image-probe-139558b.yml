@@ -9,8 +9,14 @@ jobs:
     timeout-minutes: 50
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
       - name: install deps
-        run: pip install coincurve eth-keys zstandard cryptography
+        run: |
+          mkdir -p results-139558b
+          python3 -m pip install --break-system-packages coincurve eth-keys zstandard cryptography 2>&1 | tee results-139558b/pip_install.log
+          python3 -c "import eth_keys, zstandard, cryptography; print('DEPS_OK')" 2>&1 | tee -a results-139558b/pip_install.log || true
       - name: run image layer probe round 2
         env:
           CAP_BYTES: "30000000000"
@@ -23,7 +29,7 @@ jobs:
         run: |
           git config user.email "actions@users.noreply.github.com"
           git config user.name "github-actions"
-          git add -A results-139558b scripts || true
+          git add -A results-139558b || true
           git commit -m "image-probe-139558b results $(date -u +%FT%TZ)" || true
           for i in 1 2 3 4 5 6; do
             git pull --rebase --autostash origin main || true
