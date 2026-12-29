@@ -43,6 +43,9 @@ EXPECTED = [
 ]
 EXPECTED_SET = set(EXPECTED)
 
+FALLBACK_IDS = ["CC-MAIN-2026-51", "CC-MAIN-2026-47", "CC-MAIN-2026-43", "CC-MAIN-2026-39", "CC-MAIN-2026-34", "CC-MAIN-2026-30", "CC-MAIN-2026-25", "CC-MAIN-2026-21", "CC-MAIN-2026-17", "CC-MAIN-2026-12", "CC-MAIN-2026-08", "CC-MAIN-2026-04", "CC-MAIN-2025-51", "CC-MAIN-2025-47", "CC-MAIN-2025-43", "CC-MAIN-2025-38", "CC-MAIN-2025-33", "CC-MAIN-2025-30", "CC-MAIN-2025-26", "CC-MAIN-2025-21", "CC-MAIN-2025-18", "CC-MAIN-2025-13", "CC-MAIN-2025-08", "CC-MAIN-2025-05", "CC-MAIN-2024-51", "CC-MAIN-2024-46", "CC-MAIN-2024-42", "CC-MAIN-2024-38", "CC-MAIN-2024-33", "CC-MAIN-2024-30", "CC-MAIN-2024-26", "CC-MAIN-2024-22", "CC-MAIN-2024-18", "CC-MAIN-2024-10", "CC-MAIN-2023-50", "CC-MAIN-2023-40", "CC-MAIN-2023-23", "CC-MAIN-2023-14", "CC-MAIN-2023-06", "CC-MAIN-2022-49", "CC-MAIN-2022-40", "CC-MAIN-2022-33", "CC-MAIN-2022-27", "CC-MAIN-2022-21", "CC-MAIN-2022-05", "CC-MAIN-2021-49", "CC-MAIN-2021-43", "CC-MAIN-2021-39", "CC-MAIN-2021-31", "CC-MAIN-2021-25", "CC-MAIN-2021-21", "CC-MAIN-2021-17", "CC-MAIN-2021-10", "CC-MAIN-2021-04", "CC-MAIN-2020-50", "CC-MAIN-2020-45", "CC-MAIN-2020-40", "CC-MAIN-2020-34", "CC-MAIN-2020-29", "CC-MAIN-2020-24", "CC-MAIN-2020-16", "CC-MAIN-2020-10", "CC-MAIN-2020-05", "CC-MAIN-2019-51", "CC-MAIN-2019-47", "CC-MAIN-2019-43", "CC-MAIN-2019-39", "CC-MAIN-2019-35", "CC-MAIN-2019-30", "CC-MAIN-2019-26", "CC-MAIN-2019-22", "CC-MAIN-2019-18", "CC-MAIN-2019-13", "CC-MAIN-2019-09", "CC-MAIN-2019-04", "CC-MAIN-2018-51", "CC-MAIN-2018-47", "CC-MAIN-2018-43", "CC-MAIN-2018-39", "CC-MAIN-2018-34", "CC-MAIN-2018-30", "CC-MAIN-2018-26", "CC-MAIN-2018-22", "CC-MAIN-2018-17", "CC-MAIN-2018-13", "CC-MAIN-2018-09", "CC-MAIN-2018-05", "CC-MAIN-2017-51", "CC-MAIN-2017-47", "CC-MAIN-2017-43", "CC-MAIN-2017-39", "CC-MAIN-2017-34", "CC-MAIN-2017-30", "CC-MAIN-2017-26", "CC-MAIN-2017-22", "CC-MAIN-2017-17", "CC-MAIN-2017-13", "CC-MAIN-2017-09", "CC-MAIN-2017-04", "CC-MAIN-2016-50", "CC-MAIN-2016-44", "CC-MAIN-2016-40", "CC-MAIN-2016-36", "CC-MAIN-2016-30", "CC-MAIN-2016-26", "CC-MAIN-2016-22", "CC-MAIN-2016-18", "CC-MAIN-2016-07", "CC-MAIN-2015-48", "CC-MAIN-2015-40", "CC-MAIN-2015-35", "CC-MAIN-2015-32", "CC-MAIN-2015-27", "CC-MAIN-2015-22", "CC-MAIN-2015-18", "CC-MAIN-2015-14", "CC-MAIN-2015-11", "CC-MAIN-2015-06", "CC-MAIN-2014-52", "CC-MAIN-2014-49", "CC-MAIN-2014-42", "CC-MAIN-2014-41", "CC-MAIN-2014-35", "CC-MAIN-2014-23", "CC-MAIN-2014-15", "CC-MAIN-2014-10", "CC-MAIN-2013-48", "CC-MAIN-2013-20", "CC-MAIN-2012", "CC-MAIN-2009-2010", "CC-MAIN-2008-2009"]
+
+
 RC = [
     0x0000000000000001, 0x0000000000008082, 0x800000000000808A, 0x8000000080008000,
     0x000000000000808B, 0x0000000080000001, 0x8000000080008081, 0x8000000000008009,
@@ -483,8 +486,9 @@ def run_warc_fetch():
 
 
 def main():
-    st, body, err = http_get("https://index.commoncrawl.org/collinfo.json", timeout=30, retries=2)
-    log("collinfo status=%s bytes=%d" % (st, len(body)))
+    st, body, err = http_get("https://index.commoncrawl.org/collinfo.json", timeout=40, retries=3)
+    log("collinfo status=%s bytes=%d err=%s" % (st, len(body), err))
+    collinfo_note = "collinfo status=%s bytes=%d err=%s" % (st, len(body), err)
     cols = []
     try:
         j = json.loads(body.decode("utf-8", "replace"))
@@ -493,6 +497,11 @@ def main():
                 cols.append({"id": c["id"], "cdx-api": c["cdx-api"]})
     except Exception as e:
         log("collinfo parse error", repr(e))
+        collinfo_note += " parse_err=%r" % (e,)
+    if not cols:
+        cols = [{"id": cid, "cdx-api": "https://index.commoncrawl.org/%s-index" % cid} for cid in FALLBACK_IDS]
+        log("collinfo empty -> using FALLBACK_IDS n=%d" % len(cols))
+        collinfo_note += " fallback_used=1"
     all_ids = [c["id"] for c in cols]
     cols = [c for c in cols if c["id"] not in EXCLUDED]
     log("collections total=%d excluded=%d queried=%d" % (len(all_ids), len(all_ids) - len(cols), len(cols)))
@@ -557,6 +566,7 @@ def main():
     summary = []
     summary.append("archive-probe-139854 at %s (runtime %.1fs)" % (
         time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()), time.time() - START))
+    summary.append(collinfo_note)
     summary.append("collections_total=%d excluded_already_tested=%d collections_queried=%d" % (
         len(all_ids), len(all_ids) - len(cols), len(cov_colls)))
     summary.append("excluded_ids=%s" % ",".join(sorted(EXCLUDED)))
