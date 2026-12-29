@@ -191,9 +191,10 @@ def solve_once(page_url, prefer_hex=True):
     if found is None:
         return st, hdrs, body, None
     nonce, hx = found
+    cid = urllib.parse.quote(str(ch.get("id", "")), safe="")
     pass_url = (page_url.split("/api/")[0].split("/.within.website")[0] +
-                "/.within.website/x/cmd/anubis/api/pass-challenge?response=%s&nonce=%d&redir=%s&elapsedTime=1500"
-                % (hx, nonce, urllib.parse.quote(page_url, safe="")))
+                "/.within.website/x/cmd/anubis/api/pass-challenge?id=%s&response=%s&nonce=%d&redir=%s&elapsedTime=1500"
+                % (cid, hx, nonce, urllib.parse.quote(page_url, safe="")))
     pst, phdrs, pbody = hget(pass_url, timeout=25)
     LOG.append("ANUBIS challenge id=%s diff=%d rd_len=%d nonce=%d hash=%s" % (ch.get("id"), diff, len(rd), nonce, hx[:24]))
     LOG.append("ANUBIS pass status=%d set_cookie=%s body=%s" % (pst, phdrs.get("Set-Cookie", "")[:200],
