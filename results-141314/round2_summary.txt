@@ -1,0 +1,48 @@
+LATEST 26735212
+ENUM_START chunks=1100 range=[25855631,26735212]
+ENUM_PROGRESS batch=1/28 done=40/1100 ok=13 logs=4 errors=27
+ENUM_PROGRESS batch=2/28 done=80/1100 ok=14 logs=4 errors=40
+ENUM_PROGRESS batch=3/28 done=120/1100 ok=14 logs=4 errors=40
+ENUM_PROGRESS batch=4/28 done=160/1100 ok=14 logs=4 errors=40
+ENUM_PROGRESS batch=5/28 done=200/1100 ok=14 logs=4 errors=40
+ENUM_PROGRESS batch=6/28 done=240/1100 ok=27 logs=4 errors=40
+ENUM_PROGRESS batch=7/28 done=280/1100 ok=27 logs=4 errors=40
+ENUM chunks=1100 ok=27 logs=4 errors=40 stopped_early=True
+ENUM_ERR sample [{"range": [25866031, 25866830], "error": "retries_exhausted"}, {"range": [25866831, 25867630], "error": "retries_exhausted"}, {"range": [25867631, 25868430], "error": "retries_exhausted"}, {"range": [25868431, 25869230], "error": "retries_exhausted"}, {"range": [25869231, 25870030], "error": "retries_exhausted"}]
+LOGS_UNIQUE 4
+TOPICS {"0xbc7cd75a20ee27fd9adebab32041f755214dbc6bffa90cc0225b39da2e5c2d3b": {"event": "UNKNOWN", "count": 1}, "0x8be0079c531659141344cd1fd0a4f28419497f9722a3daafe3b4186f6b6457e0": {"event": "UNKNOWN", "count": 2}, "0xc7f505b2f371ae2175ee4913f4499e1f2633a7b5936321eed1cdaeb6115181d2": {"event": "UNKNOWN", "count": 1}}
+ADDR_HITS 0
+LOG blk=0x18a868f tx=0x3c8d2f60964a4b53fbe8bf732bb2d20a24d075701106a6b055b5cb3fe639941f event=UNKNOWN topics=['0xbc7cd75a20ee27fd9adebab32041f755214dbc6bffa90cc0225b39da2e5c2d3b', '0x000000000000000000000000d8f4a467abec64bc944eee1325b9007879b6555b'] data=0x
+LOG blk=0x18a868f tx=0x3c8d2f60964a4b53fbe8bf732bb2d20a24d075701106a6b055b5cb3fe639941f event=UNKNOWN topics=['0x8be0079c531659141344cd1fd0a4f28419497f9722a3daafe3b4186f6b6457e0', '0x0000000000000000000000000000000000000000000000000000000000000000', '0x00000000000000000000000078357316239040e19fc823372cc179ca75e64b81'] data=0x
+LOG blk=0x18a868f tx=0x3c8d2f60964a4b53fbe8bf732bb2d20a24d075701106a6b055b5cb3fe639941f event=UNKNOWN topics=['0xc7f505b2f371ae2175ee4913f4499e1f2633a7b5936321eed1cdaeb6115181d2'] data=0x0000000000000000000000000000000000000000000000000000000000000001
+LOG blk=0x18a86ab tx=0x035ca84dd44c32f208da0ab8f87935ce34bb3f78913dcf61cebf25341dbceb69 event=UNKNOWN topics=['0x8be0079c531659141344cd1fd0a4f28419497f9722a3daafe3b4186f6b6457e0', '0x00000000000000000000000078357316239040e19fc823372cc179ca75e64b81', '0x000000000000000000000000ccd7e24e71ba746cbc758c39cbab11f4e0dfc46f'] data=0x
+CREATION_TX(earliest-log) from=0x78357316239040e19fc823372cc179ca75e64b81 to=0xba5ed099633d3b313e4d5f7bdc1305d3c28ba5ed block=0x18a868f hash=0x3c8d2f60964a4b53fbe8bf732bb2d20a24d075701106a6b055b5cb3fe639941f
+DEPLOY_BLOCK_TXS total=335 blockHash=0xca011520932ce269005305e468ce6ce031b67e71796a6b1d825d7a41ce718483 createx=2
+CREATEX_RECEIPTS [{"hash": null, "status": null, "from": null, "to": null, "contractAddress": null, "logs": 0, "log_addrs": [], "pythlazer_log": false}, {"hash": null, "status": null, "from": null, "to": null, "contractAddress": null, "logs": 0, "log_addrs": [], "pythlazer_log": false}]
+CALL OWNERIMPL.version() => 0x00000000000000000000000000000000000000000000000000000000000000200000000000000000000000000000000000000000000000000000000000000005302e312e31000000000000000000000000000000000000000000000000000000
+CALL OWNERIMPL.owner() => 0x0000000000000000000000000000000000000000000000000000000000000000
+CALL OWNERIMPL.proxiableUUID() => 0x360894a13ba1a3210667c828492db98dca3e2076cc3735a920a3ca505d382bbc
+CALL OWNERIMPL.UPGRADE_INTERFACE_VERSION() => {'code': 3, 'message': 'execution reverted', 'data': '0x'}
+CALL OWNERIMPL.getOwnerChainId() => 0x0000000000000000000000000000000000000000000000000000000000000000
+CALL OWNERIMPL.getOwnerEmitterAddress() => 0x0000000000000000000000000000000000000000000000000000000000000000
+CALL OWNERIMPL.getLastExecutedSequence() => 0x0000000000000000000000000000000000000000000000000000000000000000
+CALL OWNERIMPL.getGovernanceDataSource() => {'code': 3, 'message': 'execution reverted', 'data': '0x'}
+CALL OWNERIMPL.getConsistencyLevel() => {'code': 3, 'message': 'execution reverted', 'data': '0x'}
+CALL OWNERIMPL.chainId() => {'code': 3, 'message': 'execution reverted', 'data': '0x'}
+CALL OWNERIMPL.consistencyLevel() => {'code': 3, 'message': 'execution reverted', 'data': '0x'}
+CALL OWNERIMPL.getTrustedSigners() => {'code': 3, 'message': 'execution reverted', 'data': '0x'}
+CALL OWNERIMPL.verification_fee() => {'code': 3, 'message': 'execution reverted', 'data': '0x'}
+CALL OWNERIMPL.code => 0x6080604052600436106100f75760003560e01c806379ba50971161008a578063cd3474d711610059578063cd3474d7146102a9578063df15ed7f146102c8578063e30c3978146102e8578063f2fde38b1461030657600080fd5b806379ba5097146102
+CALL IMPL.code => 0x6080604052600436106100f35760003560e01c80639feb088c1161008a578063c4d66de811610059578063c4d66de8146102f4578063d5f5058214610314578063e656a69d14610369578063f2fde38b146103ac57600080fd5b80639feb088c146102
+CALL OWNER.code => 0x608060405236601057600e6013565b005b600e5b601f601b6021565b6058565b565b600060537f360894a13ba1a3210667c828492db98dca3e2076cc3735a920a3ca505d382bbc546001600160a01b031690565b905090565b36600080376000803660
+CALL OWNER.storage.impl => 0x000000000000000000000000395921b642ba511d421ae834fef56ac886735ca2
+CALL OWNER.storage.admin => 0x0000000000000000000000000000000000000000000000000000000000000000
+CALL OWNERIMPL.storage.impl => 0x0000000000000000000000000000000000000000000000000000000000000000
+CALL OWNERIMPL.storage.admin => 0x0000000000000000000000000000000000000000000000000000000000000000
+CALL OWNER.ethBalance => 0x0
+CALL OWNERIMPL.ethBalance => 0x0
+CALL OWNER.nonce => 0x1
+CALL OWNERIMPL.nonce => 0x1
+SELSCAN_OWNERIMPL {"upgradeTo(address)": {"selector": "0x3659cfe6", "push4hex": "633659cfe6", "push4": 1, "bare": 1}, "upgradeToAndCall(address,bytes)": {"selector": "0x4f1ef286", "push4hex": "634f1ef286", "push4": 1, "bare": 1}, "updateTrustedSigner(address,uint256)": {"selector": "0x9feb088c", "push4hex": "639feb088c", "push4": 0, "bare": 0}, "withdrawFees(address)": {"selector": "0x164e68de", "push4hex": "63164e68de", "push4": 0, "bare": 0}, "setVerificationFee(uint256)": {"selector": "0xaae9d5f2", "push4hex": "63aae9d5f2", "push4": 0, "bare": 0}, "transferOwnership(address)": {"selector": "0xf2fde38b", "push4hex": "63f2fde38b", "push4": 1, "bare": 1}, "renounceOwnership()": {"selector": "0x715018a6", "push4hex": "63715018a6", "push4": 1, "bare": 1}, "owner()": {"selector": "0x8da5cb5b", "push4hex": "638da5cb5b", "push4": 1, "bare": 1}, "execute(bytes)": {"selector": "0x09c5eabe", "push4hex": "6309c5ea
+SELSCAN_OWNERPROXY {"upgradeTo(address)": {"selector": "0x3659cfe6", "push4hex": "633659cfe6", "push4": 0, "bare": 0}, "upgradeToAndCall(address,bytes)": {"selector": "0x4f1ef286", "push4hex": "634f1ef286", "push4": 0, "bare": 0}, "updateTrustedSigner(address,uint256)": {"selector": "0x9feb088c", "push4hex": "639feb088c", "push4": 0, "bare": 0}, "withdrawFees(address)": {"selector": "0x164e68de", "push4hex": "63164e68de", "push4": 0, "bare": 0}, "setVerificationFee(uint256)": {"selector": "0xaae9d5f2", "push4hex": "63aae9d5f2", "push4": 0, "bare": 0}, "transferOwnership(address)": {"selector": "0xf2fde38b", "push4hex": "63f2fde38b", "push4": 0, "bare": 0}, "renounceOwnership()": {"selector": "0x715018a6", "push4hex": "63715018a6", "push4": 0, "bare": 0}, "owner()": {"selector": "0x8da5cb5b", "push4hex": "638da5cb5b", "push4": 0, "bare": 0}, "execute(bytes)": {"selector": "0x09c5eabe", "push4hex": "6309c5ea
+WROTE local results-141314/round2_results.json (56536 bytes) and results-141314/round2_summary.txt
