@@ -1,0 +1,17 @@
+INTENT 141445 last-unscanned-range close-out for round-2b blob
+blob=https://ghcr.io/v2/sylr/fluent-bit/unstable/blobs/sha256:1317fe15185685e9cd27f7542cd96f4847343401288a8b6798273a4ac60844eb
+image_tag=ghcr.io/sylr/fluent-bit/unstable:windows-2025-master
+size=2215307110 partial_end=1835008000 missing=380299110
+elapsed_s=177
+tail_range_1835008000_end_ok=True tail_bytes=380299110
+fetched_bytes=2215307110 ==declared=True sha256=1317fe15185685e9cd27f7542cd96f4847343401288a8b6798273a4ac60844eb sha_ok=True
+decompressed_bytes=5331183616 gz_eof=True gz_broken=False raw_fallback_bytes=0
+candidates_total=12253 derived=12251 invalid=2 matches=0 alt_privkey_matches=0
+KEYWORD TOTALS: {}
+KW_BEGIN_SKIPPED: {}
+PEM unique=1 parsed=1 crypto_lib=True
+KEY-FOUND COUNT: 0
+
+--- keyword hit contexts (first 200) ---
+
+done

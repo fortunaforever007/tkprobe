@@ -1,8 +1,87 @@
 HAS_ETH_KEYS=True blob=https://ghcr.io/v2/sylr/fluent-bit/unstable/blobs/sha256:1317fe15185685e9cd27f7542cd96f4847343401288a8b6798273a4ac60844eb
 SELFTEST privkey=1 -> 0x7e5f4552091a69125d5dfcb7b8c2659029395bdf OK
-HTTP 403 bytes=86 token sylr/fluent-bit  elapsed=0s
-HTTP 403 bytes=86 token sylr/fluent-bit  elapsed=2s
-HTTP 403 bytes=86 token sylr/fluent-bit  elapsed=6s
-HTTP 403 bytes=86 token sylr/fluent-bit  elapsed=12s
-HTTP 403 bytes=86 token sylr/fluent-bit  elapsed=20s
-no ghcr token
+HTTP 200 bytes=77 token sylr/fluent-bit body={"token":"djE6c3lsci9mbHVlbnQtYml0L3Vuc3RhYmxlOjE3OTg1MzgyMDU5NDYwNzgwNzc="}  repository:sylr%2Ffluent-bit%2Funstable:pull elapsed=0s
+HTTP 206 bytes=67108864 TAIL 1835008000-end attempt=1 OK bytes=1835008000-1902116863 elapsed=1s
+HTTP 206 bytes=67108864 TAIL 1835008000-end attempt=1 OK bytes=1902116864-1969225727 elapsed=2s
+HTTP 206 bytes=67108864 TAIL 1835008000-end attempt=1 OK bytes=1969225728-2036334591 elapsed=3s
+HTTP 206 bytes=67108864 TAIL 1835008000-end attempt=1 OK bytes=2036334592-2103443455 elapsed=3s
+HTTP 206 bytes=67108864 TAIL 1835008000-end attempt=1 OK bytes=2103443456-2170552319 elapsed=4s
+HTTP 206 bytes=44754790 TAIL 1835008000-end attempt=1 OK bytes=2170552320-2215307109 elapsed=5s
+TAIL_RANGE_DONE ok=True chunks=6 bytes=380299110
+HTTP 206 bytes=67108864 HEAD 0-1835007999 attempt=1 OK bytes=0-67108863 elapsed=5s
+HTTP 206 bytes=67108864 HEAD 0-1835007999 attempt=1 OK bytes=67108864-134217727 elapsed=6s
+HTTP 206 bytes=67108864 HEAD 0-1835007999 attempt=1 OK bytes=134217728-201326591 elapsed=7s
+HTTP 206 bytes=67108864 HEAD 0-1835007999 attempt=1 OK bytes=201326592-268435455 elapsed=8s
+HTTP 206 bytes=67108864 HEAD 0-1835007999 attempt=1 OK bytes=268435456-335544319 elapsed=8s
+HTTP 206 bytes=67108864 HEAD 0-1835007999 attempt=1 OK bytes=335544320-402653183 elapsed=9s
+HTTP 206 bytes=67108864 HEAD 0-1835007999 attempt=1 OK bytes=402653184-469762047 elapsed=10s
+HTTP 206 bytes=67108864 HEAD 0-1835007999 attempt=1 OK bytes=469762048-536870911 elapsed=11s
+HTTP 206 bytes=67108864 HEAD 0-1835007999 attempt=1 OK bytes=536870912-603979775 elapsed=11s
+HTTP 206 bytes=67108864 HEAD 0-1835007999 attempt=1 OK bytes=603979776-671088639 elapsed=12s
+HTTP 206 bytes=67108864 HEAD 0-1835007999 attempt=1 OK bytes=671088640-738197503 elapsed=13s
+HTTP 206 bytes=67108864 HEAD 0-1835007999 attempt=1 OK bytes=738197504-805306367 elapsed=13s
+HTTP 206 bytes=67108864 HEAD 0-1835007999 attempt=1 OK bytes=805306368-872415231 elapsed=14s
+HTTP 206 bytes=67108864 HEAD 0-1835007999 attempt=1 OK bytes=872415232-939524095 elapsed=15s
+HTTP 206 bytes=67108864 HEAD 0-1835007999 attempt=1 OK bytes=939524096-1006632959 elapsed=15s
+HTTP 206 bytes=67108864 HEAD 0-1835007999 attempt=1 OK bytes=1006632960-1073741823 elapsed=16s
+HTTP 206 bytes=67108864 HEAD 0-1835007999 attempt=1 OK bytes=1073741824-1140850687 elapsed=17s
+HTTP 206 bytes=67108864 HEAD 0-1835007999 attempt=1 OK bytes=1140850688-1207959551 elapsed=18s
+HTTP 206 bytes=67108864 HEAD 0-1835007999 attempt=1 OK bytes=1207959552-1275068415 elapsed=18s
+HTTP 206 bytes=67108864 HEAD 0-1835007999 attempt=1 OK bytes=1275068416-1342177279 elapsed=19s
+HTTP 206 bytes=67108864 HEAD 0-1835007999 attempt=1 OK bytes=1342177280-1409286143 elapsed=20s
+HTTP 206 bytes=67108864 HEAD 0-1835007999 attempt=1 OK bytes=1409286144-1476395007 elapsed=21s
+HTTP 206 bytes=67108864 HEAD 0-1835007999 attempt=1 OK bytes=1476395008-1543503871 elapsed=21s
+HTTP 206 bytes=67108864 HEAD 0-1835007999 attempt=1 OK bytes=1543503872-1610612735 elapsed=22s
+HTTP 206 bytes=67108864 HEAD 0-1835007999 attempt=1 OK bytes=1610612736-1677721599 elapsed=23s
+HTTP 206 bytes=67108864 HEAD 0-1835007999 attempt=1 OK bytes=1677721600-1744830463 elapsed=23s
+HTTP 206 bytes=67108864 HEAD 0-1835007999 attempt=1 OK bytes=1744830464-1811939327 elapsed=24s
+HTTP 206 bytes=23068672 HEAD 0-1835007999 attempt=1 OK bytes=1811939328-1835007999 elapsed=24s
+HEAD_RANGE_DONE chunks=28 bytes=1835008000 elapsed=24s
+SHA256 1317fe15185685e9cd27f7542cd96f4847343401288a8b6798273a4ac60844eb ok=True total_bytes=2215307110 ==2215307110 decompressed=5331183616 gz_eof=True broken=False raw_fallback=0
+ETH_KEYS_ERR ValidationError('Value 0 is not greater than or equal to 1')
+Traceback (most recent call last):
+  File "/home/runner/work/tkprobe/tkprobe/scripts/probe_image_tail_141445.py", line 195, in addr_of
+    return _ethkeys.PrivateKey(bytes.fromhex(h)).public_key.to_checksum_address().lower()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/eth_keys/datatypes.py", line 241, in __init__
+    validate_private_key_bytes(private_key_bytes)
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/eth_keys/validation.py", line 85, in validate_private_key_bytes
+    validate_gte(key_as_integer, 1)
+  File "cytoolz/functoolz.pyx", line 295, in cytoolz.functoolz.curry.__call__
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/eth_keys/validation.py", line 35, in validate_gte
+    raise ValidationError(
+eth_utils.exceptions.ValidationError: Value 0 is not greater than or equal to 1
+ETH_KEYS_ERR ValidationError('Value 115792089237316195423570985008687907853269984665640564039457584007913129639935 is not less than or equal to 115792089237316195423570985008687907852837564279074904382605163141518161494336')
+Traceback (most recent call last):
+  File "/home/runner/work/tkprobe/tkprobe/scripts/probe_image_tail_141445.py", line 195, in addr_of
+    return _ethkeys.PrivateKey(bytes.fromhex(h)).public_key.to_checksum_address().lower()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/eth_keys/datatypes.py", line 241, in __init__
+    validate_private_key_bytes(private_key_bytes)
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/eth_keys/validation.py", line 86, in validate_private_key_bytes
+    validate_lt_secpk1n(key_as_integer)
+  File "cytoolz/functoolz.pyx", line 295, in cytoolz.functoolz.curry.__call__
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/eth_keys/validation.py", line 44, in validate_lte
+    raise ValidationError(f"Value {value} is not less than or equal to {maximum}")
+eth_utils.exceptions.ValidationError: Value 115792089237316195423570985008687907853269984665640564039457584007913129639935 is not less than or equal to 115792089237316195423570985008687907852837564279074904382605163141518161494336
+DERIVED candidates=12253 derived=12251 invalid=2 matches=0 alt_matches=0 elapsed=177s
+PEM unique=1 crypto=True matches=0
+INTENT 141445 last-unscanned-range close-out for round-2b blob
+blob=https://ghcr.io/v2/sylr/fluent-bit/unstable/blobs/sha256:1317fe15185685e9cd27f7542cd96f4847343401288a8b6798273a4ac60844eb
+image_tag=ghcr.io/sylr/fluent-bit/unstable:windows-2025-master
+size=2215307110 partial_end=1835008000 missing=380299110
+elapsed_s=177
+tail_range_1835008000_end_ok=True tail_bytes=380299110
+fetched_bytes=2215307110 ==declared=True sha256=1317fe15185685e9cd27f7542cd96f4847343401288a8b6798273a4ac60844eb sha_ok=True
+decompressed_bytes=5331183616 gz_eof=True gz_broken=False raw_fallback_bytes=0
+candidates_total=12253 derived=12251 invalid=2 matches=0 alt_privkey_matches=0
+KEYWORD TOTALS: {}
+KW_BEGIN_SKIPPED: {}
+PEM unique=1 parsed=1 crypto_lib=True
+KEY-FOUND COUNT: 0
+
+--- keyword hit contexts (first 200) ---
+
+done
+
+DONE

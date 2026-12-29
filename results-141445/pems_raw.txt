@@ -1,0 +1,2 @@
+=== ref=ghcr.io/sylr/fluent-bit/unstable:windows-2025-master url=https://ghcr.io/v2/sylr/fluent-bit/unstable/blobs/sha256:1317fe15185685e9cd27f7542cd96f4847343401288a8b6798273a4ac60844eb ===
+b'-----BEGIN OPENSSH PRIVATE KEY-----\n\x00\x00\x00\x00-----END OPENSSH PRIVATE KEY-----\n\x00\x00\x00\x00\x00\x00-----BEGIN OPENSSH PRIVATE KEY-----\r\n\x00\x00\x00-----END OPENSSH PRIVATE KEY-----'

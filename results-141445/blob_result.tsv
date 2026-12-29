@@ -1,0 +1,2 @@
+digest	url	ref	size	fetched_bytes	sha256_fetched	sha_ok	tail_ok	decompressed_bytes	gz_eof	cand	derived	invalid	matches	pem	kw	verdict
+sha256:1317fe15185685e9cd27f7542cd96f4847343401288a8b6798273a4ac60844eb	https://ghcr.io/v2/sylr/fluent-bit/unstable/blobs/sha256:1317fe15185685e9cd27f7542cd96f4847343401288a8b6798273a4ac60844eb	ghcr.io/sylr/fluent-bit/unstable:windows-2025-master	2215307110	2215307110	1317fe15185685e9cd27f7542cd96f4847343401288a8b6798273a4ac60844eb	YES	YES	5331183616	YES	12253	12251	2	0	1	0	CANDIDATES_12253_NOMATCH
