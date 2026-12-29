@@ -1,0 +1,31 @@
+LATEST 26733750
+API_DISCOVERY [{"base": "eth.blockscout.com", "status": null, "n": null, "msg": "http=403 <!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/html; charset=UTF-8\"><meta http-e"}, {"base": "api.routescan.io", "status": "1", "n": 2, "msg": "OK"}]
+APILOG A_emitted n=2 
+APILOG EP_t1 n=1 
+APILOG EP_t2 n=0 
+APILOG EP_t3 n=0 
+APILOG DM_t1 n=0 
+APILOG DM_t2 n=0 
+APILOG DM_t3 n=1 
+APILOG USDT_Transfer_fromA n=0 
+APILOG USDT_Transfer_toA n=0 
+APILOG USDT_Approval_ownerA n=0 
+APILOG ALL_Transfer_fromA n=None [{"base": "eth.blockscout.com", "status": null, "n": null, "msg": "http=403 <!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/ht
+APILOG ALL_Approval_ownerA n=None [{"base": "eth.blockscout.com", "status": null, "n": null, "msg": "http=403 <!DOCTYPE html><html lang=\"en-US\"><head><title>Just a moment...</title><meta http-equiv=\"Content-Type\" content=\"text/ht
+BS_V2 token_transfers http=403 len=5513
+BS_V2 transactions http=403 len=5439
+BS_V2 internal_txs http=403 len=5474
+BS_V2 logs http=403 len=5407
+CAP https://eth.llamarpc.com {"alive": false, "err0": "None"}
+CAP https://rpc.ankr.com/eth {"alive": false, "err0": "{'code': -32000, 'message': 'Unauthorized: You must authenticate your request with an API key. Create an account on http"}
+CAP https://1rpc.io/eth {"alive": true, "err0": "None", "fullrange_err": "{'code': -32602, 'message': 'eth_getLogs is limited to 0 - 50 blocks range'}", "chunk50k": "{'code': -32602, 'message': 'eth_getLogs is limited to 0 - 50 blocks range'}"}
+CAP https://eth.merkle.io {"alive": true, "err0": "None", "fullrange_err": "None", "chunk50k": "None"}
+CAP https://rpc.flashbots.net {"alive": true, "err0": "None", "fullrange_err": "{'code': -32602, 'message': 'block range greater than 2000 max'}", "chunk50k": "{'code': -32602, 'message': 'block range greater than 2000 max'}"}
+CAP https://eth.rpc.blxrbdn.com {"alive": true, "err0": "None", "fullrange_err": "{'code': -32000, 'message': 'method not available'}", "chunk50k": "{'code': -32000, 'message': 'method not available'}"}
+CAP https://rpc.mevblocker.io {"alive": true, "err0": "None", "fullrange_err": "{'code': -32602, 'message': 'range 4566716 exceeds limit of 10000'}", "chunk50k": "{'code': -32602, 'message': 'range 49999 exceeds limit of 10000'}"}
+CAP https://api.securerpc.com/v1 {"alive": false, "err0": "{'error': \"URLError(gaierror(-2, 'Name or service not known'))\"}"}
+CAP https://eth-mainnet.g.alchemy.com/v2/demo {"alive": false, "err0": "{'http': 429, 'raw': ''}"}
+CAP https://ethereum-rpc.publicnode.com {"alive": true, "err0": "None", "fullrange_err": "{'code': -32602, 'message': 'Archive requests require a personal token. Get one at: https://crypto.allnodes.com/publicnode'}", "chunk50k": "{'code': -32602, 'message': 'Archive requests require a personal token. Get one at: https://crypto.allnodes.co
+CALLS2 {"executeFromExecutor_packed_from_DM": {"r": "None", "e": "{'code': 3, 'message': 'execution reverted', 'data': '0x'}"}, "executeFromExecutor_packed_from_attacker": {"r": "None", "e": "{'code': 3, 'message': 'execution reverted', 'data': '0x'}"}, "execute_mode_packed_from_EP": {"r": "None", "e": "{'code': 3, 'message': 'execution reverted', 'data': '0x'}"}, "execute_struct_from_EP": {"r": "None", "e": "{'code': 3, 'message': 'execution reverted', 'data': '0x'}"}, "execute_mode_packed_from_attacker": {"r": "None", "e": "{'code': 3, 'message': 'execution reverted', 'data': '0x'}"}}
+DM_SOURCES ['lib/account-abstraction/contracts/interfaces/PackedUserOperation.sol', 'lib/erc7579-implementation/src/interfaces/IERC7579Account.sol', 'lib/erc7579-implementation/src/lib/ModeLib.sol', 'lib/openzeppelin-contracts/contracts/access/Ownable.sol', 'lib/openzeppelin-contracts/contracts/access/Ownable2Step.sol', 'lib/openzeppelin-contracts/contracts/interfaces/IERC1271.sol', 'lib/openzeppelin-contracts/contracts/interfaces/IERC5267.sol', 'lib/openzeppelin-contracts/contracts/utils/Context.sol', 'lib/openzeppelin-contracts/contracts/utils/Panic.sol', 'lib/openzeppelin-contracts/contracts/utils/Pausable.sol', 'lib/openzeppelin-contracts/contracts/utils/ShortStrings.sol', 'lib/openzeppelin-contracts/contracts/utils/StorageSlot.sol', 'lib/openzeppelin-contracts/contracts/utils/Strings.sol', 'lib/openzeppelin-contracts/contracts/utils/cryptography/ECDSA.sol', 'lib/openzeppelin-contracts/contracts/utils/cryptography/EIP712.sol', 'lib/openzeppelin-contracts/contracts/utils/cryptography/MessageHashUtils.sol', 'lib/openzeppelin-contracts/contracts/utils/math/Math.sol', 'lib/openzeppelin-contracts/contracts/utils/math/SafeCast.sol', 'lib/openzeppelin-contracts/contracts/utils/math/SignedMath.sol', 'src/DelegationManager.sol', 'src/interfaces/ICaveatEnforcer.sol', 'src/interfaces/IDeleGatorCore.sol', 'src/interfaces/IDelegationManager.sol', 'src/libraries/ERC1271Lib.sol', 'src/libraries/EncoderLib.sol', 'src/utils/Constants.sol', 'src/utils/Types.sol', '@account-abstraction/interfaces/PackedUserOperation.sol', '@erc7579/interfaces/IERC7579Account.sol', '@erc7579/lib/ModeLib.sol', '@openzeppelin/contracts/access/Ownable.sol', '@openzeppelin/contracts/access/Ownable2Step.sol', '@openzeppelin/contracts/interfaces/IERC1271.sol', '@openzeppelin/contracts/interfaces/IERC5267.sol', '@openzeppelin/contracts/utils/Context.sol', '@openzeppelin/contracts/utils/Panic.sol', '@openzeppelin/contracts/utils/Pausable.sol', '@openzeppelin/contracts/utils/ShortStrings.sol', '@openzeppelin/contracts/utils/StorageSlot.sol', '@openzeppelin/contracts/utils/Strings.sol']
+ETHPLORER_INFO http=200 len=6010
