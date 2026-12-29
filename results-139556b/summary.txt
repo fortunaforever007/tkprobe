@@ -1,0 +1,19 @@
+archive-probe-139556 round2 (anubis) runtime=3.9s
+login_ok=False candidates=0 matches=0
+
+main.mjs status=200 len=5791
+MJS[pass-challenge]=document.createTextNode(r("verification_longer"))),g=!0)}),H=Date.now();if(console.log({hash:f,nonce:w}),x){let y=function(){let T=C();window.location.replace(v(`${a}/.within.website/x/cmd/anubis/api/pass-challenge`,{id:p.id,response:f,nonce:w,redir:T,elapsedTime:H-l}))},t=document.getElementById("progress");t.style.display="flex",t.style.alignItems="center",t.style.justifyContent="center",t.style.height="2rem",t.style.borderRadius="1rem",t.style.cursor="pointer",t.style.background="#b16286",t.style.color="white",t.style.fontWeight="bold",t.style.outline="4px solid #b16286",t.style.outlineOffs
+MJS[randomData]="inline-block";let h=document.createTextNode(`${r("speed")} 0kH/s`);n.appendChild(h);let c=0,g=!1,m=Math.pow(16,-d.difficulty);try{let l=Date.now(),{hash:f,nonce:w}=await b({basePrefix:a,version:u},p.randomData,d.difficulty,null,t=>{let y=Date.now()-l;y-c>1e3&&(c=y,h.data=`${r("speed")} ${(t/y).toFixed(3)}kH/s`);let T=Math.pow(1-m,t),P=(1-Math.pow(T,2))*100;i["aria-valuenow"]=P,i.firstElementChild!==null&&(i.firstElementChild.style.width=`${P}%`),T<.1&&!g&&(n.append(document.createElement("br"),document.createTextNode(r("verification_longer"))),g=!0)}),H=Date.now();if(console.log({hash:f,nonce
+MJS[sha256]=|navigator.userAgent.includes("Goanna"))&&(console.log("Firefox detected, using pure-JS fallback"),a="purejs"),new Promise((E,x)=>{let M=`${e.basePrefix}/.within.website/x/cmd/anubis/static/js/worker/sha256-${a}.mjs?cacheBuster=${e.version}`,p=[],d=!1,b=()=>{console.log("PoW aborted"),h(),x(new DOMException("Aborted","AbortError"))},h=()=>{d||(d=!0,p.forEach(c=>c.terminate()),o?.removeEventListener("abort",b))};if(o!=null){if(o.aborted)return b();o.addEventListener("abort",b,{once:!0})}for(let c=0;c<u;c++){let g=new Worker(M);g.onmessage=m=>{typeof m.data=="number"?i?.(m.data):(h(),E(m.data))}
+ANUBIS challenge id=01a2bf2b-0a0a-7167-9bef-ef3d7aa4c184 diff=2 rd_len=128 nonce=148 hash=0092493ce94069d234c65845
+ANUBIS pass status=500 set_cookie= body=<!doctype html><html lang="en"><head><title>Oh noes!</title><link rel="stylesheet" href="/.within.website/x/xess/xess.min.css?cachebuster=1.24.0"><meta name="viewport" content="width=device-width, ini
+ANUBIS cookies=['techaro.lol-anubis-cookie-verification']
+ANUBIS challenge id=01a2bf2b-1092-7104-acc3-d01c978c35bc diff=2 rd_len=128 nonce=26 hash=0eca0585ef5a7347b9ceb85c
+ANUBIS pass status=500 set_cookie= body=<!doctype html><html lang="en"><head><title>Oh noes!</title><link rel="stylesheet" href="/.within.website/x/xess/xess.min.css?cachebuster=1.24.0"><meta name="viewport" content="width=device-width, ini
+ANUBIS cookies=['techaro.lol-anubis-cookie-verification']
+ORIGIN_GET login_ok=False status=200 body_head=<!doctype html><html lang="en"><head><title>Making sure you&#39;re not a bot!</title><link rel="stylesheet" href="/.within.website/x/xess/xess.min.css?cachebuster=1.24.0"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="robots" content="noindex,nofollow"><style>     
+
+
+snap_meta={}
+
+swh_origin_get	https://archive.softwareheritage.org/api/1/origin/https://github.com/artex/oracle-signer/get/	200	4597	login_ok=False
