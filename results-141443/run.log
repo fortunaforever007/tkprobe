@@ -1,0 +1,82 @@
+SELFTEST privkey=1 -> 0x7e5f4552091a69125d5dfcb7b8c2659029395bdf ; 4 known-key pairs re-derived MATCH
+CHAIN_HOST ethereum chainId=1 host=https://ethereum-rpc.publicnode.com
+TOKEN ethereum USDC 0xA0b86991c6218b36c1d19D4a2e9Eb0cE3606eB48 code_len=2186 verified=True
+TOKEN ethereum USDT 0xdAC17F958D2ee523a2206206994597C13D831ec7 code_len=11075 verified=True
+TOKEN ethereum WETH 0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2 code_len=3124 verified=True
+TOKEN ethereum DAI 0x6B175474E89094C44Da98b954EedeAC495271d0F code_len=7904 verified=True
+TOKEN ethereum WBTC 0x2260FAC5E5542a773Aa44fBCfeDf7C193bc2C599 code_len=4582 verified=True
+ADDR ethereum 0xd6fcfbcfcbec85f137aa505f283d9a0e80c8b135 native=0 nonce=0 tokens={'USDC': 0, 'USDT': 0, 'WETH': 0, 'DAI': 0, 'WBTC': 0}
+ADDR ethereum 0xf0d8d5a7df628b065eaaa5a9680b9847d5925d72 native=0 nonce=0 tokens={'USDC': 0, 'USDT': 0, 'WETH': 0, 'DAI': 0, 'WBTC': 0}
+ADDR ethereum 0xb50c45bf47829cf0ee5cce2f3a62ce3ddbcd3d6c native=0 nonce=0 tokens={'USDC': 0, 'USDT': 0, 'WETH': 0, 'DAI': 0, 'WBTC': 0}
+ADDR ethereum 0xc3785068861f7188a5ae74877223e8df8fa4b37a native=0 nonce=0 tokens={'USDC': 0, 'USDT': 0, 'WETH': 0, 'DAI': 0, 'WBTC': 0}
+ADDR ethereum 0x218cd6e4e6e1f2fe1e90a08bb2691b2ca14f10c0 native=0 nonce=0 tokens={'USDC': 0, 'USDT': 0, 'WETH': 0, 'DAI': 0, 'WBTC': 0}
+ADDR ethereum 0x26fb61a864c758ae9fba027a96010480658385b9 native=0 nonce=0 tokens={'USDC': 0, 'USDT': 0, 'WETH': 0, 'DAI': 0, 'WBTC': 0}
+CHAIN_HOST base chainId=8453 host=https://base-rpc.publicnode.com
+TOKEN base USDC 0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913 code_len=1852 verified=True
+TOKEN base USDbC 0xd9aAEc86B65D86f6A7B5B1b0c42FFA531710b6CA code_len=2096 verified=True
+TOKEN base USDT 0xfde4C96c8593536E31F229EA8f37b2ADa2699bb2 code_len=6774 verified=True
+TOKEN base WETH 0x4200000000000000000000000000000000000006 code_len=2041 verified=True
+TOKEN base DAI 0x50c5725949A6F0c72E6C4a641F24049A917DB0Cb code_len=5835 verified=True
+TOKEN base WBTC 0x0555E30da8f98308EDB960aa94C0Db47230d2B9c code_len=13649 verified=True
+ADDR base 0xd6fcfbcfcbec85f137aa505f283d9a0e80c8b135 native=0 nonce=0 tokens={'USDC': 0, 'USDbC': 0, 'USDT': 0, 'WETH': 0, 'DAI': 0, 'WBTC': 0}
+ADDR base 0xf0d8d5a7df628b065eaaa5a9680b9847d5925d72 native=0 nonce=0 tokens={'USDC': 0, 'USDbC': 0, 'USDT': 0, 'WETH': 0, 'DAI': 0, 'WBTC': 0}
+ADDR base 0xb50c45bf47829cf0ee5cce2f3a62ce3ddbcd3d6c native=0 nonce=0 tokens={'USDC': 0, 'USDbC': 0, 'USDT': 0, 'WETH': 0, 'DAI': 0, 'WBTC': 0}
+ADDR base 0xc3785068861f7188a5ae74877223e8df8fa4b37a native=0 nonce=0 tokens={'USDC': 0, 'USDbC': 0, 'USDT': 0, 'WETH': 0, 'DAI': 0, 'WBTC': 0}
+ADDR base 0x218cd6e4e6e1f2fe1e90a08bb2691b2ca14f10c0 native=0 nonce=0 tokens={'USDC': 0, 'USDbC': 0, 'USDT': 0, 'WETH': 0, 'DAI': 0, 'WBTC': 0}
+ADDR base 0x26fb61a864c758ae9fba027a96010480658385b9 native=0 nonce=0 tokens={'USDC': 0, 'USDbC': 0, 'USDT': 0, 'WETH': 0, 'DAI': 0, 'WBTC': 0}
+CHAIN_HOST arbitrum chainId=42161 host=https://arbitrum-one-rpc.publicnode.com
+TOKEN arbitrum USDC 0xaf88d065e77c8cC2239327C5EDb3A432268e5831 code_len=1852 verified=True
+TOKEN arbitrum USDCe 0xFF970A61A04b1cA14834A43f5dE4533eBDDB5CC8 code_len=2092 verified=True
+TOKEN arbitrum USDT 0xFd086bC7CD5C481DCC9C85ebE478A1C0b69FCbb9 code_len=2141 verified=True
+TOKEN arbitrum WETH 0x82aF49447D8a07e3bd95BD0d56f35241523fBab1 code_len=2092 verified=True
+TOKEN arbitrum DAI 0xDA10009cBd5D07dd0CeCc66161FC93D7c9000da1 code_len=4926 verified=True
+TOKEN arbitrum WBTC 0x2f2a2543B76A4166549F7aaB2e75Bef0aefC5B0f code_len=760 verified=True
+ADDR arbitrum 0xd6fcfbcfcbec85f137aa505f283d9a0e80c8b135 native=0 nonce=0 tokens={'USDC': 0, 'USDCe': 0, 'USDT': 0, 'WETH': 0, 'DAI': 0, 'WBTC': 0}
+ADDR arbitrum 0xf0d8d5a7df628b065eaaa5a9680b9847d5925d72 native=0 nonce=0 tokens={'USDC': 0, 'USDCe': 0, 'USDT': 0, 'WETH': 0, 'DAI': 0, 'WBTC': 0}
+ADDR arbitrum 0xb50c45bf47829cf0ee5cce2f3a62ce3ddbcd3d6c native=0 nonce=0 tokens={'USDC': 0, 'USDCe': 0, 'USDT': 0, 'WETH': 0, 'DAI': 0, 'WBTC': 0}
+ADDR arbitrum 0xc3785068861f7188a5ae74877223e8df8fa4b37a native=0 nonce=0 tokens={'USDC': 0, 'USDCe': 0, 'USDT': 0, 'WETH': 0, 'DAI': 0, 'WBTC': 0}
+ADDR arbitrum 0x218cd6e4e6e1f2fe1e90a08bb2691b2ca14f10c0 native=0 nonce=0 tokens={'USDC': 0, 'USDCe': 0, 'USDT': 0, 'WETH': 0, 'DAI': 0, 'WBTC': 0}
+ADDR arbitrum 0x26fb61a864c758ae9fba027a96010480658385b9 native=0 nonce=0 tokens={'USDC': 0, 'USDCe': 0, 'USDT': 0, 'WETH': 0, 'DAI': 0, 'WBTC': 0}
+CHAIN_HOST optimism chainId=10 host=https://optimism-rpc.publicnode.com
+TOKEN optimism USDC 0x0b2C639c533813f4Aa9D7837CAf62653d097Ff85 code_len=1852 verified=True
+TOKEN optimism USDCe 0x7F5c764cBc14f9669B88837ca1490cCa17c31607 code_len=14725 verified=True
+TOKEN optimism USDT 0x94b008aA00579c1307B0EF2c499aD98a8ce58e58 code_len=6774 verified=True
+TOKEN optimism WETH 0x4200000000000000000000000000000000000006 code_len=2041 verified=True
+TOKEN optimism DAI 0xDA10009cBd5D07dd0CeCc66161FC93D7c9000da1 code_len=4782 verified=True
+TOKEN optimism WBTC 0x68f180fcCe6836688e908BDa7FCD777d4d9c3531 code_len=0 verified=False
+ADDR optimism 0xd6fcfbcfcbec85f137aa505f283d9a0e80c8b135 native=0 nonce=0 tokens={'USDC': 0, 'USDCe': 0, 'USDT': 0, 'WETH': 0, 'DAI': 0, 'WBTC': None}
+ADDR optimism 0xf0d8d5a7df628b065eaaa5a9680b9847d5925d72 native=0 nonce=0 tokens={'USDC': 0, 'USDCe': 0, 'USDT': 0, 'WETH': 0, 'DAI': 0, 'WBTC': None}
+ADDR optimism 0xb50c45bf47829cf0ee5cce2f3a62ce3ddbcd3d6c native=0 nonce=0 tokens={'USDC': 0, 'USDCe': 0, 'USDT': 0, 'WETH': 0, 'DAI': 0, 'WBTC': None}
+ADDR optimism 0xc3785068861f7188a5ae74877223e8df8fa4b37a native=0 nonce=0 tokens={'USDC': 0, 'USDCe': 0, 'USDT': 0, 'WETH': 0, 'DAI': 0, 'WBTC': None}
+ADDR optimism 0x218cd6e4e6e1f2fe1e90a08bb2691b2ca14f10c0 native=0 nonce=0 tokens={'USDC': 0, 'USDCe': 0, 'USDT': 0, 'WETH': 0, 'DAI': 0, 'WBTC': None}
+ADDR optimism 0x26fb61a864c758ae9fba027a96010480658385b9 native=0 nonce=0 tokens={'USDC': 0, 'USDCe': 0, 'USDT': 0, 'WETH': 0, 'DAI': 0, 'WBTC': None}
+CHAIN_HOST polygon chainId=137 host=https://polygon-bor-rpc.publicnode.com
+TOKEN polygon USDC 0x3c499c542cEF5E3811e1192ce70d8cC03d5c3359 code_len=1852 verified=True
+TOKEN polygon USDCe 0x2791Bca1f2de4661ED88A30C99A7a9449Aa84174 code_len=2037 verified=True
+TOKEN polygon USDT 0xc2132D05D31c914a87C6611C10748AEb04B58e8F code_len=2949 verified=True
+TOKEN polygon WETH 0x7ceB23fD6bC0adD59E62ac25578270cFf1b9f619 code_len=12443 verified=True
+TOKEN polygon DAI 0x8f3Cf7ad23Cd3CaDbD9735AFf958023239c6A063 code_len=2949 verified=True
+TOKEN polygon WBTC 0x1BFD67037B42Cf73acF2047067bd4F2C47D9BfD6 code_len=2949 verified=True
+ADDR polygon 0xd6fcfbcfcbec85f137aa505f283d9a0e80c8b135 native=0 nonce=0 tokens={'USDC': 0, 'USDCe': 0, 'USDT': 0, 'WETH': 0, 'DAI': 0, 'WBTC': 0}
+ADDR polygon 0xf0d8d5a7df628b065eaaa5a9680b9847d5925d72 native=0 nonce=0 tokens={'USDC': 0, 'USDCe': 0, 'USDT': 0, 'WETH': 0, 'DAI': 0, 'WBTC': 0}
+ADDR polygon 0xb50c45bf47829cf0ee5cce2f3a62ce3ddbcd3d6c native=0 nonce=0 tokens={'USDC': 0, 'USDCe': 0, 'USDT': 0, 'WETH': 0, 'DAI': 0, 'WBTC': 0}
+ADDR polygon 0xc3785068861f7188a5ae74877223e8df8fa4b37a native=0 nonce=0 tokens={'USDC': 0, 'USDCe': 0, 'USDT': 0, 'WETH': 0, 'DAI': 0, 'WBTC': 0}
+ADDR polygon 0x218cd6e4e6e1f2fe1e90a08bb2691b2ca14f10c0 native=0 nonce=0 tokens={'USDC': 0, 'USDCe': 0, 'USDT': 0, 'WETH': 0, 'DAI': 0, 'WBTC': 0}
+ADDR polygon 0x26fb61a864c758ae9fba027a96010480658385b9 native=0 nonce=0 tokens={'USDC': 0, 'USDCe': 0, 'USDT': 0, 'WETH': 0, 'DAI': 0, 'WBTC': 0}
+CHAIN_HOST bsc chainId=56 host=https://bsc-rpc.publicnode.com
+TOKEN bsc USDC 0x8AC76a51cc950d9822D68b83fE1Ad97B32Cd580d code_len=1596 verified=True
+TOKEN bsc USDT 0x55d398326f99059fF775485246999027B3197955 code_len=4413 verified=True
+TOKEN bsc WETH 0x2170Ed0880ac9A755fd29B2688956BD959F933F8 code_len=4413 verified=True
+TOKEN bsc WBNB 0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c code_len=3124 verified=True
+TOKEN bsc DAI 0x1AF3F329e8BE154074D8769D1FFa4eE058B1DBc3 code_len=4413 verified=True
+TOKEN bsc BTCB 0x7130d2A12B9BCbFAe4f2634d864A1Ee1Ce3Ead9c code_len=4413 verified=True
+ADDR bsc 0xd6fcfbcfcbec85f137aa505f283d9a0e80c8b135 native=0 nonce=0 tokens={'USDC': 0, 'USDT': 0, 'WETH': 0, 'WBNB': 0, 'DAI': 0, 'BTCB': 0}
+ADDR bsc 0xf0d8d5a7df628b065eaaa5a9680b9847d5925d72 native=0 nonce=0 tokens={'USDC': 0, 'USDT': 0, 'WETH': 0, 'WBNB': 0, 'DAI': 0, 'BTCB': 0}
+ADDR bsc 0xb50c45bf47829cf0ee5cce2f3a62ce3ddbcd3d6c native=0 nonce=0 tokens={'USDC': 0, 'USDT': 0, 'WETH': 0, 'WBNB': 0, 'DAI': 0, 'BTCB': 0}
+ADDR bsc 0xc3785068861f7188a5ae74877223e8df8fa4b37a native=0 nonce=0 tokens={'USDC': 0, 'USDT': 0, 'WETH': 0, 'WBNB': 0, 'DAI': 0, 'BTCB': 0}
+ADDR bsc 0x218cd6e4e6e1f2fe1e90a08bb2691b2ca14f10c0 native=0 nonce=0 tokens={'USDC': 0, 'USDT': 0, 'WETH': 0, 'WBNB': 0, 'DAI': 0, 'BTCB': 0}
+ADDR bsc 0x26fb61a864c758ae9fba027a96010480658385b9 native=0 nonce=0 tokens={'USDC': 0, 'USDT': 0, 'WETH': 0, 'WBNB': 0, 'DAI': 0, 'BTCB': 0}
+KNOWN_KEY_NONZERO_TOTAL 0
+GH_PUT results-141443/balances_results.json -> 201 sha=41af3d49d91f5a8d8a1989da60008d48e1b7117b
+GH_PUT results-141443/balances_summary.txt -> 201 sha=147130bba3d0816c3488c7a6794749e005ac0d11
+DONE duration_s=22.0
