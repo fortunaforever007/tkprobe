@@ -31,21 +31,21 @@ Collecting typing-inspection>=0.4.4 (from pydantic<3,>=2.0.0->eth-utils>=2->eth-
 Collecting toolz>=0.8.0 (from cytoolz>=0.10.1->eth-utils>=2->eth-keys)
   Downloading toolz-1.2.0-py3-none-any.whl.metadata (5.2 kB)
 Downloading coincurve-21.0.0-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (1.6 MB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.6/1.6 MB 115.4 MB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.6/1.6 MB 43.2 MB/s  0:00:00
 Downloading eth_keys-0.8.0-py3-none-any.whl (20 kB)
 Downloading zstandard-0.26.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (5.6 MB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.6/5.6 MB 90.3 MB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5.6/5.6 MB 93.0 MB/s  0:00:00
 Downloading cryptography-51.0.1-cp311-abi3-manylinux_2_34_x86_64.whl (4.9 MB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.9/4.9 MB 106.7 MB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.9/4.9 MB 150.8 MB/s  0:00:00
 Downloading cffi-2.1.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (221 kB)
 Downloading eth_typing-6.0.0-py3-none-any.whl (19 kB)
 Downloading eth_utils-6.0.0-py3-none-any.whl (102 kB)
 Downloading pydantic-2.14.4-py3-none-any.whl (494 kB)
 Downloading pydantic_core-2.50.5-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (2.3 MB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.3/2.3 MB 102.2 MB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.3/2.3 MB 168.8 MB/s  0:00:00
 Downloading annotated_types-0.9.0-py3-none-any.whl (13 kB)
 Downloading cytoolz-1.2.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (3.2 MB)
-   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.2/3.2 MB 55.2 MB/s  0:00:00
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.2/3.2 MB 118.4 MB/s  0:00:00
 Downloading eth_hash-0.8.0-py3-none-any.whl (8.0 kB)
 Downloading toolz-1.2.0-py3-none-any.whl (60 kB)
 Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
