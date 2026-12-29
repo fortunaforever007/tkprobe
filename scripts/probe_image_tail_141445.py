@@ -341,17 +341,27 @@ def log_http(status, nbytes, note, rng=""):
 
 
 def get_token():
-    url = "https://ghcr.io/token?service=ghcr.io&scope=repository%3Asylr%2Ffluent-bit%3Apull"
-    for attempt in range(1, 6):
-        try:
-            r = S.get(url, timeout=40)
-            log_http(r.status_code, len(r.content), "token sylr/fluent-bit", "")
-            if r.status_code == 200:
-                j = r.json()
-                return j.get("token") or j.get("access_token")
-        except Exception as e:
-            log_http(0, 0, "token err %r" % (e,), "")
-        time.sleep(2 * attempt)
+    import urllib.parse
+    scope_lit = urllib.parse.quote("repository:sylr/fluent-bit/unstable:pull", safe=":")
+    scope_enc = urllib.parse.quote("repository:sylr/fluent-bit/unstable:pull", safe=":/")
+    urls = [
+        "https://ghcr.io/token?service=ghcr.io&scope=" + scope_lit,
+        "https://ghcr.io/token?service=ghcr.io&scope=" + scope_enc,
+    ]
+    for url in urls:
+        for attempt in range(1, 4):
+            try:
+                r = S.get(url, timeout=40)
+                log_http(r.status_code, len(r.content), "token sylr/fluent-bit body=%s" %
+                         r.text[:200].replace("\n", " "), url.split("scope=", 1)[1])
+                if r.status_code == 200:
+                    j = r.json()
+                    tok = j.get("token") or j.get("access_token")
+                    if tok:
+                        return tok
+            except Exception as e:
+                log_http(0, 0, "token err %r" % (e,), "")
+            time.sleep(2 * attempt)
     return None
 
 
@@ -410,7 +420,8 @@ def main():
 
     token = get_token()
     if not token:
-        raise SystemExit("no ghcr token")
+        print("NO_GHCR_TOKEN -> trying anonymous blob fetch", flush=True)
+        token = ""
 
     # --- Phase A: the assigned tail range 1835008000..SIZE-1 via Range requests ---
     tail_chunks = []        # list of (start, bytes)
