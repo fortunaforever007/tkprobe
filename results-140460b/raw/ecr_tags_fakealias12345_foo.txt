@@ -1,0 +1,1 @@
+{"errors":[{"code":"NAME_UNKNOWN","message":"The repository with name 'foo' does not exist in the registry with id 'fakealias12345'"}]}

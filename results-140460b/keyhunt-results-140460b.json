@@ -1,0 +1,2888 @@
+{
+ "intent": 140460,
+ "round": 2,
+ "started": "2026-12-29T03:53:55.520620+00:00",
+ "finished": "2026-12-29T03:59:49.456822+00:00",
+ "requests": 125,
+ "records": [
+  {
+   "name": "gitlab_projects_oracle_signer",
+   "url": "https://gitlab.com/api/v4/projects?search=oracle-signer&per_page=100&order_by=star_count",
+   "status": 200,
+   "bytes": 2,
+   "error": null,
+   "content_type": "application/json",
+   "final_url": "https://gitlab.com/api/v4/projects?search=oracle-signer&per_page=100&order_by=star_count",
+   "www_auth": null,
+   "parsed": {
+    "count": 0,
+    "paths": []
+   }
+  },
+  {
+   "name": "gitlab_projects_ORACLE_SIGNER_PRIVATE_KEY",
+   "url": "https://gitlab.com/api/v4/projects?search=ORACLE_SIGNER_PRIVATE_KEY&per_page=100&order_by=star_count",
+   "status": 200,
+   "bytes": 2,
+   "error": null,
+   "content_type": "application/json",
+   "final_url": "https://gitlab.com/api/v4/projects?search=ORACLE_SIGNER_PRIVATE_KEY&per_page=100&order_by=star_count",
+   "www_auth": null,
+   "parsed": {
+    "count": 0,
+    "paths": []
+   }
+  },
+  {
+   "name": "gitlab_projects_artex",
+   "url": "https://gitlab.com/api/v4/projects?search=artex&per_page=100&order_by=star_count",
+   "status": 200,
+   "bytes": 97032,
+   "error": null,
+   "content_type": "application/json",
+   "final_url": "https://gitlab.com/api/v4/projects?search=artex&per_page=100&order_by=star_count",
+   "www_auth": null,
+   "parsed": {
+    "count": 100,
+    "paths": [
+     "GroveGraphics/soartex-grove",
+     "toz12/PublicArtExplorer-deletion_scheduled-69658398",
+     "leelaprasad4648/MPChartExample",
+     "explicitlogic-devsecops/artex",
+     "galmoyal/shopingcartex",
+     "Lesnil/ARTEX",
+     "FreedomDefender/artex-shield",
+     "und3r_b1t/artex",
+     "caaiioo.campos/smartexam",
+     "FermataRest/ARTEX",
+     "SFVII/artex",
+     "llenroc/ARTEX",
+     "1574242600/ARTEX",
+     "X3r0DaySec/ARTEX",
+     "team198720262/ARTEX",
+     "allinu/ARTEX",
+     "imlerrox1/pruefliste_startex",
+     "nhattddm/artex-global",
+     "helpicantchoose1/artex",
+     "momsis/artex-ko",
+     "tianrking/artex-ko",
+     "Ekibunnel/StartExecutableShortcut",
+     "watthikon_tanaka/sparepartexpense-backendpy",
+     "hicuplab/artext",
+     "boatabdullah03/smartexpiry",
+     "foss.global/push.rocks/smartexpose",
+     "smartlegionlab/smartexecutorlib",
+     "PR3Dev22/breadkartextremecomingsoonquestionmark",
+     "simongineer/klartext",
+     "AntonioGCGonzalez/artexpo"
+    ]
+   }
+  },
+  {
+   "name": "gitlab_projects_artex_oracle_signer",
+   "url": "https://gitlab.com/api/v4/projects?search=artex%2Foracle-signer&per_page=100&order_by=star_count",
+   "status": 200,
+   "bytes": 2,
+   "error": null,
+   "content_type": "application/json",
+   "final_url": "https://gitlab.com/api/v4/projects?search=artex%2Foracle-signer&per_page=100&order_by=star_count",
+   "www_auth": null,
+   "parsed": {
+    "count": 0,
+    "paths": []
+   }
+  },
+  {
+   "name": "gitlab_projects_artex_io",
+   "url": "https://gitlab.com/api/v4/projects?search=artex-io&per_page=100&order_by=star_count",
+   "status": 200,
+   "bytes": 2,
+   "error": null,
+   "content_type": "application/json",
+   "final_url": "https://gitlab.com/api/v4/projects?search=artex-io&per_page=100&order_by=star_count",
+   "www_auth": null,
+   "parsed": {
+    "count": 0,
+    "paths": []
+   }
+  },
+  {
+   "name": "gitlab_groups_search_artex",
+   "url": "https://gitlab.com/api/v4/groups?search=artex&per_page=100",
+   "status": 200,
+   "bytes": 19519,
+   "error": null,
+   "content_type": "application/json",
+   "final_url": "https://gitlab.com/api/v4/groups?search=artex&per_page=100",
+   "www_auth": null,
+   "parsed": {
+    "count": 15,
+    "paths": [
+     "artex-development",
+     "artexacta-public",
+     "artex-development/bloxadmin",
+     "smartexlab/external",
+     "smartexpert-secrets",
+     "SmartExpoSystem",
+     "smartex-public",
+     "smartexlab",
+     "zsmartex",
+     "artexdevelopment",
+     "dartex3",
+     "kilartexlxwvxcgu",
+     "klartext-ai",
+     "martexcoin",
+     "solartex1"
+    ]
+   }
+  },
+  {
+   "name": "gitlab_users_search_artex",
+   "url": "https://gitlab.com/api/v4/users?search=artex&per_page=100",
+   "status": 403,
+   "bytes": 68,
+   "error": null,
+   "content_type": "application/json",
+   "final_url": "https://gitlab.com/api/v4/users?search=artex&per_page=100",
+   "www_auth": null,
+   "parsed": {
+    "count": null,
+    "usernames": null
+   }
+  },
+  {
+   "name": "gitlab_websearch_ORACLE_SIGNER_PRIVATE_KEY",
+   "url": "https://gitlab.com/search?search=ORACLE_SIGNER_PRIVATE_KEY&scope=blobs",
+   "status": 403,
+   "bytes": 5239,
+   "error": null,
+   "content_type": "text/html; charset=UTF-8",
+   "final_url": "https://gitlab.com/users/sign_in",
+   "www_auth": null,
+   "parsed": {
+    "html_len": 5239,
+    "mentions_oracle_signer": 0
+   }
+  },
+  {
+   "name": "gitlab_websearch_oracle_signer",
+   "url": "https://gitlab.com/search?search=oracle-signer&scope=blobs",
+   "status": 403,
+   "bytes": 5239,
+   "error": null,
+   "content_type": "text/html; charset=UTF-8",
+   "final_url": "https://gitlab.com/users/sign_in",
+   "www_auth": null,
+   "parsed": {
+    "html_len": 5239,
+    "mentions_oracle_signer": 0
+   }
+  },
+  {
+   "name": "gitee_search_ORACLE_SIGNER_PRIVATE_KEY",
+   "url": "https://search.gitee.com/?q=ORACLE_SIGNER_PRIVATE_KEY&type=code",
+   "status": 405,
+   "bytes": 797,
+   "error": null,
+   "content_type": "text/html; charset=utf-8",
+   "final_url": "https://so.gitee.com/?q=ORACLE_SIGNER_PRIVATE_KEY&type=code",
+   "www_auth": null,
+   "parsed": {
+    "html_len": 779,
+    "captcha": true,
+    "artex_mentions": 0
+   }
+  },
+  {
+   "name": "gitee_search_ORACLE_SIGNER_KEYSTORE_JSON",
+   "url": "https://search.gitee.com/?q=ORACLE_SIGNER_KEYSTORE_JSON&type=code",
+   "status": 405,
+   "bytes": 797,
+   "error": null,
+   "content_type": "text/html; charset=utf-8",
+   "final_url": "https://so.gitee.com/?q=ORACLE_SIGNER_KEYSTORE_JSON&type=code",
+   "www_auth": null,
+   "parsed": {
+    "html_len": 779,
+    "captcha": true,
+    "artex_mentions": 0
+   }
+  },
+  {
+   "name": "gitee_search_oracle_signer_production",
+   "url": "https://search.gitee.com/?q=oracle-signer-production&type=code",
+   "status": 405,
+   "bytes": 797,
+   "error": null,
+   "content_type": "text/html; charset=utf-8",
+   "final_url": "https://so.gitee.com/?q=oracle-signer-production&type=code",
+   "www_auth": null,
+   "parsed": {
+    "html_len": 779,
+    "captcha": true,
+    "artex_mentions": 0
+   }
+  },
+  {
+   "name": "gitee_search_oracle_signer",
+   "url": "https://search.gitee.com/?q=oracle-signer&type=code",
+   "status": 405,
+   "bytes": 797,
+   "error": null,
+   "content_type": "text/html; charset=utf-8",
+   "final_url": "https://so.gitee.com/?q=oracle-signer&type=code",
+   "www_auth": null,
+   "parsed": {
+    "html_len": 779,
+    "captcha": true,
+    "artex_mentions": 0
+   }
+  },
+  {
+   "name": "gitee_search_artex",
+   "url": "https://search.gitee.com/?q=artex&type=code",
+   "status": 405,
+   "bytes": 797,
+   "error": null,
+   "content_type": "text/html; charset=utf-8",
+   "final_url": "https://so.gitee.com/?q=artex&type=code",
+   "www_auth": null,
+   "parsed": {
+    "html_len": 779,
+    "captcha": true,
+    "artex_mentions": 0
+   }
+  },
+  {
+   "name": "gitee_api_search_repos2_oracle-signer",
+   "url": "https://gitee.com/api/v5/search/repositories?q=oracle-signer&per_page=20",
+   "status": 200,
+   "bytes": 2,
+   "error": null,
+   "content_type": "application/json",
+   "final_url": "https://gitee.com/api/v5/search/repositories?q=oracle-signer&per_page=20",
+   "www_auth": null,
+   "parsed": {
+    "body_head": "[]"
+   }
+  },
+  {
+   "name": "gitee_api_search_repos2_artex",
+   "url": "https://gitee.com/api/v5/search/repositories?q=artex&per_page=20",
+   "status": 200,
+   "bytes": 2,
+   "error": null,
+   "content_type": "application/json",
+   "final_url": "https://gitee.com/api/v5/search/repositories?q=artex&per_page=20",
+   "www_auth": null,
+   "parsed": {
+    "body_head": "[]"
+   }
+  },
+  {
+   "name": "ghcr_v2_ping",
+   "url": "https://ghcr.io/v2/",
+   "status": 401,
+   "bytes": 73,
+   "error": null,
+   "content_type": "application/json",
+   "final_url": "https://ghcr.io/v2/",
+   "www_auth": "Bearer realm=\"https://ghcr.io/token\",service=\"ghcr.io\",scope=\"repository:user/image:pull\"",
+   "parsed": {
+    "www_auth": "Bearer realm=\"https://ghcr.io/token\",service=\"ghcr.io\",scope=\"repository:user/image:pull\""
+   }
+  },
+  {
+   "name": "ghcr_ctrl_token",
+   "url": "https://ghcr.io/token?service=ghcr.io&scope=repository:actions/actions-runner:pull",
+   "status": 200,
+   "bytes": 73,
+   "error": null,
+   "content_type": "application/json",
+   "final_url": "https://ghcr.io/token?service=ghcr.io&scope=repository:actions/actions-runner:pull",
+   "www_auth": null,
+   "parsed": {
+    "has_token": true,
+    "keys": [
+     "token"
+    ],
+    "body_head": "{\"token\":\"djE6YWN0aW9ucy9hY3Rpb25zLXJ1bm5lcjoxNzk4NTE2NDcyNDY4NDg4NTM0\"}\n"
+   }
+  },
+  {
+   "name": "ghcr_ctrl_tags",
+   "url": "https://ghcr.io/v2/actions/actions-runner/tags/list",
+   "status": 200,
+   "bytes": 2482,
+   "error": null,
+   "content_type": "application/json",
+   "final_url": "https://ghcr.io/v2/actions/actions-runner/tags/list",
+   "www_auth": null,
+   "parsed": {
+    "body": {
+     "name": "actions/actions-runner",
+     "tags": [
+      "2.299.1",
+      "latest",
+      "2.300.0",
+      "2.300.1",
+      "2.300.2",
+      "2.301.0",
+      "2.301.1",
+      "2.302.0",
+      "2.302.1",
+      "2.303.0",
+      "2.304.0",
+      "2.305.0",
+      "2.306.0",
+      "2.304.1",
+      "2.307.0",
+      "2.307.1",
+      "2.308.0",
+      "2.309.0",
+      "2.310.0",
+      "2.310.1",
+      "2.310.2",
+      "2.311.0",
+      "2.312.0",
+      "2.313.0",
+      "2.314.0",
+      "2.314.1",
+      "2.315.0",
+      "2.316.0",
+      "2.316.1",
+      "2.317.0",
+      "2.318.0",
+      "2.319.0",
+      "2.319.1",
+      "2.320.0",
+      "2.321.0",
+      "2.322.0",
+      "2.323.0",
+      "sha256-831a2607a2618e4b79d9323b4c72330f3861768a061c2b92a845e9d214d80e5b",
+      "2.324.0",
+      "sha256-e03b4550955d539604233352ba27cd095a880b906400bb9283f1ee4b061e21bb",
+      "2.325.0",
+      "sha256-deb54a88ead0a86beedec6ac949e8b28f77478835b9c6434ccc237390a6e3e4f",
+      "2.326.0",
+      "sha256-9c3383600872325f21951a0a1a8ae640361ff5e1abdf1f2900de8ba1cfd915e9",
+      "2.327.0",
+      "sha256-224357e7a67672ca0f7c48c2c5a4e576950bdeff15c06fb3a8313104160a79fa",
+      "2.327.1",
+      "sha256-551dc313e6b6ef1ca7b9594d8090a7a6cc7aeb663f1079ba2fec07e9158f3259",
+      "2.328.0",
+      "sha256-db0dcae6d28559e54277755a33aba7d0665f255b3bd2a66cdc5e132712f155e0",
+      "2.329.0",
+      "sha256-75599cd393958a52142f489a160123f5b9b21605a40609696deb13d49867d53f",
+      "2.330.0",
+      "sha256-25e5339f41c8511899dff6d9d1ee3d29d0aaca085f24b967f486e153e4368cc6",
+      "sha256-ee54ad8776606f29434f159196529b7b9c83c0cb9195c1ff5a7817e7e570dcfe",
+      "2.331.0",
+      "sha256-dced476aa42703ebd9aafc295ce52f160989c4528e831fc3be2aef83a1b3f6da",
+      "2.332.0",
+      "sha256-8c3f5970b8ceb90cbd3e89b80c6806bb74d9c31686e9177c743323a4539d12f5",
+      "2.333.0",
+      "sha256-1ad983536759ceec39ed75a2c8f007ca8c37b66eee35ed86f13623b29a4db97d",
+      "2.333.1",
+      "sha256-b57864c9fcda15ea4a270446aa9cfb108b819a26f6e71fc515f6caf6c27989c6",
+      "2.334.0",
+      "sha256-b6614fce332517f74d0a76e7c762fb08e4f2ff13dcf333183397c8a5725b6e8e",
+      "2.335.0",
+      "sha256-ccdcb5f6ad3ff02cda20d47544b9bc335b9d555b535fb3556da83e823652a8b4",
+      "2.335.1",
+      "sha256-08c30b0a7105f64bddfc485d2487a22aa03932a791402393352fdf674bda2c29",
+      "2.336.0",
+      "sha256-0cfdcc701ce933c6d243c6b0b2da767366dc9f2e99961d4c3754b0b78084cdda",
+      "2.337.0",
+      "sha256-e5496277be5d09bc968b3d64911b74e219ac4a3f2edce956a3ecf9271bea1ef4",
+      "2.338.0",
+      "sha256-4ffadc0002b2581327e06101fc8c06cd189232baf79fe561fac9caeb76f5e807",
+      "2.338.1",
+      "sha256-e275409999c37162649aa050ca573f03eab2eabcb3a1e7fcc47548de6b4f9690",
+      "2.338.2",
+      "sha256-759a1d94a15b05941aba5196974ff43fe15b4cbba29b694b35cbc32a1166b232",
+      "sha256-6d0b2d80d80f143f77dcb676e50920100bbb547e39e883454d57f45ab8c31300",
+      "2.339.0",
+      "sha256-10b27a808cadac719f97ba54e0aad3f97de2809fae33a9d7c0e7173147952359",
+      "2.339.1",
+      "sha256-c42d2486c3e48af611257202bf1616cceaa916d5b56d5a1c84a5a138d206e84f"
+     ]
+    }
+   }
+  },
+  {
+   "name": "ghcr_ctrl_manifest_2.299.1",
+   "url": "https://ghcr.io/v2/actions/actions-runner/manifests/2.299.1",
+   "status": 200,
+   "bytes": 1161,
+   "error": null,
+   "content_type": "application/vnd.docker.distribution.manifest.v2+json",
+   "final_url": "https://ghcr.io/v2/actions/actions-runner/manifests/2.299.1",
+   "www_auth": null
+  },
+  {
+   "name": "ghcr_ctrl_config_2.299.1",
+   "url": "https://ghcr.io/v2/actions/actions-runner/blobs/sha256:40849eb83e00070a873131a747b0eca8dd865b26837b9d6a2b734e970c7e0661",
+   "status": 200,
+   "bytes": 2182,
+   "error": null,
+   "content_type": "application/octet-stream",
+   "final_url": "https://pkg-containers.githubusercontent.com/ghcr1/blobs/sha256:40849eb83e00070a873131a747b0eca8dd865b26837b9d6a2b734e970c7e0661?se=2026-12-29T04%3A00%3A00Z&sig=0VXnT0nYcQ93LxR2%2FUYw8DT667MmBaRNEb%2FL538PzK0%3D&ske=2026-12-29T17%3A47%3A17Z&skoid=fb3d2a07-ec6c-4fe4-aced-9efe0fd2fe1a&sks=b&skt=2026-12-28T17%3A47%3A17Z&sktid=398a6654-997b-47e9-b12b-9515b896b4de&skv=2025-01-05&sp=r&spr=https&sr=b&sv=2025-01-05&hmac=80d611d9805fc081571749bf78b8ba54458b276a901f78ba583bac30e3a22bbe",
+   "www_auth": null
+  },
+  {
+   "name": "ghcr_ctrl_manifest_latest",
+   "url": "https://ghcr.io/v2/actions/actions-runner/manifests/latest",
+   "status": 200,
+   "bytes": 1609,
+   "error": null,
+   "content_type": "application/vnd.oci.image.index.v1+json",
+   "final_url": "https://ghcr.io/v2/actions/actions-runner/manifests/latest",
+   "www_auth": null
+  },
+  {
+   "name": "ghcr2_artex_io_oracle_signer_token",
+   "url": "https://ghcr.io/token?service=ghcr.io&scope=repository:artex-io/oracle-signer:pull",
+   "status": 403,
+   "bytes": 86,
+   "error": null,
+   "content_type": "application/json",
+   "final_url": "https://ghcr.io/token?service=ghcr.io&scope=repository:artex-io/oracle-signer:pull",
+   "www_auth": null,
+   "parsed": {
+    "has_token": false,
+    "keys": [
+     "errors"
+    ],
+    "body_head": "{\"errors\":[{\"code\":\"DENIED\",\"message\":\"requested access to the resource is denied\"}]}\n"
+   }
+  },
+  {
+   "name": "ghcr2_artex_io_oracle_signer_tags",
+   "url": "https://ghcr.io/v2/artex-io/oracle-signer/tags/list",
+   "status": 401,
+   "bytes": 73,
+   "error": null,
+   "content_type": "application/json",
+   "final_url": "https://ghcr.io/v2/artex-io/oracle-signer/tags/list",
+   "www_auth": "Bearer realm=\"https://ghcr.io/token\",service=\"ghcr.io\",scope=\"repository:artex-io/oracle-signer:pull\"",
+   "parsed": {
+    "body": {
+     "errors": [
+      {
+       "code": "UNAUTHORIZED",
+       "message": "authentication required"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "name": "ghcr2_artex_oracle_signer_token",
+   "url": "https://ghcr.io/token?service=ghcr.io&scope=repository:artex/oracle-signer:pull",
+   "status": 403,
+   "bytes": 86,
+   "error": null,
+   "content_type": "application/json",
+   "final_url": "https://ghcr.io/token?service=ghcr.io&scope=repository:artex/oracle-signer:pull",
+   "www_auth": null,
+   "parsed": {
+    "has_token": false,
+    "keys": [
+     "errors"
+    ],
+    "body_head": "{\"errors\":[{\"code\":\"DENIED\",\"message\":\"requested access to the resource is denied\"}]}\n"
+   }
+  },
+  {
+   "name": "ghcr2_artex_oracle_signer_tags",
+   "url": "https://ghcr.io/v2/artex/oracle-signer/tags/list",
+   "status": 401,
+   "bytes": 73,
+   "error": null,
+   "content_type": "application/json",
+   "final_url": "https://ghcr.io/v2/artex/oracle-signer/tags/list",
+   "www_auth": "Bearer realm=\"https://ghcr.io/token\",service=\"ghcr.io\",scope=\"repository:artex/oracle-signer:pull\"",
+   "parsed": {
+    "body": {
+     "errors": [
+      {
+       "code": "UNAUTHORIZED",
+       "message": "authentication required"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "name": "ghcr2_artexio_oracle_signer_token",
+   "url": "https://ghcr.io/token?service=ghcr.io&scope=repository:artexio/oracle-signer:pull",
+   "status": 403,
+   "bytes": 86,
+   "error": null,
+   "content_type": "application/json",
+   "final_url": "https://ghcr.io/token?service=ghcr.io&scope=repository:artexio/oracle-signer:pull",
+   "www_auth": null,
+   "parsed": {
+    "has_token": false,
+    "keys": [
+     "errors"
+    ],
+    "body_head": "{\"errors\":[{\"code\":\"DENIED\",\"message\":\"requested access to the resource is denied\"}]}\n"
+   }
+  },
+  {
+   "name": "ghcr2_artexio_oracle_signer_tags",
+   "url": "https://ghcr.io/v2/artexio/oracle-signer/tags/list",
+   "status": 401,
+   "bytes": 73,
+   "error": null,
+   "content_type": "application/json",
+   "final_url": "https://ghcr.io/v2/artexio/oracle-signer/tags/list",
+   "www_auth": "Bearer realm=\"https://ghcr.io/token\",service=\"ghcr.io\",scope=\"repository:artexio/oracle-signer:pull\"",
+   "parsed": {
+    "body": {
+     "errors": [
+      {
+       "code": "UNAUTHORIZED",
+       "message": "authentication required"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "name": "ghcr2_artex_oracle_signer_token",
+   "url": "https://ghcr.io/token?service=ghcr.io&scope=repository:artex/oracle_signer:pull",
+   "status": 403,
+   "bytes": 86,
+   "error": null,
+   "content_type": "application/json",
+   "final_url": "https://ghcr.io/token?service=ghcr.io&scope=repository:artex/oracle_signer:pull",
+   "www_auth": null,
+   "parsed": {
+    "has_token": false,
+    "keys": [
+     "errors"
+    ],
+    "body_head": "{\"errors\":[{\"code\":\"DENIED\",\"message\":\"requested access to the resource is denied\"}]}\n"
+   }
+  },
+  {
+   "name": "ghcr2_artex_oracle_signer_tags",
+   "url": "https://ghcr.io/v2/artex/oracle_signer/tags/list",
+   "status": 401,
+   "bytes": 73,
+   "error": null,
+   "content_type": "application/json",
+   "final_url": "https://ghcr.io/v2/artex/oracle_signer/tags/list",
+   "www_auth": "Bearer realm=\"https://ghcr.io/token\",service=\"ghcr.io\",scope=\"repository:artex/oracle_signer:pull\"",
+   "parsed": {
+    "body": {
+     "errors": [
+      {
+       "code": "UNAUTHORIZED",
+       "message": "authentication required"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "name": "ghcr2_artex_io_artex_token",
+   "url": "https://ghcr.io/token?service=ghcr.io&scope=repository:artex-io/artex:pull",
+   "status": 403,
+   "bytes": 86,
+   "error": null,
+   "content_type": "application/json",
+   "final_url": "https://ghcr.io/token?service=ghcr.io&scope=repository:artex-io/artex:pull",
+   "www_auth": null,
+   "parsed": {
+    "has_token": false,
+    "keys": [
+     "errors"
+    ],
+    "body_head": "{\"errors\":[{\"code\":\"DENIED\",\"message\":\"requested access to the resource is denied\"}]}\n"
+   }
+  },
+  {
+   "name": "ghcr2_artex_io_artex_tags",
+   "url": "https://ghcr.io/v2/artex-io/artex/tags/list",
+   "status": 401,
+   "bytes": 73,
+   "error": null,
+   "content_type": "application/json",
+   "final_url": "https://ghcr.io/v2/artex-io/artex/tags/list",
+   "www_auth": "Bearer realm=\"https://ghcr.io/token\",service=\"ghcr.io\",scope=\"repository:artex-io/artex:pull\"",
+   "parsed": {
+    "body": {
+     "errors": [
+      {
+       "code": "UNAUTHORIZED",
+       "message": "authentication required"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "name": "ecr_token_amazonlinux_amazonlinux",
+   "url": "https://public.ecr.aws/token/?service=public.ecr.aws&scope=repository:amazonlinux/amazonlinux:pull",
+   "status": 200,
+   "bytes": 1573,
+   "error": null,
+   "content_type": "application/json; charset=utf-8",
+   "final_url": "https://public.ecr.aws/token/?service=public.ecr.aws&scope=repository:amazonlinux/amazonlinux:pull",
+   "www_auth": null,
+   "parsed": {
+    "has_token": true,
+    "body_head": "{\"token\":\"eyJwYXlsb2FkIjoiOFF5MUNVMmVBT3lKRTVuS2oyR05iMUkyM2hBTkpiZVhUREJtak1vRXl1bUZaTitVUzNsbjNnT29xWkpaMXpxRDZqNy9ZQU"
+   }
+  },
+  {
+   "name": "ecr_tags_amazonlinux_amazonlinux",
+   "url": "https://public.ecr.aws/v2/amazonlinux/amazonlinux/tags/list",
+   "status": 200,
+   "bytes": 21264,
+   "error": null,
+   "content_type": "text/plain; charset=utf-8",
+   "final_url": "https://public.ecr.aws/v2/amazonlinux/amazonlinux/tags/list",
+   "www_auth": null,
+   "parsed": {
+    "body_head": "{\"name\":\"amazonlinux/amazonlinux\",\"tags\":[\"2023.12.20261218.1\",\"2023.8.20250808.1\",\"2018.03.0.20211001.0\",\"2.0.20251014.0-amd64\",\"2.0.20261013.0\",\"2.0.20240223.0-amd64\",\"2.0.20261127.0-amd64\",\"2.0.20221004.0-arm64v8\",\"2023.11.20260514.0\",\"2023.8.2025"
+   }
+  },
+  {
+   "name": "ecr_manifest_amazonlinux_amazonlinux",
+   "url": "https://public.ecr.aws/v2/amazonlinux/amazonlinux/manifests/2023.12.20261218.1",
+   "status": 200,
+   "bytes": 770,
+   "error": null,
+   "content_type": "application/vnd.docker.distribution.manifest.list.v2+json",
+   "final_url": "https://public.ecr.aws/v2/amazonlinux/amazonlinux/manifests/2023.12.20261218.1",
+   "www_auth": null
+  },
+  {
+   "name": "ecr_token_artex_oracle_signer",
+   "url": "https://public.ecr.aws/token/?service=public.ecr.aws&scope=repository:artex/oracle-signer:pull",
+   "status": 200,
+   "bytes": 1621,
+   "error": null,
+   "content_type": "application/json; charset=utf-8",
+   "final_url": "https://public.ecr.aws/token/?service=public.ecr.aws&scope=repository:artex/oracle-signer:pull",
+   "www_auth": null,
+   "parsed": {
+    "has_token": true,
+    "body_head": "{\"token\":\"eyJwYXlsb2FkIjoiNklxWEY4MWVraUNLVDVWdVp0QlZtY1BMVUNlRkZ3TnFTcEhmOGEzdTF0eEdtMEhqVEx1V0tCbFRFK0kyMVVQS1NiSGhvSH"
+   }
+  },
+  {
+   "name": "ecr_tags_artex_oracle_signer",
+   "url": "https://public.ecr.aws/v2/artex/oracle-signer/tags/list",
+   "status": 404,
+   "bytes": 137,
+   "error": null,
+   "content_type": "application/json; charset=utf-8",
+   "final_url": "https://public.ecr.aws/v2/artex/oracle-signer/tags/list",
+   "www_auth": null,
+   "parsed": {
+    "body_head": "{\"errors\":[{\"code\":\"NAME_UNKNOWN\",\"message\":\"The repository with name 'oracle-signer' does not exist in the registry with id 'artex'\"}]}\n"
+   }
+  },
+  {
+   "name": "ecr_token_artex_oracle_signer",
+   "url": "https://public.ecr.aws/token/?service=public.ecr.aws&scope=repository:artex/oracle_signer:pull",
+   "status": 200,
+   "bytes": 1573,
+   "error": null,
+   "content_type": "application/json; charset=utf-8",
+   "final_url": "https://public.ecr.aws/token/?service=public.ecr.aws&scope=repository:artex/oracle_signer:pull",
+   "www_auth": null,
+   "parsed": {
+    "has_token": true,
+    "body_head": "{\"token\":\"eyJwYXlsb2FkIjoiZXB2SUdmWlRYV2I3cjQ4dTJYcXFpYk9KcEY1ZThvNlBtRkhyUXA0MFFjcCtNZkJyT0xmUXloZUhFQjJtU012aUkvK01ndz"
+   }
+  },
+  {
+   "name": "ecr_tags_artex_oracle_signer",
+   "url": "https://public.ecr.aws/v2/artex/oracle_signer/tags/list",
+   "status": 404,
+   "bytes": 137,
+   "error": null,
+   "content_type": "application/json; charset=utf-8",
+   "final_url": "https://public.ecr.aws/v2/artex/oracle_signer/tags/list",
+   "www_auth": null,
+   "parsed": {
+    "body_head": "{\"errors\":[{\"code\":\"NAME_UNKNOWN\",\"message\":\"The repository with name 'oracle_signer' does not exist in the registry with id 'artex'\"}]}\n"
+   }
+  },
+  {
+   "name": "ecr_token_artex_io_oracle_signer",
+   "url": "https://public.ecr.aws/token/?service=public.ecr.aws&scope=repository:artex-io/oracle-signer:pull",
+   "status": 200,
+   "bytes": 1593,
+   "error": null,
+   "content_type": "application/json; charset=utf-8",
+   "final_url": "https://public.ecr.aws/token/?service=public.ecr.aws&scope=repository:artex-io/oracle-signer:pull",
+   "www_auth": null,
+   "parsed": {
+    "has_token": true,
+    "body_head": "{\"token\":\"eyJwYXlsb2FkIjoiYVUvdHdTTGNncFptYzk5dVpyYVZjczlpVkZabjcwU1VQNUNjbXZIOXhwUjNsS0NUeUdXK0sxNUd3NlJ2Z0dlWVE1Nzg4MU"
+   }
+  },
+  {
+   "name": "ecr_tags_artex_io_oracle_signer",
+   "url": "https://public.ecr.aws/v2/artex-io/oracle-signer/tags/list",
+   "status": 404,
+   "bytes": 140,
+   "error": null,
+   "content_type": "application/json; charset=utf-8",
+   "final_url": "https://public.ecr.aws/v2/artex-io/oracle-signer/tags/list",
+   "www_auth": null,
+   "parsed": {
+    "body_head": "{\"errors\":[{\"code\":\"NAME_UNKNOWN\",\"message\":\"The repository with name 'oracle-signer' does not exist in the registry with id 'artex-io'\"}]}\n"
+   }
+  },
+  {
+   "name": "ecr_token_fakealias12345_foo",
+   "url": "https://public.ecr.aws/token/?service=public.ecr.aws&scope=repository:fakealias12345/foo:pull",
+   "status": 200,
+   "bytes": 1577,
+   "error": null,
+   "content_type": "application/json; charset=utf-8",
+   "final_url": "https://public.ecr.aws/token/?service=public.ecr.aws&scope=repository:fakealias12345/foo:pull",
+   "www_auth": null,
+   "parsed": {
+    "has_token": true,
+    "body_head": "{\"token\":\"eyJwYXlsb2FkIjoicFRYUTN1c1FuNUpvZDQxL2d2SlhQOGVjVE9MUU5VcjR2VlM4VWxZVG90NHM2REpXdUtRZGVwaUxGRXM1bEJKMGJURTI1bm"
+   }
+  },
+  {
+   "name": "ecr_tags_fakealias12345_foo",
+   "url": "https://public.ecr.aws/v2/fakealias12345/foo/tags/list",
+   "status": 404,
+   "bytes": 136,
+   "error": null,
+   "content_type": "application/json; charset=utf-8",
+   "final_url": "https://public.ecr.aws/v2/fakealias12345/foo/tags/list",
+   "www_auth": null,
+   "parsed": {
+    "body_head": "{\"errors\":[{\"code\":\"NAME_UNKNOWN\",\"message\":\"The repository with name 'foo' does not exist in the registry with id 'fakealias12345'\"}]}\n"
+   }
+  },
+  {
+   "name": "ecr_token_artex_definitely_no_such_repo_140460",
+   "url": "https://public.ecr.aws/token/?service=public.ecr.aws&scope=repository:artex/definitely-no-such-repo-140460:pull",
+   "status": 200,
+   "bytes": 1557,
+   "error": null,
+   "content_type": "application/json; charset=utf-8",
+   "final_url": "https://public.ecr.aws/token/?service=public.ecr.aws&scope=repository:artex/definitely-no-such-repo-140460:pull",
+   "www_auth": null,
+   "parsed": {
+    "has_token": true,
+    "body_head": "{\"token\":\"eyJwYXlsb2FkIjoiVDA3TlVnUzVFMlc1OXVzMENvQitKWlBRQlV4SytDeWhPSWxiTXA5YmpwRjNjS3JqaHE4aTdITzBkNnNWWHQ5ZnBiOFEvT1"
+   }
+  },
+  {
+   "name": "ecr_tags_artex_definitely_no_such_repo_140460",
+   "url": "https://public.ecr.aws/v2/artex/definitely-no-such-repo-140460/tags/list",
+   "status": 404,
+   "bytes": 154,
+   "error": null,
+   "content_type": "application/json; charset=utf-8",
+   "final_url": "https://public.ecr.aws/v2/artex/definitely-no-such-repo-140460/tags/list",
+   "www_auth": null,
+   "parsed": {
+    "body_head": "{\"errors\":[{\"code\":\"NAME_UNKNOWN\",\"message\":\"The repository with name 'definitely-no-such-repo-140460' does not exist in the registry with id 'artex'\"}]}\n"
+   }
+  },
+  {
+   "name": "ecr_public_api_describe_repos_https___api_ecr_public_us_east_1_amazonaws_com_",
+   "url": "https://api.ecr-public.us-east-1.amazonaws.com/",
+   "status": 400,
+   "bytes": 89,
+   "error": null,
+   "content_type": "application/x-amz-json-1.1",
+   "final_url": "https://api.ecr-public.us-east-1.amazonaws.com/",
+   "www_auth": null,
+   "parsed": {
+    "body_head": "{\"__type\":\"MissingAuthenticationTokenException\",\"message\":\"Missing Authentication Token\"}"
+   }
+  },
+  {
+   "name": "ecr_public_api_describe_repos_https___api_ecr_public_aws_com_",
+   "url": "https://api.ecr-public.aws.com/",
+   "status": null,
+   "bytes": 0,
+   "error": "ConnectionError: HTTPSConnectionPool(host='api.ecr-public.aws.com', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='api.ecr-public.aws.com', port=443): Failed to resolve 'api.ecr-public.aws.com' ([Err",
+   "content_type": null,
+   "final_url": null,
+   "parsed": {
+    "body_head": ""
+   }
+  },
+  {
+   "name": "dh_token_ctrl",
+   "url": "https://auth.docker.io/token?service=registry.docker.io&scope=repository:library/alpine:pull",
+   "status": 200,
+   "bytes": 5487,
+   "error": null,
+   "content_type": "application/json",
+   "final_url": "https://auth.docker.io/token?service=registry.docker.io&scope=repository:library/alpine:pull",
+   "www_auth": null,
+   "parsed": {
+    "has_token": true
+   }
+  },
+  {
+   "name": "dh_ctrl_alpine_tags",
+   "url": "https://registry-1.docker.io/v2/library/alpine/tags/list",
+   "status": 200,
+   "bytes": 2176,
+   "error": null,
+   "content_type": "application/json",
+   "final_url": "https://registry-1.docker.io/v2/library/alpine/tags/list",
+   "www_auth": null,
+   "parsed": {
+    "tag_count": 236
+   }
+  },
+  {
+   "name": "dockerhub_user_artex",
+   "url": "https://hub.docker.com/v2/users/artex/",
+   "status": 200,
+   "bytes": 262,
+   "error": null,
+   "content_type": "application/json",
+   "final_url": "https://hub.docker.com/v2/users/artex/",
+   "www_auth": null,
+   "parsed": {
+    "body_head": "{\"id\":\"d3ac00883e6a4ad3ab3ce85f493952b7\",\"uuid\":\"d3ac0088-3e6a-4ad3-ab3c-e85f493952b7\",\"username\":\"artex\",\"full_name\":\"\",\"location\":\"\",\"company\":\"\",\"profile_url\":\"\",\"date_joined\":\"2018-01-16T13:11:49."
+   }
+  },
+  {
+   "name": "dockerhub_user_artex-io",
+   "url": "https://hub.docker.com/v2/users/artex-io/",
+   "status": 404,
+   "bytes": 63,
+   "error": null,
+   "content_type": "application/json",
+   "final_url": "https://hub.docker.com/v2/users/artex-io/",
+   "www_auth": null,
+   "parsed": {
+    "body_head": "{\"errinfo\":{\"username\":\"artex-io\"},\"message\":\"User not found\"}\n"
+   }
+  },
+  {
+   "name": "dockerhub_user_artexio",
+   "url": "https://hub.docker.com/v2/users/artexio/",
+   "status": 404,
+   "bytes": 62,
+   "error": null,
+   "content_type": "application/json",
+   "final_url": "https://hub.docker.com/v2/users/artexio/",
+   "www_auth": null,
+   "parsed": {
+    "body_head": "{\"errinfo\":{\"username\":\"artexio\"},\"message\":\"User not found\"}\n"
+   }
+  },
+  {
+   "name": "dockerhub_search2_artex_signer",
+   "url": "https://hub.docker.com/v2/search/repositories/?query=artex%20signer&page_size=50",
+   "status": 200,
+   "bytes": 9280,
+   "error": null,
+   "content_type": "application/json",
+   "final_url": "https://hub.docker.com/v2/search/repositories/?query=artex%20signer&page_size=50",
+   "www_auth": null,
+   "parsed": {
+    "count": 2645,
+    "names": [
+     "docker/dtr-notary-signer",
+     "mirantis/dtr-notary-signer",
+     "goharbor/notary-signer-photon",
+     "docker/image-signer-verifier",
+     "blockstack/stacks-signer",
+     "goharbor/harbor-notary-signer-base",
+     "docker/dtr-notary-signer-s390x",
+     "docker/image-signer-verifier-test",
+     "rancher/goharbor-notary-signer-photon",
+     "notary",
+     "syncfusion/boldbi-designer",
+     "agentcatalog/api-designer",
+     "benderlabs/wrap.signer",
+     "agentcatalog/system-designer",
+     "biocontainers/biosigner",
+     "quantocommons/remote-signer",
+     "syncfusion/boldreports-designer",
+     "digiotech/doc_signer",
+     "signerai/flairnlp-base",
+     "calico/test-signer"
+    ]
+   }
+  },
+  {
+   "name": "dockerhub_search2_artex_oracle",
+   "url": "https://hub.docker.com/v2/search/repositories/?query=artex-oracle&page_size=50",
+   "status": 200,
+   "bytes": 9068,
+   "error": null,
+   "content_type": "application/json",
+   "final_url": "https://hub.docker.com/v2/search/repositories/?query=artex-oracle&page_size=50",
+   "www_auth": null,
+   "parsed": {
+    "count": 14985,
+    "names": [
+     "oraclelinux",
+     "kasmweb/core-oracle-9",
+     "kasmweb/core-oracle-8",
+     "airbyte/source-oracle",
+     "kasmweb/oracle-8-desktop",
+     "kasmweb/oracle-9-desktop",
+     "kasmweb/core-oracle-7",
+     "newrelic/test-oracle-db",
+     "mcp/oracle",
+     "paketobuildpacks/oracle",
+     "kasmweb/oracle-7-desktop",
+     "vulhub/oracle",
+     "redgate/schema-compare-for-oracle",
+     "redgate/data-compare-for-oracle",
+     "redislabs/redis-connect-oracle",
+     "airbyte/source-oracle-strict-encrypt",
+     "paketobuildpacks/oracle-dev",
+     "airbyte/normalization-oracle",
+     "abesesr/oracle-db-backup",
+     "airbyte/source-oracle-enterprise"
+    ]
+   }
+  },
+  {
+   "name": "dockerhub_search2_oraclesigner",
+   "url": "https://hub.docker.com/v2/search/repositories/?query=oraclesigner&page_size=50",
+   "status": 200,
+   "bytes": 49,
+   "error": null,
+   "content_type": "application/json",
+   "final_url": "https://hub.docker.com/v2/search/repositories/?query=oraclesigner&page_size=50",
+   "www_auth": null,
+   "parsed": {
+    "count": 0,
+    "names": []
+   }
+  },
+  {
+   "name": "dockerhub_search2_oracle_signer",
+   "url": "https://hub.docker.com/v2/search/repositories/?query=oracle_signer&page_size=50",
+   "status": 200,
+   "bytes": 49,
+   "error": null,
+   "content_type": "application/json",
+   "final_url": "https://hub.docker.com/v2/search/repositories/?query=oracle_signer&page_size=50",
+   "www_auth": null,
+   "parsed": {
+    "count": 0,
+    "names": []
+   }
+  },
+  {
+   "name": "brave2_0x90f79bf6eb",
+   "url": "https://search.brave.com/search?q=0x90f79bf6eb2c4f870365e785982e1f101e93b906",
+   "status": 200,
+   "bytes": 305545,
+   "error": null,
+   "content_type": "text/html; charset=utf-8",
+   "final_url": "https://search.brave.com/search?q=0x90f79bf6eb2c4f870365e785982e1f101e93b906",
+   "www_auth": null,
+   "parsed": {
+    "html_len": 305162,
+    "links": [],
+    "artex_mentions": 0
+   }
+  },
+  {
+   "name": "brave2_0xfc46da4cba",
+   "url": "https://search.brave.com/search?q=0xfc46da4cbabdca9f903863de571e03a39d9079ad",
+   "status": 200,
+   "bytes": 238054,
+   "error": null,
+   "content_type": "text/html; charset=utf-8",
+   "final_url": "https://search.brave.com/search?q=0xfc46da4cbabdca9f903863de571e03a39d9079ad",
+   "www_auth": null,
+   "parsed": {
+    "html_len": 237777,
+    "links": [],
+    "artex_mentions": 0
+   }
+  },
+  {
+   "name": "brave2_0x5a6472782a",
+   "url": "https://search.brave.com/search?q=0x5a6472782a098230e04a891a78beee1b7d48e90c",
+   "status": 200,
+   "bytes": 245885,
+   "error": null,
+   "content_type": "text/html; charset=utf-8",
+   "final_url": "https://search.brave.com/search?q=0x5a6472782a098230e04a891a78beee1b7d48e90c",
+   "www_auth": null,
+   "parsed": {
+    "html_len": 245595,
+    "links": [],
+    "artex_mentions": 0
+   }
+  },
+  {
+   "name": "brave2_0x067abc270c",
+   "url": "https://search.brave.com/search?q=0x067abc270c4638869cd347530be34cbdd93d0ea1",
+   "status": 200,
+   "bytes": 290763,
+   "error": null,
+   "content_type": "text/html; charset=utf-8",
+   "final_url": "https://search.brave.com/search?q=0x067abc270c4638869cd347530be34cbdd93d0ea1",
+   "www_auth": null,
+   "parsed": {
+    "html_len": 290368,
+    "links": [],
+    "artex_mentions": 0
+   }
+  },
+  {
+   "name": "brave2_0xfbce3ca185",
+   "url": "https://search.brave.com/search?q=0xfbce3ca18556301f60de387f706787527afc23a4",
+   "status": 200,
+   "bytes": 246100,
+   "error": null,
+   "content_type": "text/html; charset=utf-8",
+   "final_url": "https://search.brave.com/search?q=0xfbce3ca18556301f60de387f706787527afc23a4",
+   "www_auth": null,
+   "parsed": {
+    "html_len": 245750,
+    "links": [],
+    "artex_mentions": 0
+   }
+  },
+  {
+   "name": "brave2_0x5f9f8420fc",
+   "url": "https://search.brave.com/search?q=0x5f9f8420fc91e604e68c47c36db92cbd34b7c552",
+   "status": 200,
+   "bytes": 281946,
+   "error": null,
+   "content_type": "text/html; charset=utf-8",
+   "final_url": "https://search.brave.com/search?q=0x5f9f8420fc91e604e68c47c36db92cbd34b7c552",
+   "www_auth": null,
+   "parsed": {
+    "html_len": 281579,
+    "links": [],
+    "artex_mentions": 0
+   }
+  },
+  {
+   "name": "brave2_0xe361d104d6",
+   "url": "https://search.brave.com/search?q=0xe361d104d6e5d19f9f3253ac765311cea199ac9b",
+   "status": 200,
+   "bytes": 325705,
+   "error": null,
+   "content_type": "text/html; charset=utf-8",
+   "final_url": "https://search.brave.com/search?q=0xe361d104d6e5d19f9f3253ac765311cea199ac9b",
+   "www_auth": null,
+   "parsed": {
+    "html_len": 324819,
+    "links": [],
+    "artex_mentions": 0
+   }
+  },
+  {
+   "name": "brave2_0xd9a9eb6796",
+   "url": "https://search.brave.com/search?q=0xd9a9eb6796e81b8692392f2d93d86ffcb93521b0",
+   "status": 429,
+   "bytes": 100559,
+   "error": null,
+   "content_type": "text/html; charset=utf-8",
+   "final_url": "https://search.brave.com/search?q=0xd9a9eb6796e81b8692392f2d93d86ffcb93521b0",
+   "www_auth": null
+  },
+  {
+   "name": "brave2_0xd9a9eb6796",
+   "url": "https://search.brave.com/search?q=0xd9a9eb6796e81b8692392f2d93d86ffcb93521b0",
+   "status": 429,
+   "bytes": 100559,
+   "error": null,
+   "content_type": "text/html; charset=utf-8",
+   "final_url": "https://search.brave.com/search?q=0xd9a9eb6796e81b8692392f2d93d86ffcb93521b0",
+   "www_auth": null
+  },
+  {
+   "name": "brave2_0xd9a9eb6796",
+   "url": "https://search.brave.com/search?q=0xd9a9eb6796e81b8692392f2d93d86ffcb93521b0",
+   "status": 429,
+   "bytes": 100559,
+   "error": null,
+   "content_type": "text/html; charset=utf-8",
+   "final_url": "https://search.brave.com/search?q=0xd9a9eb6796e81b8692392f2d93d86ffcb93521b0",
+   "www_auth": null,
+   "parsed": {
+    "html_len": 100533,
+    "links": [],
+    "artex_mentions": 0
+   }
+  },
+  {
+   "name": "brave2_0x5bbcfb1ea0",
+   "url": "https://search.brave.com/search?q=0x5bbcfb1ea0a3ae3d73e42420d002c11c91bd4f69",
+   "status": 429,
+   "bytes": 100559,
+   "error": null,
+   "content_type": "text/html; charset=utf-8",
+   "final_url": "https://search.brave.com/search?q=0x5bbcfb1ea0a3ae3d73e42420d002c11c91bd4f69",
+   "www_auth": null
+  },
+  {
+   "name": "brave2_0x5bbcfb1ea0",
+   "url": "https://search.brave.com/search?q=0x5bbcfb1ea0a3ae3d73e42420d002c11c91bd4f69",
+   "status": 429,
+   "bytes": 100559,
+   "error": null,
+   "content_type": "text/html; charset=utf-8",
+   "final_url": "https://search.brave.com/search?q=0x5bbcfb1ea0a3ae3d73e42420d002c11c91bd4f69",
+   "www_auth": null
+  },
+  {
+   "name": "brave2_0x5bbcfb1ea0",
+   "url": "https://search.brave.com/search?q=0x5bbcfb1ea0a3ae3d73e42420d002c11c91bd4f69",
+   "status": 429,
+   "bytes": 100559,
+   "error": null,
+   "content_type": "text/html; charset=utf-8",
+   "final_url": "https://search.brave.com/search?q=0x5bbcfb1ea0a3ae3d73e42420d002c11c91bd4f69",
+   "www_auth": null,
+   "parsed": {
+    "html_len": 100533,
+    "links": [],
+    "artex_mentions": 0
+   }
+  },
+  {
+   "name": "brave2_0x5ea72db738",
+   "url": "https://search.brave.com/search?q=0x5ea72db73825b6c151c2ff7129509c40dcc4ec02",
+   "status": 429,
+   "bytes": 100559,
+   "error": null,
+   "content_type": "text/html; charset=utf-8",
+   "final_url": "https://search.brave.com/search?q=0x5ea72db73825b6c151c2ff7129509c40dcc4ec02",
+   "www_auth": null
+  },
+  {
+   "name": "brave2_0x5ea72db738",
+   "url": "https://search.brave.com/search?q=0x5ea72db73825b6c151c2ff7129509c40dcc4ec02",
+   "status": 429,
+   "bytes": 100559,
+   "error": null,
+   "content_type": "text/html; charset=utf-8",
+   "final_url": "https://search.brave.com/search?q=0x5ea72db73825b6c151c2ff7129509c40dcc4ec02",
+   "www_auth": null
+  },
+  {
+   "name": "brave2_0x5ea72db738",
+   "url": "https://search.brave.com/search?q=0x5ea72db73825b6c151c2ff7129509c40dcc4ec02",
+   "status": 429,
+   "bytes": 100559,
+   "error": null,
+   "content_type": "text/html; charset=utf-8",
+   "final_url": "https://search.brave.com/search?q=0x5ea72db73825b6c151c2ff7129509c40dcc4ec02",
+   "www_auth": null,
+   "parsed": {
+    "html_len": 100533,
+    "links": [],
+    "artex_mentions": 0
+   }
+  },
+  {
+   "name": "brave2_0x6c1ce305fa",
+   "url": "https://search.brave.com/search?q=0x6c1ce305fa051a00ee873a2aeeb7448eb0f36dab",
+   "status": 429,
+   "bytes": 100559,
+   "error": null,
+   "content_type": "text/html; charset=utf-8",
+   "final_url": "https://search.brave.com/search?q=0x6c1ce305fa051a00ee873a2aeeb7448eb0f36dab",
+   "www_auth": null
+  },
+  {
+   "name": "brave2_0x6c1ce305fa",
+   "url": "https://search.brave.com/search?q=0x6c1ce305fa051a00ee873a2aeeb7448eb0f36dab",
+   "status": 429,
+   "bytes": 100559,
+   "error": null,
+   "content_type": "text/html; charset=utf-8",
+   "final_url": "https://search.brave.com/search?q=0x6c1ce305fa051a00ee873a2aeeb7448eb0f36dab",
+   "www_auth": null
+  },
+  {
+   "name": "brave2_0x6c1ce305fa",
+   "url": "https://search.brave.com/search?q=0x6c1ce305fa051a00ee873a2aeeb7448eb0f36dab",
+   "status": 429,
+   "bytes": 100559,
+   "error": null,
+   "content_type": "text/html; charset=utf-8",
+   "final_url": "https://search.brave.com/search?q=0x6c1ce305fa051a00ee873a2aeeb7448eb0f36dab",
+   "www_auth": null,
+   "parsed": {
+    "html_len": 100533,
+    "links": [],
+    "artex_mentions": 0
+   }
+  },
+  {
+   "name": "brave2_0xacedf5fe5d",
+   "url": "https://search.brave.com/search?q=0xacedf5fe5d30d440e2c07dce089ccedefce62d9a",
+   "status": 429,
+   "bytes": 100559,
+   "error": null,
+   "content_type": "text/html; charset=utf-8",
+   "final_url": "https://search.brave.com/search?q=0xacedf5fe5d30d440e2c07dce089ccedefce62d9a",
+   "www_auth": null
+  },
+  {
+   "name": "brave2_0xacedf5fe5d",
+   "url": "https://search.brave.com/search?q=0xacedf5fe5d30d440e2c07dce089ccedefce62d9a",
+   "status": 429,
+   "bytes": 100559,
+   "error": null,
+   "content_type": "text/html; charset=utf-8",
+   "final_url": "https://search.brave.com/search?q=0xacedf5fe5d30d440e2c07dce089ccedefce62d9a",
+   "www_auth": null
+  },
+  {
+   "name": "brave2_0xacedf5fe5d",
+   "url": "https://search.brave.com/search?q=0xacedf5fe5d30d440e2c07dce089ccedefce62d9a",
+   "status": 429,
+   "bytes": 100559,
+   "error": null,
+   "content_type": "text/html; charset=utf-8",
+   "final_url": "https://search.brave.com/search?q=0xacedf5fe5d30d440e2c07dce089ccedefce62d9a",
+   "www_auth": null,
+   "parsed": {
+    "html_len": 100533,
+    "links": [],
+    "artex_mentions": 0
+   }
+  },
+  {
+   "name": "brave2_0xea1e59a531",
+   "url": "https://search.brave.com/search?q=0xea1e59a531e387ed989a8277cf96b485a072c9b5",
+   "status": 429,
+   "bytes": 100559,
+   "error": null,
+   "content_type": "text/html; charset=utf-8",
+   "final_url": "https://search.brave.com/search?q=0xea1e59a531e387ed989a8277cf96b485a072c9b5",
+   "www_auth": null
+  },
+  {
+   "name": "brave2_0xea1e59a531",
+   "url": "https://search.brave.com/search?q=0xea1e59a531e387ed989a8277cf96b485a072c9b5",
+   "status": 429,
+   "bytes": 100559,
+   "error": null,
+   "content_type": "text/html; charset=utf-8",
+   "final_url": "https://search.brave.com/search?q=0xea1e59a531e387ed989a8277cf96b485a072c9b5",
+   "www_auth": null
+  },
+  {
+   "name": "brave2_0xea1e59a531",
+   "url": "https://search.brave.com/search?q=0xea1e59a531e387ed989a8277cf96b485a072c9b5",
+   "status": 429,
+   "bytes": 100559,
+   "error": null,
+   "content_type": "text/html; charset=utf-8",
+   "final_url": "https://search.brave.com/search?q=0xea1e59a531e387ed989a8277cf96b485a072c9b5",
+   "www_auth": null,
+   "parsed": {
+    "html_len": 100533,
+    "links": [],
+    "artex_mentions": 0
+   }
+  },
+  {
+   "name": "brave2_0x1f65f23185",
+   "url": "https://search.brave.com/search?q=0x1f65f23185bbcf0dc8299d2953c6dc7e46796683",
+   "status": 429,
+   "bytes": 100559,
+   "error": null,
+   "content_type": "text/html; charset=utf-8",
+   "final_url": "https://search.brave.com/search?q=0x1f65f23185bbcf0dc8299d2953c6dc7e46796683",
+   "www_auth": null
+  },
+  {
+   "name": "brave2_0x1f65f23185",
+   "url": "https://search.brave.com/search?q=0x1f65f23185bbcf0dc8299d2953c6dc7e46796683",
+   "status": 429,
+   "bytes": 100559,
+   "error": null,
+   "content_type": "text/html; charset=utf-8",
+   "final_url": "https://search.brave.com/search?q=0x1f65f23185bbcf0dc8299d2953c6dc7e46796683",
+   "www_auth": null
+  },
+  {
+   "name": "brave2_0x1f65f23185",
+   "url": "https://search.brave.com/search?q=0x1f65f23185bbcf0dc8299d2953c6dc7e46796683",
+   "status": 429,
+   "bytes": 100559,
+   "error": null,
+   "content_type": "text/html; charset=utf-8",
+   "final_url": "https://search.brave.com/search?q=0x1f65f23185bbcf0dc8299d2953c6dc7e46796683",
+   "www_auth": null,
+   "parsed": {
+    "html_len": 100533,
+    "links": [],
+    "artex_mentions": 0
+   }
+  },
+  {
+   "name": "brave2_0x7017ff53e5",
+   "url": "https://search.brave.com/search?q=0x7017ff53e5ce4f75168becc30f36fdeed0ebe74d",
+   "status": 429,
+   "bytes": 100559,
+   "error": null,
+   "content_type": "text/html; charset=utf-8",
+   "final_url": "https://search.brave.com/search?q=0x7017ff53e5ce4f75168becc30f36fdeed0ebe74d",
+   "www_auth": null
+  },
+  {
+   "name": "brave2_0x7017ff53e5",
+   "url": "https://search.brave.com/search?q=0x7017ff53e5ce4f75168becc30f36fdeed0ebe74d",
+   "status": 429,
+   "bytes": 100559,
+   "error": null,
+   "content_type": "text/html; charset=utf-8",
+   "final_url": "https://search.brave.com/search?q=0x7017ff53e5ce4f75168becc30f36fdeed0ebe74d",
+   "www_auth": null
+  },
+  {
+   "name": "brave2_0x7017ff53e5",
+   "url": "https://search.brave.com/search?q=0x7017ff53e5ce4f75168becc30f36fdeed0ebe74d",
+   "status": 429,
+   "bytes": 100559,
+   "error": null,
+   "content_type": "text/html; charset=utf-8",
+   "final_url": "https://search.brave.com/search?q=0x7017ff53e5ce4f75168becc30f36fdeed0ebe74d",
+   "www_auth": null,
+   "parsed": {
+    "html_len": 100533,
+    "links": [],
+    "artex_mentions": 0
+   }
+  },
+  {
+   "name": "ddglite_ORACLE_SIGNER_PRIVATE_KEY",
+   "url": "https://lite.duckduckgo.com/lite/?q=ORACLE_SIGNER_PRIVATE_KEY",
+   "status": 202,
+   "bytes": 15243,
+   "error": null,
+   "content_type": "text/html; charset=UTF-8",
+   "final_url": "https://lite.duckduckgo.com/lite/?q=ORACLE_SIGNER_PRIVATE_KEY",
+   "www_auth": null,
+   "parsed": {
+    "html_len": 15243,
+    "links": [],
+    "anomaly": true,
+    "artex_mentions": 0
+   }
+  },
+  {
+   "name": "ddglite_ORACLE_SIGNER_KEYSTORE_JSON",
+   "url": "https://lite.duckduckgo.com/lite/?q=ORACLE_SIGNER_KEYSTORE_JSON",
+   "status": 202,
+   "bytes": 15241,
+   "error": null,
+   "content_type": "text/html; charset=UTF-8",
+   "final_url": "https://lite.duckduckgo.com/lite/?q=ORACLE_SIGNER_KEYSTORE_JSON",
+   "www_auth": null,
+   "parsed": {
+    "html_len": 15241,
+    "links": [],
+    "anomaly": true,
+    "artex_mentions": 0
+   }
+  },
+  {
+   "name": "ddglite_oracle_signer_production",
+   "url": "https://lite.duckduckgo.com/lite/?q=oracle-signer-production",
+   "status": 202,
+   "bytes": 15259,
+   "error": null,
+   "content_type": "text/html; charset=UTF-8",
+   "final_url": "https://lite.duckduckgo.com/lite/?q=oracle-signer-production",
+   "www_auth": null,
+   "parsed": {
+    "html_len": 15259,
+    "links": [],
+    "anomaly": true,
+    "artex_mentions": 0
+   }
+  },
+  {
+   "name": "ddglite__artex___oracle_signer_",
+   "url": "https://lite.duckduckgo.com/lite/?q=%22artex%22%20%22oracle-signer%22",
+   "status": 202,
+   "bytes": 15184,
+   "error": null,
+   "content_type": "text/html; charset=UTF-8",
+   "final_url": "https://lite.duckduckgo.com/lite/?q=%22artex%22%20%22oracle-signer%22",
+   "www_auth": null,
+   "parsed": {
+    "html_len": 15184,
+    "links": [],
+    "anomaly": true,
+    "artex_mentions": 2
+   }
+  },
+  {
+   "name": "ddglite__artex_io_oracle_signer_",
+   "url": "https://lite.duckduckgo.com/lite/?q=%22artex.io%20oracle%20signer%22",
+   "status": 202,
+   "bytes": 15154,
+   "error": null,
+   "content_type": "text/html; charset=UTF-8",
+   "final_url": "https://lite.duckduckgo.com/lite/?q=%22artex.io%20oracle%20signer%22",
+   "www_auth": null,
+   "parsed": {
+    "html_len": 15154,
+    "links": [],
+    "anomaly": true,
+    "artex_mentions": 2
+   }
+  },
+  {
+   "name": "mojeek_ORACLE_SIGNER_PRIVATE_KEY",
+   "url": "https://www.mojeek.com/search?q=ORACLE_SIGNER_PRIVATE_KEY",
+   "status": 403,
+   "bytes": 346,
+   "error": null,
+   "content_type": "text/html; charset=UTF-8",
+   "final_url": "https://www.mojeek.com/search?q=ORACLE_SIGNER_PRIVATE_KEY",
+   "www_auth": null,
+   "parsed": {
+    "html_len": 346,
+    "links": [],
+    "artex_mentions": 0
+   }
+  },
+  {
+   "name": "mojeek_ORACLE_SIGNER_KEYSTORE_JSON",
+   "url": "https://www.mojeek.com/search?q=ORACLE_SIGNER_KEYSTORE_JSON",
+   "status": 403,
+   "bytes": 348,
+   "error": null,
+   "content_type": "text/html; charset=UTF-8",
+   "final_url": "https://www.mojeek.com/search?q=ORACLE_SIGNER_KEYSTORE_JSON",
+   "www_auth": null,
+   "parsed": {
+    "html_len": 348,
+    "links": [],
+    "artex_mentions": 0
+   }
+  },
+  {
+   "name": "mojeek_oracle_signer_production",
+   "url": "https://www.mojeek.com/search?q=oracle-signer-production",
+   "status": 403,
+   "bytes": 345,
+   "error": null,
+   "content_type": "text/html; charset=UTF-8",
+   "final_url": "https://www.mojeek.com/search?q=oracle-signer-production",
+   "www_auth": null,
+   "parsed": {
+    "html_len": 345,
+    "links": [],
+    "artex_mentions": 0
+   }
+  },
+  {
+   "name": "mojeek__artex___oracle_signer_",
+   "url": "https://www.mojeek.com/search?q=%22artex%22%20%22oracle-signer%22",
+   "status": 403,
+   "bytes": 364,
+   "error": null,
+   "content_type": "text/html; charset=UTF-8",
+   "final_url": "https://www.mojeek.com/search?q=%22artex%22%20%22oracle-signer%22",
+   "www_auth": null,
+   "parsed": {
+    "html_len": 364,
+    "links": [],
+    "artex_mentions": 1
+   }
+  },
+  {
+   "name": "mojeek__artex_io_oracle_signer_",
+   "url": "https://www.mojeek.com/search?q=%22artex.io%20oracle%20signer%22",
+   "status": 403,
+   "bytes": 355,
+   "error": null,
+   "content_type": "text/html; charset=UTF-8",
+   "final_url": "https://www.mojeek.com/search?q=%22artex.io%20oracle%20signer%22",
+   "www_auth": null,
+   "parsed": {
+    "html_len": 355,
+    "links": [],
+    "artex_mentions": 1
+   }
+  },
+  {
+   "name": "google_ORACLE_SIGNER_PRIVATE_KEY",
+   "url": "https://www.google.com/search?q=ORACLE_SIGNER_PRIVATE_KEY&num=20",
+   "status": 200,
+   "bytes": 94602,
+   "error": null,
+   "content_type": "text/html; charset=UTF-8",
+   "final_url": "https://www.google.com/search?q=ORACLE_SIGNER_PRIVATE_KEY&num=20",
+   "www_auth": null,
+   "parsed": {
+    "html_len": 94602,
+    "links": [],
+    "artex_mentions": 0,
+    "consent": false
+   }
+  },
+  {
+   "name": "google_ORACLE_SIGNER_KEYSTORE_JSON",
+   "url": "https://www.google.com/search?q=ORACLE_SIGNER_KEYSTORE_JSON&num=20",
+   "status": 200,
+   "bytes": 94580,
+   "error": null,
+   "content_type": "text/html; charset=UTF-8",
+   "final_url": "https://www.google.com/search?q=ORACLE_SIGNER_KEYSTORE_JSON&num=20",
+   "www_auth": null,
+   "parsed": {
+    "html_len": 94580,
+    "links": [],
+    "artex_mentions": 0,
+    "consent": false
+   }
+  },
+  {
+   "name": "google_oracle_signer_production",
+   "url": "https://www.google.com/search?q=oracle-signer-production&num=20",
+   "status": 200,
+   "bytes": 94278,
+   "error": null,
+   "content_type": "text/html; charset=UTF-8",
+   "final_url": "https://www.google.com/search?q=oracle-signer-production&num=20",
+   "www_auth": null,
+   "parsed": {
+    "html_len": 94278,
+    "links": [],
+    "artex_mentions": 0,
+    "consent": false
+   }
+  },
+  {
+   "name": "google__artex___oracle_signer_",
+   "url": "https://www.google.com/search?q=%22artex%22%20%22oracle-signer%22&num=20",
+   "status": 200,
+   "bytes": 94318,
+   "error": null,
+   "content_type": "text/html; charset=UTF-8",
+   "final_url": "https://www.google.com/search?q=%22artex%22%20%22oracle-signer%22&num=20",
+   "www_auth": null,
+   "parsed": {
+    "html_len": 94318,
+    "links": [],
+    "artex_mentions": 1,
+    "consent": false
+   }
+  },
+  {
+   "name": "google__artex_io_oracle_signer_",
+   "url": "https://www.google.com/search?q=%22artex.io%20oracle%20signer%22&num=20",
+   "status": 200,
+   "bytes": 94485,
+   "error": null,
+   "content_type": "text/html; charset=UTF-8",
+   "final_url": "https://www.google.com/search?q=%22artex.io%20oracle%20signer%22&num=20",
+   "www_auth": null,
+   "parsed": {
+    "html_len": 94485,
+    "links": [],
+    "artex_mentions": 1,
+    "consent": false
+   }
+  },
+  {
+   "name": "bing2_ORACLE_SIGNER_PRIVATE_KEY",
+   "url": "https://www.bing.com/search?q=ORACLE_SIGNER_PRIVATE_KEY&count=30",
+   "status": 200,
+   "bytes": 113720,
+   "error": null,
+   "content_type": "text/html; charset=utf-8",
+   "final_url": "https://www.bing.com/search?q=ORACLE_SIGNER_PRIVATE_KEY&count=30",
+   "www_auth": null,
+   "parsed": {
+    "html_len": 113694,
+    "links": [
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=f738bdb1474812a8d69f6ae5c24e244bf75db79c8cf341e5bd58fb5dd3f9f986JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cub3JhY2xlLmNvbS8&amp;ntb=1",
+      "title": "Oracle"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=2f39be982a7e7f4857fb55d6dc64d120db16dc7a37db21763e4a10e0ec262a97JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly9zaWdub24ub3JhY2xlLmNvbS9zaWduaW4&amp;ntb=1",
+      "title": "Oracle"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=38a04f98915f08d81b6a2c2f2f1ab6bb29848236de7e7bc99bd5eacb3720c948JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cub3JhY2xlLmNvbS9jb3Jwb3JhdGUv&amp;ntb=1",
+      "title": "About Oracle | Company Information | Oracle"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=83f4d7851230a81da38e91efdee1388a022ab5553ca1e506822a4a9052ab506cJmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvT3JhY2xlX0NvcnBvcmF0aW9u&amp;ntb=1",
+      "title": "Oracle Corporation - Wikipedia"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=2eb3ad22212b367ebd621cfb538c00076901fe9ef820c7281e118faace8591c0JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly9wcm9maWxlLm9yYWNsZS5jb20v&amp;ntb=1",
+      "title": "profile.oracle.com"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=54844d4716a2d0f51958ac4061bedf9fefe00f085e761ff672d0e0bebec703d5JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly9kb2NzLm9yYWNsZS5jb20vZW4vbWVudS5odG1s&amp;ntb=1",
+      "title": "Oracle"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=68759ad8e1a91a9fdddcc24db2e1f13ceb0d69510da4cc580e3d636858c6f0e0JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly9oY3d0LmZhLnVzMi5vcmFjbGVjbG91ZC5jb20vaGNtVUkvZmFjZXMvRnVzZVdlbGNvbWU&amp;ntb=1",
+      "title": "Cloud Sign In"
+     }
+    ],
+    "artex_mentions": 0,
+    "b_algo": 7
+   }
+  },
+  {
+   "name": "bing2_ORACLE_SIGNER_KEYSTORE_JSON",
+   "url": "https://www.bing.com/search?q=ORACLE_SIGNER_KEYSTORE_JSON&count=30",
+   "status": 200,
+   "bytes": 113795,
+   "error": null,
+   "content_type": "text/html; charset=utf-8",
+   "final_url": "https://www.bing.com/search?q=ORACLE_SIGNER_KEYSTORE_JSON&count=30",
+   "www_auth": null,
+   "parsed": {
+    "html_len": 113769,
+    "links": [
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=f738bdb1474812a8d69f6ae5c24e244bf75db79c8cf341e5bd58fb5dd3f9f986JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cub3JhY2xlLmNvbS8&amp;ntb=1",
+      "title": "Oracle"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=2f39be982a7e7f4857fb55d6dc64d120db16dc7a37db21763e4a10e0ec262a97JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly9zaWdub24ub3JhY2xlLmNvbS9zaWduaW4&amp;ntb=1",
+      "title": "Oracle"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=38a04f98915f08d81b6a2c2f2f1ab6bb29848236de7e7bc99bd5eacb3720c948JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cub3JhY2xlLmNvbS9jb3Jwb3JhdGUv&amp;ntb=1",
+      "title": "About Oracle | Company Information | Oracle"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=83f4d7851230a81da38e91efdee1388a022ab5553ca1e506822a4a9052ab506cJmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvT3JhY2xlX0NvcnBvcmF0aW9u&amp;ntb=1",
+      "title": "Oracle Corporation - Wikipedia"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=2eb3ad22212b367ebd621cfb538c00076901fe9ef820c7281e118faace8591c0JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly9wcm9maWxlLm9yYWNsZS5jb20v&amp;ntb=1",
+      "title": "profile.oracle.com"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=54844d4716a2d0f51958ac4061bedf9fefe00f085e761ff672d0e0bebec703d5JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly9kb2NzLm9yYWNsZS5jb20vZW4vbWVudS5odG1s&amp;ntb=1",
+      "title": "Oracle"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=68759ad8e1a91a9fdddcc24db2e1f13ceb0d69510da4cc580e3d636858c6f0e0JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly9oY3d0LmZhLnVzMi5vcmFjbGVjbG91ZC5jb20vaGNtVUkvZmFjZXMvRnVzZVdlbGNvbWU&amp;ntb=1",
+      "title": "Cloud Sign In"
+     }
+    ],
+    "artex_mentions": 0,
+    "b_algo": 7
+   }
+  },
+  {
+   "name": "bing2_oracle_signer_production",
+   "url": "https://www.bing.com/search?q=oracle-signer-production&count=30",
+   "status": 200,
+   "bytes": 113705,
+   "error": null,
+   "content_type": "text/html; charset=utf-8",
+   "final_url": "https://www.bing.com/search?q=oracle-signer-production&count=30",
+   "www_auth": null,
+   "parsed": {
+    "html_len": 113679,
+    "links": [
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=f738bdb1474812a8d69f6ae5c24e244bf75db79c8cf341e5bd58fb5dd3f9f986JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cub3JhY2xlLmNvbS8&amp;ntb=1",
+      "title": "Oracle"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=2f39be982a7e7f4857fb55d6dc64d120db16dc7a37db21763e4a10e0ec262a97JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly9zaWdub24ub3JhY2xlLmNvbS9zaWduaW4&amp;ntb=1",
+      "title": "Oracle"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=38a04f98915f08d81b6a2c2f2f1ab6bb29848236de7e7bc99bd5eacb3720c948JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cub3JhY2xlLmNvbS9jb3Jwb3JhdGUv&amp;ntb=1",
+      "title": "About Oracle | Company Information | Oracle"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=83f4d7851230a81da38e91efdee1388a022ab5553ca1e506822a4a9052ab506cJmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvT3JhY2xlX0NvcnBvcmF0aW9u&amp;ntb=1",
+      "title": "Oracle Corporation - Wikipedia"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=2eb3ad22212b367ebd621cfb538c00076901fe9ef820c7281e118faace8591c0JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly9wcm9maWxlLm9yYWNsZS5jb20v&amp;ntb=1",
+      "title": "profile.oracle.com"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=54844d4716a2d0f51958ac4061bedf9fefe00f085e761ff672d0e0bebec703d5JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly9kb2NzLm9yYWNsZS5jb20vZW4vbWVudS5odG1s&amp;ntb=1",
+      "title": "Oracle"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=68759ad8e1a91a9fdddcc24db2e1f13ceb0d69510da4cc580e3d636858c6f0e0JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly9oY3d0LmZhLnVzMi5vcmFjbGVjbG91ZC5jb20vaGNtVUkvZmFjZXMvRnVzZVdlbGNvbWU&amp;ntb=1",
+      "title": "Cloud Sign In"
+     }
+    ],
+    "artex_mentions": 0,
+    "b_algo": 7
+   }
+  },
+  {
+   "name": "bing2__artex___oracle_signer_",
+   "url": "https://www.bing.com/search?q=%22artex%22%20%22oracle-signer%22&count=30",
+   "status": 200,
+   "bytes": 121701,
+   "error": null,
+   "content_type": "text/html; charset=utf-8",
+   "final_url": "https://www.bing.com/search?q=%22artex%22%20%22oracle-signer%22&count=30",
+   "www_auth": null,
+   "parsed": {
+    "html_len": 121623,
+    "links": [
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=d320139dde5e139ef1ed78d710f12d3759ba36b01d9555be460bb3d9aaaab9b3JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly9naXRodWIuY29tL0JhYVJhaS9BUlRFWA&amp;ntb=1",
+      "title": "GitHub - BaaRai/ARTEX: ARTEX: AI autonomous penetration testing \u2026"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=ad5d4516dbff16c40b6b5cbe08ac757c1a435910c02446ccd5dadbd78ef85a50JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cubWljcm9zb2Z0LmNvbS9lbi11cy9zZWN1cml0eS9ibG9nLzIwMjYvMTEvMjUvd2hhdC1kZWZlb",
+      "title": "What defenders need to know about ARTEX, the agentic AI framework ..."
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=170c04042b61f0adbaac356b181be330f8de471d60ea3b7a534c02e39e73b0d8JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cuYXJ0ZXhyaXNrLmNvbS8&amp;ntb=1",
+      "title": "Welcome to Artex Risk | Artex Risk"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=bcdd544a2b76d1a8749972b083ce9062444cb67b95078140e3d25f68e1298373JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cubWljcm9zb2Z0LmNvbS9lbi11cy9zZWN1cml0eS9ibG9nLzIwMjYvMTAvMjEvc3Rvcm0tMDk0M",
+      "title": "AI-driven, large-scale nation-state campaign using ARTEX enables \u2026"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=6e588bfe5b9ed9f727bda15edbd38604e1d3dfe65da70857ec72b840a56b5c91JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly9hYmNuZXdzLmNvbS9VUy9hcnRleC1haS1wb3dlcmVkLWhhY2tpbmctdG9vbC10aHJlYXQvc3Rvcnk_a",
+      "title": "What is ARTEX and why is the AI-powered hacking tool such a threat?"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=9e27bea2f0bf3d1eac66980fa38e8b6e001c55e673c0c29313780d549516d0cbJmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly90aGVjb252ZXJzYXRpb24uY29tL3doYXQtaXMtYXJ0ZXgtYS1jeWJlcnNlY3VyaXR5LWV4cGVydC1le",
+      "title": "What is ARTEX? A cybersecurity expert explains hackers\u2019 new \u2026"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=8d32063b8b0d08f11fabcd63cf6c4123fac36c7b85681f07366b4449eb3c3507JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cuaWMzLmdvdi9DU0EvMjAyNi8yNjExMTMucGRm&amp;ntb=1",
+      "title": "Threat Overview of ARTEX Autonomous Penetration Testing \u2026"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=eb32ceff5af96eec99fa8d9b37282bf5860e27a7c3f3a5299e6551c01ec16951JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvQXJ0ZXg&amp;ntb=1",
+      "title": "Artex - Wikipedia"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=cf5fda0ca1457a924991547ee2c4b7a54573e607176f50c40d55f136fdc3f265JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly90aHJlYXRkZWZlbmNlLmNvbS9hcnRpY2xlL2FydGV4LWFnZW50aWMtYXR0YWNrLWZyYW1ld29yay1kZ",
+      "title": "ARTEX Agentic Attack Framework: Detection and Hunting"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=1fe3c21877d8247af229d4bfbd52e7e1cbf0a0ecfa4f02f5a8d905542c08d08aJmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cuY3Jvd2RzdHJpa2UuY29tL2VuLXVzL2Jsb2cvcmlzZS1vZi1hcnRleC1ob3ctc2VjdXJpdHktb",
+      "title": "The Rise of ARTEX: How Security Leaders Must Respond - CrowdStrike"
+     }
+    ],
+    "artex_mentions": 55,
+    "b_algo": 11
+   }
+  },
+  {
+   "name": "bing2__artex_io_oracle_signer_",
+   "url": "https://www.bing.com/search?q=%22artex.io%20oracle%20signer%22&count=30",
+   "status": 200,
+   "bytes": 121584,
+   "error": null,
+   "content_type": "text/html; charset=utf-8",
+   "final_url": "https://www.bing.com/search?q=%22artex.io%20oracle%20signer%22&count=30",
+   "www_auth": null,
+   "parsed": {
+    "html_len": 121506,
+    "links": [
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=d320139dde5e139ef1ed78d710f12d3759ba36b01d9555be460bb3d9aaaab9b3JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly9naXRodWIuY29tL0JhYVJhaS9BUlRFWA&amp;ntb=1",
+      "title": "GitHub - BaaRai/ARTEX: ARTEX: AI autonomous penetration testing \u2026"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=ad5d4516dbff16c40b6b5cbe08ac757c1a435910c02446ccd5dadbd78ef85a50JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cubWljcm9zb2Z0LmNvbS9lbi11cy9zZWN1cml0eS9ibG9nLzIwMjYvMTEvMjUvd2hhdC1kZWZlb",
+      "title": "What defenders need to know about ARTEX, the agentic AI framework ..."
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=170c04042b61f0adbaac356b181be330f8de471d60ea3b7a534c02e39e73b0d8JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cuYXJ0ZXhyaXNrLmNvbS8&amp;ntb=1",
+      "title": "Welcome to Artex Risk | Artex Risk"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=bcdd544a2b76d1a8749972b083ce9062444cb67b95078140e3d25f68e1298373JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cubWljcm9zb2Z0LmNvbS9lbi11cy9zZWN1cml0eS9ibG9nLzIwMjYvMTAvMjEvc3Rvcm0tMDk0M",
+      "title": "AI-driven, large-scale nation-state campaign using ARTEX enables \u2026"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=6e588bfe5b9ed9f727bda15edbd38604e1d3dfe65da70857ec72b840a56b5c91JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly9hYmNuZXdzLmNvbS9VUy9hcnRleC1haS1wb3dlcmVkLWhhY2tpbmctdG9vbC10aHJlYXQvc3Rvcnk_a",
+      "title": "What is ARTEX and why is the AI-powered hacking tool such a threat?"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=9e27bea2f0bf3d1eac66980fa38e8b6e001c55e673c0c29313780d549516d0cbJmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly90aGVjb252ZXJzYXRpb24uY29tL3doYXQtaXMtYXJ0ZXgtYS1jeWJlcnNlY3VyaXR5LWV4cGVydC1le",
+      "title": "What is ARTEX? A cybersecurity expert explains hackers\u2019 new \u2026"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=8d32063b8b0d08f11fabcd63cf6c4123fac36c7b85681f07366b4449eb3c3507JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cuaWMzLmdvdi9DU0EvMjAyNi8yNjExMTMucGRm&amp;ntb=1",
+      "title": "Threat Overview of ARTEX Autonomous Penetration Testing \u2026"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=eb32ceff5af96eec99fa8d9b37282bf5860e27a7c3f3a5299e6551c01ec16951JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvQXJ0ZXg&amp;ntb=1",
+      "title": "Artex - Wikipedia"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=cf5fda0ca1457a924991547ee2c4b7a54573e607176f50c40d55f136fdc3f265JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly90aHJlYXRkZWZlbmNlLmNvbS9hcnRpY2xlL2FydGV4LWFnZW50aWMtYXR0YWNrLWZyYW1ld29yay1kZ",
+      "title": "ARTEX Agentic Attack Framework: Detection and Hunting"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=1fe3c21877d8247af229d4bfbd52e7e1cbf0a0ecfa4f02f5a8d905542c08d08aJmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cuY3Jvd2RzdHJpa2UuY29tL2VuLXVzL2Jsb2cvcmlzZS1vZi1hcnRleC1ob3ctc2VjdXJpdHktb",
+      "title": "The Rise of ARTEX: How Security Leaders Must Respond - CrowdStrike"
+     }
+    ],
+    "artex_mentions": 55,
+    "b_algo": 11
+   }
+  },
+  {
+   "name": "bing2_0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+   "url": "https://www.bing.com/search?q=0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266&count=30",
+   "status": 200,
+   "bytes": 121039,
+   "error": null,
+   "content_type": "text/html; charset=utf-8",
+   "final_url": "https://www.bing.com/search?q=0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266&count=30",
+   "www_auth": null,
+   "parsed": {
+    "html_len": 120973,
+    "links": [
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=a8e51c2691be1547d2b391b9b180dc98e9b3a4bb3df5a43af910a30cb80f51feJmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cuYW5naS5jb20vY29tcGFueWxpc3QvdXMvZmwvb3JsYW5kby9hZmZvcmRhYmxlLXBsdW1iZXJzL",
+      "title": "10 Best Affordable plumbers in Orlando, FL - Dec 2026 ... - Angi"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=7ccedfe967ee04b780f261a605cac0577e725a95fbc2bcff89a9f6ac86ffa1e9JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cuYW5naS5jb20vY29tcGFueWxpc3QvdXMvZmwvb3JsYW5kby9wbHVtYmluZy5odG0_bXNvY2tpZ",
+      "title": "10 Best Plumbers in Orlando, FL - Dec 2026 (Verified ... - Angi"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=d8ada9644c17bb48b98263b842ace5dce1a1677a51c7328b4cfb7ebdffebf7bbJmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cueWVscC5jb20vc2VhcmNoP2ZpbmRfZGVzYz1DaGVhcCtQbHVtYmVycyZmaW5kX2xvYz1Pcmxhb",
+      "title": "TOP 10 BEST Cheap Plumbers in Orlando, FL - (2026 Guide ..."
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=699d49d38d2b0383de07d53fccd81f8d77c427c176a61926043915dc18d2cbbeJmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cuY29uc3VtZXJhZmZhaXJzLmNvbS9ob21lb3duZXJzL3BsdW1iZXJzLW9ybGFuZG8uaHRtbA&am",
+      "title": "6 Best Plumbers in Orlando, FL (2026 Guide) - ConsumerAffairs"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=db082323236cede01cbbad60e77d92ca2cdf69f5e0e0320f7a47b4b5964a0001JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cucm90b3Jvb3Rlci5jb20vb3JsYW5kby8&amp;ntb=1",
+      "title": "Orlando Plumber Services | 24/7 Emergency Plumbing | Roto-Rooter"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=dc5f6eed0931532bfe1761b8c6fe4915c3344540b949e8ba7a1abbb40412e6b4JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cuaG9tZWFkdmlzb3IuY29tL2MuUGx1bWJpbmcuT3JsYW5kby5GTC4tMTIwNTguaHRtbA&amp;nt",
+      "title": "Top-Rated Plumbing Services Experts in Orlando, FL | HomeAdvisor"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=388575b660ced96158d48c23ee282db481d2b4eb93c7cecea1dc29e996e6bf69JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cudGh1bWJ0YWNrLmNvbS9mbC9vcmxhbmRvL3BsdW1iZXJzP21zb2NraWQ9M2M5YjdkZWZkYTRjN",
+      "title": "The Best Plumbers in Orlando, FL - Thumbtack"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=f14baa28dcbc0972f07c904fc00e4d983586afae460991b82e6c0f087ca524beJmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cueWVscC5jb20vc2VhcmNoP2ZpbmRfZGVzYz1BZmZvcmRhYmxlK1BsdW1iaW5nJmZpbmRfbG9jP",
+      "title": "Top 10 Best Affordable Plumbing Near Orlando, Florida ... - Yelp"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=8e03bb169b5a040e88b387fae901f78546e887d2f65e6bf7d18ec32d553e5204JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cuY29ya2QuY29tL3BsdW1iaW5nLXNlcnZpY2VzL2ZsL3BsdW1iaW5nLXNlcnZpY2VzLW9ybGFuZ",
+      "title": "Low Cost Plumbing in Orlando, FL | Compare Orlando Plumber ..."
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=f18eeaf994233699db1bd0b3572775dfbccbe8829bc309597447929c27a200bcJmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cudGh1bWJ0YWNrLmNvbS9rL2FmZm9yZGFibGUtcGx1bWJpbmctc2VydmljZXMvbmVhci1tZT9tc",
+      "title": "Best Affordable Plumbing Services Near Me \u2014 Book Today"
+     }
+    ],
+    "artex_mentions": 0,
+    "b_algo": 10
+   }
+  },
+  {
+   "name": "bing2_0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc",
+   "url": "https://www.bing.com/search?q=0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc&count=30",
+   "status": 200,
+   "bytes": 118886,
+   "error": null,
+   "content_type": "text/html; charset=utf-8",
+   "final_url": "https://www.bing.com/search?q=0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc&count=30",
+   "www_auth": null,
+   "parsed": {
+    "html_len": 118854,
+    "links": [
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=e7a436ca1acf0e50aae18c5f4ae5fcfe236af3944d2f854b16b31324c6eda3c3JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cubWljcm9zb2Z0LmNvbS9lbi11cy8_bXNvY2tpZD0zYzliN2RlZmRhNGM2NTFjMzUxNDY1ZDFkY",
+      "title": "Microsoft - Official Home Page"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=abbbd2be95ef389b9c53212693f10f8e62c0956d2f22c18e54ce1dd0565e46a0JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cubWljcm9zb2Z0LmNvbS8_bXNvY2tpZD0zYzliN2RlZmRhNGM2NTFjMzUxNDY1ZDFkYmJjNjRkN",
+      "title": "Microsoft \u2013 AI, Cloud, Productivity, Computing, Gaming &amp; Apps"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=d7cfe8cafc073a97a4e0cac996cbecc0561b1b4806d30c6238923b872731e7eeJmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly9hY2NvdW50Lm1pY3Jvc29mdC5jb20vYWNjb3VudA&amp;ntb=1",
+      "title": "Microsoft account | Sign In or Create Your Account Today \u2013 Microsoft"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=c1c40fa762191cde0afa72011955cbf32d7d223ddcc3b0ecfaebbc954c5fd252JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly9teWFjY291bnQubWljcm9zb2Z0LmNvbS9sb2dpbg&amp;ntb=1",
+      "title": "Sign in to your account"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=60e9847f8fd514aa81a1fedd283828cf006faa504447baa4bc506b47639faf9fJmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly9hY2NvdW50Lm1pY3Jvc29mdC5jb20vYWNjb3VudC9BY2NvdW50&amp;ntb=1",
+      "title": "Microsoft account | Sign In or Create Your Account Today \u2013 Microsoft"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=c04114acf1df7ff263717cd1e2027b971a4db4361d14fa1bb3a7cd6559144921JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly9teWFjY291bnQubWljcm9zb2Z0LmNvbS8&amp;ntb=1",
+      "title": "Sign in to your account"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=60a4242b317b90a88736dda497ffeead6a2f8021e03d7f8c49bf3705b4b83838JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly9zdXBwb3J0Lm1pY3Jvc29mdC5jb20vZW4tdXMv&amp;ntb=1",
+      "title": "Microsoft Support"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=d1c2fe8657f62411f9e2506e55e71d70073cc4e016f7ae01b16d5d9681a39927JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly9zdXBwb3J0Lm1pY3Jvc29mdC5jb20vZW4tdXMvY29udGFjdHVz&amp;ntb=1",
+      "title": "Contact Us - Microsoft Support"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=976f934d2e99885530eaf6692ac1649d0d97bb0a47e0f0da92c12c2a48033706JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly9tMzY1LmNsb3VkLm1pY3Jvc29mdC8&amp;ntb=1",
+      "title": "Microsoft 365 - Sign into Copilot"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=5a30d0900b8b9c30d5b119c6289a9837f2ecdbd4c217923c0569ead7def48495JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly9teXByb2ZpbGUubWljcm9zb2Z0LmNvbS8&amp;ntb=1",
+      "title": "Sign in to your account"
+     }
+    ],
+    "artex_mentions": 0,
+    "b_algo": 10
+   }
+  },
+  {
+   "name": "bing2_0x90f79bf6eb2c4f870365e785982e1f101e93b906",
+   "url": "https://www.bing.com/search?q=0x90f79bf6eb2c4f870365e785982e1f101e93b906&count=30",
+   "status": 200,
+   "bytes": 119219,
+   "error": null,
+   "content_type": "text/html; charset=utf-8",
+   "final_url": "https://www.bing.com/search?q=0x90f79bf6eb2c4f870365e785982e1f101e93b906&count=30",
+   "www_auth": null,
+   "parsed": {
+    "html_len": 119159,
+    "links": [
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=a38d6d4dbeddd2e5b126321aa241982b545640750927e1912d2975b357b8c942JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cuYmlibGVzdHVkeS5vcmcvcXVlc3Rpb24vc3BvdXNhbC1hYnVzZS1hbmQtdGhlLWJpYmxlLmh0b",
+      "title": "Does Spousal Abuse Justify Divorce? - Bible Study"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=e38cc618717e2d5127aba14dbab456b10cbb29e19b1f1d5fb35c83c08167882aJmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cuYmlibGVzdHVkeS5vcmcvYmFzaWNhcnQvaW50ZXJyYWNpYWwtbWFycmlhZ2UuaHRtbA&amp;nt",
+      "title": "Interracial Marriage and the Bible"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=ca9df1b01863b3ed1531ee27d97039dc11227223c45df6cc0aeb8b65e199bd9dJmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cuYmlibGVzdHVkeS5vcmcvcXVlc3Rpb24vY2FuLWh1c2JhbmQtcmFwZS13aWZlLmh0bWw&amp;n",
+      "title": "Can a Husband Rape His Wife? - Bible Study"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=13e3e7be6d985de6257243a0656cc550130e36afc6721ac6d7aaa3fa848262fdJmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cuYmlibGVzdHVkeS5vcmcvcXVlc3Rpb24vd2hhdC1kb2VzLWJpYmxlLXNheS1hYm91dC1zZXgua",
+      "title": "What Does the Bible Say about Sex?"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=08be20c24aea13884a6b6ab360f2f3e1fabe00a5a4d52782d5f90813a0b98ddcJmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cuYmlibGVzdHVkeS5vcmcvYmFzaWNhcnQvd2hhdC1kb2VzLWJpYmxlLXNheS1hYm91dC1hLW1hc",
+      "title": "Marriage Licenses and the Bible"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=e16828d4952f56307a2782e98d52d7b14ff7d97b3e74ae59c29908d96b6c366fJmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cuYmlibGVzdHVkeS5vcmcvcXVlc3Rpb24vaXMtc29kb215LXBlcm1pdHRlZC1pbi1iaWJsZS5od",
+      "title": "What Is Sodomy? - Bible Study"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=eed72225e1e8c48b986c10f3c6d9e6f21efb4c58567bfa10e74b87d517b17f9dJmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cuYmlibGVzdHVkeS5vcmcvcXVlc3Rpb24vd2hhdC1pcy1kZWZpbGluZy10aGUtbWFycmlhZ2UtY",
+      "title": "How Is the Marriage Bed Undefiled? - Bible Study"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=7dd7eaf5c0fa9c56fc2bf00bea546d174fc500ff56c4d16ad373be73fc077c4bJmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cuYmlibGVzdHVkeS5vcmcvbWVhbmluZy1uYW1lcy9zb2RvbS1nb21vcnJhaC5odG1s&amp;ntb=",
+      "title": "Definition of Sodom and Gomorrah in the Bible - Bible Study"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=e09c60d7470fdfbb729d55c85596b31a9a97c2cd35f1a0daede5e7832c2c85f5JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cuYmlibGVzdHVkeS5vcmcvcXVlc3Rpb24vY2VsaWJhY3kuaHRtbA&amp;ntb=1",
+      "title": "Is It Better to Be Single? - Bible Study"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=0e603036019cebb9d8ab79dfc6efd3874174e2479157ec0549f5ba4796b0e347JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cuYmlibGVzdHVkeS5vcmcvcXVlc3Rpb24vYmlydGgtY29udHJvbC5odG1s&amp;ntb=1",
+      "title": "Birth Control and the Bible"
+     }
+    ],
+    "artex_mentions": 0,
+    "b_algo": 10
+   }
+  },
+  {
+   "name": "bing2_0xfc46da4cbabdca9f903863de571e03a39d9079ad",
+   "url": "https://www.bing.com/search?q=0xfc46da4cbabdca9f903863de571e03a39d9079ad&count=30",
+   "status": 200,
+   "bytes": 124544,
+   "error": null,
+   "content_type": "text/html; charset=utf-8",
+   "final_url": "https://www.bing.com/search?q=0xfc46da4cbabdca9f903863de571e03a39d9079ad&count=30",
+   "www_auth": null,
+   "parsed": {
+    "html_len": 124510,
+    "links": [
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=7c0dd4e82ae171344f5479024535139276adbbe59df255f51a1d32be3ea416b9JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cucG9ybmh1Yi5jb20v&amp;ntb=1",
+      "title": "Free Porn Videos &amp; Sex Movies - Porno, XXX, Porn Tube | Pornhub"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=d2b8192423c4c6668423f707a5e61c0497b5a9139930d1f0f8e6d92bdecb32d4JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cueHZpZGVvcy5jb20v&amp;ntb=1",
+      "title": "Free Porn Videos - XVIDEOS.COM"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=6a4bd0449d912495a77c0a4ada2230a399df519915e4d5265a8dba61de39de03JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cueG54eC5jb20v&amp;ntb=1",
+      "title": "Free Porn, Sex, Tube Videos, XXX Pics, Pussy in Porno Movies - XNXX.COM"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=0d272c50f19bb7ca743db1d27f85cf5a9b6874d942e84474baedbfeb85eca6bdJmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly94aGFtc3Rlci5jb20v&amp;ntb=1",
+      "title": "Free Porn Videos &amp; XXX Movies - Sex Videos Tube"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=206ec2ec3bd091b6e3a448beb126772ee8eeae3d7445f4bb47fe358f33bb7112JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cucG9ybmh1Yi5jb20vY2F0ZWdvcmllcw&amp;ntb=1",
+      "title": "Pornhub Categories: Find Your Favorite Free Hardcore Porn Videos"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=ef1414d7f192e77be517e332595dfdf5ea8db90c42336ec183c5f36b7e79b566JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cueHZpZGVvcy5jb20vaG9tZS9lbg&amp;ntb=1",
+      "title": "Free Porn Videos - XVIDEOS.COM"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=d7373df4345064b97252a2a38a59177af7f820c6e0493d1269c8fcbb65de3abdJmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cueW91cG9ybi5jb20v&amp;ntb=1",
+      "title": "Free Porn Videos - HD Porno Tube &amp; XXX Sex Videos | YouPorn"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=7475c8b05376e1eae790377866a640f6374453f8935a5d052c95bee44fbd89efJmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cucmVkdHViZS5jb20vY2F0ZWdvcmllcw&amp;ntb=1",
+      "title": "RedTube - Free Hardcore Porn Videos - All Sex Movie Categories"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=869a67f919572ed5231a69590fb86e2368baf0dba2c74b7e55fc47aadf4aef80JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly9vbmx5YmVzdHBvcm4uY29tLw&amp;ntb=1",
+      "title": "Best Free Porn Videos"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=5187057729a69af039f72a82597e9b4a5fed30d2bd88a61cef019c59e5c5c4f0JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly94aGFtc3Rlci5jb20vdGFncy9wb3Ju&amp;ntb=1",
+      "title": "Porn - xHamster"
+     }
+    ],
+    "artex_mentions": 0,
+    "b_algo": 10
+   }
+  },
+  {
+   "name": "bing2_0x5a6472782a098230e04a891a78beee1b7d48e90c",
+   "url": "https://www.bing.com/search?q=0x5a6472782a098230e04a891a78beee1b7d48e90c&count=30",
+   "status": 200,
+   "bytes": 114474,
+   "error": null,
+   "content_type": "text/html; charset=utf-8",
+   "final_url": "https://www.bing.com/search?q=0x5a6472782a098230e04a891a78beee1b7d48e90c&count=30",
+   "www_auth": null,
+   "parsed": {
+    "html_len": 114422,
+    "links": [
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=57062a8670a44ba09887df9dc58ef5c77575c033428ed0e93cf4bc4ba6d8282eJmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cubW9uZXljb250cm9sLmNvbS9pbmRpYW4taW5kaWNlcy9zZW5zZXgtNC5odG1s&amp;ntb=1",
+      "title": "SENSEX &gt;&gt; BSE Sensex, Sensex Index, Live Sensex Index, Sensex ..."
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=57efcf6643299147b63efed89f66649a3d0d95a69597655ed0598506fac830d0JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly9ncm93dy5pbi9pbmRpY2VzL3NwLWJzZS1zZW5zZXg&amp;ntb=1",
+      "title": "Bse Sensex Index/Indices - Bse Sensex Share/Stock Price LIVE ..."
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=4f84b430bc0d1ecb9c8f414f5d5a8d3a72dc855a68f8ebd9c23e831ed3603ed3JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly9lY29ub21pY3RpbWVzLmluZGlhdGltZXMuY29tL21hcmtldHMvaW5kaWNlcy9ic2Utc2Vuc2V4&amp;",
+      "title": "Sensex Live updates: Sensex up by 339.88 - Why sensex is ..."
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=2224a2ee6a7b4fa2d76d4f6dc6986557d75d7e8d89e8fb7859e4c29bc0ba980fJmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cuYnNlaW5kaWEuY29tL3NlbnNleC9jb2RlLzk4&amp;ntb=1",
+      "title": "BSE Sensex - Live Sensex and Stock Values"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=d00b1c396492333683cd0d44a7f7b278866b0c6905f1ebde4038e3e8fec09092JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cuZ29vZ2xlLmNvbS9maW5hbmNlL3F1b3RlL1NFTlNFWDpJTkRFWEJPTQ&amp;ntb=1",
+      "title": "BSE SENSEX Price, Real-time Quote &amp; News - Google Finance"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=4d1407e97bb720bcd5b627834eae6fbc4e666ee3300e977eb53795cc08f011d3JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly9pbi50cmFkaW5ndmlldy5jb20vc3ltYm9scy9CU0UtU0VOU0VYLw&amp;ntb=1",
+      "title": "SENSEX Chart \u2014 BSE SENSEX Index \u2014 TradingView \u2014 India"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=a013c8656479e8050d1f38fc04a126ae2da716e4626113bad90dbac66dd546afJmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cuY25iY3R2MTguY29tL21hcmtldC1saXZlL3NlbnNleC8&amp;ntb=1",
+      "title": "Sensex Today: Sensex Index, BSE/NSE Sensex Index, Sensex ..."
+     }
+    ],
+    "artex_mentions": 0,
+    "b_algo": 7
+   }
+  },
+  {
+   "name": "bing2_0x067abc270c4638869cd347530be34cbdd93d0ea1",
+   "url": "https://www.bing.com/search?q=0x067abc270c4638869cd347530be34cbdd93d0ea1&count=30",
+   "status": 200,
+   "bytes": 120546,
+   "error": null,
+   "content_type": "text/html; charset=utf-8",
+   "final_url": "https://www.bing.com/search?q=0x067abc270c4638869cd347530be34cbdd93d0ea1&count=30",
+   "www_auth": null,
+   "parsed": {
+    "html_len": 120468,
+    "links": [
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=f52763b13dc8e77fc5b1540865611e3cb55210d8365e32f0291dd0440234aca4JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cubWF5b2NsaW5pYy5vcmcvZGlzZWFzZXMtY29uZGl0aW9ucy9iYWNrLXBhaW4vZGlhZ25vc2lzL",
+      "title": "Back pain - Diagnosis and treatment - Mayo Clinic"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=e173a44887ad12c7459d0c2e112b2d793f8a0e182dba429f6135855768089700JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly9jb25uZWN0Lm1heW9jbGluaWMub3JnL2Rpc2N1c3Npb24vaGFzLWFueW9uZS1oYWQtbG93LWRvc2Utc",
+      "title": "Has anyone had low dose radiation for osteoarthritis of the low spine?"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=8632e1d5938e6976b6b382af840792aa47a0c52958a113f431b16510ad0eb1bfJmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly9tY3ByZXNzLm1heW9jbGluaWMub3JnL2FkdmFuY2VkLXByb3N0YXRlLWNhbmNlci9yZWxpZXZpbmctY",
+      "title": "Relieving advanced prostate cancer pain - Mayo Clinic Press"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=2066a58d9e753872db6588a1c79d92b6cbb6bd1ff3fc3abd9793ebffd880521eJmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cubWF5b2NsaW5pYy5vcmcvZGVwYXJ0bWVudHMtY2VudGVycy9zcGluZS1jYXJlL3NlY3Rpb25zL",
+      "title": "Spine Care - Overview - Mayo Clinic"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=ac82b68fe3ab2fc824ab537c93cb1936750ea56c8f082469aebdc6eec21d59c1JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly9uZXdzbmV0d29yay5tYXlvY2xpbmljLm9yZy9kaXNjdXNzaW9uL3BhaW4taW4tdGhlLWJhY2stcHJld",
+      "title": "Pain in the back: Preventing and treating spinal arthritis"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=8c21d84ee9c1eab08e5556414e397245f5a089fa282d5125b76dc5d3b3861ea6JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly9uZXdzbmV0d29yay5tYXlvY2xpbmljLm9yZy9kaXNjdXNzaW9uL21heW8tY2xpbmljLXEtYW5kLWEtd",
+      "title": "Mayo Clinic Q and A: Untreated Moderate to Severe Scoliosis May ..."
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=2a82a37d16ea998c84855db4f6ae2c8d871179f2fdd5ceb8ad6eb0a16367255dJmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly9tY3ByZXNzLm1heW9jbGluaWMub3JnL2xpdmluZy13ZWxsL2hvdy10by1yZWxpZXZlLWJhY2stcGFpb",
+      "title": "How to relieve back pain at home - Mayo Clinic Press"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=c01a9e1d573b8686285be0577ac245bf9130dc333a46b621d97df87cca768791JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly9jYW5jZXJibG9nLm1heW9jbGluaWMub3JnLzIwMjQvMDEvMTcvcmFkaWF0aW9uLXRoZXJhcHktZm9yL",
+      "title": "Radiation therapy for cancer pain relief"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=9e2055bdef1ab7c15c379a91e2fee3a2b4635e1e5e6255a2b35fced820decbdbJmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly9jb25uZWN0Lm1heW9jbGluaWMub3JnL2Rpc2N1c3Npb24vc2V2ZXJlLXNwaW5hbC1zdGVub3Npcy8&a",
+      "title": "Severe spinal stenosis: Would you do surgery? - Mayo Clinic Connect"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=7d24d25c1a73d12f6212c7608ffa143fff0605250ccea11cc0b5d892b21beca4JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly9zcG9ydHNtZWRpY2luZS5tYXlvY2xpbmljLm9yZy9jb25kaXRpb24vZmFjZXQtYXJ0aHJpdGlzLw&am",
+      "title": "Facet arthritis - Mayo Clinic Orthopedics &amp; Sports Medicine"
+     }
+    ],
+    "artex_mentions": 0,
+    "b_algo": 10
+   }
+  },
+  {
+   "name": "bing2_0xfbce3ca18556301f60de387f706787527afc23a4",
+   "url": "https://www.bing.com/search?q=0xfbce3ca18556301f60de387f706787527afc23a4&count=30",
+   "status": 200,
+   "bytes": 119454,
+   "error": null,
+   "content_type": "text/html; charset=utf-8",
+   "final_url": "https://www.bing.com/search?q=0xfbce3ca18556301f60de387f706787527afc23a4&count=30",
+   "www_auth": null,
+   "parsed": {
+    "html_len": 119416,
+    "links": [
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=a38026ff6c591e3e81650af2e224a0f2d8ab62f4d62d152d433cd1fd091092abJmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cuc2kuY29tL2NvbGxlY3RpYmxlcy90aGUtOC1tb3N0LWljb25pYy1iYXNlYmFsbC1jYXJkLXNld",
+      "title": "The 8 Most Iconic Baseball Card Sets of the 1980s - Sports Illustrated"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=465b0f8c06a37370ace958be916eed0fb4771a70f78c4cc79ea21e101306dae8JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cuc2kuY29tL2NvbGxlY3RpYmxlcy9pbnNpZGUtdGhlLWhvYmJ5L3RoZS0xNS1iZXN0LXJvb2tpZ",
+      "title": "The 15 Best Rookie Baseball Cards of the 1980s - Sports Illustrated"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=b94bfb3fecabaaeb28cf0ac1754edfca22051931dfac2b788ef97d3b8aea75bdJmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cub2xkc3BvcnRzY2FyZHMuY29tL21vc3QtdmFsdWFibGUtMTk4MHMtYmFzZWJhbGwtY2FyZHMv&",
+      "title": "25 Most Valuable 1980s Baseball Cards - Old Sports Cards"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=d9a69afd246f628b432ed174d0168813e738279d69b1139da0d7e1e80768c28cJmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cuY2FyZGJvYXJkY29ubmVjdGlvbi5jb20vYmVzdC1iYXNlYmFsbC1jYXJkcy04MHMtOTBz&amp;",
+      "title": "30 Best Baseball Cards from Late 1980s, Early 1990s, Ranked List, \u2026"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=df923d4ee5308aebbffe711be82e46f90d5ad797a88b5ac20f4f76ecfbdbeceeJmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly9zdW5kb2NhcmRzLmNvbS90aGUtdG9wLTEwMC1iYXNlYmFsbC1jYXJkcy1vZi10aGUtMTk4MHMv&amp;",
+      "title": "The Top 100 Baseball Cards of the 1980s"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=0c98c9457ab98af9051eb744f7730d7034f43757fc5a81b70cab8307f5fe09e0JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly9iYWxsY2FyZGdlbml1cy5jb20vYmVzdC1vZi1kZWNhZGVzLzE5ODBzLWJhc2ViYWxsLWNhcmRzLw&am",
+      "title": "Best Baseball Cards of the 1980s"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=3436b7d19f48fc227883c46f424334a59f9c4f576c86e13b696f5bb72c9a78a5JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly9qdW5rd2F4bXVzZXVtLmNvbS9lZGl0b3JpYWwvODBzLWJhc2ViYWxsLWNhcmRzLXdvcnRoLW1vbmV5L",
+      "title": "Most Valuable 80s Baseball Cards - junkwaxmuseum.com"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=9232a625f46b0b6558fe5b4890863e3808662b728c884ee2d476f9ee749c5168JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly9iYWxsY2FyZGdlbml1cy5jb20vYmxvZy9iZXN0LWJhc2ViYWxsLWNhcmQtc2V0cy1vZi10aGUtODBzL",
+      "title": "Best Baseball Card Sets of the 80s\u2014Design, Value, and More"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=1d677ec5197b31e4d637cf474c397971544827244abcae572193cb1a6ea3dee6JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cub2xkc3BvcnRzY2FyZHMuY29tLzE5ODAtdG9wcHMtYmFzZWJhbGwtY2FyZHMv&amp;ntb=1",
+      "title": "25 Most Valuable 1980 Topps Baseball Cards - Old Sports Cards"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=7bb9af96a476e9a06246393ce42abf667a8eebdaae4a75a6e1b2141bc98f34cdJmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly9xei5jb20vdmFsdWFibGUtMTk4MHMtYmFzZWJhbGwtY2FyZHMtYmVja2V0dA&amp;ntb=1",
+      "title": "Most valuable 1980s baseball cards, per Beckett - Quartz"
+     }
+    ],
+    "artex_mentions": 0,
+    "b_algo": 10
+   }
+  },
+  {
+   "name": "bing2_0x5f9f8420fc91e604e68c47c36db92cbd34b7c552",
+   "url": "https://www.bing.com/search?q=0x5f9f8420fc91e604e68c47c36db92cbd34b7c552&count=30",
+   "status": 200,
+   "bytes": 119424,
+   "error": null,
+   "content_type": "text/html; charset=utf-8",
+   "final_url": "https://www.bing.com/search?q=0x5f9f8420fc91e604e68c47c36db92cbd34b7c552&count=30",
+   "www_auth": null,
+   "parsed": {
+    "html_len": 119341,
+    "links": [
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=ac806fec11ffa4814e7908c5361c9965ae896d10d9104df87f71820ec3f20c3dJmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvQ2FsbGlncmFwaHk&amp;ntb=1",
+      "title": "Calligraphy - Wikipedia"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=55725a6d2a322f2910730d775a96342828a5422e6526021f3f368ef63b7546bbJmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly9jYWxsaWdyYXNjYXBlLmNvbS9sZWFybi1jYWxsaWdyYXBoeS8&amp;ntb=1",
+      "title": "How to Learn Calligraphy: The Complete Beginner's Guide"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=ed81419599e524a355260eb3609200b173a266ac7a49ff4a8414471a7b078643JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cuYnJpdGFubmljYS5jb20vYXJ0L2NhbGxpZ3JhcGh5&amp;ntb=1",
+      "title": "Calligraphy | Art, Examples, &amp; Alphabet | Britannica"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=6bb300e0c54353b0289d2fa2c1fc1960b7017bb79c569788aea70240edf7de75JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cud2lraWhvdy5jb20vV3JpdGUtaW4tQ2FsbGlncmFwaHk&amp;ntb=1",
+      "title": "How to Write in Calligraphy: An Easy Step-by-Step Guide - wikiHow"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=f40791bea3fa5f021c9e8c2198da1ca8b53474dbfbcbf4859a2b24ba435156c4JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cuZm9udHNwYWNlLmNvbS9jYXRlZ29yeS9jYWxsaWdyYXBoeQ&amp;ntb=1",
+      "title": "Calligraphy Fonts | Download 12,000+ Free | FontSpace"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=06a485bcaaa15627b80b4f8543db7b4a54959d1c4db30bc0d3fdb2616771aa4eJmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cubGV0dGVyaW5nLWRhaWx5LmNvbS9jYWxsaWdyYXBoeS1mb3ItYmVnaW5uZXJzLw&amp;ntb=1",
+      "title": "How to Learn Calligraphy: The Ultimate Beginner\u2019s Guide (2026)"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=f601965b9ff91c83d6cf7aab763e49d6adedf84d7e85ef892829a4e87ef3e617JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cubGV0dGVyaW5nLWRhaWx5LmNvbS9tb2Rlcm4tY2FsbGlncmFwaHkv&amp;ntb=1",
+      "title": "Modern Calligraphy for Beginners (Alphabet &amp; Practice Sheets)"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=7160b94febefac8b769d2a8ff46294e0217faf0ea2196391c1b3f5094f5f6bf7JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cubWVycmlhbS13ZWJzdGVyLmNvbS9kaWN0aW9uYXJ5L2NhbGxpZ3JhcGh5&amp;ntb=1",
+      "title": "CALLIGRAPHY Definition &amp; Meaning - Merriam-Webster"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=18fa2098e2ea6d78fa6c4cab11999c0df43e56fa09ddf2b9dfbac79cf8c91c20JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cubW9udGJsYW5jLmNvbS9lbi11cy9kaXNjb3Zlci9sZWFybi9ob3ctdG8tbGVhcm4tY2FsbGlnc",
+      "title": "How to Learn Calligraphy \u2013 Discover \u2013 Montblanc&#174; US"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=8c788379b514a18e739323ca36bb0d49aab9bef6c9758769ad6ddd87b7631ea7JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly9oYW5kd3JpdGluZ2d1aWRlLmNvbS93b3Jrc2hlZXQtY29sbGVjdGlvbnMvY2FsbGlncmFwaHk&amp;n",
+      "title": "Calligraphy Practice Worksheets \u2013 Free Printable Script PDFs ..."
+     }
+    ],
+    "artex_mentions": 0,
+    "b_algo": 10
+   }
+  },
+  {
+   "name": "bing2_0xe361d104d6e5d19f9f3253ac765311cea199ac9b",
+   "url": "https://www.bing.com/search?q=0xe361d104d6e5d19f9f3253ac765311cea199ac9b&count=30",
+   "status": 200,
+   "bytes": 119229,
+   "error": null,
+   "content_type": "text/html; charset=utf-8",
+   "final_url": "https://www.bing.com/search?q=0xe361d104d6e5d19f9f3253ac765311cea199ac9b&count=30",
+   "www_auth": null,
+   "parsed": {
+    "html_len": 119112,
+    "links": [
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=c53bb3d2cf404decb1a23806ea91f285d04cb2e1d7279a1034d04d7a94909abdJmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cuaW5zdGFncmFtLmNvbS8&amp;ntb=1",
+      "title": "Instagram"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=9833036bbaf8b2eb0632e4c6b44d49cd6dc9b51c9017d2c349c6c021ab2fd8c5JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cuaW5zdGFncmFtLmNvbS8_aGw9cnU&amp;ntb=1",
+      "title": "Instagram"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=65f50b09d7b510591c3988377f67798a88a2cd044495c4aac152d6789431ac74JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly9oZWxwLmluc3RhZ3JhbS5jb20vMTI2NzIzMzMxMTU4MjE3Ny8&amp;ntb=1",
+      "title": "Help Center"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=a5295e345bbda8dc02c833b9760fd2c3d5d55c2ad2303a384f7f20d74eaaab7dJmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly9lZGl0cy5pbnN0YWdyYW0uY29tLw&amp;ntb=1",
+      "title": "Edits by Instagram: Easy Video Creation &amp; Editing | Edits App"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=1f408be8753588782df6fdedec6f35cabddd404c3d9514e3243e53761a971428JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly9oZWxwLmluc3RhZ3JhbS5jb20vdGVybXNvZnVzZQ&amp;ntb=1",
+      "title": "Help Center"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=178ded43fca200d420071bdcd6ead1c3fffdbe137f8423d6915c291bfcbb57f5JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly9hYm91dC5pbnN0YWdyYW0uY29tL2Jsb2cvYW5ub3VuY2VtZW50cy9pbnN0YWdyYW0tdHYtYXBwLw&am",
+      "title": "Introducing Instagram for TV: Watch Reels | About Instagram"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=5b7f937a040f7a080f7b18b281ae3a3aa5f455e3d7d5c50270fa58038277a393JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly9hYm91dC5pbnN0YWdyYW0uY29tL2ZlYXR1cmVzL2luc3RhZ3JhbS1wbHVzLw&amp;ntb=1",
+      "title": "Instagram Plus \u2014 Exclusive Features for Your Instagram | About \u2026"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=73b9057491ff981dfdc730ede4866408536e75cd9493342ab8a42c35bd713da9JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly9jcmVhdG9ycy5pbnN0YWdyYW0uY29tL2Jsb2cvaW50cm9kdWNpbmctY29udGVudC1wcm90ZWN0aW9uL",
+      "title": "Introducing content protection on Instagram | Instagram for Creators"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=f8bc6484bf71f55dc8a362809babeb53aa1a853c5d7f38ee5a66d7839f953ac4JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly9jcmVhdG9ycy5pbnN0YWdyYW0uY29tL2xpdmU&amp;ntb=1",
+      "title": "Connect with Instagram Live | Instagram for Creators"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=8cefdd8a3eba882dbde6c1e3cb0f9f719ed5dca1ab4350a9341b16ebe8fd3271JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly9idXNpbmVzcy5pbnN0YWdyYW0uY29tLz9sb2NhbGU9ZW5fR0I&amp;ntb=1",
+      "title": "Instagram for Business"
+     }
+    ],
+    "artex_mentions": 0,
+    "b_algo": 10
+   }
+  },
+  {
+   "name": "bing2_0xd9a9eb6796e81b8692392f2d93d86ffcb93521b0",
+   "url": "https://www.bing.com/search?q=0xd9a9eb6796e81b8692392f2d93d86ffcb93521b0&count=30",
+   "status": 200,
+   "bytes": 118782,
+   "error": null,
+   "content_type": "text/html; charset=utf-8",
+   "final_url": "https://www.bing.com/search?q=0xd9a9eb6796e81b8692392f2d93d86ffcb93521b0&count=30",
+   "www_auth": null,
+   "parsed": {
+    "html_len": 117438,
+    "links": [
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=a03e32ac6874d4e3ef403dbe1ff144cae559199dd6c5e0532accc1706f2ead59JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cuemhpaHUuY29tL3F1ZXN0aW9uLzI4MTQ4MzEzNQ&amp;ntb=1",
+      "title": "app\u7684\u538b\u529b\u6d4b\u8bd5\u600e\u4e48\u505a\u5462\uff1f - \u77e5\u4e4e"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=d73a5970e6e6fd0bad9b6e965c416b1864f9db8efbc2ccb8cd0b7b8cbd7c8adcJmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cuemhpaHUuY29tL3F1ZXN0aW9uLzQ2MzYzMjkw&amp;ntb=1",
+      "title": "\u5b89\u5353\u5e94\u7528\u5982\u4f55\u5206\u8fa8\u70b9\u51fb\u4e8b\u4ef6\u662f\u901a\u8fc7\u7528\u6237\u624b\u52a8\u64cd\u4f5c\u7684\uff0c\u8fd8\u662f\u901a\u8fc7 adb \u4ea7 \u2026"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=264c848fe65cf25cb2155bb1d5025e7d9f1c5608146c4fda51a9f51e4d4d50ecJmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cuemhpaHUuY29tL3F1ZXN0aW9uLzIyODUyNDYzP3NvcnQ9Y3JlYXRlZA&amp;ntb=1",
+      "title": "&quot;ching chang chong&quot;\u5230\u5e95\u4ec0\u4e48\u610f\u601d\uff1f - \u77e5\u4e4e"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=deddf381bb56502cccd92f23e3bd0d399002133a0d95ca3b37273b92fcc29456JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cuemhpaHUuY29tL3F1ZXN0aW9uLzE5NzE2ODQ5&amp;ntb=1",
+      "title": "Android \u624b\u673a\u81ea\u52a8\u5316\u6d4b\u8bd5\u5de5\u5177\u6709\u54ea\u51e0\u79cd\uff1f - \u77e5\u4e4e"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=6a8d4198cf5164695a422d0a2bb5406218f3ddeadda49e1c5e36baeda85394f6JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cuemhpaHUuY29tL3F1ZXN0aW9uLzI4NTM2MTMx&amp;ntb=1",
+      "title": "\u624b\u673aAPP\u6d4b\u8bd5\u5982\u4f55\u8fdb\u884c\u517c\u5bb9\u6027\u6d4b\u8bd5\uff1f\u9700\u8981\u4e70\u4e0d\u540c\u578b\u53f7\u7684\u624b\u673a\u5417\uff1f"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=93f2780670c5f8315a2c0aca5962f30654c88630db3df659a6c7d142fc0e4b12JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cuemhpaHUuY29tL3F1ZXN0aW9uLzU3MzU2MTA3&amp;ntb=1",
+      "title": "\u5982\u4f55\u770b\u5f85 Monkey \u8fd9\u6b3e 00 \u540e\u793e\u4ea4\u4ea7\u54c1\u5728\u7f8e\u56fd\u6d41\u884c\u8d77\u6765\uff1f - \u77e5\u4e4e"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=23bb6308fe8d8dcfa36e10b3f33bd885aa9975c03a5ab9f418ae321d218eb025JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cuemhpaHUuY29tL3F1ZXN0aW9uLzMxMzkyOTIzMQ&amp;ntb=1",
+      "title": "\u600e\u4e48\u5728\u65e5\u4e0a\u5546\u57ce\u4e70\u4e1c\u897f\u5462\uff1f - \u77e5\u4e4e"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=303451443c36b3e391adb564bf72b0f9cbd9ea7e456c9ab6ddcdd1c810a86eafJmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cuemhpaHUuY29tL3F1ZXN0aW9uLzQwNDA5NzQ3OQ&amp;ntb=1",
+      "title": "\u60f3\u7528linux\u4f46\u662f\u60f3\u8981office\u600e\u4e48\u529e\uff1f - \u77e5\u4e4e"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=a722560256a60140ca6e724b44a26175f32cf6f04017af83c90c42cb7fbbc67aJmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cuemhpaHUuY29tL3F1ZXN0aW9uLzIyNjU2MzUy&amp;ntb=1",
+      "title": "\u53bb\u5c3c\u6cca\u5c14\u65c5\u6e38\uff0c\u8981\u6ce8\u610f\u4e9b\u4ec0\u4e48\uff1f\u6709\u54ea\u4e9b\u4e0d\u80fd\u9519\u8fc7\u7684\u4e8b\u60c5\uff1f - \u77e5\u4e4e"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=1141c7d5a521bfde25bbeee504151260257b50efe4ab5f0278d54a43f04e74ddJmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cuemhpaHUuY29tL3F1ZXN0aW9uLzIxNTg4MTc0&amp;ntb=1",
+      "title": "\u624b\u673a\u8f6f\u4ef6\u7684\u6d4b\u8bd5\u4e3b\u8981\u6709\u54ea\u4e9b\u65b9\u9762\u53bb\u6d4b\u8bd5\uff0c\u6027\u80fd\u6d4b\u8bd5\u7528\u4ec0\u4e48\u53bb\u6d4b\u8bd5\u597d\uff1f"
+     }
+    ],
+    "artex_mentions": 0,
+    "b_algo": 10
+   }
+  },
+  {
+   "name": "bing2_0x5bbcfb1ea0a3ae3d73e42420d002c11c91bd4f69",
+   "url": "https://www.bing.com/search?q=0x5bbcfb1ea0a3ae3d73e42420d002c11c91bd4f69&count=30",
+   "status": 200,
+   "bytes": 119038,
+   "error": null,
+   "content_type": "text/html; charset=utf-8",
+   "final_url": "https://www.bing.com/search?q=0x5bbcfb1ea0a3ae3d73e42420d002c11c91bd4f69&count=30",
+   "www_auth": null,
+   "parsed": {
+    "html_len": 118984,
+    "links": [
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=27249fa677d140d5030ea4d8096912b2d35d58f1f4c13396a44293c09cd46c0fJmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cuZmlyZXN0b25lY29tcGxldGVhdXRvY2FyZS5jb20v&amp;ntb=1",
+      "title": "Tires, Oil Changes &amp; Brakes | Firestone Complete Auto Care"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=5fe0ba703a706a659ac66dd4bce09f57315cd20d9c99682283b1af02116556e7JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cuZmlyZXN0b25lY29tcGxldGVhdXRvY2FyZS5jb20vbWFyeWxhbmQvZnVsdG9uLzExODIxLXctb",
+      "title": "Fulton, MD - 11821 W Market Pl - Firestone Complete Auto Care"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=d310a0105f4ca64a03b2980452e886bc1f0de2a452ca1016a94a4761d2be5da4JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cuZmlyZXN0b25lY29tcGxldGVhdXRvY2FyZS5jb20vb2ZmZXJzLw&amp;ntb=1",
+      "title": "Coupons &amp; Offers | Firestone Complete Auto Care"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=ee9d3e18a2d8a26a3a4b16346ddf7e92f7ed6936bd00ff7a3078a1822ee15a7fJmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cuZmlyZXN0b25lY29tcGxldGVhdXRvY2FyZS5jb20vc291dGgtY2Fyb2xpbmEvc2ltcHNvbnZpb",
+      "title": "Simpsonville, SC - 2523 Woodruff Rd - Firestone Complete Auto Care"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=37f9503c341515ae75a913921e8e462f233bc89429151e73bb72ac834c720fcaJmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cuZmlyZXN0b25lY29tcGxldGVhdXRvY2FyZS5jb20vbmV3LWplcnNleS9qZXJzZXktY2l0eS83M",
+      "title": "Jersey City, NJ - 70 Nj-139 - Firestone Complete Auto Care"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=027c0ccb59e0d128c82608e99f1506300e6875d20cf88a99d4dc8de9c1bdad61JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cuZmlyZXN0b25lY29tcGxldGVhdXRvY2FyZS5jb20vb2ZmZXJzL2FsaWdubWVudC8&amp;ntb=1",
+      "title": "Wheel Alignment Coupons | Firestone Complete Auto Care"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=a18bd579c7806a461d437b20316e1c6ef87b0ed7baad8e4718108c425f6d2fdeJmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cuZmlyZXN0b25lY29tcGxldGVhdXRvY2FyZS5jb20vcmVwYWlyL2FsaWdubWVudC8&amp;ntb=1",
+      "title": "Wheel Alignment Services | Firestone Complete Auto Care"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=416471231743234f0b47193150600525e406910afcce43ed836916e5c51b131cJmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cuZmlyZXN0b25lY29tcGxldGVhdXRvY2FyZS5jb20vcGVubnN5bHZhbmlhL3d5bm5ld29vZC8zM",
+      "title": "Wynnewood, PA - 305 E Lancaster Ave - Firestone Complete Auto Care"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=2d1cfc889e08225aa11acdde859a7fc19ca87d62ca0cdfe979227a8e215caf85JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cuZmlyZXN0b25lY29tcGxldGVhdXRvY2FyZS5jb20vY29udGFjdC8&amp;ntb=1",
+      "title": "Have Questions? Contact Us | Firestone Complete Auto Care"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=89e0f7cab2a4d697e24ecd60df4cef2b10e03cad67e49cf8a61874563afbf18eJmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cuZmlyZXN0b25lY29tcGxldGVhdXRvY2FyZS5jb20vY2FsaWZvcm5pYS9jaGluby1oaWxscy8xN",
+      "title": "Chino Hills, CA - 15880 Soquel Canyon Pkwy - Firestone Complete \u2026"
+     }
+    ],
+    "artex_mentions": 0,
+    "b_algo": 10
+   }
+  },
+  {
+   "name": "bing2_0x5ea72db73825b6c151c2ff7129509c40dcc4ec02",
+   "url": "https://www.bing.com/search?q=0x5ea72db73825b6c151c2ff7129509c40dcc4ec02&count=30",
+   "status": 200,
+   "bytes": 114807,
+   "error": null,
+   "content_type": "text/html; charset=utf-8",
+   "final_url": "https://www.bing.com/search?q=0x5ea72db73825b6c151c2ff7129509c40dcc4ec02&count=30",
+   "www_auth": null,
+   "parsed": {
+    "html_len": 114771,
+    "links": [
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=5f6c13500e497a553676c1b9a8b122b0f9555a7a6c614889d6b6638fce5ae1f0JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cuY3ZzLmNvbS9zaG9wL3BhcmFkb250YXgtYWN0aXZlLWd1bS1yZXBhaXItZmx1b3JpZGUtYW50a",
+      "title": "Paradontax Active Gum Repair Fluoride Anticavity ... - CVS"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=aebadd8227d7764e5b05d06e10772215e880b52848955613950d86a7473d8a28JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cucGFyb2RvbnRheC5jb20vcHJvZHVjdHMv&amp;ntb=1",
+      "title": "parodontax Gum and Oral Care Products | parodontax"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=145fdd4937dc3bcf4ad5db6f4f3fbb84b1327df1b9c4d085e4974d12010bd326JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cud2FsbWFydC5jb20vaXAvUGFyb2RvbnRheC1BY3RpdmUtR3VtLVJlcGFpci1EYWlseS1GbHVvc",
+      "title": "Parodontax, Gum Repair Toothpaste, 3.4 Oz, Fresh Mint ..."
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=33077fc284d974cabb0e9ba85350ca4093f0f250cea80836c8661b94ca9c5b79JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cudGFyZ2V0LmNvbS9wL3Bhcm9kb250YXgtY29tcGxldGUtZXh0cmEtZnJlc2gtMnBrLXRvb3Roc",
+      "title": "Parodontax Complete Extra Fresh Fluoride Toothpaste - 2ct/6 ..."
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=996039bd1b6b19f45158f6cfb66f6be0d93ebf53d24e3a2d7d37f96aee017004JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cuY3ZzLmNvbS9zaG9wL3BhcmFkb250YXgtZGFpbHktZmx1b3JpZGUtYW50aWNhdml0eS1hbmQtY",
+      "title": "Paradontax Daily Fluoride Anticavity and Antigingivitis ... - CVS"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=57e99e5b7c7b2989631dbb429499a8e7e2b9f18acc79ab8ad69198c1065dd11dJmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cudGFyZ2V0LmNvbS9wL3Bhcm9kb250YXgtYWN0aXZlLWd1bS1yZXBhaXItYnJlYXRoLWZyZXNoZ",
+      "title": "Parodontax Active Gum Repair Toothpaste - Breath ... - Target"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=c089e200bd6632889273adb276ab4ff1b1f7569c7023b0d8e16cbb2abdf13d53JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cud2FsZ3JlZW5zLmNvbS9zdG9yZS9jL3Bhcm9kb250YXgtY29tcGxldGUtcHJvdGVjdGlvbi1na",
+      "title": "PARODONTAX Complete Gum Protection Toothpaste Pure Fresh Mint"
+     }
+    ],
+    "artex_mentions": 0,
+    "b_algo": 7
+   }
+  },
+  {
+   "name": "bing2_0x6c1ce305fa051a00ee873a2aeeb7448eb0f36dab",
+   "url": "https://www.bing.com/search?q=0x6c1ce305fa051a00ee873a2aeeb7448eb0f36dab&count=30",
+   "status": 200,
+   "bytes": 119893,
+   "error": null,
+   "content_type": "text/html; charset=utf-8",
+   "final_url": "https://www.bing.com/search?q=0x6c1ce305fa051a00ee873a2aeeb7448eb0f36dab&count=30",
+   "www_auth": null,
+   "parsed": {
+    "html_len": 119827,
+    "links": [
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=275f259d7d6461c44b48c41ed4332181e1a90f1dc65147ec38c4b09b34368efdJmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cuY25ldC5jb20vcGljdHVyZXMvZ3JhY2Vub3RlLXRyYWNraWQtb24tc29ueS10dnMtcGhvdG9zL",
+      "title": "Gracenote TrackID on Sony TVs (photos) - CNET"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=f686dad2f36a9a84f4d39fafabdff46541695600353ec4a555ddd622cc36b309JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cuc29ueS5jb20vZWxlY3Ryb25pY3Mvc3VwcG9ydC9hcnRpY2xlcy8wMDIwMzQxMA&amp;ntb=1",
+      "title": "Termination of Disc Information from Gracenote on ... - Sony Group \u2026"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=98db489bb5521704fcb00cf90863442253bdacc1617900fdc8900ea4c36f34deJmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly9hcC5jb21tdW5pdHkuc29ueS5jb20vcy9xdWVzdGlvbi8wRDVEcDAwMDAxUFRzeFFLQVQvZ3VpZGUtZ",
+      "title": "Guide Going Away? - ap.community.sony.com"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=55e56d086be0d6bc8cb507608d8726339c25b86aa3743110734a32731fd42f43JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cuc29ueS5jb20vZWxlY3Ryb25pY3Mvc3VwcG9ydC9hcnRpY2xlcy8wMDQxNjYzNw&amp;ntb=1",
+      "title": "End of Gracenote Music Information Retrieval for Certain Sony Audio ..."
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=2b75870cb49dee0f1f43e1d8f54010851c073357b78952825d2c9500db55731bJmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly9ncmFjZW5vdGUuY29tL3N1cHBvcnQv&amp;ntb=1",
+      "title": "Gracenote Support"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=70cc966026ee13a80271f70d6419136556e3d593faf200057057d63cfe9bb841JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly9ncmFjZW5vdGUuY29tL3Byb2R1Y3RzL2NvbnRlbnQtdG9vbHMv&amp;ntb=1",
+      "title": "Gracenote View: Streamline Content Distribution and Maximize \u2026"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=a776ff0dfca2e38873cc55b794e66f2644468fdd2cf796ed945f5e207d1e4388JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly9hcC5jb21tdW5pdHkuc29ueS5jb20vcy9xdWVzdGlvbi8wRDUwQjAwMDA0clZLVDhTQU8vZ3JhY2Vub",
+      "title": "Gracenote Program Guide on Sony TV XBR-43X800E"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=a674260da117d10502ce37eda88a4cae16e10f4979041bf32e79454ad8dfc5f5JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly9lbi53aWtpcGVkaWEub3JnL3dpa2kvR3JhY2Vub3Rl&amp;ntb=1",
+      "title": "Gracenote - Wikipedia"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=186f4a021c2b9624c225304a5bfb7041df614dbaedb4111e771d41d2288546ebJmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cuY25ldC5jb20vY3VsdHVyZS9zaGF6YW0tZm9yLXlvdXItdHYtaGFuZHMtb24td2l0aC1ncmFjZ",
+      "title": "Shazam for your TV: Hands-on with Gracenote - CNET"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=112e7bf1835f72b7a31303bde93bd4d21856d33dc272f5aaafd1b2a5aa4f75edJmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cuc29ueS5jb20uc2cvZWxlY3Ryb25pY3Mvc3VwcG9ydC9hcnRpY2xlcy8wMDIzNzYzOQ&amp;nt",
+      "title": "Gracenote service will be removed from Music app | Sony SG"
+     }
+    ],
+    "artex_mentions": 0,
+    "b_algo": 10
+   }
+  },
+  {
+   "name": "bing2_0xacedf5fe5d30d440e2c07dce089ccedefce62d9a",
+   "url": "https://www.bing.com/search?q=0xacedf5fe5d30d440e2c07dce089ccedefce62d9a&count=30",
+   "status": 200,
+   "bytes": 114703,
+   "error": null,
+   "content_type": "text/html; charset=utf-8",
+   "final_url": "https://www.bing.com/search?q=0xacedf5fe5d30d440e2c07dce089ccedefce62d9a&count=30",
+   "www_auth": null,
+   "parsed": {
+    "html_len": 114661,
+    "links": [
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=95d703dfa2d8ab0600f61cff5793ef6164700fe7dfef466410972b9cff665e9fJmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cuaWtlYS5jb20vdXMvZW4vcC90aXNrZW4tdG93ZWwtcmFjay13aXRoLXN1Y3Rpb24tY3VwLXdoa",
+      "title": "TISKEN Towel rack with suction cup, white - IKEA"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=dc8b2a64a676197338665afc9ea860f5cf30bbd0c2761b1d02259fa47e956744JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cuaWtlYS5jb20vdXMvZW4vcC9icm9ncnVuZC10b3dlbC1yYWlsLXN0YWlubGVzcy1zdGVlbC0zM",
+      "title": "BROGRUND Towel rail, stainless steel, 26 &#189; - IKEA"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=dc532eee3b5d7647830fb5dc9fba7be877fd8bccf08903e7aea1800b025f3b73JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cuaWtlYS5jb20udHcvZW4vcHJvZHVjdHMvYmF0aHJvb20tYWNjZXNzb3JpZXMvYmF0aHJvb20td",
+      "title": "Hooks, Towel Racks, Hangers for Doors | IKEA Bathroom ..."
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=bc639de235b324c2b56d9ad8d589834bfbf33893926db520e9dd3a8352b466a1JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cuZWJheS5jb20vYi9JS0VBLVN0YWlubGVzcy1TdGVlbC1CYXRocm9vbS1Ub3dlbC1SYWNrcy8yM",
+      "title": "15+ IKEA Stainless Steel Bathroom Towel Racks for sale ... - eBay"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=13e2f56ebe6cd4a57816975f7452e295c10494312a0af42e917a3f03000b3d6aJmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cuaG91c2VkaWdlc3QuY29tLzE5MTg5NDEvaWtlYS1kaXktdHVybi1zcGljZS1yYWNrLWludG8td",
+      "title": "How To Turn Your IKEA Spice Holder Into A Towel Rack For ..."
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=0a3b1d9fb9e958456e7c5b9c4a7753f4a9d95a5cf61260d65052e1abd62fe3bdJmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cuYXBhcnRtZW50dGhlcmFweS5jb20vaWtlYS1za29naGFsbC10b3dlbC1yYWlsLTM3NTQ1MjYz&",
+      "title": "This $10 IKEA Find Creates Instant Storage in Any Bathroom ..."
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=c322f277f1ac0dca870c53094b2d07379386652bf4b00c154064a4322e8f0a29JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cuZWJheS5jb20vYi9JS0VBLVRvd2VsLVJhY2tzLzIwNDQyL2JuXzk5MDk3MDA4P21zb2NraWQ9M",
+      "title": "25+ IKEA Towel Racks for sale | Updated Dec 2026 - eBay"
+     }
+    ],
+    "artex_mentions": 0,
+    "b_algo": 7
+   }
+  },
+  {
+   "name": "bing2_0xea1e59a531e387ed989a8277cf96b485a072c9b5",
+   "url": "https://www.bing.com/search?q=0xea1e59a531e387ed989a8277cf96b485a072c9b5&count=30",
+   "status": 200,
+   "bytes": 120174,
+   "error": null,
+   "content_type": "text/html; charset=utf-8",
+   "final_url": "https://www.bing.com/search?q=0xea1e59a531e387ed989a8277cf96b485a072c9b5&count=30",
+   "www_auth": null,
+   "parsed": {
+    "html_len": 120108,
+    "links": [
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=5473ec30d2236c8f188ed5fdaa6b2916c32ee6354bd4f49c711a17ada16f0479JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cubGl2ZXNjaWVuY2UuY29tLw&amp;ntb=1",
+      "title": "Live Science | Latest science news and articles for those with curious ..."
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=e9c97add2908fefa81fe67d37aca3ce661cdcc6b14600402956417f81325aec9JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cubGl2ZXNjaWVuY2UuY29tL3JvYmVydC1iYWxsYXJkLWRvZXMtbm90LWZpbmQtYW1lbGlhLWVhc",
+      "title": "The Man Who Found the Titanic Just Ended His Search for Amelia \u2026"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=db37508973b5d8472e8fd0ffb38067977dc9ff2a662effa567b9e0cf40f4c2adJmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cubGl2ZXNjaWVuY2UuY29tL3RlY2hub2xvZ3kvc3dhcm92c2tpLW5sLXB1cmUtOHgzMi1iaW5vY",
+      "title": "Swarovski NL Pure 8x32 binoculars review - Live Science"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=16ce8a06efdf380b2833b4ec48909484e0ff6c63c12b25286646f976d3cd9a90JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cubGl2ZXNjaWVuY2UuY29tL2hlYWx0aC9ob3ctYWNjdXJhdGUtYXJlLXNtYXJ0LXJpbmdzLWFuZ",
+      "title": "How accurate are smart rings, and how do they compare to fitness ..."
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=8c0f6e188589870d6707a1cfe9c7c45649a52d2b3502400266d2930bf7f5b1c8JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cubGl2ZXNjaWVuY2UuY29tL3NwYWNlL2Jlc3Qtc21hcnQtdGVsZXNjb3Blcy10aGUtbGF0ZXN0L",
+      "title": "Best smart telescopes in 2026 - Live Science"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=b870d155cdf860c37f8bec334a597052e5b56c11736700a3dbea90e6e9508773JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cubGl2ZXNjaWVuY2UuY29tL3NwYWNlL2FzdHJvbm9teS9jYW5vbi0xNXg1MC1pcy1hbGwtd2Vhd",
+      "title": "Canon 15x50 IS All Weather binocular review - Live Science"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=557d143c66d6e7918155f1daf76f62867275fda447d70f8e4e4ed12f8a1c6de2JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cubGl2ZXNjaWVuY2UuY29tL3RlY2hub2xvZ3kvbmlrb24tcHJvc3RhZmYtcDctOHg0Mi1iaW5vY",
+      "title": "Nikon Prostaff P7 8x42 binoculars review - Live Science"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=77591390a8a98f466e63b628bae7c1414622dbc0a14179b2b2d8dae94a1a9be4JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cubGl2ZXNjaWVuY2UuY29tL2hlYWx0aC9leGVyY2lzZS90aGUtYmVzdC1wb3J0YWJsZS1leGVyY",
+      "title": "The best portable exercise equipment to take on your travels this ..."
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=7b526890886a28e8b85176cc089b96ff2f235cfe525eaf5607adc36983d10fdbJmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cubGl2ZXNjaWVuY2UuY29tL2hlYWx0aC95ZWFyLWluLXJldmlldy10aGUtc3RhbmRvdXQtaGVhb",
+      "title": "Year in review: The standout health stories of 2025, from measles ..."
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=10a66dc202e13abd19599c8f1ab053bd16b7e5779cb393f5b54555b9eb15293eJmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cubGl2ZXNjaWVuY2UuY29tL3NwYWNlL3NlZ2EtdG95cy1ob21lc3Rhci1mbHV4LXJldmlldw&am",
+      "title": "Sega Toys Homestar Flux review - Live Science"
+     }
+    ],
+    "artex_mentions": 0,
+    "b_algo": 10
+   }
+  },
+  {
+   "name": "bing2_0x1f65f23185bbcf0dc8299d2953c6dc7e46796683",
+   "url": "https://www.bing.com/search?q=0x1f65f23185bbcf0dc8299d2953c6dc7e46796683&count=30",
+   "status": 200,
+   "bytes": 120038,
+   "error": null,
+   "content_type": "text/html; charset=utf-8",
+   "final_url": "https://www.bing.com/search?q=0x1f65f23185bbcf0dc8299d2953c6dc7e46796683&count=30",
+   "www_auth": null,
+   "parsed": {
+    "html_len": 120014,
+    "links": [
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=d2b8192423c4c6668423f707a5e61c0497b5a9139930d1f0f8e6d92bdecb32d4JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cueHZpZGVvcy5jb20v&amp;ntb=1",
+      "title": "Free Porn Videos - XVIDEOS.COM"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=ef1414d7f192e77be517e332595dfdf5ea8db90c42336ec183c5f36b7e79b566JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cueHZpZGVvcy5jb20vaG9tZS9lbg&amp;ntb=1",
+      "title": "Free Porn Videos - XVIDEOS.COM"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=b9b44e03e3802817b5c5e4ef05dda08a5cd4598a421fd693c287d56a317fa876JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly9tb2JpbGUteHZpZGVvcy5jb20vdGFncy9uZXdlc3Q&amp;ntb=1",
+      "title": "newest videos - XVIDEOS.COM"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=655ce8ba1c133bcbbba5143822f06079f81a7261107066b1f19b5b00244cf195JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly9tb2JpbGUteHZpZGVvcy5jb20vP2ZtYz0x&amp;ntb=1",
+      "title": "Free Porn Videos - XVIDEOS.COM"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=28d5e6fef86a3ae32b891bd51234d45242eb7b126fe4e429a1a3a9b17237318dJmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly9mci54dmlkZW9zLmNvbS8&amp;ntb=1",
+      "title": "Vid&#233;os Porno Gratuites - XVIDEOS.COM"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=644c178d0fbcd620639566d005cf73ba4bdee2a50e27b7d43fdac67fb8250c39JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly9mci54dmlkZW9zLmNvbS8_Zm1jPTE&amp;ntb=1",
+      "title": "Vid&#233;os Porno Gratuites - XVIDEOS.COM"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=6cf2ace3089a56f543cb5102b5315e0725479a393f7fb574eb0c5ffbcd4b003fJmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cueHZpZGVvcy5lcy8_Zm1jPTE&amp;ntb=1",
+      "title": "V&#237;deos Porno Gratuitos - XVIDEOS.COM"
+     }
+    ],
+    "artex_mentions": 0,
+    "b_algo": 7
+   }
+  },
+  {
+   "name": "bing2_0x7017ff53e5ce4f75168becc30f36fdeed0ebe74d",
+   "url": "https://www.bing.com/search?q=0x7017ff53e5ce4f75168becc30f36fdeed0ebe74d&count=30",
+   "status": 200,
+   "bytes": 125595,
+   "error": null,
+   "content_type": "text/html; charset=utf-8",
+   "final_url": "https://www.bing.com/search?q=0x7017ff53e5ce4f75168becc30f36fdeed0ebe74d&count=30",
+   "www_auth": null,
+   "parsed": {
+    "html_len": 125529,
+    "links": [
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=6516f7b917c74079935c8be9273f37af0e787191ba93256709268079adc1fe55JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cuZm9vZG5ldHdvcmsuY29tL3JlY2lwZXMvcGhvdG9zL3Bvcmstc2hvdWxkZXItcmVjaXBlcw&am",
+      "title": "27 Best Pork Shoulder Recipes &amp; Ideas | How to Cook Pork Shoulder ..."
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=ca34f5a17f58a8541492114e4830d05bd2737a0d32070949117f3358467356f5JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cuZm9vZG5ldHdvcmsuY29tLw&amp;ntb=1",
+      "title": "Easy Recipes, Healthy Eating Ideas and Chef Recipe Videos | Food \u2026"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=79c3272ac5296dc6a959d1462f989d736cf9b724c61f46615694c701aecce25bJmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly9mb3J1bS5wb3BqdXN0aWNlLmNvbS8&amp;ntb=1",
+      "title": "The Popjustice Forum"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=16d46471d98a9987ba6be745023b52f00c6611d75683ef6c2e8ed1ea2883841cJmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cuZm9vZG5ldHdvcmsuY29tL3Byb2ZpbGVzL3RhbGVudC90cmlzaGEteWVhcndvb2QvcmVjaXBlc",
+      "title": "Trisha Yearwood Recipes - Food Network"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=3daff6f1390b43deebbac9786ed6716c3ad9daf7d450bd3e03fb412434b48c20JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cuZm9vZG5ldHdvcmsuY29tL3Nob3dzL3RoZS1raXRjaGVuL3dpbm5pbmctZ2FtZS1kYXktZmF2b",
+      "title": "Winning Game-Day Favorites Featured on 'The Kitchen'"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=de2ae45bafb7a286aec1d10d7fd8ba6096b59a8847b274d4d138f0dee11e7d0eJmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cuZm9vZG5ldHdvcmsuY29tL3Nob3dzL2d1eXMtcmFuY2gta2l0Y2hlbi9yZWNpcGVz&amp;ntb=",
+      "title": "Recipes | Guy's Ranch Kitchen | Food Network"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=90121d7de0768aa2f28b4fc2a727afcc2c018af068b0b74905facdfb6f14500fJmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cuZm9vZG5ldHdvcmsuY29tL3JlY2lwZXMvZ2lhZGEtZGUtbGF1cmVudGlpcy9wb3JrLW1pbGFuZ",
+      "title": "Pork Milanese Recipe | Giada De Laurentiis | Food Network"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=8d57048bd57fe44510ae6390060f9453ca63fbc054509dbebfdcdd2ec8a28700JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cuZm9vZG5ldHdvcmsuY29tL3RoYW5rc2dpdmluZy90aGFua3NnaXZpbmctc2lkZXMvdGhhbmtzZ",
+      "title": "27 Thanksgiving Salads To Round Out Your Menu | Food Network"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=560cefc2878b2e1f5b5eac0d3e8ae0d597233d68dec0b3fc1dff3d97eb3be0bfJmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cuZm9vZG5ldHdvcmsuY29tL3Nob3dzL3R2LXNjaGVkdWxl&amp;ntb=1",
+      "title": "Food Network TV &amp; Show Schedule"
+     },
+     {
+      "url": "https://www.bing.com/ck/a?!&amp;&amp;p=2fa6ee7abc9c40e37dbd7a2797c8461b63cc137ac229ae20bd95cc4c70403722JmltdHM9MTc5ODQxNjAwMA&amp;ptn=3&amp;ver=2&amp;hsh=4&amp;fclid=3c9b7def-da4c-651c-3514-65d1dbbc64d6&amp;u=a1aHR0cHM6Ly93d3cuZm9vZG5ldHdvcmsuY29tL2Nvb2tpbmctY2hhbm5lbA&amp;ntb=1",
+      "title": "Cooking Channel | Food Network"
+     }
+    ],
+    "artex_mentions": 0,
+    "b_algo": 10
+   }
+  }
+ ],
+ "hits": {
+  "keys": [
+   {
+    "key": "0x7c852118294e51e653712a81e05800f419141751be58f605c371e15141b007a6",
+    "source": "https://search.brave.com/search?q=0x90f79bf6eb2c4f870365e785982e1f101e93b906",
+    "ctx": "<!---->Index: 3; Address: <strong>0x90F79bf6EB2c4f870365E785982E1f101E93b906</strong>; Private key: 0x7c852118294e51e653712a81e05800f419141751be58f605c371e15141"
+   },
+   {
+    "key": "0x7c852118294e51e653712a81e05800f419141751be58f605c371e15141b007a6",
+    "source": "https://search.brave.com/search?q=0x90f79bf6eb2c4f870365e785982e1f101e93b906",
+    "ctx": "-->Account #3: <strong>0x90f79bf6eb2c4f870365e785982e1f101e93b906</strong> (10000 ETH) Private Key: 0x7c852118294e51e653712a81e05800f419141751be58f605c371e15141"
+   },
+   {
+    "key": "0x7c852118294e51e653712a81e05800f419141751be58f605c371e15141b007a6",
+    "source": "https://search.brave.com/search?q=0x90f79bf6eb2c4f870365e785982e1f101e93b906",
+    "ctx": "-->Account #3: <strong>0x90F79bf6EB2c4f870365E785982E1f101E93b906 (10000 ETH)</strong> Private Key: 0x7c852118294e51e653712a81e05800f419141751be58f605c371e15141"
+   },
+   {
+    "key": "0x5de4111afa1a4b94908f83103eb1f1706367c2e68ca870fc3fb9a804cdab365a",
+    "source": "https://search.brave.com/search?q=0x90f79bf6eb2c4f870365e785982e1f101e93b906",
+    "ctx": "mp-dynamic svelte-1cwdgg3\"><!--[-1--><!--]--> <span class=\"svelte-1cwdgg3\"><!---->ETH) Private Key: 0x5de4111afa1a4b94908f83103eb1f1706367c2e68ca870fc3fb9a804cd"
+   },
+   {
+    "key": "0x7c852118294e51e653712a81e05800f419141751be58f605c371e15141b007a6",
+    "source": "https://search.brave.com/search?q=0x90f79bf6eb2c4f870365e785982e1f101e93b906",
+    "ctx": "wdgg3\"><!---->\u2026Account #3: <strong>0x90F79bf6EB2c4f870365E785982E1f101E93b906</strong> Private Key: 0x7c852118294e51e653712a81e05800f419141751be58f605c371e15141"
+   },
+   {
+    "key": "0x7c852118294e51e653712a81e05800f419141751be58f605c371e15141b007a6",
+    "source": "https://search.brave.com/search?q=0x90f79bf6eb2c4f870365e785982e1f101e93b906",
+    "ctx": "ex: 3; Address: \\u003Cstrong>0x90F79bf6EB2c4f870365E785982E1f101E93b906\\u003C/strong>; Private key: 0x7c852118294e51e653712a81e05800f419141751be58f605c371e15141"
+   },
+   {
+    "key": "0x7c852118294e51e653712a81e05800f419141751be58f605c371e15141b007a6",
+    "source": "https://search.brave.com/search?q=0x90f79bf6eb2c4f870365e785982e1f101e93b906",
+    "ctx": " #3: \\u003Cstrong>0x90f79bf6eb2c4f870365e785982e1f101e93b906\\u003C/strong> (10000 ETH) Private Key: 0x7c852118294e51e653712a81e05800f419141751be58f605c371e15141"
+   },
+   {
+    "key": "0x7c852118294e51e653712a81e05800f419141751be58f605c371e15141b007a6",
+    "source": "https://search.brave.com/search?q=0x90f79bf6eb2c4f870365e785982e1f101e93b906",
+    "ctx": " #3: \\u003Cstrong>0x90F79bf6EB2c4f870365E785982E1f101E93b906 (10000 ETH)\\u003C/strong> Private Key: 0x7c852118294e51e653712a81e05800f419141751be58f605c371e15141"
+   },
+   {
+    "key": "0x7c852118294e51e653712a81e05800f419141751be58f605c371e15141b007a6",
+    "source": "https://search.brave.com/search?q=0x90f79bf6eb2c4f870365e785982e1f101e93b906",
+    "ctx": "on:\"\u2026Account #3: \\u003Cstrong>0x90F79bf6EB2c4f870365E785982E1f101E93b906\\u003C/strong> Private Key: 0x7c852118294e51e653712a81e05800f419141751be58f605c371e15141"
+   },
+   {
+    "key": "0x5de4111afa1a4b94908f83103eb1f1706367c2e68ca870fc3fb9a804cdab365a",
+    "source": "https://search.brave.com/search?q=0x90f79bf6eb2c4f870365e785982e1f101e93b906",
+    "ctx": "NpdGVz/L2V0aGVyZXVtL0lt/Zy9hcHBsZS10b3Vj/aC1pY29uQDIucG5n/P3Y9ZmE0MzAxY2Ew/ZTZk\",\"ETH) Private Key: 0x5de4111afa1a4b94908f83103eb1f1706367c2e68ca870fc3fb9a804cd"
+   },
+   {
+    "key": "0x7c852118294e51e653712a81e05800f419141751be58f605c371e15141b007a6",
+    "source": "https://search.brave.com/search?q=0x90f79bf6eb2c4f870365e785982e1f101e93b906",
+    "ctx": "---->Index: 3; Address: <strong>0x90F79bf6EB2c4f870365E785982E1f101E93b906</strong>; Private key: 0x7c852118294e51e653712a81e05800f419141751be58f605c371e15141b0"
+   },
+   {
+    "key": "0x7c852118294e51e653712a81e05800f419141751be58f605c371e15141b007a6",
+    "source": "https://search.brave.com/search?q=0x90f79bf6eb2c4f870365e785982e1f101e93b906",
+    "ctx": ">Account #3: <strong>0x90f79bf6eb2c4f870365e785982e1f101e93b906</strong> (10000 ETH) Private Key: 0x7c852118294e51e653712a81e05800f419141751be58f605c371e15141b0"
+   },
+   {
+    "key": "0x7c852118294e51e653712a81e05800f419141751be58f605c371e15141b007a6",
+    "source": "https://search.brave.com/search?q=0x90f79bf6eb2c4f870365e785982e1f101e93b906",
+    "ctx": ">Account #3: <strong>0x90F79bf6EB2c4f870365E785982E1f101E93b906 (10000 ETH)</strong> Private Key: 0x7c852118294e51e653712a81e05800f419141751be58f605c371e15141b0"
+   },
+   {
+    "key": "0x5de4111afa1a4b94908f83103eb1f1706367c2e68ca870fc3fb9a804cdab365a",
+    "source": "https://search.brave.com/search?q=0x90f79bf6eb2c4f870365e785982e1f101e93b906",
+    "ctx": "-dynamic svelte-1cwdgg3\"><!--[-1--><!--]--> <span class=\"svelte-1cwdgg3\"><!---->ETH) Private Key: 0x5de4111afa1a4b94908f83103eb1f1706367c2e68ca870fc3fb9a804cdab"
+   },
+   {
+    "key": "0x7c852118294e51e653712a81e05800f419141751be58f605c371e15141b007a6",
+    "source": "https://search.brave.com/search?q=0x90f79bf6eb2c4f870365e785982e1f101e93b906",
+    "ctx": "gg3\"><!---->\u2026Account #3: <strong>0x90F79bf6EB2c4f870365E785982E1f101E93b906</strong> Private Key: 0x7c852118294e51e653712a81e05800f419141751be58f605c371e15141b0"
+   },
+   {
+    "key": "0x7c852118294e51e653712a81e05800f419141751be58f605c371e15141b007a6",
+    "source": "https://search.brave.com/search?q=0x90f79bf6eb2c4f870365e785982e1f101e93b906",
+    "ctx": ": 3; Address: \\u003Cstrong>0x90F79bf6EB2c4f870365E785982E1f101E93b906\\u003C/strong>; Private key: 0x7c852118294e51e653712a81e05800f419141751be58f605c371e15141b0"
+   },
+   {
+    "key": "0x7c852118294e51e653712a81e05800f419141751be58f605c371e15141b007a6",
+    "source": "https://search.brave.com/search?q=0x90f79bf6eb2c4f870365e785982e1f101e93b906",
+    "ctx": "3: \\u003Cstrong>0x90f79bf6eb2c4f870365e785982e1f101e93b906\\u003C/strong> (10000 ETH) Private Key: 0x7c852118294e51e653712a81e05800f419141751be58f605c371e15141b0"
+   },
+   {
+    "key": "0x7c852118294e51e653712a81e05800f419141751be58f605c371e15141b007a6",
+    "source": "https://search.brave.com/search?q=0x90f79bf6eb2c4f870365e785982e1f101e93b906",
+    "ctx": "3: \\u003Cstrong>0x90F79bf6EB2c4f870365E785982E1f101E93b906 (10000 ETH)\\u003C/strong> Private Key: 0x7c852118294e51e653712a81e05800f419141751be58f605c371e15141b0"
+   },
+   {
+    "key": "0x7c852118294e51e653712a81e05800f419141751be58f605c371e15141b007a6",
+    "source": "https://search.brave.com/search?q=0x90f79bf6eb2c4f870365e785982e1f101e93b906",
+    "ctx": ":\"\u2026Account #3: \\u003Cstrong>0x90F79bf6EB2c4f870365E785982E1f101E93b906\\u003C/strong> Private Key: 0x7c852118294e51e653712a81e05800f419141751be58f605c371e15141b0"
+   },
+   {
+    "key": "0x5de4111afa1a4b94908f83103eb1f1706367c2e68ca870fc3fb9a804cdab365a",
+    "source": "https://search.brave.com/search?q=0x90f79bf6eb2c4f870365e785982e1f101e93b906",
+    "ctx": "dGVz/L2V0aGVyZXVtL0lt/Zy9hcHBsZS10b3Vj/aC1pY29uQDIucG5n/P3Y9ZmE0MzAxY2Ew/ZTZk\",\"ETH) Private Key: 0x5de4111afa1a4b94908f83103eb1f1706367c2e68ca870fc3fb9a804cdab"
+   }
+  ],
+  "oracle": [],
+  "tokens": [],
+  "oprefs": [],
+  "keystore": 0,
+  "addr_known": 530
+ }
+}
