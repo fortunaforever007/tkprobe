@@ -1,0 +1,30 @@
+name: nuxt-probe-140755
+on:
+  push:
+    paths:
+      - '.github/workflows/nuxt-probe-140755.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - name: install deps
+        run: python3 -m pip install --quiet requests
+      - name: run nuxt probe 140755
+        run: python3 scripts/nuxt_probe_140755.py
+      - name: commit results
+        if: always()
+        run: |
+          git config user.email "actions@users.noreply.github.com"
+          git config user.name "github-actions"
+          git add -A results-140755 || true
+          git commit -m "nuxt-probe-140755 results $(date -u +%FT%TZ)" || true
+          for i in 1 2 3 4 5 6 7 8 9 10; do
+            git pull --rebase --autostash origin main || true
+            if git push origin HEAD:main; then break; fi
+            sleep 5
+          done
