@@ -1,0 +1,6 @@
+V b_sg_signer_env_retry_a1 status=403 nbytes=5605 matchCount=None n_matches=None done=None skipped=None err=None
+V b_sg_signer_env_retry_a2 status=403 nbytes=5606 matchCount=None n_matches=None done=None skipped=None err=None
+V b_sg_deployments_production_signer_env_retry_a1 status=403 nbytes=5716 matchCount=None n_matches=None done=None skipped=None err=None
+V b_sg_deployments_production_signer_env_retry_a2 status=403 nbytes=5718 matchCount=None n_matches=None done=None skipped=None err=None
+V b_sg_ORACLE_SIGNER_PRIVATE_KEY_control_a1 status=200 nbytes=2317 matchCount=0 n_matches=0 done=True skipped=['backend-missing'] err=None
+hits=4 pem=0 addr=0 cands=0 keyhits=0
