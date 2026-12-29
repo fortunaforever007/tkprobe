@@ -1,0 +1,80 @@
+LOG-HOST https://eth.drpc.org block=0x197ea0b full-range FAIL err={'message': 'ranges over 100 blocks are not supported on free plan', 'code': 35} http=400 raw={"id":2,"jsonrpc":"2.0","error":{"message":"ranges over 100 blocks are not supported on free plan","code":35}}
+LOG-HOST https://mainnet.gateway.tenderly.co block=0x197ea0b full-range FAIL err={'code': -32602, 'message': 'invalid params', 'data': 'Block range too large: maximum 1500 blocks without an access key. http=200 raw={"id":4,"jsonrpc":"2.0","error":{"code":-32602,"message":"invalid params","data":"Block range too large: maximum 1500 bl
+LOG-HOST https://eth-mainnet.public.blastapi.io block=0x197ea0b full-range FAIL err={'code': -32600, 'message': 'You can make eth_getLogs requests with up to a 10 block range. Based on your parameters, th http=400 raw={"jsonrpc":"2.0","id":6,"error":{"code":-32600,"message":"You can make eth_getLogs requests with up to a 10 block range.
+LOG-HOST https://cloudflare-eth.com block=0x197ea0b full-range FAIL err={'code': -32602, 'message': 'query block range exceeds server limit, narrow your filter: 1000'} http=200 raw={"jsonrpc":"2.0","id":8,"error":{"code":-32602,"message":"query block range exceeds server limit, narrow your filter: 10
+LOG-HOST https://1rpc.io/eth block=0x197ea0b full-range FAIL err={'code': -32029, 'message': 'Too Many Requests, Please apply an OnFinality API key or contact us to receive a higher rat http=429 raw={"jsonrpc":"2.0","error":{"code":-32029,"message":"Too Many Requests, Please apply an OnFinality API key or contact us t
+LOG-HOST https://eth.merkle.io blockNumber FAIL http=429 raw={"id":null,"error":{"code":-32005,"message":"Rate limit exceeded"},"jsonrpc":"2.0"} 
+LOG-HOST https://eth.meowrpc.com block=0x197ea0c full-range FAIL err={'code': -32000, 'message': 'The method eth_getLogs is not supported.'} http=200 raw={"jsonrpc":"2.0","id":13,"error":{"code":-32000,"message":"The method eth_getLogs is not supported."}}
+LOG-HOST https://rpc.flashbots.net block=0x197ea0c full-range FAIL err={'code': -32602, 'message': 'block range greater than 2000 max'} http=400 raw={"jsonrpc":"2.0","error":{"code":-32602,"message":"block range greater than 2000 max"},"id":15} 
+LOG-HOST https://api.securerpc.com/v1 blockNumber FAIL http=None raw=
+LOG-HOST https://ethereum-rpc.publicnode.com block=0x197ea0c full-range FAIL err={'code': -32602, 'message': 'Archive requests require a personal token. Get one at: https://crypto.allnodes.com/publicno http=403 raw={"jsonrpc":"2.0","error":{"code":-32602,"message":"Archive requests require a personal token. Get one at: https://crypto
+GETLOGS addr=0x8a67b5020ee254ef48e3b6a04927f39baf7e408a host=None n=None err=all hosts failed
+GETLOGS addr=0x3ae1f70cf6da80955936f5599d103fcf62162d10 host=None n=None err=all hosts failed
+GETLOGS addr=0x0727ca41efc85f75cef26ee48f825893b4836786 host=None n=None err=all hosts failed
+GETLOGS transfer_out 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266 host=None n=None tokens=[] err=all hosts failed
+GETLOGS transfer_in 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266 host=None n=None tokens=[] err=all hosts failed
+GETLOGS approval_out 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266 host=None n=None tokens=[] err=all hosts failed
+GETLOGS transfer_out 0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc host=None n=None tokens=[] err=all hosts failed
+GETLOGS transfer_in 0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc host=None n=None tokens=[] err=all hosts failed
+GETLOGS approval_out 0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc host=None n=None tokens=[] err=all hosts failed
+GETLOGS transfer_out 0x90f79bf6eb2c4f870365e785982e1f101e93b906 host=None n=None tokens=[] err=all hosts failed
+GETLOGS transfer_in 0x90f79bf6eb2c4f870365e785982e1f101e93b906 host=None n=None tokens=[] err=all hosts failed
+GETLOGS approval_out 0x90f79bf6eb2c4f870365e785982e1f101e93b906 host=None n=None tokens=[] err=all hosts failed
+GETLOGS transfer_out 0xfc46da4cbabdca9f903863de571e03a39d9079ad host=None n=None tokens=[] err=all hosts failed
+GETLOGS transfer_in 0xfc46da4cbabdca9f903863de571e03a39d9079ad host=None n=None tokens=[] err=all hosts failed
+GETLOGS approval_out 0xfc46da4cbabdca9f903863de571e03a39d9079ad host=None n=None tokens=[] err=all hosts failed
+GETLOGS transfer_out 0x5a6472782a098230e04a891a78beee1b7d48e90c host=None n=None tokens=[] err=all hosts failed
+GETLOGS transfer_in 0x5a6472782a098230e04a891a78beee1b7d48e90c host=None n=None tokens=[] err=all hosts failed
+GETLOGS approval_out 0x5a6472782a098230e04a891a78beee1b7d48e90c host=None n=None tokens=[] err=all hosts failed
+ETHCALL 0x0727ca41efc85f75cef26ee48f825893b4836786 destination() -> 0x000000000000000000000000810b0cfd3efc3006e8819a2f96225be6a228b752 err=None
+ETHCALL 0x3ae1f70cf6da80955936f5599d103fcf62162d10 nonce() -> 0x0000000000000000000000000000000000000000000000000000000000000000 err=None
+ETHCALL 0x3ae1f70cf6da80955936f5599d103fcf62162d10 sel_4ed8de18 -> 0x err=None
+ETHCALL 0x3ae1f70cf6da80955936f5599d103fcf62162d10 sel_3f707e6b -> None err={'code': 3, 'message': 'execution reverted', 'data': '0x'}
+EXTRA 0xcc04506d439d338bde8ebbb074f17a54b7673b95 bal=0x3e3571547ed1f4a nonce=0x1a7 code=0x
+EXTRA 0x43b18f8fb488e30d524757d78da1438881d1aaaa bal=0x40dd9007dbaa64 nonce=0x2d8 code=0xef010063c0c19a282a1b52b07dd5a65b58948a07dae32b
+EXTRA 0x810b0cfd3efc3006e8819a2f96225be6a228b752 bal=0x5b23538b95d457 nonce=0x391c code=0x
+ETHPLORER 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266 ETH=0 tokens=10 [('NOT', 1.157920892373162e+77, '115792089237316195423570985008687907853269984665640564039457584007913129639935'), ('FOOL', 1e+77, '100000000000000000000000000000000000000000000000000000000000000000000000000000'), ('USDT', 50000000000, '50000000000'), ('USDС', 6.34571555097751e+75, '6345715550977509266795353757031017753119054428935670888010682918049561096958'), ('$STWF', 4e+28, '40000000000000000000000000000'), ('$STWF', 4e+28, '40000000000000000000000000000'), ('$STWF', 4e+28, '40000000000000000000000000000'), ('IPO', 5e+25, '50000000000000000000000000'), ('$ Visit NFTGiftX.com to claim', 4000, '4000'), ('centreusd.org', 1750, '1750')]
+ETHPLORER-HIST 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266 ops=100
+ETHPLORER 0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc ETH=0 tokens=0 []
+ETHPLORER-HIST 0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc parse_err=Expecting ':' delimiter: line 1 column 80001 (char 80000) http=200 raw={"operations":[{"timestamp":1793989439,"transactionHash":"0xbed540faa374947e1e378d7caf4478619f364acbaabdf2781622e9cef31a4e3a","tokenInfo":{"address":"
+ETHPLORER 0x90f79bf6eb2c4f870365e785982e1f101e93b906 ETH=0 tokens=1 [('ЕRС20', 8.005524814706514e+76, '80055248147065141003979462054501096887058568510195463945171279655982854238055')]
+ETHPLORER-HIST 0x90f79bf6eb2c4f870365e785982e1f101e93b906 ops=100
+ETHPLORER 0xfc46da4cbabdca9f903863de571e03a39d9079ad ETH=0 tokens=0 []
+ETHPLORER-HIST 0xfc46da4cbabdca9f903863de571e03a39d9079ad ops=0
+ETHPLORER 0x5a6472782a098230e04a891a78beee1b7d48e90c ETH=0 tokens=0 []
+ETHPLORER-HIST 0x5a6472782a098230e04a891a78beee1b7d48e90c ops=0
+ETHPLORER 0x8a67b5020ee254ef48e3b6a04927f39baf7e408a ETH=None tokens=0 []
+ETHPLORER-HIST 0x8a67b5020ee254ef48e3b6a04927f39baf7e408a ops=0
+ETHPLORER 0x3ae1f70cf6da80955936f5599d103fcf62162d10 ETH=None tokens=0 []
+ETHPLORER-HIST 0x3ae1f70cf6da80955936f5599d103fcf62162d10 ops=0
+ETHPLORER 0x0727ca41efc85f75cef26ee48f825893b4836786 ETH=None tokens=0 []
+ETHPLORER-HIST 0x0727ca41efc85f75cef26ee48f825893b4836786 ops=0
+ETHPLORER 0xcc04506d439d338bde8ebbb074f17a54b7673b95 ETH=None tokens=0 []
+ETHPLORER-HIST 0xcc04506d439d338bde8ebbb074f17a54b7673b95 ops=0
+ETHPLORER 0x43b18f8fb488e30d524757d78da1438881d1aaaa ETH=None tokens=0 []
+ETHPLORER-HIST 0x43b18f8fb488e30d524757d78da1438881d1aaaa ops=0
+ETHPLORER 0x810b0cfd3efc3006e8819a2f96225be6a228b752 ETH=None tokens=0 []
+ETHPLORER-HIST 0x810b0cfd3efc3006e8819a2f96225be6a228b752 ops=0
+BLOCKCHAIR 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266 balance=None txcount=None received=None
+BLOCKCHAIR 0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc balance=None txcount=None received=None
+BLOCKCHAIR 0x90f79bf6eb2c4f870365e785982e1f101e93b906 balance=None txcount=None received=None
+BLOCKCHAIR 0xfc46da4cbabdca9f903863de571e03a39d9079ad balance=None txcount=None received=None
+BLOCKCHAIR 0x5a6472782a098230e04a891a78beee1b7d48e90c balance=None txcount=None received=None
+BLOCKCHAIR 0x8a67b5020ee254ef48e3b6a04927f39baf7e408a balance=None txcount=None received=None
+BLOCKCHAIR 0x3ae1f70cf6da80955936f5599d103fcf62162d10 balance=None txcount=None received=None
+BLOCKCHAIR 0x0727ca41efc85f75cef26ee48f825893b4836786 balance=None txcount=None received=None
+BLOCKCHAIR 0xcc04506d439d338bde8ebbb074f17a54b7673b95 balance=None txcount=None received=None
+BLOCKCHAIR 0x43b18f8fb488e30d524757d78da1438881d1aaaa balance=None txcount=None received=None
+BLOCKCHAIR 0x810b0cfd3efc3006e8819a2f96225be6a228b752 balance=None txcount=None received=None
+SOURCIFY2 0x8a67b5020ee254ef48e3b6a04927f39baf7e408a http=404 raw={"match":null,"creationMatch":null,"runtimeMatch":null,"chainId":"1","address":"0x8A67B5020eE254eF48e3B6a04927F39bAf7e408A"}
+SOURCIFY2 0x3ae1f70cf6da80955936f5599d103fcf62162d10 http=200 raw={"matchId":"58527224","creationMatch":"match","runtimeMatch":"match","verifiedAt":"2026-11-05T17:49:44Z","creationBytecode":{"onchainBytecode":"0x6080604052348015600e575f5ffd5b50611da18061001c5f395ff3
+SOURCIFY2 0x0727ca41efc85f75cef26ee48f825893b4836786 http=200 raw={"matchId":"27300264","creationMatch":"exact_match","runtimeMatch":"exact_match","verifiedAt":"2026-03-28T17:23:11Z","creationBytecode":{"onchainBytecode":"0x6080604052348015600e575f5ffd5b506104e68061
+FOURBYTE 0x3f707e6b ['execute((address,uint256,bytes)[])']
+FOURBYTE 0x4ed8de18 []
+FOURBYTE 0x6171d1c9 ['execute((address,uint256,bytes)[],bytes)']
+FOURBYTE 0x8feb1b8b []
+FOURBYTE 0xaffed0e0 ['nonce()']
+FOURBYTE 0xf436d5c8 []
+FOURBYTE 0xb269681d ['destination()']
+FOURBYTE 0xc4d66de8 ['initialize(address)']
+BLOCKSCOUT-RETRY http=200 raw={"block_number_balance_updated_at":26733073,"coin_balance":"0","creation_status":"success","creation_transaction_hash":n
