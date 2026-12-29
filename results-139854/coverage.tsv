@@ -1,773 +1,76 @@
 collection	query	http_status	records	note
-CC-MAIN-2008-2009	codeload	0	0	
-CC-MAIN-2008-2009	gh	0	0	
-CC-MAIN-2008-2009	raw	0	0	
-CC-MAIN-2009-2010	codeload	0	0	
-CC-MAIN-2009-2010	gh	0	0	
-CC-MAIN-2009-2010	raw	0	0	
-CC-MAIN-2012	codeload	0	0	
-CC-MAIN-2012	gh	0	0	
-CC-MAIN-2012	raw	0	0	
-CC-MAIN-2013-20	codeload	0	0	
-CC-MAIN-2013-20	gh	0	0	
-CC-MAIN-2013-20	raw	0	0	
-CC-MAIN-2013-48	codeload	0	0	
-CC-MAIN-2013-48	gh	0	0	
-CC-MAIN-2013-48	raw	0	0	
-CC-MAIN-2014-10	codeload	0	0	
-CC-MAIN-2014-10	gh	0	0	
-CC-MAIN-2014-10	raw	0	0	
-CC-MAIN-2014-15	codeload	0	0	
-CC-MAIN-2014-15	gh	0	0	
-CC-MAIN-2014-15	raw	0	0	
-CC-MAIN-2014-23	codeload	0	0	
-CC-MAIN-2014-23	gh	0	0	
-CC-MAIN-2014-23	raw	0	0	
-CC-MAIN-2014-35	codeload	0	0	
-CC-MAIN-2014-35	gh	0	0	
-CC-MAIN-2014-35	raw	0	0	
-CC-MAIN-2014-41	codeload	0	0	
-CC-MAIN-2014-41	gh	0	0	
-CC-MAIN-2014-41	raw	0	0	
-CC-MAIN-2014-42	codeload	0	0	
-CC-MAIN-2014-42	gh	0	0	
-CC-MAIN-2014-42	raw	0	0	
-CC-MAIN-2014-49	codeload	0	0	
-CC-MAIN-2014-49	gh	0	0	
-CC-MAIN-2014-49	raw	0	0	
-CC-MAIN-2014-52	codeload	0	0	
-CC-MAIN-2014-52	gh	0	0	
-CC-MAIN-2014-52	raw	0	0	
-CC-MAIN-2015-06	codeload	0	0	
-CC-MAIN-2015-06	gh	0	0	
-CC-MAIN-2015-06	raw	0	0	
-CC-MAIN-2015-11	codeload	0	0	
-CC-MAIN-2015-11	gh	0	0	
-CC-MAIN-2015-11	raw	0	0	
-CC-MAIN-2015-14	codeload	0	0	
-CC-MAIN-2015-14	gh	0	0	
-CC-MAIN-2015-14	raw	0	0	
-CC-MAIN-2015-18	codeload	0	0	
-CC-MAIN-2015-18	gh	0	0	
-CC-MAIN-2015-18	raw	0	0	
-CC-MAIN-2015-22	codeload	0	0	
-CC-MAIN-2015-22	gh	0	0	
-CC-MAIN-2015-22	raw	0	0	
-CC-MAIN-2015-27	codeload	0	0	
-CC-MAIN-2015-27	gh	0	0	
-CC-MAIN-2015-27	raw	0	0	
-CC-MAIN-2015-32	codeload	0	0	
-CC-MAIN-2015-32	gh	0	0	
-CC-MAIN-2015-32	raw	0	0	
-CC-MAIN-2015-35	codeload	0	0	
-CC-MAIN-2015-35	gh	0	0	
-CC-MAIN-2015-35	raw	0	0	
-CC-MAIN-2015-40	codeload	0	0	
-CC-MAIN-2015-40	gh	0	0	
-CC-MAIN-2015-40	raw	0	0	
-CC-MAIN-2015-48	codeload	0	0	
-CC-MAIN-2015-48	gh	0	0	
-CC-MAIN-2015-48	raw	0	0	
-CC-MAIN-2016-07	codeload	0	0	
-CC-MAIN-2016-07	gh	0	0	
-CC-MAIN-2016-07	raw	0	0	
-CC-MAIN-2016-18	codeload	0	0	
-CC-MAIN-2016-18	gh	0	0	
-CC-MAIN-2016-18	raw	0	0	
-CC-MAIN-2016-22	codeload	0	0	
-CC-MAIN-2016-22	gh	0	0	
-CC-MAIN-2016-22	raw	0	0	
-CC-MAIN-2016-26	codeload	0	0	
-CC-MAIN-2016-26	gh	0	0	
-CC-MAIN-2016-26	raw	0	0	
-CC-MAIN-2016-30	codeload	0	0	
-CC-MAIN-2016-30	gh	0	0	
-CC-MAIN-2016-30	raw	0	0	
-CC-MAIN-2016-36	codeload	0	0	
-CC-MAIN-2016-36	gh	0	0	
-CC-MAIN-2016-36	raw	0	0	
-CC-MAIN-2016-40	codeload	0	0	
-CC-MAIN-2016-40	gh	0	0	
-CC-MAIN-2016-40	raw	0	0	
-CC-MAIN-2016-44	codeload	0	0	
-CC-MAIN-2016-44	gh	0	0	
-CC-MAIN-2016-44	raw	0	0	
-CC-MAIN-2016-50	codeload	0	0	
-CC-MAIN-2016-50	gh	0	0	
-CC-MAIN-2016-50	raw	0	0	
-CC-MAIN-2017-04	codeload	0	0	
-CC-MAIN-2017-04	gh	0	0	
-CC-MAIN-2017-04	raw	0	0	
-CC-MAIN-2017-09	codeload	0	0	
-CC-MAIN-2017-09	gh	0	0	
-CC-MAIN-2017-09	raw	0	0	
-CC-MAIN-2017-13	codeload	0	0	
-CC-MAIN-2017-13	gh	0	0	
-CC-MAIN-2017-13	raw	0	0	
-CC-MAIN-2017-17	codeload	0	0	
-CC-MAIN-2017-17	gh	0	0	
-CC-MAIN-2017-17	raw	0	0	
-CC-MAIN-2017-22	codeload	0	0	
-CC-MAIN-2017-22	gh	0	0	
-CC-MAIN-2017-22	raw	0	0	
-CC-MAIN-2017-26	codeload	0	0	
-CC-MAIN-2017-26	gh	0	0	
-CC-MAIN-2017-26	raw	0	0	
-CC-MAIN-2017-30	codeload	0	0	
-CC-MAIN-2017-30	gh	0	0	
-CC-MAIN-2017-30	raw	0	0	
-CC-MAIN-2017-34	codeload	0	0	
-CC-MAIN-2017-34	gh	0	0	
-CC-MAIN-2017-34	raw	0	0	
-CC-MAIN-2017-39	codeload	0	0	
-CC-MAIN-2017-39	gh	0	0	
-CC-MAIN-2017-39	raw	0	0	
-CC-MAIN-2017-43	codeload	0	0	
-CC-MAIN-2017-43	gh	0	0	
-CC-MAIN-2017-43	raw	0	0	
-CC-MAIN-2017-47	codeload	0	0	
-CC-MAIN-2017-47	gh	0	0	
-CC-MAIN-2017-47	raw	0	0	
-CC-MAIN-2017-51	codeload	0	0	
-CC-MAIN-2017-51	gh	0	0	
-CC-MAIN-2017-51	raw	0	0	
-CC-MAIN-2018-05	codeload	0	0	
-CC-MAIN-2018-05	gh	0	0	
-CC-MAIN-2018-05	raw	0	0	
-CC-MAIN-2018-09	codeload	0	0	
-CC-MAIN-2018-09	gh	0	0	
-CC-MAIN-2018-09	raw	0	0	
-CC-MAIN-2018-13	codeload	0	0	
-CC-MAIN-2018-13	gh	0	0	
-CC-MAIN-2018-13	raw	0	0	
-CC-MAIN-2018-17	codeload	0	0	
-CC-MAIN-2018-17	gh	0	0	
-CC-MAIN-2018-17	raw	0	0	
-CC-MAIN-2018-22	codeload	0	0	
-CC-MAIN-2018-22	gh	0	0	
-CC-MAIN-2018-22	raw	0	0	
-CC-MAIN-2018-26	codeload	0	0	
-CC-MAIN-2018-26	gh	0	0	
-CC-MAIN-2018-26	raw	0	0	
-CC-MAIN-2018-30	codeload	0	0	
-CC-MAIN-2018-30	gh	0	0	
-CC-MAIN-2018-30	raw	0	0	
-CC-MAIN-2018-34	codeload	0	0	
-CC-MAIN-2018-34	gh	0	0	
-CC-MAIN-2018-34	raw	0	0	
-CC-MAIN-2018-39	codeload	0	0	
-CC-MAIN-2018-39	gh	0	0	
-CC-MAIN-2018-39	raw	0	0	
-CC-MAIN-2018-43	codeload	0	0	
-CC-MAIN-2018-43	gh	0	0	
-CC-MAIN-2018-43	raw	0	0	
-CC-MAIN-2018-47	codeload	0	0	
-CC-MAIN-2018-47	gh	0	0	
-CC-MAIN-2018-47	raw	0	0	
-CC-MAIN-2018-51	codeload	0	0	
-CC-MAIN-2018-51	gh	0	0	
-CC-MAIN-2018-51	raw	0	0	
-CC-MAIN-2019-04	codeload	0	0	
-CC-MAIN-2019-04	gh	0	0	
-CC-MAIN-2019-04	raw	0	0	
-CC-MAIN-2019-09	codeload	0	0	
-CC-MAIN-2019-09	gh	0	0	
-CC-MAIN-2019-09	raw	0	0	
-CC-MAIN-2019-13	codeload	0	0	
-CC-MAIN-2019-13	gh	0	0	
-CC-MAIN-2019-13	raw	0	0	
-CC-MAIN-2019-18	codeload	0	0	
-CC-MAIN-2019-18	gh	0	0	
-CC-MAIN-2019-18	raw	0	0	
-CC-MAIN-2019-22	codeload	0	0	
-CC-MAIN-2019-22	gh	0	0	
-CC-MAIN-2019-22	raw	0	0	
-CC-MAIN-2019-26	codeload	0	0	
-CC-MAIN-2019-26	gh	0	0	
-CC-MAIN-2019-26	raw	0	0	
-CC-MAIN-2019-30	codeload	0	0	
-CC-MAIN-2019-30	gh	0	0	
-CC-MAIN-2019-30	raw	0	0	
-CC-MAIN-2019-35	codeload	0	0	
-CC-MAIN-2019-35	gh	0	0	
-CC-MAIN-2019-35	raw	0	0	
-CC-MAIN-2019-39	codeload	0	0	
-CC-MAIN-2019-39	gh	0	0	
-CC-MAIN-2019-39	raw	0	0	
-CC-MAIN-2019-43	codeload	0	0	
-CC-MAIN-2019-43	gh	0	0	
-CC-MAIN-2019-43	raw	0	0	
-CC-MAIN-2019-47	codeload	0	0	
-CC-MAIN-2019-47	gh	0	0	
-CC-MAIN-2019-47	raw	0	0	
-CC-MAIN-2019-51	codeload	0	0	
-CC-MAIN-2019-51	gh	0	0	
-CC-MAIN-2019-51	raw	0	0	
-CC-MAIN-2020-05	codeload	0	0	
-CC-MAIN-2020-05	gh	0	0	
-CC-MAIN-2020-05	raw	0	0	
-CC-MAIN-2020-10	codeload	0	0	
-CC-MAIN-2020-10	gh	0	0	
-CC-MAIN-2020-10	gh_explicit_prefix	0	0	
-CC-MAIN-2020-10	raw	0	0	
-CC-MAIN-2020-10	raw_explicit_prefix	0	0	
-CC-MAIN-2020-16	codeload	0	0	
-CC-MAIN-2020-16	gh	0	0	
-CC-MAIN-2020-16	gh_artex_prefix	0	0	
-CC-MAIN-2020-16	gh_domain_filter	0	0	
-CC-MAIN-2020-16	gh_explicit_prefix	0	0	
-CC-MAIN-2020-16	gh_slash_prefix	0	0	
-CC-MAIN-2020-16	raw	0	0	
-CC-MAIN-2020-16	raw_artex_prefix	0	0	
-CC-MAIN-2020-16	raw_domain_filter	0	0	
-CC-MAIN-2020-16	raw_explicit_prefix	0	0	
-CC-MAIN-2020-24	codeload	0	0	
-CC-MAIN-2020-24	gh	0	0	
-CC-MAIN-2020-24	gh_artex_prefix	0	0	
-CC-MAIN-2020-24	gh_domain_filter	0	0	
-CC-MAIN-2020-24	gh_explicit_prefix	0	0	
-CC-MAIN-2020-24	gh_slash_prefix	0	0	
-CC-MAIN-2020-24	raw	0	0	
-CC-MAIN-2020-24	raw_artex_prefix	0	0	
-CC-MAIN-2020-24	raw_domain_filter	0	0	
-CC-MAIN-2020-24	raw_explicit_prefix	0	0	
-CC-MAIN-2020-29	codeload	0	0	
-CC-MAIN-2020-29	gh	0	0	
-CC-MAIN-2020-29	gh_artex_prefix	0	0	
-CC-MAIN-2020-29	gh_domain_filter	0	0	
-CC-MAIN-2020-29	gh_explicit_prefix	0	0	
-CC-MAIN-2020-29	gh_slash_prefix	0	0	
-CC-MAIN-2020-29	raw	0	0	
-CC-MAIN-2020-29	raw_artex_prefix	0	0	
-CC-MAIN-2020-29	raw_domain_filter	0	0	
-CC-MAIN-2020-29	raw_explicit_prefix	0	0	
-CC-MAIN-2020-34	codeload	0	0	
-CC-MAIN-2020-34	gh	0	0	
-CC-MAIN-2020-34	gh_artex_prefix	0	0	
-CC-MAIN-2020-34	gh_domain_filter	0	0	
-CC-MAIN-2020-34	gh_explicit_prefix	0	0	
-CC-MAIN-2020-34	gh_slash_prefix	0	0	
-CC-MAIN-2020-34	raw	0	0	
-CC-MAIN-2020-34	raw_artex_prefix	0	0	
-CC-MAIN-2020-34	raw_domain_filter	0	0	
-CC-MAIN-2020-34	raw_explicit_prefix	0	0	
-CC-MAIN-2020-40	codeload	0	0	
-CC-MAIN-2020-40	gh	0	0	
-CC-MAIN-2020-40	gh_artex_prefix	0	0	
-CC-MAIN-2020-40	gh_domain_filter	0	0	
-CC-MAIN-2020-40	gh_explicit_prefix	0	0	
-CC-MAIN-2020-40	gh_slash_prefix	0	0	
-CC-MAIN-2020-40	raw	0	0	
-CC-MAIN-2020-40	raw_artex_prefix	0	0	
-CC-MAIN-2020-40	raw_domain_filter	0	0	
-CC-MAIN-2020-40	raw_explicit_prefix	0	0	
-CC-MAIN-2020-45	codeload	0	0	
-CC-MAIN-2020-45	gh	0	0	
-CC-MAIN-2020-45	gh_artex_prefix	0	0	
-CC-MAIN-2020-45	gh_domain_filter	0	0	
-CC-MAIN-2020-45	gh_explicit_prefix	0	0	
-CC-MAIN-2020-45	gh_slash_prefix	0	0	
-CC-MAIN-2020-45	raw	0	0	
-CC-MAIN-2020-45	raw_artex_prefix	0	0	
-CC-MAIN-2020-45	raw_domain_filter	0	0	
-CC-MAIN-2020-45	raw_explicit_prefix	0	0	
-CC-MAIN-2020-50	codeload	0	0	
-CC-MAIN-2020-50	gh	0	0	
-CC-MAIN-2020-50	gh_artex_prefix	0	0	
-CC-MAIN-2020-50	gh_domain_filter	0	0	
-CC-MAIN-2020-50	gh_explicit_prefix	0	0	
-CC-MAIN-2020-50	gh_slash_prefix	0	0	
-CC-MAIN-2020-50	raw	0	0	
-CC-MAIN-2020-50	raw_artex_prefix	0	0	
-CC-MAIN-2020-50	raw_domain_filter	0	0	
-CC-MAIN-2020-50	raw_explicit_prefix	0	0	
-CC-MAIN-2021-04	codeload	0	0	
-CC-MAIN-2021-04	gh	0	0	
-CC-MAIN-2021-04	gh_artex_prefix	0	0	
-CC-MAIN-2021-04	gh_domain_filter	0	0	
-CC-MAIN-2021-04	gh_explicit_prefix	0	0	
-CC-MAIN-2021-04	gh_slash_prefix	0	0	
-CC-MAIN-2021-04	raw	0	0	
-CC-MAIN-2021-04	raw_artex_prefix	0	0	
-CC-MAIN-2021-04	raw_domain_filter	0	0	
-CC-MAIN-2021-04	raw_explicit_prefix	0	0	
-CC-MAIN-2021-10	codeload	0	0	
-CC-MAIN-2021-10	gh	0	0	
-CC-MAIN-2021-10	gh_artex_prefix	0	0	
-CC-MAIN-2021-10	gh_domain_filter	0	0	
-CC-MAIN-2021-10	gh_explicit_prefix	0	0	
-CC-MAIN-2021-10	gh_slash_prefix	0	0	
-CC-MAIN-2021-10	raw	0	0	
-CC-MAIN-2021-10	raw_artex_prefix	0	0	
-CC-MAIN-2021-10	raw_domain_filter	0	0	
-CC-MAIN-2021-10	raw_explicit_prefix	0	0	
-CC-MAIN-2021-17	codeload	0	0	
-CC-MAIN-2021-17	gh	0	0	
-CC-MAIN-2021-17	gh_artex_prefix	0	0	
-CC-MAIN-2021-17	gh_domain_filter	0	0	
-CC-MAIN-2021-17	gh_explicit_prefix	0	0	
-CC-MAIN-2021-17	gh_slash_prefix	0	0	
-CC-MAIN-2021-17	raw	0	0	
-CC-MAIN-2021-17	raw_artex_prefix	0	0	
-CC-MAIN-2021-17	raw_domain_filter	0	0	
-CC-MAIN-2021-17	raw_explicit_prefix	0	0	
-CC-MAIN-2021-21	codeload	0	0	
-CC-MAIN-2021-21	gh	0	0	
-CC-MAIN-2021-21	gh_artex_prefix	0	0	
-CC-MAIN-2021-21	gh_domain_filter	0	0	
-CC-MAIN-2021-21	gh_explicit_prefix	0	0	
-CC-MAIN-2021-21	gh_slash_prefix	0	0	
-CC-MAIN-2021-21	raw	0	0	
-CC-MAIN-2021-21	raw_artex_prefix	0	0	
-CC-MAIN-2021-21	raw_domain_filter	0	0	
-CC-MAIN-2021-21	raw_explicit_prefix	0	0	
-CC-MAIN-2021-25	codeload	0	0	
-CC-MAIN-2021-25	gh	0	0	
-CC-MAIN-2021-25	gh_artex_prefix	0	0	
-CC-MAIN-2021-25	gh_domain_filter	0	0	
-CC-MAIN-2021-25	gh_explicit_prefix	0	0	
-CC-MAIN-2021-25	gh_slash_prefix	0	0	
-CC-MAIN-2021-25	raw	0	0	
-CC-MAIN-2021-25	raw_artex_prefix	0	0	
-CC-MAIN-2021-25	raw_domain_filter	0	0	
-CC-MAIN-2021-25	raw_explicit_prefix	0	0	
-CC-MAIN-2021-31	codeload	0	0	
-CC-MAIN-2021-31	gh	0	0	
-CC-MAIN-2021-31	gh_artex_prefix	0	0	
-CC-MAIN-2021-31	gh_domain_filter	0	0	
-CC-MAIN-2021-31	gh_explicit_prefix	0	0	
-CC-MAIN-2021-31	gh_slash_prefix	0	0	
-CC-MAIN-2021-31	raw	0	0	
-CC-MAIN-2021-31	raw_artex_prefix	0	0	
-CC-MAIN-2021-31	raw_domain_filter	0	0	
-CC-MAIN-2021-31	raw_explicit_prefix	0	0	
-CC-MAIN-2021-39	codeload	0	0	
-CC-MAIN-2021-39	gh	0	0	
-CC-MAIN-2021-39	gh_artex_prefix	0	0	
-CC-MAIN-2021-39	gh_domain_filter	0	0	
-CC-MAIN-2021-39	gh_explicit_prefix	0	0	
-CC-MAIN-2021-39	gh_slash_prefix	0	0	
-CC-MAIN-2021-39	raw	0	0	
-CC-MAIN-2021-39	raw_artex_prefix	0	0	
-CC-MAIN-2021-39	raw_domain_filter	0	0	
-CC-MAIN-2021-39	raw_explicit_prefix	0	0	
-CC-MAIN-2021-43	codeload	0	0	
-CC-MAIN-2021-43	gh	0	0	
-CC-MAIN-2021-43	gh_artex_prefix	0	0	
-CC-MAIN-2021-43	gh_domain_filter	0	0	
-CC-MAIN-2021-43	gh_explicit_prefix	0	0	
-CC-MAIN-2021-43	gh_slash_prefix	0	0	
-CC-MAIN-2021-43	raw	0	0	
-CC-MAIN-2021-43	raw_artex_prefix	0	0	
-CC-MAIN-2021-43	raw_domain_filter	0	0	
-CC-MAIN-2021-43	raw_explicit_prefix	0	0	
-CC-MAIN-2021-49	codeload	0	0	
-CC-MAIN-2021-49	gh	0	0	
-CC-MAIN-2021-49	gh_artex_prefix	0	0	
-CC-MAIN-2021-49	gh_domain_filter	0	0	
-CC-MAIN-2021-49	gh_explicit_prefix	0	0	
-CC-MAIN-2021-49	gh_slash_prefix	0	0	
-CC-MAIN-2021-49	raw	0	0	
-CC-MAIN-2021-49	raw_artex_prefix	0	0	
-CC-MAIN-2021-49	raw_domain_filter	0	0	
-CC-MAIN-2021-49	raw_explicit_prefix	0	0	
-CC-MAIN-2022-05	codeload	0	0	
-CC-MAIN-2022-05	gh	0	0	
-CC-MAIN-2022-05	gh_artex_prefix	0	0	
-CC-MAIN-2022-05	gh_domain_filter	0	0	
-CC-MAIN-2022-05	gh_explicit_prefix	0	0	
-CC-MAIN-2022-05	gh_slash_prefix	0	0	
-CC-MAIN-2022-05	raw	0	0	
-CC-MAIN-2022-05	raw_artex_prefix	0	0	
-CC-MAIN-2022-05	raw_domain_filter	0	0	
-CC-MAIN-2022-05	raw_explicit_prefix	0	0	
-CC-MAIN-2022-21	codeload	0	0	
-CC-MAIN-2022-21	gh	0	0	
-CC-MAIN-2022-21	gh_artex_prefix	0	0	
-CC-MAIN-2022-21	gh_domain_filter	0	0	
-CC-MAIN-2022-21	gh_explicit_prefix	0	0	
-CC-MAIN-2022-21	gh_slash_prefix	0	0	
-CC-MAIN-2022-21	raw	0	0	
-CC-MAIN-2022-21	raw_artex_prefix	0	0	
-CC-MAIN-2022-21	raw_domain_filter	0	0	
-CC-MAIN-2022-21	raw_explicit_prefix	0	0	
-CC-MAIN-2022-27	codeload	0	0	
-CC-MAIN-2022-27	gh	0	0	
-CC-MAIN-2022-27	gh_artex_prefix	0	0	
-CC-MAIN-2022-27	gh_domain_filter	0	0	
-CC-MAIN-2022-27	gh_explicit_prefix	0	0	
-CC-MAIN-2022-27	gh_slash_prefix	0	0	
-CC-MAIN-2022-27	raw	0	0	
-CC-MAIN-2022-27	raw_artex_prefix	0	0	
-CC-MAIN-2022-27	raw_domain_filter	0	0	
-CC-MAIN-2022-27	raw_explicit_prefix	0	0	
-CC-MAIN-2022-33	codeload	0	0	
-CC-MAIN-2022-33	gh	0	0	
-CC-MAIN-2022-33	gh_artex_prefix	0	0	
-CC-MAIN-2022-33	gh_domain_filter	0	0	
-CC-MAIN-2022-33	gh_explicit_prefix	0	0	
-CC-MAIN-2022-33	gh_slash_prefix	0	0	
-CC-MAIN-2022-33	raw	0	0	
-CC-MAIN-2022-33	raw_artex_prefix	0	0	
-CC-MAIN-2022-33	raw_domain_filter	0	0	
-CC-MAIN-2022-33	raw_explicit_prefix	0	0	
-CC-MAIN-2022-40	codeload	0	0	
-CC-MAIN-2022-40	gh	0	0	
-CC-MAIN-2022-40	gh_artex_prefix	0	0	
-CC-MAIN-2022-40	gh_domain_filter	0	0	
-CC-MAIN-2022-40	gh_explicit_prefix	0	0	
-CC-MAIN-2022-40	gh_slash_prefix	0	0	
-CC-MAIN-2022-40	raw	0	0	
-CC-MAIN-2022-40	raw_artex_prefix	0	0	
-CC-MAIN-2022-40	raw_domain_filter	0	0	
-CC-MAIN-2022-40	raw_explicit_prefix	0	0	
-CC-MAIN-2022-49	codeload	0	0	
-CC-MAIN-2022-49	gh	0	0	
-CC-MAIN-2022-49	gh_artex_prefix	0	0	
-CC-MAIN-2022-49	gh_domain_filter	0	0	
-CC-MAIN-2022-49	gh_explicit_prefix	0	0	
-CC-MAIN-2022-49	gh_slash_prefix	0	0	
-CC-MAIN-2022-49	raw	0	0	
-CC-MAIN-2022-49	raw_artex_prefix	0	0	
-CC-MAIN-2022-49	raw_domain_filter	0	0	
-CC-MAIN-2022-49	raw_explicit_prefix	0	0	
-CC-MAIN-2023-06	codeload	0	0	
-CC-MAIN-2023-06	gh	0	0	
-CC-MAIN-2023-06	gh_artex_prefix	0	0	
-CC-MAIN-2023-06	gh_domain_filter	0	0	
-CC-MAIN-2023-06	gh_explicit_prefix	0	0	
-CC-MAIN-2023-06	gh_slash_prefix	0	0	
-CC-MAIN-2023-06	raw	0	0	
-CC-MAIN-2023-06	raw_artex_prefix	0	0	
-CC-MAIN-2023-06	raw_domain_filter	0	0	
-CC-MAIN-2023-06	raw_explicit_prefix	0	0	
-CC-MAIN-2023-14	codeload	0	0	
-CC-MAIN-2023-14	gh	0	0	
-CC-MAIN-2023-14	gh_artex_prefix	0	0	
-CC-MAIN-2023-14	gh_domain_filter	0	0	
-CC-MAIN-2023-14	gh_explicit_prefix	0	0	
-CC-MAIN-2023-14	gh_slash_prefix	0	0	
-CC-MAIN-2023-14	raw	0	0	
-CC-MAIN-2023-14	raw_artex_prefix	0	0	
-CC-MAIN-2023-14	raw_domain_filter	0	0	
-CC-MAIN-2023-14	raw_explicit_prefix	0	0	
-CC-MAIN-2023-23	codeload	0	0	
-CC-MAIN-2023-23	gh	0	0	
-CC-MAIN-2023-23	gh_artex_prefix	0	0	
-CC-MAIN-2023-23	gh_domain_filter	0	0	
-CC-MAIN-2023-23	gh_explicit_prefix	0	0	
-CC-MAIN-2023-23	gh_slash_prefix	0	0	
-CC-MAIN-2023-23	raw	0	0	
-CC-MAIN-2023-23	raw_artex_prefix	0	0	
-CC-MAIN-2023-23	raw_domain_filter	0	0	
-CC-MAIN-2023-23	raw_explicit_prefix	0	0	
-CC-MAIN-2023-40	codeload	0	0	
-CC-MAIN-2023-40	gh	0	0	
-CC-MAIN-2023-40	gh_artex_prefix	0	0	
-CC-MAIN-2023-40	gh_domain_filter	0	0	
-CC-MAIN-2023-40	gh_explicit_prefix	0	0	
-CC-MAIN-2023-40	gh_slash_prefix	0	0	
-CC-MAIN-2023-40	raw	0	0	
-CC-MAIN-2023-40	raw_artex_prefix	0	0	
-CC-MAIN-2023-40	raw_domain_filter	0	0	
-CC-MAIN-2023-40	raw_explicit_prefix	0	0	
-CC-MAIN-2023-50	codeload	0	0	
-CC-MAIN-2023-50	gh	0	0	
-CC-MAIN-2023-50	gh_artex_prefix	0	0	
-CC-MAIN-2023-50	gh_domain_filter	0	0	
-CC-MAIN-2023-50	gh_explicit_prefix	0	0	
-CC-MAIN-2023-50	gh_slash_prefix	0	0	
-CC-MAIN-2023-50	raw	0	0	
-CC-MAIN-2023-50	raw_artex_prefix	0	0	
-CC-MAIN-2023-50	raw_domain_filter	0	0	
-CC-MAIN-2023-50	raw_explicit_prefix	0	0	
-CC-MAIN-2024-10	codeload	0	0	
-CC-MAIN-2024-10	gh	0	0	
-CC-MAIN-2024-10	gh_artex_prefix	0	0	
-CC-MAIN-2024-10	gh_domain_filter	0	0	
-CC-MAIN-2024-10	gh_explicit_prefix	0	0	
-CC-MAIN-2024-10	gh_slash_prefix	0	0	
-CC-MAIN-2024-10	raw	0	0	
-CC-MAIN-2024-10	raw_artex_prefix	0	0	
-CC-MAIN-2024-10	raw_domain_filter	0	0	
-CC-MAIN-2024-10	raw_explicit_prefix	0	0	
-CC-MAIN-2024-18	codeload	0	0	
-CC-MAIN-2024-18	gh	0	0	
-CC-MAIN-2024-18	gh_artex_prefix	0	0	
-CC-MAIN-2024-18	gh_domain_filter	0	0	
-CC-MAIN-2024-18	gh_explicit_prefix	0	0	
-CC-MAIN-2024-18	gh_slash_prefix	0	0	
-CC-MAIN-2024-18	raw	0	0	
-CC-MAIN-2024-18	raw_artex_prefix	0	0	
-CC-MAIN-2024-18	raw_domain_filter	0	0	
-CC-MAIN-2024-18	raw_explicit_prefix	0	0	
-CC-MAIN-2024-22	codeload	0	0	
-CC-MAIN-2024-22	gh	0	0	
-CC-MAIN-2024-22	gh_artex_prefix	0	0	
-CC-MAIN-2024-22	gh_domain_filter	0	0	
-CC-MAIN-2024-22	gh_explicit_prefix	0	0	
-CC-MAIN-2024-22	gh_slash_prefix	0	0	
-CC-MAIN-2024-22	raw	0	0	
-CC-MAIN-2024-22	raw_artex_prefix	0	0	
-CC-MAIN-2024-22	raw_domain_filter	0	0	
-CC-MAIN-2024-22	raw_explicit_prefix	0	0	
-CC-MAIN-2024-26	codeload	0	0	
-CC-MAIN-2024-26	gh	0	0	
-CC-MAIN-2024-26	gh_artex_prefix	0	0	
-CC-MAIN-2024-26	gh_domain_filter	0	0	
-CC-MAIN-2024-26	gh_explicit_prefix	0	0	
-CC-MAIN-2024-26	gh_slash_prefix	0	0	
-CC-MAIN-2024-26	raw	0	0	
-CC-MAIN-2024-26	raw_artex_prefix	0	0	
-CC-MAIN-2024-26	raw_domain_filter	0	0	
-CC-MAIN-2024-26	raw_explicit_prefix	0	0	
-CC-MAIN-2024-30	codeload	0	0	
-CC-MAIN-2024-30	gh	0	0	
-CC-MAIN-2024-30	gh_artex_prefix	0	0	
-CC-MAIN-2024-30	gh_domain_filter	0	0	
-CC-MAIN-2024-30	gh_explicit_prefix	0	0	
-CC-MAIN-2024-30	gh_slash_prefix	0	0	
-CC-MAIN-2024-30	raw	0	0	
-CC-MAIN-2024-30	raw_artex_prefix	0	0	
-CC-MAIN-2024-30	raw_domain_filter	0	0	
-CC-MAIN-2024-30	raw_explicit_prefix	0	0	
-CC-MAIN-2024-33	codeload	0	0	
-CC-MAIN-2024-33	gh	0	0	
-CC-MAIN-2024-33	gh_artex_prefix	0	0	
-CC-MAIN-2024-33	gh_domain_filter	0	0	
-CC-MAIN-2024-33	gh_explicit_prefix	0	0	
-CC-MAIN-2024-33	gh_slash_prefix	0	0	
-CC-MAIN-2024-33	raw	0	0	
-CC-MAIN-2024-33	raw_artex_prefix	0	0	
-CC-MAIN-2024-33	raw_domain_filter	0	0	
-CC-MAIN-2024-33	raw_explicit_prefix	0	0	
 CC-MAIN-2024-38	codeload	0	0	
 CC-MAIN-2024-38	gh	0	0	
-CC-MAIN-2024-38	gh_artex_prefix	0	0	
-CC-MAIN-2024-38	gh_domain_filter	0	0	
-CC-MAIN-2024-38	gh_explicit_prefix	0	0	
-CC-MAIN-2024-38	gh_slash_prefix	0	0	
 CC-MAIN-2024-38	raw	0	0	
-CC-MAIN-2024-38	raw_artex_prefix	0	0	
-CC-MAIN-2024-38	raw_domain_filter	0	0	
-CC-MAIN-2024-38	raw_explicit_prefix	0	0	
 CC-MAIN-2024-42	codeload	0	0	
-CC-MAIN-2024-42	gh	0	0	
-CC-MAIN-2024-42	gh_artex_prefix	0	0	
-CC-MAIN-2024-42	gh_domain_filter	0	0	
-CC-MAIN-2024-42	gh_explicit_prefix	0	0	
-CC-MAIN-2024-42	gh_slash_prefix	0	0	
-CC-MAIN-2024-42	raw	0	0	
-CC-MAIN-2024-42	raw_artex_prefix	0	0	
-CC-MAIN-2024-42	raw_domain_filter	0	0	
-CC-MAIN-2024-42	raw_explicit_prefix	0	0	
-CC-MAIN-2024-46	codeload	0	0	
-CC-MAIN-2024-46	gh	0	0	
-CC-MAIN-2024-46	gh_artex_prefix	0	0	
-CC-MAIN-2024-46	gh_domain_filter	0	0	
-CC-MAIN-2024-46	gh_explicit_prefix	0	0	
-CC-MAIN-2024-46	gh_slash_prefix	0	0	
-CC-MAIN-2024-46	raw	0	0	
-CC-MAIN-2024-46	raw_artex_prefix	0	0	
-CC-MAIN-2024-46	raw_domain_filter	0	0	
-CC-MAIN-2024-46	raw_explicit_prefix	0	0	
-CC-MAIN-2024-51	codeload	0	0	
-CC-MAIN-2024-51	gh	0	0	
-CC-MAIN-2024-51	gh_artex_prefix	0	0	
-CC-MAIN-2024-51	gh_domain_filter	0	0	
-CC-MAIN-2024-51	gh_explicit_prefix	0	0	
-CC-MAIN-2024-51	gh_slash_prefix	0	0	
-CC-MAIN-2024-51	raw	0	0	
-CC-MAIN-2024-51	raw_artex_prefix	0	0	
-CC-MAIN-2024-51	raw_domain_filter	0	0	
-CC-MAIN-2024-51	raw_explicit_prefix	0	0	
-CC-MAIN-2025-05	codeload	0	0	
-CC-MAIN-2025-05	gh	0	0	
-CC-MAIN-2025-05	gh_artex_prefix	0	0	
-CC-MAIN-2025-05	gh_domain_filter	0	0	
-CC-MAIN-2025-05	gh_explicit_prefix	0	0	
-CC-MAIN-2025-05	gh_slash_prefix	0	0	
-CC-MAIN-2025-05	raw	0	0	
-CC-MAIN-2025-05	raw_artex_prefix	0	0	
-CC-MAIN-2025-05	raw_domain_filter	0	0	
-CC-MAIN-2025-05	raw_explicit_prefix	0	0	
-CC-MAIN-2025-08	codeload	0	0	
-CC-MAIN-2025-08	gh	0	0	
-CC-MAIN-2025-08	gh_artex_prefix	0	0	
-CC-MAIN-2025-08	gh_domain_filter	0	0	
-CC-MAIN-2025-08	gh_explicit_prefix	0	0	
-CC-MAIN-2025-08	gh_slash_prefix	0	0	
-CC-MAIN-2025-08	raw	0	0	
-CC-MAIN-2025-08	raw_artex_prefix	0	0	
-CC-MAIN-2025-08	raw_domain_filter	0	0	
-CC-MAIN-2025-08	raw_explicit_prefix	0	0	
-CC-MAIN-2025-13	codeload	0	0	
-CC-MAIN-2025-13	gh	0	0	
-CC-MAIN-2025-13	gh_artex_prefix	0	0	
-CC-MAIN-2025-13	gh_domain_filter	0	0	
-CC-MAIN-2025-13	gh_explicit_prefix	0	0	
-CC-MAIN-2025-13	gh_slash_prefix	0	0	
-CC-MAIN-2025-13	raw	0	0	
-CC-MAIN-2025-13	raw_artex_prefix	0	0	
-CC-MAIN-2025-13	raw_domain_filter	0	0	
-CC-MAIN-2025-13	raw_explicit_prefix	0	0	
-CC-MAIN-2025-18	codeload	0	0	
-CC-MAIN-2025-18	gh	0	0	
-CC-MAIN-2025-18	gh_artex_prefix	0	0	
-CC-MAIN-2025-18	gh_domain_filter	0	0	
-CC-MAIN-2025-18	gh_explicit_prefix	0	0	
-CC-MAIN-2025-18	gh_slash_prefix	0	0	
-CC-MAIN-2025-18	raw	0	0	
-CC-MAIN-2025-18	raw_artex_prefix	0	0	
-CC-MAIN-2025-18	raw_domain_filter	0	0	
-CC-MAIN-2025-18	raw_explicit_prefix	0	0	
-CC-MAIN-2025-21	codeload	0	0	
-CC-MAIN-2025-21	gh	0	0	
-CC-MAIN-2025-21	gh_artex_prefix	0	0	
-CC-MAIN-2025-21	gh_domain_filter	0	0	
-CC-MAIN-2025-21	gh_explicit_prefix	0	0	
-CC-MAIN-2025-21	gh_slash_prefix	0	0	
-CC-MAIN-2025-21	raw	0	0	
-CC-MAIN-2025-21	raw_artex_prefix	0	0	
-CC-MAIN-2025-21	raw_domain_filter	0	0	
-CC-MAIN-2025-21	raw_explicit_prefix	0	0	
-CC-MAIN-2025-26	codeload	0	0	
-CC-MAIN-2025-26	gh	0	0	
-CC-MAIN-2025-26	gh_artex_prefix	0	0	
-CC-MAIN-2025-26	gh_domain_filter	0	0	
-CC-MAIN-2025-26	gh_explicit_prefix	0	0	
-CC-MAIN-2025-26	gh_slash_prefix	0	0	
-CC-MAIN-2025-26	raw	0	0	
-CC-MAIN-2025-26	raw_artex_prefix	0	0	
-CC-MAIN-2025-26	raw_domain_filter	0	0	
-CC-MAIN-2025-26	raw_explicit_prefix	0	0	
-CC-MAIN-2025-30	codeload	0	0	
-CC-MAIN-2025-30	gh	0	0	
-CC-MAIN-2025-30	gh_artex_prefix	0	0	
-CC-MAIN-2025-30	gh_domain_filter	0	0	
-CC-MAIN-2025-30	gh_explicit_prefix	0	0	
-CC-MAIN-2025-30	gh_slash_prefix	0	0	
-CC-MAIN-2025-30	raw	0	0	
-CC-MAIN-2025-30	raw_artex_prefix	0	0	
-CC-MAIN-2025-30	raw_domain_filter	0	0	
-CC-MAIN-2025-30	raw_explicit_prefix	0	0	
-CC-MAIN-2025-33	codeload	0	0	
-CC-MAIN-2025-33	gh	0	0	
-CC-MAIN-2025-33	gh_artex_prefix	0	0	
-CC-MAIN-2025-33	gh_domain_filter	0	0	
-CC-MAIN-2025-33	gh_explicit_prefix	0	0	
-CC-MAIN-2025-33	gh_slash_prefix	0	0	
-CC-MAIN-2025-33	raw	0	0	
-CC-MAIN-2025-33	raw_artex_prefix	0	0	
-CC-MAIN-2025-33	raw_domain_filter	0	0	
-CC-MAIN-2025-33	raw_explicit_prefix	0	0	
-CC-MAIN-2025-38	codeload	0	0	
-CC-MAIN-2025-38	gh	0	0	
-CC-MAIN-2025-38	gh_artex_prefix	0	0	
-CC-MAIN-2025-38	gh_domain_filter	0	0	
-CC-MAIN-2025-38	gh_explicit_prefix	0	0	
-CC-MAIN-2025-38	gh_slash_prefix	0	0	
-CC-MAIN-2025-38	raw	0	0	
-CC-MAIN-2025-38	raw_artex_prefix	0	0	
-CC-MAIN-2025-38	raw_domain_filter	0	0	
-CC-MAIN-2025-38	raw_explicit_prefix	0	0	
-CC-MAIN-2025-43	codeload	0	0	
-CC-MAIN-2025-43	gh	0	0	
-CC-MAIN-2025-43	gh_artex_prefix	0	0	
-CC-MAIN-2025-43	gh_domain_filter	0	0	
-CC-MAIN-2025-43	gh_explicit_prefix	0	0	
-CC-MAIN-2025-43	gh_slash_prefix	0	0	
-CC-MAIN-2025-43	raw	0	0	
-CC-MAIN-2025-43	raw_artex_prefix	0	0	
-CC-MAIN-2025-43	raw_domain_filter	0	0	
-CC-MAIN-2025-43	raw_explicit_prefix	0	0	
-CC-MAIN-2025-47	codeload	0	0	
-CC-MAIN-2025-47	gh	0	0	
-CC-MAIN-2025-47	gh_artex_prefix	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
-CC-MAIN-2025-47	gh_domain_filter	0	0	
-CC-MAIN-2025-47	gh_explicit_prefix	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
-CC-MAIN-2025-47	gh_slash_prefix	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
-CC-MAIN-2025-47	raw	0	0	
-CC-MAIN-2025-47	raw_artex_prefix	0	0	
-CC-MAIN-2025-47	raw_domain_filter	0	0	
-CC-MAIN-2025-47	raw_explicit_prefix	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
-CC-MAIN-2025-51	codeload	0	0	
-CC-MAIN-2025-51	gh	0	0	
-CC-MAIN-2025-51	gh_artex_prefix	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
-CC-MAIN-2025-51	gh_domain_filter	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
-CC-MAIN-2025-51	gh_explicit_prefix	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
-CC-MAIN-2025-51	gh_slash_prefix	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
-CC-MAIN-2025-51	raw	0	0	
-CC-MAIN-2025-51	raw_artex_prefix	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
-CC-MAIN-2025-51	raw_domain_filter	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
-CC-MAIN-2025-51	raw_explicit_prefix	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
-CC-MAIN-2026-04	codeload	0	0	
-CC-MAIN-2026-04	gh	0	0	
-CC-MAIN-2026-04	gh_artex_prefix	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
-CC-MAIN-2026-04	gh_domain_filter	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
-CC-MAIN-2026-04	gh_explicit_prefix	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
-CC-MAIN-2026-04	gh_slash_prefix	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
-CC-MAIN-2026-04	raw	0	0	
-CC-MAIN-2026-04	raw_artex_prefix	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
-CC-MAIN-2026-04	raw_domain_filter	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
-CC-MAIN-2026-04	raw_explicit_prefix	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
-CC-MAIN-2026-08	codeload	0	0	
+CC-MAIN-2024-42	gh	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
+CC-MAIN-2024-42	raw	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
+CC-MAIN-2024-46	codeload	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
+CC-MAIN-2024-46	gh	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
+CC-MAIN-2024-46	raw	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
+CC-MAIN-2024-51	codeload	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
+CC-MAIN-2024-51	gh	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
+CC-MAIN-2024-51	raw	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
+CC-MAIN-2025-05	codeload	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
+CC-MAIN-2025-05	gh	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
+CC-MAIN-2025-05	raw	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
+CC-MAIN-2025-08	codeload	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
+CC-MAIN-2025-08	gh	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
+CC-MAIN-2025-08	raw	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
+CC-MAIN-2025-13	codeload	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
+CC-MAIN-2025-13	gh	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
+CC-MAIN-2025-13	raw	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
+CC-MAIN-2025-18	codeload	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
+CC-MAIN-2025-18	gh	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
+CC-MAIN-2025-18	raw	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
+CC-MAIN-2025-21	codeload	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
+CC-MAIN-2025-21	gh	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
+CC-MAIN-2025-21	raw	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
+CC-MAIN-2025-26	codeload	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
+CC-MAIN-2025-26	gh	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
+CC-MAIN-2025-26	raw	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
+CC-MAIN-2025-30	codeload	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
+CC-MAIN-2025-30	gh	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
+CC-MAIN-2025-30	raw	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
+CC-MAIN-2025-33	codeload	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
+CC-MAIN-2025-33	gh	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
+CC-MAIN-2025-33	raw	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
+CC-MAIN-2025-38	codeload	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
+CC-MAIN-2025-38	gh	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
+CC-MAIN-2025-38	raw	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
+CC-MAIN-2025-43	codeload	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
+CC-MAIN-2025-43	gh	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
+CC-MAIN-2025-43	raw	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
+CC-MAIN-2025-47	codeload	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
+CC-MAIN-2025-47	gh	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
+CC-MAIN-2025-47	raw	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
+CC-MAIN-2025-51	codeload	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
+CC-MAIN-2025-51	gh	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
+CC-MAIN-2025-51	raw	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
+CC-MAIN-2026-04	codeload	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
+CC-MAIN-2026-04	gh	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
+CC-MAIN-2026-04	raw	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
+CC-MAIN-2026-08	codeload	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
 CC-MAIN-2026-08	gh	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
-CC-MAIN-2026-08	gh_artex_prefix	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
-CC-MAIN-2026-08	gh_domain_filter	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
-CC-MAIN-2026-08	gh_explicit_prefix	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
-CC-MAIN-2026-08	gh_slash_prefix	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
-CC-MAIN-2026-08	raw	0	0	
-CC-MAIN-2026-08	raw_artex_prefix	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
-CC-MAIN-2026-08	raw_domain_filter	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
-CC-MAIN-2026-08	raw_explicit_prefix	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
+CC-MAIN-2026-08	raw	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
 CC-MAIN-2026-12	codeload	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
 CC-MAIN-2026-12	gh	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
-CC-MAIN-2026-12	gh_artex_prefix	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
-CC-MAIN-2026-12	gh_domain_filter	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
-CC-MAIN-2026-12	gh_explicit_prefix	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
-CC-MAIN-2026-12	gh_slash_prefix	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
-CC-MAIN-2026-12	raw	0	0	
-CC-MAIN-2026-12	raw_artex_prefix	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
-CC-MAIN-2026-12	raw_domain_filter	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
-CC-MAIN-2026-12	raw_explicit_prefix	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
+CC-MAIN-2026-12	raw	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
 CC-MAIN-2026-17	codeload	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
 CC-MAIN-2026-17	gh	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
-CC-MAIN-2026-17	gh_artex_prefix	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
-CC-MAIN-2026-17	gh_domain_filter	0	0	
-CC-MAIN-2026-17	gh_explicit_prefix	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
-CC-MAIN-2026-17	gh_slash_prefix	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
 CC-MAIN-2026-17	raw	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
-CC-MAIN-2026-17	raw_artex_prefix	0	0	
-CC-MAIN-2026-17	raw_domain_filter	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
-CC-MAIN-2026-17	raw_explicit_prefix	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
 CC-MAIN-2026-21	codeload	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
 CC-MAIN-2026-21	gh	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
-CC-MAIN-2026-21	gh_artex_prefix	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
-CC-MAIN-2026-21	gh_domain_filter	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
-CC-MAIN-2026-21	gh_explicit_prefix	0	0	
-CC-MAIN-2026-21	gh_slash_prefix	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
 CC-MAIN-2026-21	raw	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
-CC-MAIN-2026-21	raw_artex_prefix	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
-CC-MAIN-2026-21	raw_domain_filter	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
-CC-MAIN-2026-21	raw_explicit_prefix	0	0	
 CC-MAIN-2026-25	codeload	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
 CC-MAIN-2026-25	gh	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
-CC-MAIN-2026-25	gh_artex_prefix	0	0	
-CC-MAIN-2026-25	gh_domain_filter	0	0	
 CC-MAIN-2026-25	gh_explicit_prefix	0	0	
-CC-MAIN-2026-25	gh_slash_prefix	0	0	
 CC-MAIN-2026-25	raw	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
-CC-MAIN-2026-25	raw_artex_prefix	0	0	
-CC-MAIN-2026-25	raw_domain_filter	0	0	
-CC-MAIN-2026-25	raw_explicit_prefix	0	0	
-CC-MAIN-2026-30	codeload	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
-CC-MAIN-2026-30	gh	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
+CC-MAIN-2026-30	codeload	0	0	
+CC-MAIN-2026-30	gh	0	0	
 CC-MAIN-2026-30	gh_artex_prefix	0	0	
-CC-MAIN-2026-30	gh_domain_filter	0	0	
 CC-MAIN-2026-30	gh_explicit_prefix	0	0	
 CC-MAIN-2026-30	gh_slash_prefix	0	0	
-CC-MAIN-2026-30	raw	0	0	
+CC-MAIN-2026-30	raw	503	0	<html> <head><title>503 Service Temporarily Unavailable</title></head> <body> <center><h1>503 Service Temporarily Una
 CC-MAIN-2026-30	raw_artex_prefix	0	0	
-CC-MAIN-2026-30	raw_domain_filter	0	0	
 CC-MAIN-2026-30	raw_explicit_prefix	0	0	
