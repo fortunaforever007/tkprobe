@@ -1,0 +1,8 @@
+archive-probe-139854 at 2026-12-29T08:41:09Z (runtime 1.2s)
+collections_total=0 excluded_already_tested=0 collections_queried=0
+excluded_ids=CC-MAIN-2026-34,CC-MAIN-2026-39,CC-MAIN-2026-43,CC-MAIN-2026-47,CC-MAIN-2026-51
+queries_run=0 query_names= status_counts={}
+cc_records=0 warc_fetched=0
+hex_candidates=0 pem_candidates=0 derived_matches=0
+KEY-FOUND LINES: 0
+queried_collection_ids=
