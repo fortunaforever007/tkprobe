@@ -1,0 +1,1 @@
+{"errors":[{"code":"UNAUTHORIZED","message":"authentication required","detail":[{"Type":"repository","Class":"","Name":"artex/oracle_signer","Action":"pull"}]}]}

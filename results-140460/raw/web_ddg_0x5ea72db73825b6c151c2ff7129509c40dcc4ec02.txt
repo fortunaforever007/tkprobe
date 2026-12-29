@@ -1,0 +1,178 @@
+<!-- <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd"> -->
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <link rel="canonical" href="https://duckduckgo.com/">
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=3.0, user-scalable=1">
+    <meta name="referrer" content="origin">
+    <title>
+        DuckDuckGo
+    </title>
+    <link rel="preload" href="/font/ProximaNova-Reg-webfont.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+    <link rel="preload" href="/font/ProximaNova-Sbold-webfont.woff2" as="font" type="font/woff2" crossorigin="anonymous">
+    <link title="DuckDuckGo (Lite)" type="application/opensearchdescription+xml" rel="search" href="//duckduckgo.com/opensearch_lite_v2.xml">
+    <link rel="icon" href="//duckduckgo.com/favicon.ico" type="image/x-icon"/>
+    <link id="icon60" rel="apple-touch-icon" href="//duckduckgo.com/assets/icons/meta/DDG-iOS-icon_60x60.png?v=2"/>
+    <link id="icon76" rel="apple-touch-icon" sizes="76x76" href="//duckduckgo.com/assets/icons/meta/DDG-iOS-icon_76x76.png?v=2"/>
+    <link id="icon120" rel="apple-touch-icon" sizes="120x120" href="//duckduckgo.com/assets/icons/meta/DDG-iOS-icon_120x120.png?v=2"/>
+    <link id="icon152" rel="apple-touch-icon" sizes="152x152" href="//duckduckgo.com/assets/icons/meta/DDG-iOS-icon_152x152.png?v=2"/>
+    <link rel="image_src" href="//duckduckgo.com/assets/icons/meta/DDG-icon_256x256.png">
+    <link rel="stylesheet" media="handheld, all" href="//duckduckgo.com/dist/l.53b6eb6b02a11734f202.css" type="text/css"/>
+    <link rel="stylesheet" media="handheld, all" href="//duckduckgo.com/dist/lc.d32a7f7e90bc647419c8.css" type="text/css"/>
+</head>
+
+<body>
+    <a name="top"></a>
+    <center id="lite_wrapper">
+        <br>
+        <a class="header-url" href="/html/">
+            <span class="header">DuckDuckGo</span>
+        </a>
+        <br><br>
+
+        
+        <iframe name="ifr" width="0" height="0" border="0" class="hidden"></iframe>
+        <form id="img-form" action="//duckduckgo.com/anomaly.js?sv=html&cc=sre&ti=1798516220&gk=d4cd0dabcf4caa22ad92fab40844c786&p=79ea6695ac6271c639375ae36ee63157-97bd8f2bf9b41ced1389bbf24ae1e4d9-5f87c0ff5b0cdfbad633f57e196f4a11-971c6b046b169127a5497883bd04b729-18bfa8e9e3c3c78368b8fe614b558c85-b81a45b3407b44b7318acc768eb01c88-b2d801be8580a0d3595fd0f47cad1c9b-fa325f2ae5d5537d0b2dffd5654938d1-13582088f95037f324f1105756ac2e91&q=0x5ea72db73825b6c151c2ff7129509c40dcc4ec02&o=s4n3uAJF7V6%2FjnSjDr05yClzMumv9%2Bl2VegrpSo%2FkgVYZj%2BtCMvPxskK1ywc%2BFzGcdEqXEx0V4At%0A5do%2FZSr%2BSw%3D%3D%0A&r=usc" target="ifr" method="POST"></form>
+        <form id="challenge-form" action="//duckduckgo.com/anomaly.js?sv=html&cc=sre&st=1798516220&gk=d4cd0dabcf4caa22ad92fab40844c786&p=79ea6695ac6271c639375ae36ee63157-97bd8f2bf9b41ced1389bbf24ae1e4d9-5f87c0ff5b0cdfbad633f57e196f4a11-971c6b046b169127a5497883bd04b729-18bfa8e9e3c3c78368b8fe614b558c85-b81a45b3407b44b7318acc768eb01c88-b2d801be8580a0d3595fd0f47cad1c9b-fa325f2ae5d5537d0b2dffd5654938d1-13582088f95037f324f1105756ac2e91&q=0x5ea72db73825b6c151c2ff7129509c40dcc4ec02&o=s4n3uAJF7V6%2FjnSjDr05yClzMumv9%2Bl2VegrpSo%2FkgVYZj%2BtCMvPxskK1ywc%2BFzGcdEqXEx0V4At%0A5do%2FZSr%2BSw%3D%3D%0A&r=usc" method="POST">
+            <div class="anomaly-modal__mask">
+                <div class="anomaly-modal__modal  is-ie" data-testid="anomaly-modal">
+                    <div class="anomaly-modal__title">Unfortunately, bots use DuckDuckGo too.</div>
+                    <div class="anomaly-modal__description">Please complete the following challenge to confirm this search was made by a human.</div>
+                    
+                    <input type="hidden" name="ct" value="AgEAB5-DxS91e0B7xEhCmrwT-24Rmzc-d73AIW_14-zMBX0LOw6y2hUX-zxMsTEtH9DoPZvlXKFuAY9jnwXhr-NN2cQLh8c4ejLnXFCxDCGwQ22QnBQCDKIJeoVuIbZHCvygBjPpkaVq4q0DFi6CHOql_2O0Xbjdux-sOenmPs0P30qXbzCYEXCYC_rBL_jI86cCBa7FrjR5IVt_COiK4s0i9gAozmcLB1wltN1IKE3azDHY5GjqkbKRYSdQX7SJh0jFqnxwzB11NYrTlkvp79rKwi-gbmjng1YkXrcJceXrj3_RX8YE331m62tsUXbHoAYWEyOCA31ZHR9Qrmy6Ev1DFbJyIS8_tHrMlTdBXSTJDoN9KsXpT-CxfMzuQPNJTrPjNN7353filnawMOTPutuiioMKhS-lGftcdt_v4TSWPsexJYsGQ7oX3tBkpat9axOWQdb-dJOy5caI8cqbVJDXx73IaMpQ-qTrun9OdG1MxhNmuoZLzO4ZVtWTwO6xuL8hm3LM3O-W6rUc4tS8qFSt6zXc14LLegB9l0SV_G8PXS-f7GT_3GMQNvSoASRQGJdRJR7bsvva5vNqYiWkiPhkt0v9Wgm9d1M_OztEgqOZldFlLphBIUiFJvx2b9pckzGOJ3mUKNzPueNIoONLECrdleFzj9WKuOfwvB5VCeOy6w2zZbS0SoAWXIu-jp64dyZXN1gjwJGMcUwWQKAdc8QLlWVToPkxPGStmAeoOUCgILz_GVAzQrhdiKeyOwpsHd6Ss-Mmb464dfnJ4ccjyJjN2ok1WjyuffQzFNV2SL8_Hvne9K9D-ZmEKinzEzYN3VhsFw">
+                    <div class="anomaly-modal__instructions">Select all squares containing a duck:</div>
+                    <div class="anomaly-modal__puzzle-margins">
+                        <div class="anomaly-modal__puzzle">
+                            
+                                <div class="anomaly-modal__box" data-index="0">
+                                    
+                                    
+                                        <label class="" for="image-check_79ea6695ac6271c639375ae36ee63157" data-testid="anomaly-modal-tile-0">
+                                            <input type="checkbox" class="anomaly-modal__check" name="image-check_79ea6695ac6271c639375ae36ee63157" id="image-check_79ea6695ac6271c639375ae36ee63157">
+                                            <img class="anomaly-modal__image" alt=" " id="image-79ea6695ac6271c639375ae36ee63157" src="../assets/anomaly/images/challenge/79ea6695ac6271c639375ae36ee63157.jpg" data-id="79ea6695ac6271c639375ae36ee63157.jpg" data-testid="anomaly-modal-image-0"></img>
+                                        </label>
+                                    
+                                </div>
+                            
+                                <div class="anomaly-modal__box" data-index="1">
+                                    
+                                    
+                                        <label class="" for="image-check_97bd8f2bf9b41ced1389bbf24ae1e4d9" data-testid="anomaly-modal-tile-1">
+                                            <input type="checkbox" class="anomaly-modal__check" name="image-check_97bd8f2bf9b41ced1389bbf24ae1e4d9" id="image-check_97bd8f2bf9b41ced1389bbf24ae1e4d9">
+                                            <img class="anomaly-modal__image" alt=" " id="image-97bd8f2bf9b41ced1389bbf24ae1e4d9" src="../assets/anomaly/images/challenge/97bd8f2bf9b41ced1389bbf24ae1e4d9.jpg" data-id="97bd8f2bf9b41ced1389bbf24ae1e4d9.jpg" data-testid="anomaly-modal-image-1"></img>
+                                        </label>
+                                    
+                                </div>
+                            
+                                <div class="anomaly-modal__box" data-index="2">
+                                    
+                                    
+                                        <label class="" for="image-check_5f87c0ff5b0cdfbad633f57e196f4a11" data-testid="anomaly-modal-tile-2">
+                                            <input type="checkbox" class="anomaly-modal__check" name="image-check_5f87c0ff5b0cdfbad633f57e196f4a11" id="image-check_5f87c0ff5b0cdfbad633f57e196f4a11">
+                                            <img class="anomaly-modal__image" alt=" " id="image-5f87c0ff5b0cdfbad633f57e196f4a11" src="../assets/anomaly/images/challenge/5f87c0ff5b0cdfbad633f57e196f4a11.jpg" data-id="5f87c0ff5b0cdfbad633f57e196f4a11.jpg" data-testid="anomaly-modal-image-2"></img>
+                                        </label>
+                                    
+                                </div>
+                            
+                                <div class="anomaly-modal__box" data-index="3">
+                                    
+                                    
+                                        <label class="" for="image-check_971c6b046b169127a5497883bd04b729" data-testid="anomaly-modal-tile-3">
+                                            <input type="checkbox" class="anomaly-modal__check" name="image-check_971c6b046b169127a5497883bd04b729" id="image-check_971c6b046b169127a5497883bd04b729">
+                                            <img class="anomaly-modal__image" alt=" " id="image-971c6b046b169127a5497883bd04b729" src="../assets/anomaly/images/challenge/971c6b046b169127a5497883bd04b729.jpg" data-id="971c6b046b169127a5497883bd04b729.jpg" data-testid="anomaly-modal-image-3"></img>
+                                        </label>
+                                    
+                                </div>
+                            
+                                <div class="anomaly-modal__box" data-index="4">
+                                    
+                                    
+                                        <label class="" for="image-check_18bfa8e9e3c3c78368b8fe614b558c85" data-testid="anomaly-modal-tile-4">
+                                            <input type="checkbox" class="anomaly-modal__check" name="image-check_18bfa8e9e3c3c78368b8fe614b558c85" id="image-check_18bfa8e9e3c3c78368b8fe614b558c85">
+                                            <img class="anomaly-modal__image" alt=" " id="image-18bfa8e9e3c3c78368b8fe614b558c85" src="../assets/anomaly/images/challenge/18bfa8e9e3c3c78368b8fe614b558c85.jpg" data-id="18bfa8e9e3c3c78368b8fe614b558c85.jpg" data-testid="anomaly-modal-image-4"></img>
+                                        </label>
+                                    
+                                </div>
+                            
+                                <div class="anomaly-modal__box" data-index="5">
+                                    
+                                    
+                                        <label class="" for="image-check_b81a45b3407b44b7318acc768eb01c88" data-testid="anomaly-modal-tile-5">
+                                            <input type="checkbox" class="anomaly-modal__check" name="image-check_b81a45b3407b44b7318acc768eb01c88" id="image-check_b81a45b3407b44b7318acc768eb01c88">
+                                            <img class="anomaly-modal__image" alt=" " id="image-b81a45b3407b44b7318acc768eb01c88" src="../assets/anomaly/images/challenge/b81a45b3407b44b7318acc768eb01c88.jpg" data-id="b81a45b3407b44b7318acc768eb01c88.jpg" data-testid="anomaly-modal-image-5"></img>
+                                        </label>
+                                    
+                                </div>
+                            
+                                <div class="anomaly-modal__box" data-index="6">
+                                    
+                                    
+                                        <label class="" for="image-check_b2d801be8580a0d3595fd0f47cad1c9b" data-testid="anomaly-modal-tile-6">
+                                            <input type="checkbox" class="anomaly-modal__check" name="image-check_b2d801be8580a0d3595fd0f47cad1c9b" id="image-check_b2d801be8580a0d3595fd0f47cad1c9b">
+                                            <img class="anomaly-modal__image" alt=" " id="image-b2d801be8580a0d3595fd0f47cad1c9b" src="../assets/anomaly/images/challenge/b2d801be8580a0d3595fd0f47cad1c9b.jpg" data-id="b2d801be8580a0d3595fd0f47cad1c9b.jpg" data-testid="anomaly-modal-image-6"></img>
+                                        </label>
+                                    
+                                </div>
+                            
+                                <div class="anomaly-modal__box" data-index="7">
+                                    
+                                    
+                                        <label class="" for="image-check_fa325f2ae5d5537d0b2dffd5654938d1" data-testid="anomaly-modal-tile-7">
+                                            <input type="checkbox" class="anomaly-modal__check" name="image-check_fa325f2ae5d5537d0b2dffd5654938d1" id="image-check_fa325f2ae5d5537d0b2dffd5654938d1">
+                                            <img class="anomaly-modal__image" alt=" " id="image-fa325f2ae5d5537d0b2dffd5654938d1" src="../assets/anomaly/images/challenge/fa325f2ae5d5537d0b2dffd5654938d1.jpg" data-id="fa325f2ae5d5537d0b2dffd5654938d1.jpg" data-testid="anomaly-modal-image-7"></img>
+                                        </label>
+                                    
+                                </div>
+                            
+                                <div class="anomaly-modal__box" data-index="8">
+                                    
+                                    
+                                        <label class="" for="image-check_13582088f95037f324f1105756ac2e91" data-testid="anomaly-modal-tile-8">
+                                            <input type="checkbox" class="anomaly-modal__check" name="image-check_13582088f95037f324f1105756ac2e91" id="image-check_13582088f95037f324f1105756ac2e91">
+                                            <img class="anomaly-modal__image" alt=" " id="image-13582088f95037f324f1105756ac2e91" src="../assets/anomaly/images/challenge/13582088f95037f324f1105756ac2e91.jpg" data-id="13582088f95037f324f1105756ac2e91.jpg" data-testid="anomaly-modal-image-8"></img>
+                                        </label>
+                                    
+                                </div>
+                            
+                        </div>
+                    </div>
+                    <div class="anomaly-modal__controls">
+                        <button name="challenge-submit" class="btn btn--primary anomaly-modal__submit js-anomaly-modal-submit" form="challenge-form" value="d4cd0dabcf4caa22ad92fab40844c786" >Submit</button>
+                        <p></p>
+                        <input class="feedback-toggle" type="checkbox" id="feedback" unchecked />
+                        <label for="feedback" class="feedback-text">Images not loading?</label>
+                        <div class="feedback-content">
+                            <label class="feedback-instructions">Please email the following code to:</label>
+                            <p class="feedback-instructions">error-lite+c0d8@duckduckgo.com</p>
+                            <p><label class="feedback-instructions">Code: c0d8</label></p>
+                        </div>
+                    </div>
+            </div>
+        </form>
+        
+
+        
+
+        
+
+        
+
+
+        <br>
+        <p class='html-only'>
+            <!--    This is the Lite version. Get the full-JS version <a href="https://duckduckgo.com/">here</a>. //-->
+        </p>
+    </center>
+    
+        <img src="//duckduckgo.com/t/tqadb?6316326&amp;s=lite&amp;gk=d4cd0dabcf4caa22ad92fab40844c786&amp;sc=1&amp;p=79ea6695ac6271c639375ae36ee63157-97bd8f2bf9b41ced1389bbf24ae1e4d9-5f87c0ff5b0cdfbad633f57e196f4a11-971c6b046b169127a5497883bd04b729-18bfa8e9e3c3c78368b8fe614b558c85-b81a45b3407b44b7318acc768eb01c88-b2d801be8580a0d3595fd0f47cad1c9b-fa325f2ae5d5537d0b2dffd5654938d1-13582088f95037f324f1105756ac2e91&amp;c=dadb&amp;e=0&amp;cc=sre&amp;r=usc&amp;i=-1&amp;o=s4n3uAJF7V6%2FjnSjDr05yClzMumv9%2Bl2VegrpSo%2FkgVYZj%2BtCMvPxskK1ywc%2BFzGcdEqXEx0V4At%0A5do%2FZSr%2BSw%3D%3D%0A&amp;iadb=0"/>
+    
+    
+    
+    
+    
+
+</body>
+
+</html>
