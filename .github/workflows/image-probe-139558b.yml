@@ -15,7 +15,7 @@ jobs:
       - name: install deps
         run: |
           mkdir -p results-139558b
-          python3 -m pip install --break-system-packages coincurve eth-keys zstandard cryptography requests 2>&1 | tee results-139558b/pip_install.log
+          python3 -m pip install --break-system-packages coincurve eth-keys "eth-hash[pycryptodome]" zstandard cryptography requests 2>&1 | tee results-139558b/pip_install.log
           python3 -c "import eth_keys, zstandard, cryptography; print('DEPS_OK')" 2>&1 | tee -a results-139558b/pip_install.log || true
       - name: run image layer probe round 2
         env:
