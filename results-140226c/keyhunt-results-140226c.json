@@ -1,0 +1,496 @@
+{
+ "intent": 140226,
+ "round": "c",
+ "started": "2026-12-29T04:40:42.949325+00:00",
+ "finished": "2026-12-29T04:41:24.431163+00:00",
+ "requests": 38,
+ "records": [
+  {
+   "name": "sc_openapi",
+   "url": "https://searchcode.com/openapi.json",
+   "status": 200,
+   "bytes": 45166,
+   "sha256": "b128cf8c09dca5a9900a316142753656207c6850cbbf99f822ddb847ff27ef49",
+   "content_type": "application/json",
+   "error": null,
+   "hits": {
+    "len": 45114,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://searchcode.com/openapi.json",
+   "region": null,
+   "location": null,
+   "server": null,
+   "parsed": {
+    "paths": [
+     "/api/v1/code_analyze",
+     "/api/v1/code_file_tree",
+     "/api/v1/code_find_usages",
+     "/api/v1/code_get_file",
+     "/api/v1/code_get_files",
+     "/api/v1/code_get_findings",
+     "/api/v1/code_search"
+    ],
+    "title": "searchcode REST API"
+   }
+  },
+  {
+   "name": "sc_llms",
+   "url": "https://searchcode.com/llms.txt",
+   "status": 200,
+   "bytes": 8265,
+   "sha256": "645f565fdb4dd5aba9235f9fa351f913a18dd1a1b04123651d2aa18f47039432",
+   "content_type": "text/plain; charset=utf-8",
+   "error": null,
+   "hits": {
+    "len": 8247,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://searchcode.com/llms.txt",
+   "region": null,
+   "location": null,
+   "server": null,
+   "parsed": {
+    "head": "# Searchcode public REST and MCP service\n\n- Server URL: https://api.searchcode.com/v1/mcp\n- Well-known: https://api.searchcode.com/.well-known/mcp.json\n- REST API: https://api.searchcode.com/api/v1/{tool_name}?client=your-app\n- OpenAPI Spec: https://searchcode.com/openapi.json\n- Transport: Streamable HTTP\n\n> Search, analyse and retrieve code from a public Git repository.\n\nThe hosted service works on one repository per request. Use REST or MCP for\nsearch, complexity metrics, technology detection, static analysis and file retrieval.\nFor cross-repository applications see [Enterprise](https://searchcode.com/enterprise).\n\nSee the [OpenAPI spec](https://searchcode.com/openapi.json) for full documentation.\n\n## Installation\n\nNo install or API key required. Add the server URL to your MCP client con"
+   }
+  },
+  {
+   "name": "sc_try_GET__api_v1_code_analyze_api",
+   "url": "https://api.searchcode.com/api/v1/code_analyze",
+   "status": 405,
+   "bytes": 19,
+   "error": null,
+   "parsed": {
+    "method": "GET",
+    "head": "Method Not Allowed "
+   }
+  },
+  {
+   "name": "sc_try_GET__api_v1_code_analyze_searchcode",
+   "url": "https://searchcode.com/api/v1/code_analyze",
+   "status": 404,
+   "bytes": 19,
+   "error": null,
+   "parsed": {
+    "method": "GET",
+    "head": "404 page not found "
+   }
+  },
+  {
+   "name": "sc_try_POST__api_v1_code_analyze_api",
+   "url": "https://api.searchcode.com/api/v1/code_analyze",
+   "status": 404,
+   "bytes": 402,
+   "error": null,
+   "parsed": {
+    "method": "POST",
+    "head": "{\"error\":{\"code\":\"repo_not_found\",\"message\":\"repository not found: https://github.com/artex/oracle-signer\",\"suggestion\":\"Check the URL is correct. If the repository is private, this public API cannot "
+   }
+  },
+  {
+   "name": "sc_try_POST__api_v1_code_analyze_searchcode",
+   "url": "https://searchcode.com/api/v1/code_analyze",
+   "status": 405,
+   "bytes": 19,
+   "error": null,
+   "parsed": {
+    "method": "POST",
+    "head": "Method Not Allowed "
+   }
+  },
+  {
+   "name": "sc_try_GET__api_v1_code_file_tree_api",
+   "url": "https://api.searchcode.com/api/v1/code_file_tree",
+   "status": 405,
+   "bytes": 19,
+   "error": null,
+   "parsed": {
+    "method": "GET",
+    "head": "Method Not Allowed "
+   }
+  },
+  {
+   "name": "sc_try_GET__api_v1_code_file_tree_searchcode",
+   "url": "https://searchcode.com/api/v1/code_file_tree",
+   "status": 404,
+   "bytes": 19,
+   "error": null,
+   "parsed": {
+    "method": "GET",
+    "head": "404 page not found "
+   }
+  },
+  {
+   "name": "sc_try_POST__api_v1_code_file_tree_api",
+   "url": "https://api.searchcode.com/api/v1/code_file_tree",
+   "status": 404,
+   "bytes": 402,
+   "error": null,
+   "parsed": {
+    "method": "POST",
+    "head": "{\"error\":{\"code\":\"repo_not_found\",\"message\":\"repository not found: https://github.com/artex/oracle-signer\",\"suggestion\":\"Check the URL is correct. If the repository is private, this public API cannot "
+   }
+  },
+  {
+   "name": "sc_try_POST__api_v1_code_file_tree_searchcode",
+   "url": "https://searchcode.com/api/v1/code_file_tree",
+   "status": 405,
+   "bytes": 19,
+   "error": null,
+   "parsed": {
+    "method": "POST",
+    "head": "Method Not Allowed "
+   }
+  },
+  {
+   "name": "sc_try_GET__api_v1_code_find_usages_api",
+   "url": "https://api.searchcode.com/api/v1/code_find_usages",
+   "status": 405,
+   "bytes": 19,
+   "error": null,
+   "parsed": {
+    "method": "GET",
+    "head": "Method Not Allowed "
+   }
+  },
+  {
+   "name": "sc_try_GET__api_v1_code_find_usages_searchcode",
+   "url": "https://searchcode.com/api/v1/code_find_usages",
+   "status": 404,
+   "bytes": 19,
+   "error": null,
+   "parsed": {
+    "method": "GET",
+    "head": "404 page not found "
+   }
+  },
+  {
+   "name": "sc_try_POST__api_v1_code_find_usages_api",
+   "url": "https://api.searchcode.com/api/v1/code_find_usages",
+   "status": 400,
+   "bytes": 203,
+   "error": null,
+   "parsed": {
+    "method": "POST",
+    "head": "{\"error\":{\"code\":\"invalid_params\",\"message\":\"technology is required.\",\"suggestion\":\"Pass the technology to look for, e.g. technology=\\\"boto3\\\". Call code_analyze first to see the detected tech stack.\""
+   }
+  },
+  {
+   "name": "sc_try_POST__api_v1_code_find_usages_searchcode",
+   "url": "https://searchcode.com/api/v1/code_find_usages",
+   "status": 405,
+   "bytes": 19,
+   "error": null,
+   "parsed": {
+    "method": "POST",
+    "head": "Method Not Allowed "
+   }
+  },
+  {
+   "name": "sc_try_GET__api_v1_code_get_file_api",
+   "url": "https://api.searchcode.com/api/v1/code_get_file",
+   "status": 405,
+   "bytes": 19,
+   "error": null,
+   "parsed": {
+    "method": "GET",
+    "head": "Method Not Allowed "
+   }
+  },
+  {
+   "name": "sc_try_GET__api_v1_code_get_file_searchcode",
+   "url": "https://searchcode.com/api/v1/code_get_file",
+   "status": 404,
+   "bytes": 19,
+   "error": null,
+   "parsed": {
+    "method": "GET",
+    "head": "404 page not found "
+   }
+  },
+  {
+   "name": "sc_try_POST__api_v1_code_get_file_api",
+   "url": "https://api.searchcode.com/api/v1/code_get_file",
+   "status": 400,
+   "bytes": 128,
+   "error": null,
+   "parsed": {
+    "method": "POST",
+    "head": "{\"error\":{\"code\":\"invalid_params\",\"message\":\"path must not be empty\",\"suggestion\":\"Provide a file path within the repository\"}} "
+   }
+  },
+  {
+   "name": "sc_try_POST__api_v1_code_get_file_searchcode",
+   "url": "https://searchcode.com/api/v1/code_get_file",
+   "status": 405,
+   "bytes": 19,
+   "error": null,
+   "parsed": {
+    "method": "POST",
+    "head": "Method Not Allowed "
+   }
+  },
+  {
+   "name": "sc_try_GET__api_v1_code_get_files_api",
+   "url": "https://api.searchcode.com/api/v1/code_get_files",
+   "status": 405,
+   "bytes": 19,
+   "error": null,
+   "parsed": {
+    "method": "GET",
+    "head": "Method Not Allowed "
+   }
+  },
+  {
+   "name": "sc_try_GET__api_v1_code_get_files_searchcode",
+   "url": "https://searchcode.com/api/v1/code_get_files",
+   "status": 404,
+   "bytes": 19,
+   "error": null,
+   "parsed": {
+    "method": "GET",
+    "head": "404 page not found "
+   }
+  },
+  {
+   "name": "sc_try_POST__api_v1_code_get_files_api",
+   "url": "https://api.searchcode.com/api/v1/code_get_files",
+   "status": 400,
+   "bytes": 118,
+   "error": null,
+   "parsed": {
+    "method": "POST",
+    "head": "{\"error\":{\"code\":\"invalid_params\",\"message\":\"paths must not be empty\",\"suggestion\":\"Provide at least one file path\"}} "
+   }
+  },
+  {
+   "name": "sc_try_POST__api_v1_code_get_files_searchcode",
+   "url": "https://searchcode.com/api/v1/code_get_files",
+   "status": 405,
+   "bytes": 19,
+   "error": null,
+   "parsed": {
+    "method": "POST",
+    "head": "Method Not Allowed "
+   }
+  },
+  {
+   "name": "sc_try_GET__api_v1_code_get_findings_api",
+   "url": "https://api.searchcode.com/api/v1/code_get_findings",
+   "status": 405,
+   "bytes": 19,
+   "error": null,
+   "parsed": {
+    "method": "GET",
+    "head": "Method Not Allowed "
+   }
+  },
+  {
+   "name": "sc_try_GET__api_v1_code_get_findings_searchcode",
+   "url": "https://searchcode.com/api/v1/code_get_findings",
+   "status": 404,
+   "bytes": 19,
+   "error": null,
+   "parsed": {
+    "method": "GET",
+    "head": "404 page not found "
+   }
+  },
+  {
+   "name": "sc_try_POST__api_v1_code_get_findings_api",
+   "url": "https://api.searchcode.com/api/v1/code_get_findings",
+   "status": 404,
+   "bytes": 402,
+   "error": null,
+   "parsed": {
+    "method": "POST",
+    "head": "{\"error\":{\"code\":\"repo_not_found\",\"message\":\"repository not found: https://github.com/artex/oracle-signer\",\"suggestion\":\"Check the URL is correct. If the repository is private, this public API cannot "
+   }
+  },
+  {
+   "name": "sc_try_POST__api_v1_code_get_findings_searchcode",
+   "url": "https://searchcode.com/api/v1/code_get_findings",
+   "status": 405,
+   "bytes": 19,
+   "error": null,
+   "parsed": {
+    "method": "POST",
+    "head": "Method Not Allowed "
+   }
+  },
+  {
+   "name": "sc_try_GET__api_v1_code_search_api",
+   "url": "https://api.searchcode.com/api/v1/code_search",
+   "status": 405,
+   "bytes": 19,
+   "error": null,
+   "parsed": {
+    "method": "GET",
+    "head": "Method Not Allowed "
+   }
+  },
+  {
+   "name": "sc_try_GET__api_v1_code_search_searchcode",
+   "url": "https://searchcode.com/api/v1/code_search",
+   "status": 404,
+   "bytes": 19,
+   "error": null,
+   "parsed": {
+    "method": "GET",
+    "head": "404 page not found "
+   }
+  },
+  {
+   "name": "sc_try_POST__api_v1_code_search_api",
+   "url": "https://api.searchcode.com/api/v1/code_search",
+   "status": 404,
+   "bytes": 402,
+   "error": null,
+   "parsed": {
+    "method": "POST",
+    "head": "{\"error\":{\"code\":\"repo_not_found\",\"message\":\"repository not found: https://github.com/artex/oracle-signer\",\"suggestion\":\"Check the URL is correct. If the repository is private, this public API cannot "
+   }
+  },
+  {
+   "name": "sc_try_POST__api_v1_code_search_searchcode",
+   "url": "https://searchcode.com/api/v1/code_search",
+   "status": 405,
+   "bytes": 19,
+   "error": null,
+   "parsed": {
+    "method": "POST",
+    "head": "Method Not Allowed "
+   }
+  },
+  {
+   "name": "sc_code_analyze_oracle-signer_artex",
+   "url": "https://api.searchcode.com/api/v1/code_analyze",
+   "status": 404,
+   "bytes": 402,
+   "error": null,
+   "parsed": {
+    "head": "{\"error\":{\"code\":\"repo_not_found\",\"message\":\"repository not found: https://github.com/artex/oracle-signer\",\"suggestion\":\"Check the URL is correct. If the repository is private, this public API cannot read it: searchcode enterprise runs on your own hardware and reads private repositories on GitHub, GitLab and Bitbucket, with the same tools as this API: https://searchcode.com/enterprise/?from=rest\"}} "
+   }
+  },
+  {
+   "name": "sc_code_analyze_oracle-signer_artex-io",
+   "url": "https://api.searchcode.com/api/v1/code_analyze",
+   "status": 404,
+   "bytes": 405,
+   "error": null,
+   "parsed": {
+    "head": "{\"error\":{\"code\":\"repo_not_found\",\"message\":\"repository not found: https://github.com/artex-io/oracle-signer\",\"suggestion\":\"Check the URL is correct. If the repository is private, this public API cannot read it: searchcode enterprise runs on your own hardware and reads private repositories on GitHub, GitLab and Bitbucket, with the same tools as this API: https://searchcode.com/enterprise/?from=rest\"}} "
+   }
+  },
+  {
+   "name": "grepapp_jina2_ORACLE_SIGNER_PRIVATE_KEY_a0",
+   "url": "https://r.jina.ai/https://grep.app/search?q=ORACLE_SIGNER_PRIVATE_KEY",
+   "status": 200,
+   "bytes": 451,
+   "error": null,
+   "parsed": {
+    "no_results": false,
+    "checkpoint": true,
+    "head": "Title: Vercel Security Checkpoint  URL Source: https://grep.app/search?q=ORACLE_SIGNER_PRIVATE_KEY  Warning: Target URL returned error 429: Too Many Requests Warning: This page maybe not yet fully loaded, consider explicitly specify a timeout. Warning: This is a cached snapshot of the original page,"
+   }
+  },
+  {
+   "name": "grepapp_jina2_ORACLE_SIGNER_PRIVATE_KEY_a1",
+   "url": "https://r.jina.ai/https://grep.app/search?q=ORACLE_SIGNER_PRIVATE_KEY",
+   "status": 200,
+   "bytes": 451,
+   "error": null,
+   "parsed": {
+    "no_results": false,
+    "checkpoint": true,
+    "head": "Title: Vercel Security Checkpoint  URL Source: https://grep.app/search?q=ORACLE_SIGNER_PRIVATE_KEY  Warning: Target URL returned error 429: Too Many Requests Warning: This page maybe not yet fully loaded, consider explicitly specify a timeout. Warning: This is a cached snapshot of the original page,"
+   }
+  },
+  {
+   "name": "grepapp_jina2_ORACLE_SIGNER_PRIVATE_KEY_a2",
+   "url": "https://r.jina.ai/https://grep.app/search?q=ORACLE_SIGNER_PRIVATE_KEY",
+   "status": 200,
+   "bytes": 451,
+   "error": null,
+   "parsed": {
+    "no_results": false,
+    "checkpoint": true,
+    "head": "Title: Vercel Security Checkpoint  URL Source: https://grep.app/search?q=ORACLE_SIGNER_PRIVATE_KEY  Warning: Target URL returned error 429: Too Many Requests Warning: This page maybe not yet fully loaded, consider explicitly specify a timeout. Warning: This is a cached snapshot of the original page,"
+   }
+  },
+  {
+   "name": "grepapp_jina2_ORACLE_SIGNER_KEYSTORE_JSON_a0",
+   "url": "https://r.jina.ai/https://grep.app/search?q=ORACLE_SIGNER_KEYSTORE_JSON",
+   "status": 200,
+   "bytes": 521,
+   "error": null,
+   "parsed": {
+    "no_results": true,
+    "checkpoint": false,
+    "head": "Title: Code Search | Grep by Vercel  URL Source: https://grep.app/search?q=ORACLE_SIGNER_KEYSTORE_JSON  Warning: This page contains shadow DOM that are currently hidden, consider enabling shadow DOM processing. Warning: This is a cached snapshot of the original page, consider retry with caching opt-"
+   }
+  },
+  {
+   "name": "grepapp_jina2_oracle_signer_production_a0",
+   "url": "https://r.jina.ai/https://grep.app/search?q=oracle-signer-production",
+   "status": 200,
+   "bytes": 518,
+   "error": null,
+   "parsed": {
+    "no_results": true,
+    "checkpoint": false,
+    "head": "Title: Code Search | Grep by Vercel  URL Source: https://grep.app/search?q=oracle-signer-production  Warning: This page contains shadow DOM that are currently hidden, consider enabling shadow DOM processing. Warning: This is a cached snapshot of the original page, consider retry with caching opt-out"
+   }
+  },
+  {
+   "name": "grepapp_jina2_artex_oracle_signer_a0",
+   "url": "https://r.jina.ai/https://grep.app/search?q=artex/oracle-signer",
+   "status": 200,
+   "bytes": 513,
+   "error": null,
+   "parsed": {
+    "no_results": true,
+    "checkpoint": false,
+    "head": "Title: Code Search | Grep by Vercel  URL Source: https://grep.app/search?q=artex/oracle-signer  Warning: This page contains shadow DOM that are currently hidden, consider enabling shadow DOM processing. Warning: This is a cached snapshot of the original page, consider retry with caching opt-out.  Ma"
+   }
+  }
+ ],
+ "hits": {
+  "keys": [],
+  "oracle_vars": [
+   {
+    "source": "https://r.jina.ai/https://grep.app/search?q=ORACLE_SIGNER_PRIVATE_KEY",
+    "name": "grepapp_jina2_ORACLE_SIGNER_PRIVATE_KEY_a0",
+    "snippet": "ORACLE_SIGNER_PRIVATE_KEY  Warning: Target URL returned error 429: Too Many Requests Warning: This page maybe not yet fully loaded, consider explicitly specify a timeout. Warning: This is a cached sna"
+   },
+   {
+    "source": "https://r.jina.ai/https://grep.app/search?q=ORACLE_SIGNER_PRIVATE_KEY",
+    "name": "grepapp_jina2_ORACLE_SIGNER_PRIVATE_KEY_a1",
+    "snippet": "ORACLE_SIGNER_PRIVATE_KEY  Warning: Target URL returned error 429: Too Many Requests Warning: This page maybe not yet fully loaded, consider explicitly specify a timeout. Warning: This is a cached sna"
+   },
+   {
+    "source": "https://r.jina.ai/https://grep.app/search?q=ORACLE_SIGNER_PRIVATE_KEY",
+    "name": "grepapp_jina2_ORACLE_SIGNER_PRIVATE_KEY_a2",
+    "snippet": "ORACLE_SIGNER_PRIVATE_KEY  Warning: Target URL returned error 429: Too Many Requests Warning: This page maybe not yet fully loaded, consider explicitly specify a timeout. Warning: This is a cached sna"
+   },
+   {
+    "source": "https://r.jina.ai/https://grep.app/search?q=ORACLE_SIGNER_KEYSTORE_JSON",
+    "name": "grepapp_jina2_ORACLE_SIGNER_KEYSTORE_JSON_a0",
+    "snippet": "ORACLE_SIGNER_KEYSTORE_JSON  Warning: This page contains shadow DOM that are currently hidden, consider enabling shadow DOM processing. Warning: This is a cached snapshot of the original page, conside"
+   }
+  ],
+  "tokens": [],
+  "oprefs": [],
+  "keystore_blocks": [],
+  "aws": [],
+  "addresses": []
+ }
+}

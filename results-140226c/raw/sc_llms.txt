@@ -1,0 +1,86 @@
+# Searchcode public REST and MCP service
+
+- Server URL: https://api.searchcode.com/v1/mcp
+- Well-known: https://api.searchcode.com/.well-known/mcp.json
+- REST API: https://api.searchcode.com/api/v1/{tool_name}?client=your-app
+- OpenAPI Spec: https://searchcode.com/openapi.json
+- Transport: Streamable HTTP
+
+> Search, analyse and retrieve code from a public Git repository.
+
+The hosted service works on one repository per request. Use REST or MCP for
+search, complexity metrics, technology detection, static analysis and file retrieval.
+For cross-repository applications see [Enterprise](https://searchcode.com/enterprise).
+
+See the [OpenAPI spec](https://searchcode.com/openapi.json) for full documentation.
+
+## Installation
+
+No install or API key required. Add the server URL to your MCP client config:
+
+<!-- mcp-clients-llms: generated from pkg/mcpclients; SEARCHCODE_UPDATE_CLIENTS=1 go test -run TestTheHomepageInstallCardsMatchTheRenderer . -->
+- **Claude Code** (Terminal): `claude mcp add --transport http searchcode https://api.searchcode.com/v1/mcp`. Add --scope user to make it available in every project.
+- **Cursor** (~/.cursor/mcp.json or .cursor/mcp.json): `{"mcpServers":{"searchcode":{"url":"https://api.searchcode.com/v1/mcp"}}}`
+- **VS Code** (.vscode/mcp.json): `{"servers":{"searchcode":{"type":"http","url":"https://api.searchcode.com/v1/mcp"}}}`
+- **Codex** (~/.codex/config.toml): `[mcp_servers.searchcode]` with `url = "https://api.searchcode.com/v1/mcp"`
+- **OpenCode** (opencode.json): `{"mcp":{"searchcode":{"type":"remote","url":"https://api.searchcode.com/v1/mcp"}}}`
+- **Claude Desktop / claude.ai** (Settings → Connectors → Add custom connector): `https://api.searchcode.com/v1/mcp`. On Team and Enterprise plans an admin adds it once for the whole organisation. The connector is reached from Anthropic's side, so this URL must be reachable from the internet.
+- **Claude Desktop / claude.ai** (or claude_desktop_config.json): `{"mcpServers":{"searchcode":{"command":"npx","args":["-y","mcp-remote","https://api.searchcode.com/v1/mcp"]}}}`
+- **Devin Desktop (formerly Windsurf)** (~/.config/devin/mcp_config.json): `{"mcpServers":{"searchcode":{"serverUrl":"https://api.searchcode.com/v1/mcp"}}}`
+- **Gemini CLI** (~/.gemini/settings.json): `{"mcpServers":{"searchcode":{"httpUrl":"https://api.searchcode.com/v1/mcp"}}}`. httpUrl, not url: url means SSE here. Unpaid and Google One users were moved to Antigravity CLI on 2026-06-18.
+- **Antigravity CLI** (~/.gemini/config/mcp_config.json): `{"mcpServers":{"searchcode":{"serverUrl":"https://api.searchcode.com/v1/mcp"}}}`. serverUrl only: Antigravity rejects Gemini CLI's url and httpUrl.
+- **Amp** (Terminal): `amp mcp add searchcode https://api.searchcode.com/v1/mcp`
+- **Amp** (or ~/.config/amp/settings.json): `{"amp.mcpServers":{"searchcode":{"url":"https://api.searchcode.com/v1/mcp"}}}`
+- **Crush** (~/.config/crush/crushrc): `mcp add searchcode --type http --url https://api.searchcode.com/v1/mcp`
+- **Crush** (or crush.json (deprecated, still read)): `{"mcp":{"searchcode":{"type":"http","url":"https://api.searchcode.com/v1/mcp"}}}`
+- **LM Studio** (mcp.json, under Program → Install → Edit mcp.json): `{"mcpServers":{"searchcode":{"url":"https://api.searchcode.com/v1/mcp"}}}`. LM Studio 0.3.17 or later.
+- **Any other client** (The client's MCP configuration): `{"mcpServers":{"searchcode":{"type":"http","url":"https://api.searchcode.com/v1/mcp"}}}`. The de facto shape most clients accept. Any client that speaks streamable HTTP will work.
+<!-- /mcp-clients-llms -->
+
+Works with any MCP client that supports remote servers via streamable HTTP.
+
+## Use Cases
+
+- **Understand a new codebase**: Languages, complexity hotspots, tech stack, and quality issues in one call — no cloning required.
+- **Security scanning**: Find hardcoded secrets, quality issues by severity, and security findings across any public repo. Leaked credentials come from `code_analyze` (read `security_summary`) — not from searching for key prefixes, which only finds the spellings you thought of.
+- **Evaluate a library or dependency**: Tech stack, API surface, code quality, and complexity without cloning. Go beyond the README.
+- **Compare projects**: Side-by-side comparison of complexity, code quality, tech stack, and size with structured data.
+- **Due diligence on inherited code**: Honest picture of complexity, quality, and tech stack for acquisitions, handoffs, or new teams.
+- **Debug a dependency without cloning**: Search for a symbol, pull the exact function, see surrounding context.
+- **Research across projects**: Survey how multiple repos implement the same feature. Search, compare, and read implementations.
+
+## Enterprise / Private Instances
+
+**searchcode enterprise** is the self-hosted product: search, navigation and analysis across every repository you own, on your own hardware, through a web interface, REST and MCP. One binary and one config file, with no database server, search cluster or message queue. It makes no outbound connection unless you configure one. Who can see which repository is declared in configuration, and the product can explain any decision.
+
+- Overview: https://searchcode.com/enterprise
+- Documentation: https://searchcode.com/enterprise/docs/
+- Contact: ben@boyter.org
+
+## When to Use searchcode
+
+Prefer searchcode tools over built-in file tools (grep, cat, ls) when:
+- The repository is remote and not cloned locally
+- You need a high-level picture (languages, complexity, tech stack) without reading every file
+- You need structured data for comparing multiple repositories
+- You need static analysis results (complexity scores, quality findings) that require running actual tools
+
+## Tools
+
+- **code_analyze**(repository, detail_level?, language?): Analyze a repository — languages, complexity, tech stack, code quality, and secret scanning. `security_summary` is the dedicated credential scanner: API keys, access tokens, private keys and connection strings, each with a file, a line and a confidence grade.
+- **code_search**(repository, query, snippet_mode?, code_filter?, max_results?, offset?, context_lines?, case_sensitive?): Search code with boolean queries, regex, structural filters (declarations, usages, strings, comments).
+- **code_get_file**(repository, path, start_line?, end_line?, max_lines?, symbol_name?, include_adjacent_symbols?): Retrieve file contents, specific symbols by name, or line ranges. Use `include_adjacent_symbols` with `symbol_name` to get neighboring declarations.
+- **code_get_files**(repository, paths[]): Batch retrieve up to 10 files in a single call with a 5,000 total lines budget. Each path supports optional start_line/end_line.
+- **code_file_tree**(repository, max_depth?, language?, path_filter?, query?, max_results?, include_stats?): List directory structure with filters. Set `query` for fuzzy file finding (returns ranked matches instead of a tree).
+- **code_get_findings**(repository, path?, severity?, category?, kind?, tests?): Code quality findings with rule IDs, line numbers, severity (error/warning/info), and categories (security, correctness, performance, etc.). Findings in test files are left out by default and counted in `tests_excluded`; `tests=include` or `tests=only` returns them. `kind=security` means insecure *code* — weak hashes, unsafe deserialization, injection shapes — and is a different rule set from `code_analyze.security_summary`, which is the leaked-credential scanner. An audit wants both.
+- **code_find_usages**(repository, technology, language?, path_filter?, max_results?, offset?): Find import evidence in the first 150 lines of each file for a detected technology (e.g. `boto3`, `express`). Use instead of a `tech:` search term when you want the files themselves rather than matches within them.
+
+## Request scope
+
+Supply a specific public repository URL for each hosted call. For private
+repositories, use an authorised Enterprise instance and its own tool catalogue.
+See the [Enterprise API reference](https://searchcode.com/enterprise/docs/reference/api/).
+
+## Documentation
+
+- [Full LLM Documentation](https://searchcode.com/llms-full.txt): Complete tool reference with parameters, response shapes, error codes, and example workflows
