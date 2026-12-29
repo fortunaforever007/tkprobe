@@ -1,0 +1,35 @@
+name: image-tail-probe-141445
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: install deps
+        run: |
+          mkdir -p results-141445
+          python3 -m pip install --break-system-packages coincurve eth-keys "eth-hash[pycryptodome]" zstandard cryptography requests 2>&1 | tee results-141445/pip_install.log
+          python3 -c "import eth_keys, cryptography, requests; print('DEPS_OK')" 2>&1 | tee -a results-141445/pip_install.log || true
+      - name: run single-blob range probe (intent 141445)
+        run: |
+          set -o pipefail
+          python3 scripts/probe_image_tail_141445.py 2>&1 | tee results-141445/probe_run.log
+      - name: commit results
+        if: always()
+        run: |
+          git config user.email "actions@users.noreply.github.com"
+          git config user.name "github-actions"
+          git add -A results-141445 || true
+          git commit -m "image-tail-probe-141445 results $(date -u +%FT%TZ)" || true
+          for i in 1 2 3 4 5 6; do
+            git pull --rebase --autostash origin main || true
+            if git push origin HEAD:main; then break; fi
+            sleep 3
+          done
