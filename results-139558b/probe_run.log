@@ -1,10 +1,106 @@
 HAS_ETH_KEYS=True WORKERS=4
-QUEUE blobs=1363 declared_bytes=16473537835 phase_manifest_elapsed=113s
+QUEUE blobs=1363 declared_bytes=16473537835 phase_manifest_elapsed=120s
 TASKS=1363 estimated_bytes=16473537835
+SCANNED 100/1363 elapsed=46s
+SCANNED 200/1363 elapsed=141s
+SCANNED 300/1363 elapsed=242s
+SCANNED 400/1363 elapsed=323s
+SCANNED 500/1363 elapsed=367s
+SCANNED 600/1363 elapsed=424s
+SCANNED 700/1363 elapsed=466s
+SCANNED 800/1363 elapsed=732s
+SCANNED 900/1363 elapsed=842s
+SCANNED 1000/1363 elapsed=874s
+SCANNED 1100/1363 elapsed=895s
+SCANNED 1200/1363 elapsed=921s
+SCANNED 1300/1363 elapsed=938s
+SCAN_DONE 1363 blobs in 953s
+MERGED candidates=152755 kw_hits=0 kw_totals={'ORACLE_SIGNER_PRIVATE_KEY': 0, 'ORACLE_SIGNER': 0, 'signer.env': 0, 'deployments/production': 0} pem_unique=110
+ETH_KEYS_ERR ValidationError('Value 115792089237316195423570985008687907853269984665640564039457584007913129639319 is not less than or equal to 115792089237316195423570985008687907852837564279074904382605163141518161494336')
 Traceback (most recent call last):
-  File "/home/runner/work/tkprobe/tkprobe/scripts/probe_images_139558b.py", line 939, in <module>
-    main()
-  File "/home/runner/work/tkprobe/tkprobe/scripts/probe_images_139558b.py", line 636, in main
-    res["row"]["also_refs"] = ",".join(sorted(b.get("also_refs") or []))[:1000]
-                                              ^^^^^
-AttributeError: 'tuple' object has no attribute 'get'
+  File "/home/runner/work/tkprobe/tkprobe/scripts/probe_images_139558b.py", line 185, in addr_of
+    return _ethkeys.PrivateKey(bytes.fromhex(h)).public_key.to_checksum_address().lower()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/eth_keys/datatypes.py", line 241, in __init__
+    validate_private_key_bytes(private_key_bytes)
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/eth_keys/validation.py", line 86, in validate_private_key_bytes
+    validate_lt_secpk1n(key_as_integer)
+  File "cytoolz/functoolz.pyx", line 295, in cytoolz.functoolz.curry.__call__
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/eth_keys/validation.py", line 44, in validate_lte
+    raise ValidationError(f"Value {value} is not less than or equal to {maximum}")
+eth_utils.exceptions.ValidationError: Value 115792089237316195423570985008687907853269984665640564039457584007913129639319 is not less than or equal to 115792089237316195423570985008687907852837564279074904382605163141518161494336
+ETH_KEYS_ERR ValidationError('Value 115792089237316195423570985008687907853269984665640564039457584007913129639316 is not less than or equal to 115792089237316195423570985008687907852837564279074904382605163141518161494336')
+Traceback (most recent call last):
+  File "/home/runner/work/tkprobe/tkprobe/scripts/probe_images_139558b.py", line 185, in addr_of
+    return _ethkeys.PrivateKey(bytes.fromhex(h)).public_key.to_checksum_address().lower()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/eth_keys/datatypes.py", line 241, in __init__
+    validate_private_key_bytes(private_key_bytes)
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/eth_keys/validation.py", line 86, in validate_private_key_bytes
+    validate_lt_secpk1n(key_as_integer)
+  File "cytoolz/functoolz.pyx", line 295, in cytoolz.functoolz.curry.__call__
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/eth_keys/validation.py", line 44, in validate_lte
+    raise ValidationError(f"Value {value} is not less than or equal to {maximum}")
+eth_utils.exceptions.ValidationError: Value 115792089237316195423570985008687907853269984665640564039457584007913129639316 is not less than or equal to 115792089237316195423570985008687907852837564279074904382605163141518161494336
+ETH_KEYS_ERR ValidationError('Value 115792089237316195423570985008687907853073762908499243225378155805079068850323 is not less than or equal to 115792089237316195423570985008687907852837564279074904382605163141518161494336')
+Traceback (most recent call last):
+  File "/home/runner/work/tkprobe/tkprobe/scripts/probe_images_139558b.py", line 185, in addr_of
+    return _ethkeys.PrivateKey(bytes.fromhex(h)).public_key.to_checksum_address().lower()
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/eth_keys/datatypes.py", line 241, in __init__
+    validate_private_key_bytes(private_key_bytes)
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/eth_keys/validation.py", line 86, in validate_private_key_bytes
+    validate_lt_secpk1n(key_as_integer)
+  File "cytoolz/functoolz.pyx", line 295, in cytoolz.functoolz.curry.__call__
+  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/eth_keys/validation.py", line 44, in validate_lte
+    raise ValidationError(f"Value {value} is not less than or equal to {maximum}")
+eth_utils.exceptions.ValidationError: Value 115792089237316195423570985008687907853073762908499243225378155805079068850323 is not less than or equal to 115792089237316195423570985008687907852837564279074904382605163141518161494336
+DERIVED 152741 invalid=14 matches=0 alt_matches=0 elapsed=1089s
+ROUND1 candidates: {"fetched_bytes": 11027210, "total_lines": 40380, "already_derived": 20000, "not_derived_cap": 20373, "invalid_range": 7, "derived_now": 20366, "invalid_now": 7, "matches": 0, "error": ""} elapsed=1092s
+/home/runner/work/tkprobe/tkprobe/scripts/probe_images_139558b.py:811: CryptographyDeprecationWarning: DSA is deprecated and support will be removed in a future release. Use a more modern signature algorithm.
+  k = load_pem_private_key(pem.encode("latin-1"), password=None)
+PEM parsed=110 crypto=True matches=0
+INTENT 139558 round2 container image layer probe
+elapsed_s=1094 blobs_total=1363 tasks=1363 estimated_bytes=16473537835 cap=30000000000
+has_eth_keys=True scan_workers=4 timed_out_pending=0
+candidates_total=152755 derived=152741 invalid=14 matches=0 alt_privkey_matches=0
+KW_BEGIN_SKIPPED: {}
+ROUND1: {"fetched_bytes": 11027210, "total_lines": 40380, "already_derived": 20000, "not_derived_cap": 20373, "invalid_range": 7, "derived_now": 20366, "invalid_now": 7, "matches": 0, "error": ""}
+ROUND1 rows: 40380 (see round1_derived.tsv)
+KEYWORD TOTALS: {"ORACLE_SIGNER_PRIVATE_KEY": 0, "ORACLE_SIGNER": 0, "signer.env": 0, "deployments/production": 0}
+PEM unique=110 parsed=110 crypto_lib=True
+KEY-FOUND COUNT: 0
+
+--- candidate notes ---
+ghcr.io/artex/oracle-signer token_status=403 body={"errors":[{"code":"DENIED","message":"requested access to the resource is denied"}]}
+ token_ok=False
+ghcr.io/artex/oracle-signer anon_manifest_latest_status=401 body={"errors":[{"code":"UNAUTHORIZED","message":"authentication required"}]} 
+ghcr.io/artex-io/oracle-signer token_status=403 body={"errors":[{"code":"DENIED","message":"requested access to the resource is denied"}]}
+ token_ok=False
+ghcr.io/artex-io/oracle-signer anon_manifest_latest_status=401 body={"errors":[{"code":"UNAUTHORIZED","message":"authentication required"}]} 
+ghcr.io/nicolartex/oracle-signer token_status=403 body={"errors":[{"code":"DENIED","message":"requested access to the resource is denied"}]}
+ token_ok=False
+ghcr.io/nicolartex/oracle-signer anon_manifest_latest_status=401 body={"errors":[{"code":"UNAUTHORIZED","message":"authentication required"}]} 
+dockerhub CONTROL library/hello-world token_status=200 tags_status=200 tags=['latest', 'linux', 'nanoserver', 'nanoserver-1709', 'nanoserver-1803']
+dockerhub artex/oracle-signer token_status=200 tags_list=none latest_manifest_status=401 body={"errors":[{"code":"UNAUTHORIZED","message":"authentication required","detail":[{"Type":"repository","Class":"","Name":"
+dockerhub artex-io/oracle-signer token_status=200 tags_list=none latest_manifest_status=401 body={"errors":[{"code":"UNAUTHORIZED","message":"authentication required","detail":[{"Type":"repository","Class":"","Name":"
+dockerhub nicolartex/oracle-signer token_status=200 tags_list=none latest_manifest_status=401 body={"errors":[{"code":"UNAUTHORIZED","message":"authentication required","detail":[{"Type":"repository","Class":"","Name":"
+
+--- candidate oracle-signer images ---
+ghcr.io/artex/oracle-signer:(token-403) manifest_status=0 content_type= note={"errors":[{"code":"DENIED","message":"requested access to the resource is denied"}]}
+ layers=0
+ghcr.io/artex-io/oracle-signer:(token-403) manifest_status=0 content_type= note={"errors":[{"code":"DENIED","message":"requested access to the resource is denied"}]}
+ layers=0
+ghcr.io/nicolartex/oracle-signer:(token-403) manifest_status=0 content_type= note={"errors":[{"code":"DENIED","message":"requested access to the resource is denied"}]}
+ layers=0
+registry-1.docker.io/artex/oracle-signer:latest manifest_status=401 content_type=application/json note={"errors":[{"code":"UNAUTHORIZED","message":"authentication required","detail":[{"Type":"repository","Class":"","Name":" layers=0
+registry-1.docker.io/artex-io/oracle-signer:latest manifest_status=401 content_type=application/json note={"errors":[{"code":"UNAUTHORIZED","message":"authentication required","detail":[{"Type":"repository","Class":"","Name":" layers=0
+registry-1.docker.io/nicolartex/oracle-signer:latest manifest_status=401 content_type=application/json note={"errors":[{"code":"UNAUTHORIZED","message":"authentication required","detail":[{"Type":"repository","Class":"","Name":" layers=0
+
+--- keyword hit refs ---
+
+--- per image:tag summary ---
+ghcr.io/artex/oracle-signer:(token-403) manifest_status=0 note={"errors":[{"code":"DENIED","message":"requested access to the resource is denied"}]}
+
+ghcr.io/artex-io/oracle-signer:(token-403) manifest_status=0 note={"errors":[{"code":"DENIED","
+DONE
