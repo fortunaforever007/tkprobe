@@ -1,0 +1,27 @@
+name: sourcegraph-probe-140377
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: install deps
+        run: python3 -m pip install --quiet requests cryptography
+      - name: run sourcegraph probe 140377
+        run: python3 scripts/probe_sourcegraph_140377.py
+      - name: commit results
+        if: always()
+        run: |
+          git config user.email "actions@users.noreply.github.com"
+          git config user.name "github-actions"
+          git add -A results-140377 scripts || true
+          git commit -m "sourcegraph-probe-140377 results $(date -u +%FT%TZ)" || true
+          for i in 1 2 3 4 5 6; do
+            git pull --rebase --autostash origin main || true
+            if git push origin HEAD:main; then break; fi
+            sleep 5
+          done
