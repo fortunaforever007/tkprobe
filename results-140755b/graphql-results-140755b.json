@@ -1,0 +1,730 @@
+{
+ "intent": 140755,
+ "started": "2026-12-29T05:19:16.856809+00:00",
+ "finished": "2026-12-29T05:19:26.324461+00:00",
+ "requests": 26,
+ "records": [
+  {
+   "name": "gql_post_typename",
+   "url": "https://api.artex.io/graphql",
+   "method": "POST",
+   "status": 200,
+   "bytes": 31,
+   "error": null,
+   "headers": {
+    "content-type": "application/json",
+    "access-control-allow-credentials": "true",
+    "vary": "origin,Origin, accept-encoding",
+    "server": "cloudflare",
+    "cf-ray": "a716595349e0030e-DFW"
+   },
+   "parsed": {
+    "head": "{\"data\":{\"__typename\":\"Query\"}}"
+   },
+   "sha256": "c0cbf0efb8510e4432204c3d5d5fe3926c796896f917c2af570eeddc192a6e56",
+   "content_type": "application/json",
+   "location": null,
+   "hits": {
+    "len": 31,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   }
+  },
+  {
+   "name": "gql_introspection",
+   "url": "https://api.artex.io/graphql",
+   "method": "POST",
+   "status": 200,
+   "bytes": 105,
+   "error": null,
+   "headers": {
+    "content-type": "application/json",
+    "access-control-allow-credentials": "true",
+    "vary": "origin,Origin, accept-encoding",
+    "server": "cloudflare",
+    "cf-ray": "a71659577b00030e-DFW"
+   },
+   "parsed": {
+    "queryType": null,
+    "mutationType": null,
+    "type_count": 0,
+    "query_fields": [],
+    "mutation_fields": [],
+    "type_names": []
+   },
+   "sha256": "bb38408cfc4717d950dab8301f523bc4e3634d4136908d614c760872ffd53315",
+   "content_type": "application/json",
+   "location": null,
+   "hits": {
+    "len": 105,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   }
+  },
+  {
+   "name": "gql_get_query_noheader",
+   "url": "https://api.artex.io/graphql?query=%7B__typename%7D",
+   "method": "GET",
+   "status": 400,
+   "bytes": 385,
+   "error": null,
+   "headers": {
+    "access-control-allow-credentials": "true",
+    "vary": "origin,Origin, accept-encoding",
+    "server": "cloudflare",
+    "cf-ray": "a716595a08ba030e-DFW"
+   },
+   "parsed": null,
+   "sha256": "ce451c2a22621c4fa233c3208f1a728186389d887115cad5f7f7de336cb36630",
+   "content_type": "",
+   "location": null,
+   "hits": {
+    "len": 385,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   }
+  },
+  {
+   "name": "gql_get_query_preflight",
+   "url": "https://api.artex.io/graphql?query=%7B__typename%7D",
+   "method": "GET",
+   "status": 200,
+   "bytes": 31,
+   "error": null,
+   "headers": {
+    "content-type": "application/json",
+    "access-control-allow-credentials": "true",
+    "vary": "origin,Origin, accept-encoding",
+    "server": "cloudflare",
+    "cf-ray": "a716595c7df6030e-DFW"
+   },
+   "parsed": null,
+   "sha256": "c0cbf0efb8510e4432204c3d5d5fe3926c796896f917c2af570eeddc192a6e56",
+   "content_type": "application/json",
+   "location": null,
+   "hits": {
+    "len": 31,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   }
+  },
+  {
+   "name": "gql_get_opname_header",
+   "url": "https://api.artex.io/graphql?query=%7B__typename%7D",
+   "method": "GET",
+   "status": 200,
+   "bytes": 31,
+   "error": null,
+   "headers": {
+    "content-type": "application/json",
+    "access-control-allow-credentials": "true",
+    "vary": "origin,Origin, accept-encoding",
+    "server": "cloudflare",
+    "cf-ray": "a716595efc72030e-DFW"
+   },
+   "parsed": null,
+   "sha256": "c0cbf0efb8510e4432204c3d5d5fe3926c796896f917c2af570eeddc192a6e56",
+   "content_type": "application/json",
+   "location": null,
+   "hits": {
+    "len": 31,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   }
+  },
+  {
+   "name": "gql_post_appgraphql",
+   "url": "https://api.artex.io/graphql",
+   "method": "POST",
+   "status": 415,
+   "bytes": 178,
+   "error": null,
+   "headers": {
+    "content-type": "application/json",
+    "access-control-allow-credentials": "true",
+    "vary": "origin,Origin, accept-encoding",
+    "server": "cloudflare",
+    "cf-ray": "a71659618a77030e-DFW"
+   },
+   "parsed": null,
+   "sha256": "e05141aec9a2e5c99fe0b7259b6a6e1c7c863b6c5902068cebdfb3043c4196dc",
+   "content_type": "application/json",
+   "location": null,
+   "hits": {
+    "len": 178,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   }
+  },
+  {
+   "name": "gql_post_form",
+   "url": "https://api.artex.io/graphql",
+   "method": "POST",
+   "status": 400,
+   "bytes": 385,
+   "error": null,
+   "headers": {
+    "access-control-allow-credentials": "true",
+    "vary": "origin,Origin, accept-encoding",
+    "server": "cloudflare",
+    "cf-ray": "a7165964189f030e-DFW"
+   },
+   "parsed": null,
+   "sha256": "ce451c2a22621c4fa233c3208f1a728186389d887115cad5f7f7de336cb36630",
+   "content_type": "",
+   "location": null,
+   "hits": {
+    "len": 385,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   }
+  },
+  {
+   "name": "gql_post_plain",
+   "url": "https://api.artex.io/graphql",
+   "method": "POST",
+   "status": 400,
+   "bytes": 385,
+   "error": null,
+   "headers": {
+    "access-control-allow-credentials": "true",
+    "vary": "origin,Origin, accept-encoding",
+    "server": "cloudflare",
+    "cf-ray": "a7165966ae18030e-DFW"
+   },
+   "parsed": null,
+   "sha256": "ce451c2a22621c4fa233c3208f1a728186389d887115cad5f7f7de336cb36630",
+   "content_type": "",
+   "location": null,
+   "hits": {
+    "len": 385,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   }
+  },
+  {
+   "name": "gql_options",
+   "url": "https://api.artex.io/graphql",
+   "method": "OPTIONS",
+   "status": 200,
+   "bytes": 0,
+   "error": null,
+   "headers": {
+    "access-control-allow-credentials": "true",
+    "access-control-allow-headers": "apollographql-client-name,content-type",
+    "server": "cloudflare",
+    "cf-ray": "a71659691c16030e-DFW"
+   },
+   "parsed": null,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "content_type": "",
+   "location": null,
+   "hits": {
+    "len": 0,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   }
+  },
+  {
+   "name": "gql_get_plain",
+   "url": "https://api.artex.io/graphql",
+   "method": "GET",
+   "status": 400,
+   "bytes": 385,
+   "error": null,
+   "headers": {
+    "access-control-allow-credentials": "true",
+    "vary": "origin,Origin, accept-encoding",
+    "server": "cloudflare",
+    "cf-ray": "a716596bab7d030e-DFW"
+   },
+   "parsed": null,
+   "sha256": "ce451c2a22621c4fa233c3208f1a728186389d887115cad5f7f7de336cb36630",
+   "content_type": "",
+   "location": null,
+   "hits": {
+    "len": 385,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   }
+  },
+  {
+   "name": "gqlpath_graphql",
+   "url": "https://api.artex.io/graphql/",
+   "method": "POST",
+   "status": 200,
+   "bytes": 31,
+   "error": null,
+   "headers": {
+    "content-type": "application/json",
+    "access-control-allow-credentials": "true",
+    "vary": "origin,Origin, accept-encoding",
+    "server": "cloudflare",
+    "cf-ray": "a716596e7a88030e-DFW"
+   },
+   "parsed": null,
+   "sha256": "c0cbf0efb8510e4432204c3d5d5fe3926c796896f917c2af570eeddc192a6e56",
+   "content_type": "application/json",
+   "location": null,
+   "hits": {
+    "len": 31,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   }
+  },
+  {
+   "name": "gqlpath_api_graphql",
+   "url": "https://api.artex.io/api/graphql",
+   "method": "POST",
+   "status": 302,
+   "bytes": 143,
+   "error": null,
+   "headers": {
+    "content-type": "text/html; charset=UTF-8",
+    "www-authenticate": "Cloudflare-Access resource_metadata=\"https://api.artex.io/.well-known/cloudflare-access-protected-resource/api/graphql\"",
+    "access-control-allow-credentials": "true",
+    "location": "https://artex.cloudflareaccess.com/cdn-cgi/access/login/api.artex.io?kid=18ee2d73a7303a7bd7062e42cdc3e90384cc2a96cce197083d84ada077ef89e7&meta=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsImtpZCI6IjJlNzZiNzg2NzBiYjVmY2E0MjEyMGIxYjIxZWY3ZTEwZDEzZTJiYzM5NzUzNzc2OWYxZDMzMmUwMmFkNDYwNzQifQ.eyJ0eXBlIjoibWV0YSIsImF1ZCI6IjE4ZWUyZDczYTczMDNhN2JkNzA2MmU0MmNkYzNlOTAzODRjYzJhOTZjY2UxOTcwODNkODRhZGEwNzdlZjg5ZTciLCJob3",
+    "server": "cloudflare",
+    "cf-ray": "a7165970e891030e-DFW"
+   },
+   "parsed": null,
+   "sha256": "12755429beb15d5eb57eafa45b8dba326343dd099bf0552038694c3856e8860e",
+   "content_type": "text/html; charset=UTF-8",
+   "location": "https://artex.cloudflareaccess.com/cdn-cgi/access/login/api.artex.io?kid=18ee2d73a7303a7bd7062e42cdc3e90384cc2a96cce197083d84ada077ef89e7&meta=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsImtpZCI6IjJlNzZiNzg2NzBiYjVmY2E0MjEyMGIxYjIxZWY3ZTEwZDEzZTJiYzM5NzUzNzc2OWYxZDMzMmUwMmFkNDYwNzQifQ.eyJ0eXBlIjoibWV0YSIsImF1ZCI6IjE4ZWUyZDczYTczMDNhN2JkNzA2MmU0MmNkYzNlOTAzODRjYzJhOTZjY2UxOTcwODNkODRhZGEwNzdlZjg5ZTciLCJob3N0bmFtZSI6ImFwaS5hcnRleC5pbyIsInJlZGlyZWN0X3VybCI6Ii9hcGkvZ3JhcGhxbCIsInNlcnZpY2VfdG9rZW5fc3RhdHVzIjpmYWxzZSwiaXNfd2FycCI6ZmFsc2UsImlzX2dhdGV3YXkiOmZhbHNlLCJleHAiOjE3OTg1MjE4NjEsIm5iZiI6MTc5ODUyMTU2MSwiaWF0IjoxNzk4NTIxNTYxLCJhdXRoX3N0YXR1cyI6Ik5PTkUiLCJtdGxzX2F1dGgiOnsiY2VydF9pc3N1ZXJfZG4iOiIiLCJjZXJ0X3NlcmlhbCI6IiIsImNlcnRfaXNzdWVyX3NraSI6IiIsImNlcnRfcHJlc2VudGVkIjpmYWxzZSwiY29tbW9uX25hbWUiOiIiLCJhdXRoX3N0YXR1cyI6Ik5PTkUifSwicmVhbF9jb3VudHJ5IjoiVVMiLCJhcHBfc2Vzc2lvbl9oYXNoIjoiNjcwZmMxNWRlNmVhODlmZjM3ODg3NWE2MDY1Zjc4NjgyMDQxOWM4NzQ3MGYxNmFlZDQ2ZmFiMzlkMWU4Y2Y0YSJ9.Fw0AofNj-9CTEn1LgGovy5m7Dcr6aC10K682FdGR4rWSxjfhHlDXjFaF-RPXhUPz2bKZ_HT1fXCbGPZleya2V8jdXANkBs1TfnZjrC0xyceGjZJHHGvzIK3QXnK1WvauFQt1_YHq6qgzm6HV3v7UkPlg3Iox2B3oTqSDWAINulw_1NGm9TFZDRvrDmcitYWuy_lY-zDzKIySsGGETwDTyyr2g989KeoDjuFvabeT7_2GTxOMI4bQ2Ienb7kur2v8y98_qLHUHaCeWJ2wWEfEryMDq4xjUvc0zQ_4Qh24xnrdNJeLdReDesjjal1gOlJt1pCatPwyj5grXaGqfskTOg&redirect_url=%2Fapi%2Fgraphql",
+   "hits": {
+    "len": 143,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   }
+  },
+  {
+   "name": "gqlpath_v1_graphql",
+   "url": "https://api.artex.io/v1/graphql",
+   "method": "POST",
+   "status": 302,
+   "bytes": 143,
+   "error": null,
+   "headers": {
+    "content-type": "text/html; charset=UTF-8",
+    "access-control-allow-credentials": "true",
+    "www-authenticate": "Cloudflare-Access resource_metadata=\"https://api.artex.io/.well-known/cloudflare-access-protected-resource/v1/graphql\"",
+    "location": "https://artex.cloudflareaccess.com/cdn-cgi/access/login/api.artex.io?kid=18ee2d73a7303a7bd7062e42cdc3e90384cc2a96cce197083d84ada077ef89e7&meta=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsImtpZCI6IjJlNzZiNzg2NzBiYjVmY2E0MjEyMGIxYjIxZWY3ZTEwZDEzZTJiYzM5NzUzNzc2OWYxZDMzMmUwMmFkNDYwNzQifQ.eyJ0eXBlIjoibWV0YSIsImF1ZCI6IjE4ZWUyZDczYTczMDNhN2JkNzA2MmU0MmNkYzNlOTAzODRjYzJhOTZjY2UxOTcwODNkODRhZGEwNzdlZjg5ZTciLCJob3",
+    "server": "cloudflare",
+    "cf-ray": "a71659729c93030e-DFW"
+   },
+   "parsed": null,
+   "sha256": "12755429beb15d5eb57eafa45b8dba326343dd099bf0552038694c3856e8860e",
+   "content_type": "text/html; charset=UTF-8",
+   "location": "https://artex.cloudflareaccess.com/cdn-cgi/access/login/api.artex.io?kid=18ee2d73a7303a7bd7062e42cdc3e90384cc2a96cce197083d84ada077ef89e7&meta=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsImtpZCI6IjJlNzZiNzg2NzBiYjVmY2E0MjEyMGIxYjIxZWY3ZTEwZDEzZTJiYzM5NzUzNzc2OWYxZDMzMmUwMmFkNDYwNzQifQ.eyJ0eXBlIjoibWV0YSIsImF1ZCI6IjE4ZWUyZDczYTczMDNhN2JkNzA2MmU0MmNkYzNlOTAzODRjYzJhOTZjY2UxOTcwODNkODRhZGEwNzdlZjg5ZTciLCJob3N0bmFtZSI6ImFwaS5hcnRleC5pbyIsInJlZGlyZWN0X3VybCI6Ii92MS9ncmFwaHFsIiwic2VydmljZV90b2tlbl9zdGF0dXMiOmZhbHNlLCJpc193YXJwIjpmYWxzZSwiaXNfZ2F0ZXdheSI6ZmFsc2UsImV4cCI6MTc5ODUyMTg2MiwibmJmIjoxNzk4NTIxNTYyLCJpYXQiOjE3OTg1MjE1NjIsImF1dGhfc3RhdHVzIjoiTk9ORSIsIm10bHNfYXV0aCI6eyJjZXJ0X2lzc3Vlcl9kbiI6IiIsImNlcnRfc2VyaWFsIjoiIiwiY2VydF9pc3N1ZXJfc2tpIjoiIiwiY2VydF9wcmVzZW50ZWQiOmZhbHNlLCJjb21tb25fbmFtZSI6IiIsImF1dGhfc3RhdHVzIjoiTk9ORSJ9LCJyZWFsX2NvdW50cnkiOiJVUyIsImFwcF9zZXNzaW9uX2hhc2giOiI2NzBmYzE1ZGU2ZWE4OWZmMzc4ODc1YTYwNjVmNzg2ODIwNDE5Yzg3NDcwZjE2YWVkNDZmYWIzOWQxZThjZjRhIn0.YSM-xqE9e-EjIIa2hhzUEeNd7F2cb6xUgIKkwV4CEcWg67LcLRVxutNLZggGRdPffe68I5QBzWT_qMLTLSry-V4COn-7V9bep8OFLgpjavwMSBcokYr88_Eqnsfo0lpn_1wD3LMcrXgbP1ACJYMMo-hQ444EQn7XXJub5F32LT4N1KmTt_UhipjokOuRKIrJCWsVFtRUoYYPt5qLuk-p-BZyYuV9ssbnC1Au3dPxWA_WDuYcwIKWEJlcUWci_XOxDaEXbBIU6R1gL5pz_1pqoGV7lpdGSC1hG_27L241BIhyXLg901ibttnr7K0mixQCuQnVLYKwNh5EysC9aqFcug&redirect_url=%2Fv1%2Fgraphql",
+   "hits": {
+    "len": 143,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   }
+  },
+  {
+   "name": "gqlpath_graphql",
+   "url": "https://api.artex.io//graphql",
+   "method": "POST",
+   "status": 200,
+   "bytes": 31,
+   "error": null,
+   "headers": {
+    "content-type": "application/json",
+    "access-control-allow-credentials": "true",
+    "vary": "origin,Origin, accept-encoding",
+    "server": "cloudflare",
+    "cf-ray": "a7165974693d030e-DFW"
+   },
+   "parsed": null,
+   "sha256": "c0cbf0efb8510e4432204c3d5d5fe3926c796896f917c2af570eeddc192a6e56",
+   "content_type": "application/json",
+   "location": null,
+   "hits": {
+    "len": 31,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   }
+  },
+  {
+   "name": "gqlpath_graphql",
+   "url": "https://api.artex.io/./graphql",
+   "method": "POST",
+   "status": 200,
+   "bytes": 31,
+   "error": null,
+   "headers": {
+    "content-type": "application/json",
+    "access-control-allow-credentials": "true",
+    "vary": "origin,Origin, accept-encoding",
+    "server": "cloudflare",
+    "cf-ray": "a7165976dfb3030e-DFW"
+   },
+   "parsed": null,
+   "sha256": "c0cbf0efb8510e4432204c3d5d5fe3926c796896f917c2af570eeddc192a6e56",
+   "content_type": "application/json",
+   "location": null,
+   "hits": {
+    "len": 31,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   }
+  },
+  {
+   "name": "gqlpath_graphql_2f",
+   "url": "https://api.artex.io/graphql%2f",
+   "method": "POST",
+   "status": 302,
+   "bytes": 143,
+   "error": null,
+   "headers": {
+    "content-type": "text/html; charset=UTF-8",
+    "access-control-allow-credentials": "true",
+    "www-authenticate": "Cloudflare-Access resource_metadata=\"https://api.artex.io/.well-known/cloudflare-access-protected-resource/graphql%2F\"",
+    "location": "https://artex.cloudflareaccess.com/cdn-cgi/access/login/api.artex.io?kid=18ee2d73a7303a7bd7062e42cdc3e90384cc2a96cce197083d84ada077ef89e7&meta=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsImtpZCI6IjJlNzZiNzg2NzBiYjVmY2E0MjEyMGIxYjIxZWY3ZTEwZDEzZTJiYzM5NzUzNzc2OWYxZDMzMmUwMmFkNDYwNzQifQ.eyJ0eXBlIjoibWV0YSIsImF1ZCI6IjE4ZWUyZDczYTczMDNhN2JkNzA2MmU0MmNkYzNlOTAzODRjYzJhOTZjY2UxOTcwODNkODRhZGEwNzdlZjg5ZTciLCJob3",
+    "server": "cloudflare",
+    "cf-ray": "a71659794f25030e-DFW"
+   },
+   "parsed": null,
+   "sha256": "12755429beb15d5eb57eafa45b8dba326343dd099bf0552038694c3856e8860e",
+   "content_type": "text/html; charset=UTF-8",
+   "location": "https://artex.cloudflareaccess.com/cdn-cgi/access/login/api.artex.io?kid=18ee2d73a7303a7bd7062e42cdc3e90384cc2a96cce197083d84ada077ef89e7&meta=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsImtpZCI6IjJlNzZiNzg2NzBiYjVmY2E0MjEyMGIxYjIxZWY3ZTEwZDEzZTJiYzM5NzUzNzc2OWYxZDMzMmUwMmFkNDYwNzQifQ.eyJ0eXBlIjoibWV0YSIsImF1ZCI6IjE4ZWUyZDczYTczMDNhN2JkNzA2MmU0MmNkYzNlOTAzODRjYzJhOTZjY2UxOTcwODNkODRhZGEwNzdlZjg5ZTciLCJob3N0bmFtZSI6ImFwaS5hcnRleC5pbyIsInJlZGlyZWN0X3VybCI6Ii9ncmFwaHFsJTJGIiwic2VydmljZV90b2tlbl9zdGF0dXMiOmZhbHNlLCJpc193YXJwIjpmYWxzZSwiaXNfZ2F0ZXdheSI6ZmFsc2UsImV4cCI6MTc5ODUyMTg2MywibmJmIjoxNzk4NTIxNTYzLCJpYXQiOjE3OTg1MjE1NjMsImF1dGhfc3RhdHVzIjoiTk9ORSIsIm10bHNfYXV0aCI6eyJjZXJ0X2lzc3Vlcl9kbiI6IiIsImNlcnRfc2VyaWFsIjoiIiwiY2VydF9pc3N1ZXJfc2tpIjoiIiwiY2VydF9wcmVzZW50ZWQiOmZhbHNlLCJjb21tb25fbmFtZSI6IiIsImF1dGhfc3RhdHVzIjoiTk9ORSJ9LCJyZWFsX2NvdW50cnkiOiJVUyIsImFwcF9zZXNzaW9uX2hhc2giOiI2NzBmYzE1ZGU2ZWE4OWZmMzc4ODc1YTYwNjVmNzg2ODIwNDE5Yzg3NDcwZjE2YWVkNDZmYWIzOWQxZThjZjRhIn0.D9UaWUkn_T2mYQC3FRs7jF_r5y4AmsPu99eW-EAZ7NMOZMZU8y-VcfXKW8LijAbC1PlaTmdMcvU7oM2okUNmq4_r56CC8XlknygVWFjSU0bPO2v9fx2BZZmcln_aU-WBO_eWnOYs9Pqs2i3FrfjexJq5WsxjtT-4LlrSU_4ZveSAbVtS-2AGtV1RfjnbMWncg5CaMBevpK422QLEOW3DoU07ox9ksKAum67XCqGnmVb3ZMxMowfSkmWciUiXw4aJTzZ4zi9PYnM2fWhRp9PB4iwhf-pL4MTqplob_XuRfr46jWzfoI2ckrOlSu4ROIgA4TdY2hBPhZrd1LD9fyAhnw&redirect_url=%2Fgraphql%252F",
+   "hits": {
+    "len": 143,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   }
+  },
+  {
+   "name": "gqlpath_graphql_x_1",
+   "url": "https://api.artex.io/graphql?x=1",
+   "method": "POST",
+   "status": 200,
+   "bytes": 31,
+   "error": null,
+   "headers": {
+    "content-type": "application/json",
+    "access-control-allow-credentials": "true",
+    "vary": "origin,Origin, accept-encoding",
+    "server": "cloudflare",
+    "cf-ray": "a716597b0c34030e-DFW"
+   },
+   "parsed": null,
+   "sha256": "c0cbf0efb8510e4432204c3d5d5fe3926c796896f917c2af570eeddc192a6e56",
+   "content_type": "application/json",
+   "location": null,
+   "hits": {
+    "len": 31,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   }
+  },
+  {
+   "name": "gqlpath_api_v1_graphql",
+   "url": "https://api.artex.io/api/v1/graphql",
+   "method": "POST",
+   "status": 302,
+   "bytes": 143,
+   "error": null,
+   "headers": {
+    "content-type": "text/html; charset=UTF-8",
+    "www-authenticate": "Cloudflare-Access resource_metadata=\"https://api.artex.io/.well-known/cloudflare-access-protected-resource/api/v1/graphql\"",
+    "access-control-allow-credentials": "true",
+    "location": "https://artex.cloudflareaccess.com/cdn-cgi/access/login/api.artex.io?kid=18ee2d73a7303a7bd7062e42cdc3e90384cc2a96cce197083d84ada077ef89e7&meta=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsImtpZCI6IjJlNzZiNzg2NzBiYjVmY2E0MjEyMGIxYjIxZWY3ZTEwZDEzZTJiYzM5NzUzNzc2OWYxZDMzMmUwMmFkNDYwNzQifQ.eyJ0eXBlIjoibWV0YSIsImF1ZCI6IjE4ZWUyZDczYTczMDNhN2JkNzA2MmU0MmNkYzNlOTAzODRjYzJhOTZjY2UxOTcwODNkODRhZGEwNzdlZjg5ZTciLCJob3",
+    "server": "cloudflare",
+    "cf-ray": "a716597d7965030e-DFW"
+   },
+   "parsed": null,
+   "sha256": "12755429beb15d5eb57eafa45b8dba326343dd099bf0552038694c3856e8860e",
+   "content_type": "text/html; charset=UTF-8",
+   "location": "https://artex.cloudflareaccess.com/cdn-cgi/access/login/api.artex.io?kid=18ee2d73a7303a7bd7062e42cdc3e90384cc2a96cce197083d84ada077ef89e7&meta=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsImtpZCI6IjJlNzZiNzg2NzBiYjVmY2E0MjEyMGIxYjIxZWY3ZTEwZDEzZTJiYzM5NzUzNzc2OWYxZDMzMmUwMmFkNDYwNzQifQ.eyJ0eXBlIjoibWV0YSIsImF1ZCI6IjE4ZWUyZDczYTczMDNhN2JkNzA2MmU0MmNkYzNlOTAzODRjYzJhOTZjY2UxOTcwODNkODRhZGEwNzdlZjg5ZTciLCJob3N0bmFtZSI6ImFwaS5hcnRleC5pbyIsInJlZGlyZWN0X3VybCI6Ii9hcGkvdjEvZ3JhcGhxbCIsInNlcnZpY2VfdG9rZW5fc3RhdHVzIjpmYWxzZSwiaXNfd2FycCI6ZmFsc2UsImlzX2dhdGV3YXkiOmZhbHNlLCJleHAiOjE3OTg1MjE4NjMsIm5iZiI6MTc5ODUyMTU2MywiaWF0IjoxNzk4NTIxNTYzLCJhdXRoX3N0YXR1cyI6Ik5PTkUiLCJtdGxzX2F1dGgiOnsiY2VydF9pc3N1ZXJfZG4iOiIiLCJjZXJ0X3NlcmlhbCI6IiIsImNlcnRfaXNzdWVyX3NraSI6IiIsImNlcnRfcHJlc2VudGVkIjpmYWxzZSwiY29tbW9uX25hbWUiOiIiLCJhdXRoX3N0YXR1cyI6Ik5PTkUifSwicmVhbF9jb3VudHJ5IjoiVVMiLCJhcHBfc2Vzc2lvbl9oYXNoIjoiNjcwZmMxNWRlNmVhODlmZjM3ODg3NWE2MDY1Zjc4NjgyMDQxOWM4NzQ3MGYxNmFlZDQ2ZmFiMzlkMWU4Y2Y0YSJ9.WfoocyPzMrpFGQhBQbRpj_dB8x_ty5mb5g3HXLWPb1RjBX0qypQ4b44qOjUxONCIDL8_mhx9lSIF8M60EVoWgNnyAraxV4pqWoIg3McnZ5-oCDOceB23oGBgDNKVbhKWuURndAfYgk4GLNXKgWXLAJhiOfvx4a5XFfz2jcSQLxr487_nDDe8PZDvESkuWxN5o8vqxGKkKGegClG69VRF0meOvnfR3BTceIiD-i7YZk0PEnGtfeaORmq3jPbxL_mXdHL-KXmDoHE4qkz1WcF0PElbDP9MgwlutXkygxY6HpJzoZzS4hjiVm7TafOKzMun7QLNV2-Ocw2ivPtJavcJFw&redirect_url=%2Fapi%2Fv1%2Fgraphql",
+   "hits": {
+    "len": 143,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   }
+  },
+  {
+   "name": "xpath_api_health",
+   "url": "https://api.artex.io/api/health",
+   "method": "GET",
+   "status": 302,
+   "bytes": 143,
+   "error": null,
+   "headers": {
+    "content-type": "text/html; charset=UTF-8",
+    "www-authenticate": "Cloudflare-Access resource_metadata=\"https://api.artex.io/.well-known/cloudflare-access-protected-resource/api/health\"",
+    "access-control-allow-credentials": "true",
+    "location": "https://artex.cloudflareaccess.com/cdn-cgi/access/login/api.artex.io?kid=18ee2d73a7303a7bd7062e42cdc3e90384cc2a96cce197083d84ada077ef89e7&meta=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsImtpZCI6IjJlNzZiNzg2NzBiYjVmY2E0MjEyMGIxYjIxZWY3ZTEwZDEzZTJiYzM5NzUzNzc2OWYxZDMzMmUwMmFkNDYwNzQifQ.eyJ0eXBlIjoibWV0YSIsImF1ZCI6IjE4ZWUyZDczYTczMDNhN2JkNzA2MmU0MmNkYzNlOTAzODRjYzJhOTZjY2UxOTcwODNkODRhZGEwNzdlZjg5ZTciLCJob3",
+    "server": "cloudflare",
+    "cf-ray": "a716597f1d0d030e-DFW"
+   },
+   "parsed": null,
+   "sha256": "12755429beb15d5eb57eafa45b8dba326343dd099bf0552038694c3856e8860e",
+   "content_type": "text/html; charset=UTF-8",
+   "location": "https://artex.cloudflareaccess.com/cdn-cgi/access/login/api.artex.io?kid=18ee2d73a7303a7bd7062e42cdc3e90384cc2a96cce197083d84ada077ef89e7&meta=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsImtpZCI6IjJlNzZiNzg2NzBiYjVmY2E0MjEyMGIxYjIxZWY3ZTEwZDEzZTJiYzM5NzUzNzc2OWYxZDMzMmUwMmFkNDYwNzQifQ.eyJ0eXBlIjoibWV0YSIsImF1ZCI6IjE4ZWUyZDczYTczMDNhN2JkNzA2MmU0MmNkYzNlOTAzODRjYzJhOTZjY2UxOTcwODNkODRhZGEwNzdlZjg5ZTciLCJob3N0bmFtZSI6ImFwaS5hcnRleC5pbyIsInJlZGlyZWN0X3VybCI6Ii9hcGkvaGVhbHRoIiwic2VydmljZV90b2tlbl9zdGF0dXMiOmZhbHNlLCJpc193YXJwIjpmYWxzZSwiaXNfZ2F0ZXdheSI6ZmFsc2UsImV4cCI6MTc5ODUyMTg2NCwibmJmIjoxNzk4NTIxNTY0LCJpYXQiOjE3OTg1MjE1NjQsImF1dGhfc3RhdHVzIjoiTk9ORSIsIm10bHNfYXV0aCI6eyJjZXJ0X2lzc3Vlcl9kbiI6IiIsImNlcnRfc2VyaWFsIjoiIiwiY2VydF9pc3N1ZXJfc2tpIjoiIiwiY2VydF9wcmVzZW50ZWQiOmZhbHNlLCJjb21tb25fbmFtZSI6IiIsImF1dGhfc3RhdHVzIjoiTk9ORSJ9LCJyZWFsX2NvdW50cnkiOiJVUyIsImFwcF9zZXNzaW9uX2hhc2giOiI2NzBmYzE1ZGU2ZWE4OWZmMzc4ODc1YTYwNjVmNzg2ODIwNDE5Yzg3NDcwZjE2YWVkNDZmYWIzOWQxZThjZjRhIn0.ht4V3Azod78gJbRSGuMQn7LPhO7729q0_Urc2ZQEsRZCJsumqYUjRJOsdYChlP06SdJOyaTfg6hod5EBSramMBcSwPpzFRnucNhrhySePUcIYgR7inLp7AdtFfJ90LdHCV7oMn1ySFUS8H2gA1mx73d33GKMNFvoIXXahbsnexrVnXGprwd0qA4h98Z-KQgche0SPGTMx_XD5fjBImx5XEMShlFrtgpwJLXj6ZPnTFeHIOCQ8NCxLu1gPWhAAUsJyDBmeVSRYyaso6yfEXxCuggRAgcRLwIbmwD6AKDvat2Je1BovjFcMBezJubemXfm_wbK-EdV3fFh2B-HDZv2oA&redirect_url=%2Fapi%2Fhealth",
+   "hits": {
+    "len": 143,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   }
+  },
+  {
+   "name": "xpath_health",
+   "url": "https://api.artex.io/health",
+   "method": "GET",
+   "status": 302,
+   "bytes": 143,
+   "error": null,
+   "headers": {
+    "content-type": "text/html; charset=UTF-8",
+    "www-authenticate": "Cloudflare-Access resource_metadata=\"https://api.artex.io/.well-known/cloudflare-access-protected-resource/health\"",
+    "access-control-allow-credentials": "true",
+    "location": "https://artex.cloudflareaccess.com/cdn-cgi/access/login/api.artex.io?kid=18ee2d73a7303a7bd7062e42cdc3e90384cc2a96cce197083d84ada077ef89e7&meta=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsImtpZCI6IjJlNzZiNzg2NzBiYjVmY2E0MjEyMGIxYjIxZWY3ZTEwZDEzZTJiYzM5NzUzNzc2OWYxZDMzMmUwMmFkNDYwNzQifQ.eyJ0eXBlIjoibWV0YSIsImF1ZCI6IjE4ZWUyZDczYTczMDNhN2JkNzA2MmU0MmNkYzNlOTAzODRjYzJhOTZjY2UxOTcwODNkODRhZGEwNzdlZjg5ZTciLCJob3",
+    "server": "cloudflare",
+    "cf-ray": "a7165980c8d4030e-DFW"
+   },
+   "parsed": null,
+   "sha256": "12755429beb15d5eb57eafa45b8dba326343dd099bf0552038694c3856e8860e",
+   "content_type": "text/html; charset=UTF-8",
+   "location": "https://artex.cloudflareaccess.com/cdn-cgi/access/login/api.artex.io?kid=18ee2d73a7303a7bd7062e42cdc3e90384cc2a96cce197083d84ada077ef89e7&meta=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsImtpZCI6IjJlNzZiNzg2NzBiYjVmY2E0MjEyMGIxYjIxZWY3ZTEwZDEzZTJiYzM5NzUzNzc2OWYxZDMzMmUwMmFkNDYwNzQifQ.eyJ0eXBlIjoibWV0YSIsImF1ZCI6IjE4ZWUyZDczYTczMDNhN2JkNzA2MmU0MmNkYzNlOTAzODRjYzJhOTZjY2UxOTcwODNkODRhZGEwNzdlZjg5ZTciLCJob3N0bmFtZSI6ImFwaS5hcnRleC5pbyIsInJlZGlyZWN0X3VybCI6Ii9oZWFsdGgiLCJzZXJ2aWNlX3Rva2VuX3N0YXR1cyI6ZmFsc2UsImlzX3dhcnAiOmZhbHNlLCJpc19nYXRld2F5IjpmYWxzZSwiZXhwIjoxNzk4NTIxODY0LCJuYmYiOjE3OTg1MjE1NjQsImlhdCI6MTc5ODUyMTU2NCwiYXV0aF9zdGF0dXMiOiJOT05FIiwibXRsc19hdXRoIjp7ImNlcnRfaXNzdWVyX2RuIjoiIiwiY2VydF9zZXJpYWwiOiIiLCJjZXJ0X2lzc3Vlcl9za2kiOiIiLCJjZXJ0X3ByZXNlbnRlZCI6ZmFsc2UsImNvbW1vbl9uYW1lIjoiIiwiYXV0aF9zdGF0dXMiOiJOT05FIn0sInJlYWxfY291bnRyeSI6IlVTIiwiYXBwX3Nlc3Npb25faGFzaCI6IjY3MGZjMTVkZTZlYTg5ZmYzNzg4NzVhNjA2NWY3ODY4MjA0MTljODc0NzBmMTZhZWQ0NmZhYjM5ZDFlOGNmNGEifQ.ArXxI9hni-fDrjPRnUM0enGAk-S9dfRGugYT7Vhbc0HG2g1fAEeBueNq0xJuJx3XKcWq_ELc4ynts_GhRLu3AdbzlkZtyysXhEOXoWCShwArZ96qYs50Ih-vz-4qk9KQmFeNLi8-Z4TZxuxm8WZ4FBZ4el6rRstZuO32clhrlrSvJqsY0vNCXpT_2Xuq81G0lIqaJTsPkLueyYY8FWBZBcSvAkS9xBtqLkfaTsUmihxy1osVaTN-ADIrAdX8Fh-4QfhTpqXdfePNUfCFNm-FmMIEawSnvfje7KGxH41XzftSCJoOs4nW8CLsCOwNFQxFJl53TCESBnJD_nREJsmdqA&redirect_url=%2Fhealth",
+   "hits": {
+    "len": 143,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   }
+  },
+  {
+   "name": "xpath_metrics",
+   "url": "https://api.artex.io/metrics",
+   "method": "GET",
+   "status": 302,
+   "bytes": 143,
+   "error": null,
+   "headers": {
+    "content-type": "text/html; charset=UTF-8",
+    "access-control-allow-credentials": "true",
+    "www-authenticate": "Cloudflare-Access resource_metadata=\"https://api.artex.io/.well-known/cloudflare-access-protected-resource/metrics\"",
+    "location": "https://artex.cloudflareaccess.com/cdn-cgi/access/login/api.artex.io?kid=18ee2d73a7303a7bd7062e42cdc3e90384cc2a96cce197083d84ada077ef89e7&meta=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsImtpZCI6IjJlNzZiNzg2NzBiYjVmY2E0MjEyMGIxYjIxZWY3ZTEwZDEzZTJiYzM5NzUzNzc2OWYxZDMzMmUwMmFkNDYwNzQifQ.eyJ0eXBlIjoibWV0YSIsImF1ZCI6IjE4ZWUyZDczYTczMDNhN2JkNzA2MmU0MmNkYzNlOTAzODRjYzJhOTZjY2UxOTcwODNkODRhZGEwNzdlZjg5ZTciLCJob3",
+    "server": "cloudflare",
+    "cf-ray": "a71659827ce3030e-DFW"
+   },
+   "parsed": null,
+   "sha256": "12755429beb15d5eb57eafa45b8dba326343dd099bf0552038694c3856e8860e",
+   "content_type": "text/html; charset=UTF-8",
+   "location": "https://artex.cloudflareaccess.com/cdn-cgi/access/login/api.artex.io?kid=18ee2d73a7303a7bd7062e42cdc3e90384cc2a96cce197083d84ada077ef89e7&meta=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsImtpZCI6IjJlNzZiNzg2NzBiYjVmY2E0MjEyMGIxYjIxZWY3ZTEwZDEzZTJiYzM5NzUzNzc2OWYxZDMzMmUwMmFkNDYwNzQifQ.eyJ0eXBlIjoibWV0YSIsImF1ZCI6IjE4ZWUyZDczYTczMDNhN2JkNzA2MmU0MmNkYzNlOTAzODRjYzJhOTZjY2UxOTcwODNkODRhZGEwNzdlZjg5ZTciLCJob3N0bmFtZSI6ImFwaS5hcnRleC5pbyIsInJlZGlyZWN0X3VybCI6Ii9tZXRyaWNzIiwic2VydmljZV90b2tlbl9zdGF0dXMiOmZhbHNlLCJpc193YXJwIjpmYWxzZSwiaXNfZ2F0ZXdheSI6ZmFsc2UsImV4cCI6MTc5ODUyMTg2NCwibmJmIjoxNzk4NTIxNTY0LCJpYXQiOjE3OTg1MjE1NjQsImF1dGhfc3RhdHVzIjoiTk9ORSIsIm10bHNfYXV0aCI6eyJjZXJ0X2lzc3Vlcl9kbiI6IiIsImNlcnRfc2VyaWFsIjoiIiwiY2VydF9pc3N1ZXJfc2tpIjoiIiwiY2VydF9wcmVzZW50ZWQiOmZhbHNlLCJjb21tb25fbmFtZSI6IiIsImF1dGhfc3RhdHVzIjoiTk9ORSJ9LCJyZWFsX2NvdW50cnkiOiJVUyIsImFwcF9zZXNzaW9uX2hhc2giOiI2NzBmYzE1ZGU2ZWE4OWZmMzc4ODc1YTYwNjVmNzg2ODIwNDE5Yzg3NDcwZjE2YWVkNDZmYWIzOWQxZThjZjRhIn0.bIEjMxUU3TnYh20wfvbq7S5EHjACEM0zzUiNLa2NcBjvSn8Irf_oXW2mDgc017xsmM1p5SB9bRcqGSxdf7y3GyCuahcaSfdJCii-UPZVqHzY4UBu2gGYQzPkTh1IMbAdXYtx8X4S3xORjchhpwIBl7dSa6OQei1RLtlJyPlmN7n2Z42EP8_-qSyOmMZuGcmHwAO2EcokXYo9ezs9KXNVhKePEtiCWC2xDa6IOWKEJ8W6ijXTtyjnP06vB09srg3Q3YJ3scsXUTt_OT0lpIrl-MyRdXqvVEnD_3QGBo5kcbbC1FPy1OrTmKCz1wjbruTQsZ7IAS83Hxupy16gjbEH2A&redirect_url=%2Fmetrics",
+   "hits": {
+    "len": 143,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   }
+  },
+  {
+   "name": "xpath_playground",
+   "url": "https://api.artex.io/playground",
+   "method": "GET",
+   "status": 302,
+   "bytes": 143,
+   "error": null,
+   "headers": {
+    "content-type": "text/html; charset=UTF-8",
+    "access-control-allow-credentials": "true",
+    "www-authenticate": "Cloudflare-Access resource_metadata=\"https://api.artex.io/.well-known/cloudflare-access-protected-resource/playground\"",
+    "location": "https://artex.cloudflareaccess.com/cdn-cgi/access/login/api.artex.io?kid=18ee2d73a7303a7bd7062e42cdc3e90384cc2a96cce197083d84ada077ef89e7&meta=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsImtpZCI6IjJlNzZiNzg2NzBiYjVmY2E0MjEyMGIxYjIxZWY3ZTEwZDEzZTJiYzM5NzUzNzc2OWYxZDMzMmUwMmFkNDYwNzQifQ.eyJ0eXBlIjoibWV0YSIsImF1ZCI6IjE4ZWUyZDczYTczMDNhN2JkNzA2MmU0MmNkYzNlOTAzODRjYzJhOTZjY2UxOTcwODNkODRhZGEwNzdlZjg5ZTciLCJob3",
+    "server": "cloudflare",
+    "cf-ray": "a716598448c9030e-DFW"
+   },
+   "parsed": null,
+   "sha256": "12755429beb15d5eb57eafa45b8dba326343dd099bf0552038694c3856e8860e",
+   "content_type": "text/html; charset=UTF-8",
+   "location": "https://artex.cloudflareaccess.com/cdn-cgi/access/login/api.artex.io?kid=18ee2d73a7303a7bd7062e42cdc3e90384cc2a96cce197083d84ada077ef89e7&meta=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsImtpZCI6IjJlNzZiNzg2NzBiYjVmY2E0MjEyMGIxYjIxZWY3ZTEwZDEzZTJiYzM5NzUzNzc2OWYxZDMzMmUwMmFkNDYwNzQifQ.eyJ0eXBlIjoibWV0YSIsImF1ZCI6IjE4ZWUyZDczYTczMDNhN2JkNzA2MmU0MmNkYzNlOTAzODRjYzJhOTZjY2UxOTcwODNkODRhZGEwNzdlZjg5ZTciLCJob3N0bmFtZSI6ImFwaS5hcnRleC5pbyIsInJlZGlyZWN0X3VybCI6Ii9wbGF5Z3JvdW5kIiwic2VydmljZV90b2tlbl9zdGF0dXMiOmZhbHNlLCJpc193YXJwIjpmYWxzZSwiaXNfZ2F0ZXdheSI6ZmFsc2UsImV4cCI6MTc5ODUyMTg2NCwibmJmIjoxNzk4NTIxNTY0LCJpYXQiOjE3OTg1MjE1NjQsImF1dGhfc3RhdHVzIjoiTk9ORSIsIm10bHNfYXV0aCI6eyJjZXJ0X2lzc3Vlcl9kbiI6IiIsImNlcnRfc2VyaWFsIjoiIiwiY2VydF9pc3N1ZXJfc2tpIjoiIiwiY2VydF9wcmVzZW50ZWQiOmZhbHNlLCJjb21tb25fbmFtZSI6IiIsImF1dGhfc3RhdHVzIjoiTk9ORSJ9LCJyZWFsX2NvdW50cnkiOiJVUyIsImFwcF9zZXNzaW9uX2hhc2giOiI2NzBmYzE1ZGU2ZWE4OWZmMzc4ODc1YTYwNjVmNzg2ODIwNDE5Yzg3NDcwZjE2YWVkNDZmYWIzOWQxZThjZjRhIn0.XCWOw9tSo-6Rahmkl3QCcnpQAoQQih5gyiOyZ5sBt8r_YM_7f-nJIM5RkVS_wUt4T36G0Jcqwc0Z-eznU7ryo32CWYcUl-iuj8qd8Osq0w8GiBMCMmBYHBdcerLxV-J-QTICtdj6cexTKCm4NZPoR1butM_a979r5Yb25b72n7LvzdIyfX3Pn_K9AlyVN7Rcbb0DxwSaymclHkVBhV2Zwkd9-yESlc5pW5xPxyzLQcW4IluwETiyXE_PH55554bOhKTRiXBLWyIMXGhbccQ-ovRCfMGCFJSEZD6zDDnWPKnqEzva2Nlqpwnj3FECUpyS3-LpVx6wQxqpplWOh81DMw&redirect_url=%2Fplayground",
+   "hits": {
+    "len": 143,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   }
+  },
+  {
+   "name": "xpath_graphql_schema",
+   "url": "https://api.artex.io/graphql/schema",
+   "method": "GET",
+   "status": 404,
+   "bytes": 0,
+   "error": null,
+   "headers": {
+    "access-control-allow-credentials": "true",
+    "vary": "origin,Origin",
+    "server": "cloudflare",
+    "cf-ray": "a71659860d63030e-DFW"
+   },
+   "parsed": null,
+   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "content_type": "",
+   "location": null,
+   "hits": {
+    "len": 0,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   }
+  },
+  {
+   "name": "xpath_well_known_apollo_server_health",
+   "url": "https://api.artex.io/.well-known/apollo/server-health",
+   "method": "GET",
+   "status": 302,
+   "bytes": 143,
+   "error": null,
+   "headers": {
+    "content-type": "text/html; charset=UTF-8",
+    "www-authenticate": "Cloudflare-Access resource_metadata=\"https://api.artex.io/.well-known/cloudflare-access-protected-resource/.well-known/apollo/server-health\"",
+    "access-control-allow-credentials": "true",
+    "location": "https://artex.cloudflareaccess.com/cdn-cgi/access/login/api.artex.io?kid=18ee2d73a7303a7bd7062e42cdc3e90384cc2a96cce197083d84ada077ef89e7&meta=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsImtpZCI6IjJlNzZiNzg2NzBiYjVmY2E0MjEyMGIxYjIxZWY3ZTEwZDEzZTJiYzM5NzUzNzc2OWYxZDMzMmUwMmFkNDYwNzQifQ.eyJ0eXBlIjoibWV0YSIsImF1ZCI6IjE4ZWUyZDczYTczMDNhN2JkNzA2MmU0MmNkYzNlOTAzODRjYzJhOTZjY2UxOTcwODNkODRhZGEwNzdlZjg5ZTciLCJob3",
+    "server": "cloudflare",
+    "cf-ray": "a71659887c4d030e-DFW"
+   },
+   "parsed": null,
+   "sha256": "12755429beb15d5eb57eafa45b8dba326343dd099bf0552038694c3856e8860e",
+   "content_type": "text/html; charset=UTF-8",
+   "location": "https://artex.cloudflareaccess.com/cdn-cgi/access/login/api.artex.io?kid=18ee2d73a7303a7bd7062e42cdc3e90384cc2a96cce197083d84ada077ef89e7&meta=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsImtpZCI6IjJlNzZiNzg2NzBiYjVmY2E0MjEyMGIxYjIxZWY3ZTEwZDEzZTJiYzM5NzUzNzc2OWYxZDMzMmUwMmFkNDYwNzQifQ.eyJ0eXBlIjoibWV0YSIsImF1ZCI6IjE4ZWUyZDczYTczMDNhN2JkNzA2MmU0MmNkYzNlOTAzODRjYzJhOTZjY2UxOTcwODNkODRhZGEwNzdlZjg5ZTciLCJob3N0bmFtZSI6ImFwaS5hcnRleC5pbyIsInJlZGlyZWN0X3VybCI6Ii8ud2VsbC1rbm93bi9hcG9sbG8vc2VydmVyLWhlYWx0aCIsInNlcnZpY2VfdG9rZW5fc3RhdHVzIjpmYWxzZSwiaXNfd2FycCI6ZmFsc2UsImlzX2dhdGV3YXkiOmZhbHNlLCJleHAiOjE3OTg1MjE4NjUsIm5iZiI6MTc5ODUyMTU2NSwiaWF0IjoxNzk4NTIxNTY1LCJhdXRoX3N0YXR1cyI6Ik5PTkUiLCJtdGxzX2F1dGgiOnsiY2VydF9pc3N1ZXJfZG4iOiIiLCJjZXJ0X3NlcmlhbCI6IiIsImNlcnRfaXNzdWVyX3NraSI6IiIsImNlcnRfcHJlc2VudGVkIjpmYWxzZSwiY29tbW9uX25hbWUiOiIiLCJhdXRoX3N0YXR1cyI6Ik5PTkUifSwicmVhbF9jb3VudHJ5IjoiVVMiLCJhcHBfc2Vzc2lvbl9oYXNoIjoiNjcwZmMxNWRlNmVhODlmZjM3ODg3NWE2MDY1Zjc4NjgyMDQxOWM4NzQ3MGYxNmFlZDQ2ZmFiMzlkMWU4Y2Y0YSJ9.Uec-jxTxS1xPItrWY48SKEPdGGpn9sPXtd_DIA725z6D0sy3nXDIuXiopcKozwh5jq_oR1oT5HKjlfkL2u5TzJXAdDNfEyMHb_o3HjNEFDz_xKZMekihVooN8DKOSrkggqD63f-LHFduAwVIghzHCAYgaklabuVRYDxcBXtFYiP3j1k6y-b9ZF0-Z8pxjxRR6mv201OIsOCX95jLcFzyLaC0gOERhDnLmvGozhqqndrUGHIJh_4oeUR2w2WMPXpFjH0H_ll0OfEE5it7n9OFhsrrx7iWi0XVwFcOSBkgqUrFGW4mfEMvnj85x0W-IEgJmkVTVFVa3UzrVCFOsvLqqQ&redirect_url=%2F.well-known%2Fapollo%2Fserver-health",
+   "hits": {
+    "len": 143,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   }
+  },
+  {
+   "name": "xpost_root",
+   "url": "https://api.artex.io/",
+   "method": "POST",
+   "status": 302,
+   "bytes": 143,
+   "error": null,
+   "headers": {
+    "content-type": "text/html; charset=UTF-8",
+    "www-authenticate": "Cloudflare-Access resource_metadata=\"https://api.artex.io/.well-known/cloudflare-access-protected-resource/\"",
+    "access-control-allow-credentials": "true",
+    "location": "https://artex.cloudflareaccess.com/cdn-cgi/access/login/api.artex.io?kid=18ee2d73a7303a7bd7062e42cdc3e90384cc2a96cce197083d84ada077ef89e7&meta=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsImtpZCI6IjJlNzZiNzg2NzBiYjVmY2E0MjEyMGIxYjIxZWY3ZTEwZDEzZTJiYzM5NzUzNzc2OWYxZDMzMmUwMmFkNDYwNzQifQ.eyJ0eXBlIjoibWV0YSIsImF1ZCI6IjE4ZWUyZDczYTczMDNhN2JkNzA2MmU0MmNkYzNlOTAzODRjYzJhOTZjY2UxOTcwODNkODRhZGEwNzdlZjg5ZTciLCJob3",
+    "server": "cloudflare",
+    "cf-ray": "a716598a2946030e-DFW"
+   },
+   "parsed": null,
+   "sha256": "12755429beb15d5eb57eafa45b8dba326343dd099bf0552038694c3856e8860e",
+   "content_type": "text/html; charset=UTF-8",
+   "location": "https://artex.cloudflareaccess.com/cdn-cgi/access/login/api.artex.io?kid=18ee2d73a7303a7bd7062e42cdc3e90384cc2a96cce197083d84ada077ef89e7&meta=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsImtpZCI6IjJlNzZiNzg2NzBiYjVmY2E0MjEyMGIxYjIxZWY3ZTEwZDEzZTJiYzM5NzUzNzc2OWYxZDMzMmUwMmFkNDYwNzQifQ.eyJ0eXBlIjoibWV0YSIsImF1ZCI6IjE4ZWUyZDczYTczMDNhN2JkNzA2MmU0MmNkYzNlOTAzODRjYzJhOTZjY2UxOTcwODNkODRhZGEwNzdlZjg5ZTciLCJob3N0bmFtZSI6ImFwaS5hcnRleC5pbyIsInJlZGlyZWN0X3VybCI6Ii8iLCJzZXJ2aWNlX3Rva2VuX3N0YXR1cyI6ZmFsc2UsImlzX3dhcnAiOmZhbHNlLCJpc19nYXRld2F5IjpmYWxzZSwiZXhwIjoxNzk4NTIxODY1LCJuYmYiOjE3OTg1MjE1NjUsImlhdCI6MTc5ODUyMTU2NSwiYXV0aF9zdGF0dXMiOiJOT05FIiwibXRsc19hdXRoIjp7ImNlcnRfaXNzdWVyX2RuIjoiIiwiY2VydF9zZXJpYWwiOiIiLCJjZXJ0X2lzc3Vlcl9za2kiOiIiLCJjZXJ0X3ByZXNlbnRlZCI6ZmFsc2UsImNvbW1vbl9uYW1lIjoiIiwiYXV0aF9zdGF0dXMiOiJOT05FIn0sInJlYWxfY291bnRyeSI6IlVTIiwiYXBwX3Nlc3Npb25faGFzaCI6IjY3MGZjMTVkZTZlYTg5ZmYzNzg4NzVhNjA2NWY3ODY4MjA0MTljODc0NzBmMTZhZWQ0NmZhYjM5ZDFlOGNmNGEifQ.N2zr4q9gxm8UNDCeiZB-pqG3DdPJ_cs77kamucZ8Or4rYDVsqLXOUDHfTmLzCSsKUN--C4gB4sFJSP0ztc_8pVN6Nhxof5D_q0sAHUk34A9s9L6qp20iILtTBpKAgHbl3h9HWnaOAoDUIqx7l6LEQUngUrbgp5Ck8CFN_s2Gb8xHt55iRix8zox-6kvcmHS9YsvWwXBKlGG1KPxCIJDV1QsS8PwThjt-OhzoUYQH5oMosfggeK7VBk7eVwGAsunsHJFn3eUYd7mW_DTWfvbbM1Od9eUB5cioGbwwPVFEvyax3LPWj-j4ITme4fDJ22qy4Ft4_4Ao2PdLwEWAB8fWbA&redirect_url=%2F",
+   "hits": {
+    "len": 143,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   }
+  },
+  {
+   "name": "xpost_api",
+   "url": "https://api.artex.io/api",
+   "method": "POST",
+   "status": 302,
+   "bytes": 143,
+   "error": null,
+   "headers": {
+    "content-type": "text/html; charset=UTF-8",
+    "access-control-allow-credentials": "true",
+    "www-authenticate": "Cloudflare-Access resource_metadata=\"https://api.artex.io/.well-known/cloudflare-access-protected-resource/api\"",
+    "location": "https://artex.cloudflareaccess.com/cdn-cgi/access/login/api.artex.io?kid=18ee2d73a7303a7bd7062e42cdc3e90384cc2a96cce197083d84ada077ef89e7&meta=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsImtpZCI6IjJlNzZiNzg2NzBiYjVmY2E0MjEyMGIxYjIxZWY3ZTEwZDEzZTJiYzM5NzUzNzc2OWYxZDMzMmUwMmFkNDYwNzQifQ.eyJ0eXBlIjoibWV0YSIsImF1ZCI6IjE4ZWUyZDczYTczMDNhN2JkNzA2MmU0MmNkYzNlOTAzODRjYzJhOTZjY2UxOTcwODNkODRhZGEwNzdlZjg5ZTciLCJob3",
+    "server": "cloudflare",
+    "cf-ray": "a716598bde93030e-DFW"
+   },
+   "parsed": null,
+   "sha256": "12755429beb15d5eb57eafa45b8dba326343dd099bf0552038694c3856e8860e",
+   "content_type": "text/html; charset=UTF-8",
+   "location": "https://artex.cloudflareaccess.com/cdn-cgi/access/login/api.artex.io?kid=18ee2d73a7303a7bd7062e42cdc3e90384cc2a96cce197083d84ada077ef89e7&meta=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsImtpZCI6IjJlNzZiNzg2NzBiYjVmY2E0MjEyMGIxYjIxZWY3ZTEwZDEzZTJiYzM5NzUzNzc2OWYxZDMzMmUwMmFkNDYwNzQifQ.eyJ0eXBlIjoibWV0YSIsImF1ZCI6IjE4ZWUyZDczYTczMDNhN2JkNzA2MmU0MmNkYzNlOTAzODRjYzJhOTZjY2UxOTcwODNkODRhZGEwNzdlZjg5ZTciLCJob3N0bmFtZSI6ImFwaS5hcnRleC5pbyIsInJlZGlyZWN0X3VybCI6Ii9hcGkiLCJzZXJ2aWNlX3Rva2VuX3N0YXR1cyI6ZmFsc2UsImlzX3dhcnAiOmZhbHNlLCJpc19nYXRld2F5IjpmYWxzZSwiZXhwIjoxNzk4NTIxODY2LCJuYmYiOjE3OTg1MjE1NjYsImlhdCI6MTc5ODUyMTU2NiwiYXV0aF9zdGF0dXMiOiJOT05FIiwibXRsc19hdXRoIjp7ImNlcnRfaXNzdWVyX2RuIjoiIiwiY2VydF9zZXJpYWwiOiIiLCJjZXJ0X2lzc3Vlcl9za2kiOiIiLCJjZXJ0X3ByZXNlbnRlZCI6ZmFsc2UsImNvbW1vbl9uYW1lIjoiIiwiYXV0aF9zdGF0dXMiOiJOT05FIn0sInJlYWxfY291bnRyeSI6IlVTIiwiYXBwX3Nlc3Npb25faGFzaCI6IjY3MGZjMTVkZTZlYTg5ZmYzNzg4NzVhNjA2NWY3ODY4MjA0MTljODc0NzBmMTZhZWQ0NmZhYjM5ZDFlOGNmNGEifQ.Iz3ua1TcL10yiHJAS6Y14iKeepR3Y_2fSBQZ6qvIv2cdPvFAW_1yRn_j7tRaehWUnF57gzIt7bG0VOZsPIn2BEykgdovODZ1DWEbII3Dn4jbyUHdW7uLmKO2Kot2yZV-UYAxqtMfY-uMAwcDQ3gq0QqOLVG2z0YTLp-JUTB3YN4aN2zEUOFrniYkd1e8SAAOMB_Qp4y8x3iIgPaNPR3fPOgsfrpqbeU-BzKUeWE9JcodBJAdfK-anxgNwzFvCG707HMNGSrk6k5UKDgOQLGE-40iuwSuCP7nlfaRj_D-34sUhOqP0ZBhT0J8qE-ubhKam-kv0-Sv122gFI8yPrM23A&redirect_url=%2Fapi",
+   "hits": {
+    "len": 143,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   }
+  }
+ ],
+ "hits": {
+  "keys": [],
+  "oracle_vars": [],
+  "tokens": [],
+  "addresses": []
+ }
+}
