@@ -1,0 +1,166 @@
+INTENT 140226 arch/s3/dns sweep started=2026-12-29T04:26:04.241031+00:00 finished=2026-12-29T04:35:41.665926+00:00 requests=114
+records=100 keys_in_context=0 oracle_vars=3 tokens=0 oprefs=0 keystore_blocks=0 known_addr_hits=0
+
+== KEY-FOUND (32-byte keys in key context, derived address) ==
+
+== ORACLE_SIGNER_* ==
+ORACLE | ORACLE_SIGNER_PRIVATE_KEY%26limit%3D50" id=swh-login>login</a></ul></div><ul class="navbar-nav flex-row" role=list><li class=nav-item><a aria-label="Collapse sidebar" class="nav-link swh-push-menu" ar | SOURCE=https://archive.softwareheritage.org/api/1/content/search/?q=ORACLE_SIGNER_PRIVATE_KEY&limit=50
+ORACLE | ORACLE_SIGNER_KEYSTORE_JSON%26limit%3D50" id=swh-login>login</a></ul></div><ul class="navbar-nav flex-row" role=list><li class=nav-item><a aria-label="Collapse sidebar" class="nav-link swh-push-menu"  | SOURCE=https://archive.softwareheritage.org/api/1/content/search/?q=ORACLE_SIGNER_KEYSTORE_JSON&limit=50
+ORACLE | ORACLE_SIGNER_PRIVATE_KEY patternType:standard"}]}  event: done data: {}   | SOURCE=https://sourcegraph.com/.api/search/stream
+
+== TOKENS ==
+== AWS SECRET ==
+== OP REFS ==
+== KEYSTORE BLOCKS ==
+== KNOWN ADDRESS HITS ==
+
+== PER-REQUEST ==
+200 | wb_cdx_prefix_artex_oracle_signer | 3b | http://web.archive.org/cdx/search/cdx | err=None | parsed={"rows": 0}
+200 | wb_cdx_prefix_artex_oracle_signer_raw | 3b | http://web.archive.org/cdx/search/cdx | err=None | parsed={"rows": 0}
+200 | wb_cdx_prefix_artex_io_oracle_signer | 3b | http://web.archive.org/cdx/search/cdx | err=None | parsed={"rows": 0}
+200 | wb_cdx_prefix_artex_io_domain | 4524b | http://web.archive.org/cdx/search/cdx | err=None | parsed={"rows": 28, "header": ["urlkey", "timestamp", "original", "mimetype", "statuscode", "digest", "length"], "sample": [["io,artex)/", "20190323085801", "http://artex.io:80/", "text/plain", "302", "3I42H3S6NNFQ2MSVX7XZKYAYSCX5QBYJ", "166"], ["io,artex)/&quot;,&quot;followupbuttonenabled&quot;:true,&quot;tierlabel&quot;:&quot;in", "20230521002259", "https://www.artex.io/&quot;,&quot;followUpButtonEnabled&quot;:true,&quot;tierLabel&quot;:&quot;In", "text/html", "200", "TIZ4FJ6L64YV6RLYUVKBD7SWYP5AVNIW", "2803"], ["io,artex)/_nuxt/3799706.js", "20221013220709", "https://www.artex.io/_nuxt/3799706.js
+200 | wb_snap_artex_io_domain_20220218175523 | 137680b | https://web.archive.org/web/20220218175523id_/https://artex.io/_nuxt/4d75708.js | err=None | parsed=
+200 | wb_snap_artex_io_domain_20230310140155 | 136283b | https://web.archive.org/web/20230310140155id_/https://artex.io/_nuxt/5194708.js | err=None | parsed=
+200 | wb_snap_artex_io_domain_20221225154756 | 4176b | https://web.archive.org/web/20221225154756id_/https://artex.io/_nuxt/52e3ae8.js | err=None | parsed=
+200 | wb_snap_artex_io_domain_20230310140251 | 3966b | https://web.archive.org/web/20230310140251id_/https://artex.io/_nuxt/5f8f1c3.js | err=None | parsed=
+200 | wb_snap_artex_io_domain_20221225154806 | 249958b | https://web.archive.org/web/20221225154806id_/https://artex.io/_nuxt/6428a90.js | err=None | parsed=
+200 | wb_snap_artex_io_domain_20230310140240 | 403301b | https://web.archive.org/web/20230310140240id_/https://artex.io/_nuxt/8549778.js | err=None | parsed=
+200 | wb_snap_artex_io_domain_20221225154754 | 1646666b | https://web.archive.org/web/20221225154754id_/https://artex.io/_nuxt/90860a1.js | err=None | parsed=
+200 | wb_snap_artex_io_domain_20220125020303 | 3070b | https://web.archive.org/web/20220125020303id_/https://artex.io/_nuxt/9ce091b.js | err=None | parsed=
+200 | wb_snap_artex_io_domain_20221225154800 | 415047b | https://web.archive.org/web/20221225154800id_/https://artex.io/_nuxt/fc52b34.js | err=None | parsed=
+200 | wb_snap_artex_io_domain_20221016010250 | 460567b | https://web.archive.org/web/20221016010250id_/https://artex.io/share_meta_visual.jpg | err=None | parsed=
+200 | wb_snap_artex_io_domain_20221225154748 | 5754b | https://web.archive.org/web/20221225154748id_/https://artex.io/sitemap.xml | err=None | parsed=
+200 | wb_cdx_prefix_www_artex_io | 4524b | http://web.archive.org/cdx/search/cdx | err=None | parsed={"rows": 28, "header": ["urlkey", "timestamp", "original", "mimetype", "statuscode", "digest", "length"], "sample": [["io,artex)/", "20190323085801", "http://artex.io:80/", "text/plain", "302", "3I42H3S6NNFQ2MSVX7XZKYAYSCX5QBYJ", "166"], ["io,artex)/&quot;,&quot;followupbuttonenabled&quot;:true,&quot;tierlabel&quot;:&quot;in", "20230521002259", "https://www.artex.io/&quot;,&quot;followUpButtonEnabled&quot;:true,&quot;tierLabel&quot;:&quot;In", "text/html", "200", "TIZ4FJ6L64YV6RLYUVKBD7SWYP5AVNIW", "2803"], ["io,artex)/_nuxt/3799706.js", "20221013220709", "https://www.artex.io/_nuxt/3799706.js
+200 | wb_snap_www_artex_io_20220218175523 | 137680b | https://web.archive.org/web/20220218175523id_/https://artex.io/_nuxt/4d75708.js | err=None | parsed=
+200 | wb_snap_www_artex_io_20230310140155 | 136283b | https://web.archive.org/web/20230310140155id_/https://artex.io/_nuxt/5194708.js | err=None | parsed=
+200 | wb_snap_www_artex_io_20221225154756 | 4176b | https://web.archive.org/web/20221225154756id_/https://artex.io/_nuxt/52e3ae8.js | err=None | parsed=
+200 | wb_snap_www_artex_io_20230310140251 | 3966b | https://web.archive.org/web/20230310140251id_/https://artex.io/_nuxt/5f8f1c3.js | err=None | parsed=
+200 | wb_snap_www_artex_io_20221225154806 | 249958b | https://web.archive.org/web/20221225154806id_/https://artex.io/_nuxt/6428a90.js | err=None | parsed=
+200 | wb_snap_www_artex_io_20230310140240 | 403301b | https://web.archive.org/web/20230310140240id_/https://artex.io/_nuxt/8549778.js | err=None | parsed=
+200 | wb_snap_www_artex_io_20221225154754 | 1646666b | https://web.archive.org/web/20221225154754id_/https://artex.io/_nuxt/90860a1.js | err=None | parsed=
+200 | wb_snap_www_artex_io_20220125020303 | 3070b | https://web.archive.org/web/20220125020303id_/https://artex.io/_nuxt/9ce091b.js | err=None | parsed=
+200 | wb_snap_www_artex_io_20221225154800 | 415047b | https://web.archive.org/web/20221225154800id_/https://artex.io/_nuxt/fc52b34.js | err=None | parsed=
+200 | wb_snap_www_artex_io_20221016010250 | 460567b | https://web.archive.org/web/20221016010250id_/https://artex.io/share_meta_visual.jpg | err=None | parsed=
+200 | wb_snap_www_artex_io_20221225154748 | 5754b | https://web.archive.org/web/20221225154748id_/https://artex.io/sitemap.xml | err=None | parsed=
+200 | wb_exact_github_oracle_signer_yml | 3b | http://web.archive.org/cdx/search/cdx | err=None | parsed={"rows": 0, "sample": []}
+200 | wb_exact_github_deploy_yml | 3b | http://web.archive.org/cdx/search/cdx | err=None | parsed={"rows": 0, "sample": []}
+200 | wb_exact_github_release_yml | 3b | http://web.archive.org/cdx/search/cdx | err=None | parsed={"rows": 0, "sample": []}
+200 | wb_exact_github_production_yml | 3b | http://web.archive.org/cdx/search/cdx | err=None | parsed={"rows": 0, "sample": []}
+200 | wb_exact_raw_oracle_signer_yml | 3b | http://web.archive.org/cdx/search/cdx | err=None | parsed={"rows": 0, "sample": []}
+200 | wb_exact_raw_deploy_yml | 3b | http://web.archive.org/cdx/search/cdx | err=None | parsed={"rows": 0, "sample": []}
+200 | wb_exact_raw_release_yml | 3b | http://web.archive.org/cdx/search/cdx | err=None | parsed={"rows": 0, "sample": []}
+200 | wb_exact_raw_production_yml | 3b | http://web.archive.org/cdx/search/cdx | err=None | parsed={"rows": 0, "sample": []}
+200 | wb_avail_artex_io | 197b | https://archive.org/wayback/available | err=None | parsed={"url": "artex.io", "archived_snapshots": {"closest": {"status": "200", "available": true, "url": "http://web.archive.org/web/20230419214437/https://www.artex.io/", "timestamp": "20230419214437"}}}
+200 | wb_avail_www_artex_io | 201b | https://archive.org/wayback/available | err=None | parsed={"url": "www.artex.io", "archived_snapshots": {"closest": {"status": "200", "available": true, "url": "http://web.archive.org/web/20230419214437/https://www.artex.io/", "timestamp": "20230419214437"}}}
+200 | wb_avail_api_artex_io | 49b | https://archive.org/wayback/available | err=None | parsed={"url": "api.artex.io", "archived_snapshots": {}}
+200 | wb_avail_oracle-signer_artex_io | 59b | https://archive.org/wayback/available | err=None | parsed={"url": "oracle-signer.artex.io", "archived_snapshots": {}}
+200 | wb_avail_signer_artex_io | 52b | https://archive.org/wayback/available | err=None | parsed={"url": "signer.artex.io", "archived_snapshots": {}}
+404 | swh_origin_get_artex_oracle_signer | 104b | https://archive.softwareheritage.org/api/1/origin/https://github.com/artex/oracle-signer/get/ | err=None | parsed={"exception": "NotFoundExc", "reason": "Origin with url https://github.com/artex/oracle-signer not found!"}
+404 | swh_origin_get_artex_io_oracle_signer | 107b | https://archive.softwareheritage.org/api/1/origin/https://github.com/artex-io/oracle-signer/get/ | err=None | parsed={"exception": "NotFoundExc", "reason": "Origin with url https://github.com/artex-io/oracle-signer not found!"}
+404 | swh_origin_get_artex_oracle_signer_git | 108b | https://archive.softwareheritage.org/api/1/origin/https://github.com/artex/oracle-signer.git/get/ | err=None | parsed={"exception": "NotFoundExc", "reason": "Origin with url https://github.com/artex/oracle-signer.git not found!"}
+404 | swh_origin_get_artex_io | 82b | https://archive.softwareheritage.org/api/1/origin/https://artex.io/get/ | err=None | parsed={"exception": "NotFoundExc", "reason": "Origin with url https://artex.io not found!"}
+404 | swh_origin_get_www_artex_io | 86b | https://archive.softwareheritage.org/api/1/origin/https://www.artex.io/get/ | err=None | parsed={"exception": "NotFoundExc", "reason": "Origin with url https://www.artex.io not found!"}
+200 | swh_origin_search_oracle_signer | 1046b | https://archive.softwareheritage.org/api/1/origin/search/oracle-signer/?limit=50 | err=None | parsed=[{"url": "https://github.com/farcoin-protocol/oracle-signer", "visit_types": ["git"], "has_visits": false, "nb_visits": 0, "snapshot_id": null, "last_visit_date": null, "last_eventful_visit_date": null, "origin_visits_url": "https://archive.softwareheritage.org/api/1/origin/https://github.com/farcoin-protocol/oracle-signer/visits/", "metadata_authorities_url": "https://archive.softwareheritage.org/api/1/raw-extrinsic-metadata/swhid/swh:1:ori:907f27a0674c858810dbb74b52501ca6bf11cfda/authorities/"}, {"url": "https://gitlab.com/envelop/oracle/signer.git", "visit_types": ["git"], "has_visits": tru
+200 | swh_origin_search_artex | 27375b | https://archive.softwareheritage.org/api/1/origin/search/artex/?limit=50 | err=None | parsed=[{"url": "https://github.com/ArtexCoder/weather-react-application", "visit_types": ["git"], "has_visits": true, "nb_visits": 1, "snapshot_id": "004d03a9bbb163c610ce2b29c83dcbe6749602b6", "last_visit_date": "2023-07-08T22:38:36.197658+00:00", "last_eventful_visit_date": "2023-07-08T22:38:36.197658Z", "origin_visits_url": "https://archive.softwareheritage.org/api/1/origin/https://github.com/ArtexCoder/weather-react-application/visits/", "metadata_authorities_url": "https://archive.softwareheritage.org/api/1/raw-extrinsic-metadata/swhid/swh:1:ori:00279caf1060f2654dbc632e5eec1e5f6dbcc485/authoriti
+200 | swh_origin_search_artex_io | 11771b | https://archive.softwareheritage.org/api/1/origin/search/artex.io/?limit=50 | err=None | parsed=[{"url": "https://github.com/artex-files/artex-files.github.io", "visit_types": ["git"], "has_visits": true, "nb_visits": 8, "snapshot_id": "a1bff1f334c5dc68f3e0890766f638e08e476e29", "last_visit_date": "2021-07-11T03:23:23.620309+00:00", "last_eventful_visit_date": "2021-07-11T03:23:23.620309Z", "origin_visits_url": "https://archive.softwareheritage.org/api/1/origin/https://github.com/artex-files/artex-files.github.io/visits/", "metadata_authorities_url": "https://archive.softwareheritage.org/api/1/raw-extrinsic-metadata/swhid/swh:1:ori:53a37cc2f08427f1539e535225dac62f3ee294d5/authorities/"},
+404 | swh_content_search_ORACLE_SIGNER_PRIVATE_KEY | 12375b | https://archive.softwareheritage.org/api/1/content/search/?q=ORACLE_SIGNER_PRIVATE_KEY&limit=50 | err=None | parsed=
+404 | swh_content_search_ORACLE_SIGNER_KEYSTORE_JSON | 12377b | https://archive.softwareheritage.org/api/1/content/search/?q=ORACLE_SIGNER_KEYSTORE_JSON&limit=50 | err=None | parsed=
+404 | swh_visit_latest_artex_oracle_signer | 104b | https://archive.softwareheritage.org/api/1/origin/https://github.com/artex/oracle-signer/visit/latest/ | err=None | parsed={"exception": "NotFoundExc", "reason": "Origin with url https://github.com/artex/oracle-signer not found!"}
+429 | grepapp_ORACLE_SIGNER_PRIVATE_KEY | 164b | https://grep.app/api/search | err=None | parsed={"total": null, "sample": []}
+429 | grepapp_ORACLE_SIGNER_KEYSTORE_JSON | 164b | https://grep.app/api/search | err=None | parsed={"total": null, "sample": []}
+429 | grepapp_oracle_signer_production | 164b | https://grep.app/api/search | err=None | parsed={"total": null, "sample": []}
+429 | grepapp_artex_oracle_signer | 164b | https://grep.app/api/search | err=None | parsed={"total": null, "sample": []}
+200 | sourcegraph_stream_ORACLE_SIGNER_PRIVATE_KEY | 18326b | https://sourcegraph.com/.api/search/stream | err=None | parsed={"content_match_events": 0, "repos": [], "matchCount": ["0", "0", "0", "0", "0"]}
+200 | sourcegraph_stream_ORACLE_SIGNER_KEYSTORE_JSON | 9775b | https://sourcegraph.com/.api/search/stream | err=None | parsed={"content_match_events": 0, "repos": [], "matchCount": ["0", "0", "0", "0", "0"]}
+200 | sourcegraph_stream_oracle_signer_production | 11087b | https://sourcegraph.com/.api/search/stream | err=None | parsed={"content_match_events": 0, "repos": [], "matchCount": ["0", "0", "0", "0", "0"]}
+200 | sourcegraph_stream_artex_oracle_signer | 9060b | https://sourcegraph.com/.api/search/stream | err=None | parsed={"content_match_events": 0, "repos": [], "matchCount": ["0", "0", "0", "0", "0"]}
+200 | sourcegraph_stream_type_repo_artex_oracle_signer | 964b | https://sourcegraph.com/.api/search/stream | err=None | parsed={"content_match_events": 0, "repos": [], "matchCount": ["0"]}
+404 | searchcode_ORACLE_SIGNER_PRIVATE_KEY | 19b | https://searchcode.com/api/codesearch_I/ | err=None | parsed={"raw_head": "404 page not found\n"}
+404 | searchcode_ORACLE_SIGNER_KEYSTORE_JSON | 19b | https://searchcode.com/api/codesearch_I/ | err=None | parsed={"raw_head": "404 page not found\n"}
+404 | searchcode_oracle_signer_production | 19b | https://searchcode.com/api/codesearch_I/ | err=None | parsed={"raw_head": "404 page not found\n"}
+404 | searchcode_artex_oracle_signer | 19b | https://searchcode.com/api/codesearch_I/ | err=None | parsed={"raw_head": "404 page not found\n"}
+403 | s3_vh_artex | 263b | https://artex.s3.amazonaws.com/ | err=None | parsed={"keys_n": 0, "is_truncated": null, "sample_keys": [], "interesting_keys": []}
+None | SECTION_ERROR_c_s3 | 0b | None | err=Traceback (most recent call last):
+  File "/home/runner/work/tkprobe/tkprobe/scripts/arch_sweep_140226.py", line 766, in main
+    fn()
+    ~~^^
+  File "/home/runner/work/tkprobe/tkprobe/scripts/arch_sweep_140226.py", line 698, in part_s3
+    if rec["status"] in (403, 404) and not (rec.get("_body") and b"<Key>" in rec["_body"]):
+       ~~~^^^^^^^^^^
+TypeError: 'NoneType' object is not subscriptable
+ | parsed=
+200 | dns_artex_io_A | 348b | https://dns.google/resolve | err=None | parsed={"Status": 0, "answers": [{"name": "artex.io.", "type": 1, "TTL": 300, "data": "104.26.1.195"}, {"name": "artex.io.", "type": 1, "TTL": 300, "data": "172.67.69.63"}, {"name": "artex.io.", "type": 1, "TTL": 300, "data": "104.26.0.195"}]}
+200 | dns_artex_io_AAAA | 379b | https://dns.google/resolve | err=None | parsed={"Status": 0, "answers": [{"name": "artex.io.", "type": 28, "TTL": 300, "data": "2606:4700:20::681a:1c3"}, {"name": "artex.io.", "type": 28, "TTL": 300, "data": "2606:4700:20::ac43:453f"}, {"name": "artex.io.", "type": 28, "TTL": 300, "data": "2606:4700:20::681a:c3"}]}
+200 | dns_artex_io_CNAME | 297b | https://dns.google/resolve | err=None | parsed={"Status": 0, "answers": []}
+200 | dns_artex_io_TXT | 1543b | https://dns.google/resolve | err=None | parsed={"Status": 0, "answers": [{"name": "artex.io.", "type": 16, "TTL": 300, "data": "anthropic-domain-verification-bj3z4r=wUHHGDmDQBsPfG8XvqwLndc2T"}, {"name": "artex.io.", "type": 16, "TTL": 300, "data": "hcp-domain-verification=85564c5c9ca73781804c3bcabb3b9aac8ef367a3d41bfe7b0e1f91358116b7d6"}, {"name": "artex.io.", "type": 16, "TTL": 300, "data": "google-site-verification=c_-6CkK4xUYEOnm3HGrvzHcWTCfJZK5WfxrhmLJvTkI"}, {"name": "artex.io.", "type": 16, "TTL": 300, "data": "google-site-verification=9kAiKOSbcffBmoAeiYLz5Lrbr-nT_Y7nrWv6x-O7FYY"}, {"name": "artex.io.", "type": 16, "TTL": 300, "data"
+200 | dns_artex_io_MX | 252b | https://dns.google/resolve | err=None | parsed={"Status": 0, "answers": [{"name": "artex.io.", "type": 15, "TTL": 3600, "data": "0 artex-io.mail.protection.outlook.com."}]}
+200 | dns_artex_io_NS | 317b | https://dns.google/resolve | err=None | parsed={"Status": 0, "answers": [{"name": "artex.io.", "type": 2, "TTL": 21600, "data": "watson.ns.cloudflare.com."}, {"name": "artex.io.", "type": 2, "TTL": 21600, "data": "christina.ns.cloudflare.com."}]}
+200 | dns_artex_io_SOA | 294b | https://dns.google/resolve | err=None | parsed={"Status": 0, "answers": [{"name": "artex.io.", "type": 6, "TTL": 1800, "data": "christina.ns.cloudflare.com. dns.cloudflare.com. 2423944868 10000 2400 604800 1800"}]}
+200 | dns_artex_io_CAA | 298b | https://dns.google/resolve | err=None | parsed={"Status": 0, "answers": []}
+200 | dns_www_artex_io_A | 362b | https://dns.google/resolve | err=None | parsed={"Status": 0, "answers": [{"name": "www.artex.io.", "type": 1, "TTL": 300, "data": "172.67.69.63"}, {"name": "www.artex.io.", "type": 1, "TTL": 300, "data": "104.26.1.195"}, {"name": "www.artex.io.", "type": 1, "TTL": 300, "data": "104.26.0.195"}]}
+200 | dns_www_artex_io_AAAA | 396b | https://dns.google/resolve | err=None | parsed={"Status": 0, "answers": [{"name": "www.artex.io.", "type": 28, "TTL": 300, "data": "2606:4700:20::681a:c3"}, {"name": "www.artex.io.", "type": 28, "TTL": 300, "data": "2606:4700:20::ac43:453f"}, {"name": "www.artex.io.", "type": 28, "TTL": 300, "data": "2606:4700:20::681a:1c3"}]}
+200 | dns_www_artex_io_CNAME | 299b | https://dns.google/resolve | err=None | parsed={"Status": 0, "answers": []}
+200 | dns_www_artex_io_TXT | 303b | https://dns.google/resolve | err=None | parsed={"Status": 0, "answers": []}
+200 | dns_api_artex_io_A | 361b | https://dns.google/resolve | err=None | parsed={"Status": 0, "answers": [{"name": "api.artex.io.", "type": 1, "TTL": 300, "data": "104.26.1.195"}, {"name": "api.artex.io.", "type": 1, "TTL": 300, "data": "104.26.0.195"}, {"name": "api.artex.io.", "type": 1, "TTL": 300, "data": "172.67.69.63"}]}
+200 | dns_api_artex_io_AAAA | 398b | https://dns.google/resolve | err=None | parsed={"Status": 0, "answers": [{"name": "api.artex.io.", "type": 28, "TTL": 300, "data": "2606:4700:20::681a:1c3"}, {"name": "api.artex.io.", "type": 28, "TTL": 300, "data": "2606:4700:20::681a:c3"}, {"name": "api.artex.io.", "type": 28, "TTL": 300, "data": "2606:4700:20::ac43:453f"}]}
+200 | dns_api_artex_io_CNAME | 301b | https://dns.google/resolve | err=None | parsed={"Status": 0, "answers": []}
+200 | dns_api_artex_io_TXT | 300b | https://dns.google/resolve | err=None | parsed={"Status": 0, "answers": []}
+200 | dns_oracle-signer_artex_io_A | 310b | https://dns.google/resolve | err=None | parsed={"Status": 3, "answers": []}
+200 | dns_oracle-signer_artex_io_AAAA | 311b | https://dns.google/resolve | err=None | parsed={"Status": 3, "answers": []}
+200 | dns_oracle-signer_artex_io_CNAME | 310b | https://dns.google/resolve | err=None | parsed={"Status": 3, "answers": []}
+200 | dns_oracle-signer_artex_io_TXT | 311b | https://dns.google/resolve | err=None | parsed={"Status": 3, "answers": []}
+200 | dns_signer_artex_io_A | 304b | https://dns.google/resolve | err=None | parsed={"Status": 3, "answers": []}
+200 | dns_signer_artex_io_AAAA | 305b | https://dns.google/resolve | err=None | parsed={"Status": 3, "answers": []}
+200 | dns_signer_artex_io_CNAME | 304b | https://dns.google/resolve | err=None | parsed={"Status": 3, "answers": []}
+200 | dns_signer_artex_io_TXT | 304b | https://dns.google/resolve | err=None | parsed={"Status": 3, "answers": []}
+200 | https_artex_io | 11348b | https://artex.io/ | err=None | parsed={"title": null, "headers": {"Content-Type": "text/html;charset=utf-8", "x-powered-by": "Nuxt", "Strict-Transport-Security": "max-age=31536000", "Server": "cloudflare", "CF-RAY": "a716196a0b27e5f8-IAD"}}
+200 | http_artex_io | 11348b | http://artex.io/ | err=None | parsed={"title": null, "headers": {"Content-Type": "text/html;charset=utf-8", "x-powered-by": "Nuxt", "Strict-Transport-Security": "max-age=31536000", "Server": "cloudflare", "CF-RAY": "a716196dfa79e5f8-IAD"}}
+200 | https_www_artex_io | 11348b | https://www.artex.io/ | err=None | parsed={"title": null, "headers": {"Content-Type": "text/html;charset=utf-8", "x-powered-by": "Nuxt", "Strict-Transport-Security": "max-age=31536000", "Server": "cloudflare", "CF-RAY": "a716197129bde5f8-IAD"}}
+200 | http_www_artex_io | 11348b | http://www.artex.io/ | err=None | parsed={"title": null, "headers": {"Content-Type": "text/html;charset=utf-8", "x-powered-by": "Nuxt", "Strict-Transport-Security": "max-age=31536000", "Server": "cloudflare", "CF-RAY": "a7161972dd3ce5f8-IAD"}}
+200 | https_api_artex_io | 51365b | https://api.artex.io/ | err=None | parsed={"title": "Sign in ・ Cloudflare Access", "headers": {"Content-Type": "text/html;charset=UTF-8", "Strict-Transport-Security": "max-age=31536000; includeSubDomains", "Server": "cloudflare", "CF-RAY": "a71619746de04078-IAD"}}
+200 | http_api_artex_io | 51365b | http://api.artex.io/ | err=None | parsed={"title": "Sign in ・ Cloudflare Access", "headers": {"Content-Type": "text/html;charset=UTF-8", "Strict-Transport-Security": "max-age=31536000; includeSubDomains", "Server": "cloudflare", "CF-RAY": "a71619777ff84078-IAD"}}
+None | https_oracle-signer_artex_io | 0b | https://oracle-signer.artex.io/ | err=ConnectionError: HTTPSConnectionPool(host='oracle-signer.artex.io', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("HTTPSConnection(host='oracle-signer.artex.io', port=443): Failed to resolve 'oracle-signer.artex.io' ([Errno -2] Name or service not known)")) | parsed=
+None | http_oracle-signer_artex_io | 0b | http://oracle-signer.artex.io/ | err=ConnectionError: HTTPConnectionPool(host='oracle-signer.artex.io', port=80): Max retries exceeded with url: / (Caused by NameResolutionError("HTTPConnection(host='oracle-signer.artex.io', port=80): Failed to resolve 'oracle-signer.artex.io' ([Errno -2] Name or service not known)")) | parsed=
+None | https_signer_artex_io | 0b | https://signer.artex.io/ | err=ConnectionError: HTTPSConnectionPool(host='signer.artex.io', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("HTTPSConnection(host='signer.artex.io', port=443): Failed to resolve 'signer.artex.io' ([Errno -2] Name or service not known)")) | parsed=
+None | http_signer_artex_io | 0b | http://signer.artex.io/ | err=ConnectionError: HTTPConnectionPool(host='signer.artex.io', port=80): Max retries exceeded with url: / (Caused by NameResolutionError("HTTPConnection(host='signer.artex.io', port=80): Failed to resolve 'signer.artex.io' ([Errno -2] Name or service not known)")) | parsed=
+
+== S3 SUMMARY ==
+S3BUCKET | s3_vh_artex | status=403 | keys=0 | trunc=None | sample=[] | inter=[]
+
+== DNS SUMMARY ==
+DNS | dns_artex_io_A | status=200 | dnsStatus=0 | answers=[{"name": "artex.io.", "type": 1, "TTL": 300, "data": "104.26.1.195"}, {"name": "artex.io.", "type": 1, "TTL": 300, "data": "172.67.69.63"}, {"name": "artex.io.", "type": 1, "TTL": 300, "data": "104.26.0.195"}]
+DNS | dns_artex_io_AAAA | status=200 | dnsStatus=0 | answers=[{"name": "artex.io.", "type": 28, "TTL": 300, "data": "2606:4700:20::681a:1c3"}, {"name": "artex.io.", "type": 28, "TTL": 300, "data": "2606:4700:20::ac43:453f"}, {"name": "artex.io.", "type": 28, "TTL": 300, "data": "2606:4700:20::681a:c3"}]
+DNS | dns_artex_io_CNAME | status=200 | dnsStatus=0 | answers=None
+DNS | dns_artex_io_TXT | status=200 | dnsStatus=0 | answers=[{"name": "artex.io.", "type": 16, "TTL": 300, "data": "anthropic-domain-verification-bj3z4r=wUHHGDmDQBsPfG8XvqwLndc2T"}, {"name": "artex.io.", "type": 16, "TTL": 300, "data": "hcp-domain-verification=85564c5c9ca73781804c3bcabb3b9aac8ef367a3d41bfe7b0e1f91358116b7d6"}, {"name": "artex.io.", "type": 1
+DNS | dns_artex_io_MX | status=200 | dnsStatus=0 | answers=[{"name": "artex.io.", "type": 15, "TTL": 3600, "data": "0 artex-io.mail.protection.outlook.com."}]
+DNS | dns_artex_io_NS | status=200 | dnsStatus=0 | answers=[{"name": "artex.io.", "type": 2, "TTL": 21600, "data": "watson.ns.cloudflare.com."}, {"name": "artex.io.", "type": 2, "TTL": 21600, "data": "christina.ns.cloudflare.com."}]
+DNS | dns_artex_io_SOA | status=200 | dnsStatus=0 | answers=[{"name": "artex.io.", "type": 6, "TTL": 1800, "data": "christina.ns.cloudflare.com. dns.cloudflare.com. 2423944868 10000 2400 604800 1800"}]
+DNS | dns_artex_io_CAA | status=200 | dnsStatus=0 | answers=None
+DNS | dns_www_artex_io_A | status=200 | dnsStatus=0 | answers=[{"name": "www.artex.io.", "type": 1, "TTL": 300, "data": "172.67.69.63"}, {"name": "www.artex.io.", "type": 1, "TTL": 300, "data": "104.26.1.195"}, {"name": "www.artex.io.", "type": 1, "TTL": 300, "data": "104.26.0.195"}]
+DNS | dns_www_artex_io_AAAA | status=200 | dnsStatus=0 | answers=[{"name": "www.artex.io.", "type": 28, "TTL": 300, "data": "2606:4700:20::681a:c3"}, {"name": "www.artex.io.", "type": 28, "TTL": 300, "data": "2606:4700:20::ac43:453f"}, {"name": "www.artex.io.", "type": 28, "TTL": 300, "data": "2606:4700:20::681a:1c3"}]
+DNS | dns_www_artex_io_CNAME | status=200 | dnsStatus=0 | answers=None
+DNS | dns_www_artex_io_TXT | status=200 | dnsStatus=0 | answers=None
+DNS | dns_api_artex_io_A | status=200 | dnsStatus=0 | answers=[{"name": "api.artex.io.", "type": 1, "TTL": 300, "data": "104.26.1.195"}, {"name": "api.artex.io.", "type": 1, "TTL": 300, "data": "104.26.0.195"}, {"name": "api.artex.io.", "type": 1, "TTL": 300, "data": "172.67.69.63"}]
+DNS | dns_api_artex_io_AAAA | status=200 | dnsStatus=0 | answers=[{"name": "api.artex.io.", "type": 28, "TTL": 300, "data": "2606:4700:20::681a:1c3"}, {"name": "api.artex.io.", "type": 28, "TTL": 300, "data": "2606:4700:20::681a:c3"}, {"name": "api.artex.io.", "type": 28, "TTL": 300, "data": "2606:4700:20::ac43:453f"}]
+DNS | dns_api_artex_io_CNAME | status=200 | dnsStatus=0 | answers=None
+DNS | dns_api_artex_io_TXT | status=200 | dnsStatus=0 | answers=None
+DNS | dns_oracle-signer_artex_io_A | status=200 | dnsStatus=3 | answers=None
+DNS | dns_oracle-signer_artex_io_AAAA | status=200 | dnsStatus=3 | answers=None
+DNS | dns_oracle-signer_artex_io_CNAME | status=200 | dnsStatus=3 | answers=None
+DNS | dns_oracle-signer_artex_io_TXT | status=200 | dnsStatus=3 | answers=None
+DNS | dns_signer_artex_io_A | status=200 | dnsStatus=3 | answers=None
+DNS | dns_signer_artex_io_AAAA | status=200 | dnsStatus=3 | answers=None
+DNS | dns_signer_artex_io_CNAME | status=200 | dnsStatus=3 | answers=None
+DNS | dns_signer_artex_io_TXT | status=200 | dnsStatus=3 | answers=None
+
+== HTTP SUMMARY ==
+HTTP | https_artex_io | status=200 | final=https://www.artexgm.com/ | bytes=11348 | title=None | server=cloudflare | err=None
+HTTP | http_artex_io | status=200 | final=https://www.artexgm.com/ | bytes=11348 | title=None | server=cloudflare | err=None
+HTTP | https_www_artex_io | status=200 | final=https://www.artexgm.com/ | bytes=11348 | title=None | server=cloudflare | err=None
+HTTP | http_www_artex_io | status=200 | final=https://www.artexgm.com/ | bytes=11348 | title=None | server=cloudflare | err=None
+HTTP | https_api_artex_io | status=200 | final=https://artex.cloudflareaccess.com/cdn-cgi/access/login/api.artex.io?kid=18ee2d73a7303a7bd7062e42cdc3e90384cc2a96cce197083d84ada077ef89e7&meta=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsImtpZCI6IjJlNzZiNzg2NzBiYjVmY2E0MjEyMGIxYjIxZWY3ZTEwZDEzZTJiYzM5NzUzNzc2OWYxZDMzMmUwMmFkNDYwNzQifQ.eyJ0eXBlIjoibWV0YSIsImF1ZCI6IjE4ZWUyZDczYTczMDNhN2JkNzA2MmU0MmNkYzNlOTAzODRjYzJhOTZjY2UxOTcwODNkODRhZGEwNzdlZjg5ZTciLCJob3N0bmFtZSI6ImFwaS5hcnRleC5pbyIsInJlZGlyZWN0X3VybCI6Ii8iLCJzZXJ2aWNlX3Rva2VuX3N0YXR1cyI6ZmFsc2UsImlzX3dhcnAiOmZhbHNlLCJpc19nYXRld2F5IjpmYWxzZSwiZXhwIjoxNzk4NTE5MjQwLCJuYmYiOjE3OTg1MTg5NDAsImlhdCI6MTc5ODUxODk0MCwiYXV0aF9zdGF0dXMiOiJOT05FIiwibXRsc19hdXRoIjp7ImNlcnRfaXNzdWVyX2RuIjoiIiwiY2VydF9zZXJpYWwiOiIiLCJjZXJ0X2lzc3Vlcl9za2kiOiIiLCJjZXJ0X3ByZXNlbnRlZCI6ZmFsc2UsImNvbW1vbl9uYW1lIjoiIiwiYXV0aF9zdGF0dXMiOiJOT05FIn0sInJlYWxfY291bnRyeSI6IlVTIiwiYXBwX3Nlc3Npb25faGFzaCI6IjIzNDBlNDhmOTQzMjhjMWU0ZWFjNjFmZjExODJhNWIwNDE3MjhiMDA0NmQ4MGRkMjE4OTYwOWUyM2NhMjJiNTAifQ.dNI0y3JOzxSJ9TsyGCrziLv90juCxSnusFr3rTSdj1ollDMTuJcWzaHSOXPwrakhdRPd0TnpN_vG-JWvS8w6wG4-ls06WZnDmA2EyWyzczITAAMslpnaJd1mhWT5L8Hl6R9YwwHcnxMFFbEAOexNdPatr66veIlhhUPJ15IMwdAdd1bKvNUeRTTPpk-XLSuvrQiRmk7IJSVxlkrScn3V1IKWR1OZxbWzuPbEglVbJT0sMm3MwrdUF1WwfII9RAUSu4iv1uhGGl5CEN2x3_wKbmJuA_hvGxOatHn-2GX8XCH79mXx-jvU3FtvLSNyH8hEvIJoGFKrzdIW1Xx6raJFsg&redirect_url=%2F | bytes=51365 | title=Sign in ・ Cloudflare Access | server=cloudflare | err=None
+HTTP | http_api_artex_io | status=200 | final=https://artex.cloudflareaccess.com/cdn-cgi/access/login/api.artex.io?kid=18ee2d73a7303a7bd7062e42cdc3e90384cc2a96cce197083d84ada077ef89e7&meta=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsImtpZCI6IjJlNzZiNzg2NzBiYjVmY2E0MjEyMGIxYjIxZWY3ZTEwZDEzZTJiYzM5NzUzNzc2OWYxZDMzMmUwMmFkNDYwNzQifQ.eyJ0eXBlIjoibWV0YSIsImF1ZCI6IjE4ZWUyZDczYTczMDNhN2JkNzA2MmU0MmNkYzNlOTAzODRjYzJhOTZjY2UxOTcwODNkODRhZGEwNzdlZjg5ZTciLCJob3N0bmFtZSI6ImFwaS5hcnRleC5pbyIsInJlZGlyZWN0X3VybCI6Ii8iLCJzZXJ2aWNlX3Rva2VuX3N0YXR1cyI6ZmFsc2UsImlzX3dhcnAiOmZhbHNlLCJpc19nYXRld2F5IjpmYWxzZSwiZXhwIjoxNzk4NTE5MjQxLCJuYmYiOjE3OTg1MTg5NDEsImlhdCI6MTc5ODUxODk0MSwiYXV0aF9zdGF0dXMiOiJOT05FIiwibXRsc19hdXRoIjp7ImNlcnRfaXNzdWVyX2RuIjoiIiwiY2VydF9zZXJpYWwiOiIiLCJjZXJ0X2lzc3Vlcl9za2kiOiIiLCJjZXJ0X3ByZXNlbnRlZCI6ZmFsc2UsImNvbW1vbl9uYW1lIjoiIiwiYXV0aF9zdGF0dXMiOiJOT05FIn0sInJlYWxfY291bnRyeSI6IlVTIiwiYXBwX3Nlc3Npb25faGFzaCI6IjIzNDBlNDhmOTQzMjhjMWU0ZWFjNjFmZjExODJhNWIwNDE3MjhiMDA0NmQ4MGRkMjE4OTYwOWUyM2NhMjJiNTAifQ.SqKAfkNQd6hoAAiy7feh991Iuud0pBEu236v0iIKgo9mEgyRRBnZDdYDW74fmro_tt6cupuEpYCuXaqpSTmnk2fuHBt8ggMSkjVMPZhrbVPUkNYuOtzVT2vvvqDMIvSor-3YVFeAAxAB_TXB16FR2_tD_yzgj3-jQBCOWEX_IO9vfF4EoUi2-SQ7bUA3f_BC8zvPAluzXdLy03LHV5G5xgYsiSIzYtXPLr0gjXnwwj0G8Jdyy0sNq9FNU6L4daqzC9iw4O0rZ-yt2VMUDjOmSlbZYcNZ9GZq3qksf-Aozax2lBre7KJqI0b0Dz-zFdj8Q-eUo8FaV7XEjqV4-7eEiQ&redirect_url=%2F | bytes=51365 | title=Sign in ・ Cloudflare Access | server=cloudflare | err=None
+HTTP | https_oracle-signer_artex_io | status=None | final=None | bytes=None | title=None | server=None | err=ConnectionError: HTTPSConnectionPool(host='oracle-signer.artex.io', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("HTTPSConnection(host='oracle-signer.artex.io', port=443): Failed to resolve 'oracle-signer.artex.io' ([Errno -2] Name or service not known)"))
+HTTP | http_oracle-signer_artex_io | status=None | final=None | bytes=None | title=None | server=None | err=ConnectionError: HTTPConnectionPool(host='oracle-signer.artex.io', port=80): Max retries exceeded with url: / (Caused by NameResolutionError("HTTPConnection(host='oracle-signer.artex.io', port=80): Failed to resolve 'oracle-signer.artex.io' ([Errno -2] Name or service not known)"))
+HTTP | https_signer_artex_io | status=None | final=None | bytes=None | title=None | server=None | err=ConnectionError: HTTPSConnectionPool(host='signer.artex.io', port=443): Max retries exceeded with url: / (Caused by NameResolutionError("HTTPSConnection(host='signer.artex.io', port=443): Failed to resolve 'signer.artex.io' ([Errno -2] Name or service not known)"))
+HTTP | http_signer_artex_io | status=None | final=None | bytes=None | title=None | server=None | err=ConnectionError: HTTPConnectionPool(host='signer.artex.io', port=80): Max retries exceeded with url: / (Caused by NameResolutionError("HTTPConnection(host='signer.artex.io', port=80): Failed to resolve 'signer.artex.io' ([Errno -2] Name or service not known)"))

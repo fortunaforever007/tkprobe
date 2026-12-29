@@ -1,0 +1,1 @@
+{"url": "signer.artex.io", "archived_snapshots": {}}

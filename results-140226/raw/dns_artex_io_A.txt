@@ -1,0 +1,1 @@
+{"Status":0,"TC":false,"RD":true,"RA":true,"AD":false,"CD":false,"Question":[{"name":"artex.io.","type":1}],"Answer":[{"name":"artex.io.","type":1,"TTL":300,"data":"104.26.1.195"},{"name":"artex.io.","type":1,"TTL":300,"data":"172.67.69.63"},{"name":"artex.io.","type":1,"TTL":300,"data":"104.26.0.195"}],"Comment":"Response from 108.162.194.193."}

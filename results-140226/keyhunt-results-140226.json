@@ -1,0 +1,3599 @@
+{
+ "intent": 140226,
+ "started": "2026-12-29T04:26:04.241031+00:00",
+ "finished": "2026-12-29T04:35:41.665926+00:00",
+ "requests": 114,
+ "records": [
+  {
+   "name": "wb_cdx_prefix_artex_oracle_signer",
+   "url": "http://web.archive.org/cdx/search/cdx",
+   "status": 200,
+   "bytes": 3,
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "content_type": "application/json",
+   "error": null,
+   "hits": {
+    "len": 3,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "http://web.archive.org/cdx/search/cdx?url=github.com%2Fartex%2Foracle-signer&matchType=prefix&output=json&limit=1000&collapse=urlkey",
+   "region": null,
+   "location": null,
+   "server": "nginx",
+   "parsed": {
+    "rows": 0
+   }
+  },
+  {
+   "name": "wb_cdx_prefix_artex_oracle_signer_raw",
+   "url": "http://web.archive.org/cdx/search/cdx",
+   "status": 200,
+   "bytes": 3,
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "content_type": "application/json",
+   "error": null,
+   "hits": {
+    "len": 3,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "http://web.archive.org/cdx/search/cdx?url=raw.githubusercontent.com%2Fartex%2Foracle-signer&matchType=prefix&output=json&limit=1000&collapse=urlkey",
+   "region": null,
+   "location": null,
+   "server": "nginx",
+   "parsed": {
+    "rows": 0
+   }
+  },
+  {
+   "name": "wb_cdx_prefix_artex_io_oracle_signer",
+   "url": "http://web.archive.org/cdx/search/cdx",
+   "status": 200,
+   "bytes": 3,
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "content_type": "application/json",
+   "error": null,
+   "hits": {
+    "len": 3,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "http://web.archive.org/cdx/search/cdx?url=github.com%2Fartex-io%2Foracle-signer&matchType=prefix&output=json&limit=1000&collapse=urlkey",
+   "region": null,
+   "location": null,
+   "server": "nginx",
+   "parsed": {
+    "rows": 0
+   }
+  },
+  {
+   "name": "wb_cdx_prefix_artex_io_domain",
+   "url": "http://web.archive.org/cdx/search/cdx",
+   "status": 200,
+   "bytes": 4524,
+   "sha256": "94724938b2a2ff3834f019ea3696f80312f47d8498f14e1e58a04b069cb4bc7a",
+   "content_type": "application/json",
+   "error": null,
+   "hits": {
+    "len": 4524,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "http://web.archive.org/cdx/search/cdx?url=artex.io&matchType=prefix&output=json&limit=1000&collapse=urlkey",
+   "region": null,
+   "location": null,
+   "server": "nginx",
+   "parsed": {
+    "rows": 28,
+    "header": [
+     "urlkey",
+     "timestamp",
+     "original",
+     "mimetype",
+     "statuscode",
+     "digest",
+     "length"
+    ],
+    "sample": [
+     [
+      "io,artex)/",
+      "20190323085801",
+      "http://artex.io:80/",
+      "text/plain",
+      "302",
+      "3I42H3S6NNFQ2MSVX7XZKYAYSCX5QBYJ",
+      "166"
+     ],
+     [
+      "io,artex)/&quot;,&quot;followupbuttonenabled&quot;:true,&quot;tierlabel&quot;:&quot;in",
+      "20230521002259",
+      "https://www.artex.io/&quot;,&quot;followUpButtonEnabled&quot;:true,&quot;tierLabel&quot;:&quot;In",
+      "text/html",
+      "200",
+      "TIZ4FJ6L64YV6RLYUVKBD7SWYP5AVNIW",
+      "2803"
+     ],
+     [
+      "io,artex)/_nuxt/3799706.js",
+      "20221013220709",
+      "https://www.artex.io/_nuxt/3799706.js",
+      "application/javascript",
+      "200",
+      "WBEXPFYOGEAOPDJFCZOTEUTEEJ6H5BRF",
+      "86266"
+     ],
+     [
+      "io,artex)/_nuxt/4454014.js",
+      "20230118073724",
+      "https://www.artex.io/_nuxt/4454014.js",
+      "application/javascript",
+      "200",
+      "P5WTE46BSSJMZ65NHQR762NNZ2FI3QTI",
+      "2224"
+     ],
+     [
+      "io,artex)/_nuxt/4bc594a.js",
+      "20230419213719",
+      "https://www.artex.io/_nuxt/4bc594a.js",
+      "application/javascript",
+      "200",
+      "AGG5HYZWBCYIY5QL2AF3YC5GHVPUNDVC",
+      "2227"
+     ]
+    ],
+    "snapshots_fetched": 11
+   }
+  },
+  {
+   "name": "wb_snap_artex_io_domain_20220218175523",
+   "url": "https://web.archive.org/web/20220218175523id_/https://artex.io/_nuxt/4d75708.js",
+   "status": 200,
+   "bytes": 137680,
+   "sha256": "48312c8b2acca962a180e22aeb055cf29a89b9adc92e8f70e6edd649e95cd941",
+   "content_type": "application/javascript; charset=UTF-8",
+   "error": null,
+   "hits": {
+    "len": 137680,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://web.archive.org/web/20220218175523id_/https://artex.io/_nuxt/4d75708.js",
+   "region": null,
+   "location": null,
+   "server": "nginx"
+  },
+  {
+   "name": "wb_snap_artex_io_domain_20230310140155",
+   "url": "https://web.archive.org/web/20230310140155id_/https://artex.io/_nuxt/5194708.js",
+   "status": 200,
+   "bytes": 136283,
+   "sha256": "2a802a737b5f38d355fc3d94d7b1fb9758e160c81d3d8752d0af8468ef73ec01",
+   "content_type": "application/javascript; charset=UTF-8",
+   "error": null,
+   "hits": {
+    "len": 136283,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://web.archive.org/web/20230310140155id_/https://artex.io/_nuxt/5194708.js",
+   "region": null,
+   "location": null,
+   "server": "nginx"
+  },
+  {
+   "name": "wb_snap_artex_io_domain_20221225154756",
+   "url": "https://web.archive.org/web/20221225154756id_/https://artex.io/_nuxt/52e3ae8.js",
+   "status": 200,
+   "bytes": 4176,
+   "sha256": "9db7f0db017f592ac6dd68cf16e69e23da96bed73fe8b71338bf397552dba6c4",
+   "content_type": "application/javascript; charset=UTF-8",
+   "error": null,
+   "hits": {
+    "len": 4176,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://web.archive.org/web/20221225154756id_/https://artex.io/_nuxt/52e3ae8.js",
+   "region": null,
+   "location": null,
+   "server": "nginx"
+  },
+  {
+   "name": "wb_snap_artex_io_domain_20230310140251",
+   "url": "https://web.archive.org/web/20230310140251id_/https://artex.io/_nuxt/5f8f1c3.js",
+   "status": 200,
+   "bytes": 3966,
+   "sha256": "45984cce4ad3aa7c8fa3c60c26f4bd6614902ad00345c3be259f7081d905f17b",
+   "content_type": "application/javascript; charset=UTF-8",
+   "error": null,
+   "hits": {
+    "len": 3966,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://web.archive.org/web/20230310140251id_/https://artex.io/_nuxt/5f8f1c3.js",
+   "region": null,
+   "location": null,
+   "server": "nginx"
+  },
+  {
+   "name": "wb_snap_artex_io_domain_20221225154806",
+   "url": "https://web.archive.org/web/20221225154806id_/https://artex.io/_nuxt/6428a90.js",
+   "status": 200,
+   "bytes": 249958,
+   "sha256": "5564a5cc5e0ce8fe3a87ccf816084ca6249e6b856190976156cc10dae897aa33",
+   "content_type": "application/javascript; charset=UTF-8",
+   "error": null,
+   "hits": {
+    "len": 249913,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://web.archive.org/web/20221225154806id_/https://artex.io/_nuxt/6428a90.js",
+   "region": null,
+   "location": null,
+   "server": "nginx"
+  },
+  {
+   "name": "wb_snap_artex_io_domain_20230310140240",
+   "url": "https://web.archive.org/web/20230310140240id_/https://artex.io/_nuxt/8549778.js",
+   "status": 200,
+   "bytes": 403301,
+   "sha256": "ceb449d4c5979d0240a267e0e97586c17823de97ea8e83fcee1e4bf167093955",
+   "content_type": "application/javascript; charset=UTF-8",
+   "error": null,
+   "hits": {
+    "len": 403301,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://web.archive.org/web/20230310140240id_/https://artex.io/_nuxt/8549778.js",
+   "region": null,
+   "location": null,
+   "server": "nginx"
+  },
+  {
+   "name": "wb_snap_artex_io_domain_20221225154754",
+   "url": "https://web.archive.org/web/20221225154754id_/https://artex.io/_nuxt/90860a1.js",
+   "status": 200,
+   "bytes": 1646666,
+   "sha256": "6c091fe374a6370337582dd99f037f01f724aaead7698e3d1b955d859bf6e3e9",
+   "content_type": "application/javascript; charset=UTF-8",
+   "error": null,
+   "hits": {
+    "len": 1642562,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://web.archive.org/web/20221225154754id_/https://artex.io/_nuxt/90860a1.js",
+   "region": null,
+   "location": null,
+   "server": "nginx"
+  },
+  {
+   "name": "wb_snap_artex_io_domain_20220125020303",
+   "url": "https://web.archive.org/web/20220125020303id_/https://artex.io/_nuxt/9ce091b.js",
+   "status": 200,
+   "bytes": 3070,
+   "sha256": "bd7194efdf5faa2f36f967ab533c8b2a8ea94973c005c10e5ae494d94bbde36e",
+   "content_type": "application/javascript; charset=UTF-8",
+   "error": null,
+   "hits": {
+    "len": 3070,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://web.archive.org/web/20220125020303id_/https://artex.io/_nuxt/9ce091b.js",
+   "region": null,
+   "location": null,
+   "server": "nginx"
+  },
+  {
+   "name": "wb_snap_artex_io_domain_20221225154800",
+   "url": "https://web.archive.org/web/20221225154800id_/https://artex.io/_nuxt/fc52b34.js",
+   "status": 200,
+   "bytes": 415047,
+   "sha256": "9d43b827b3e3494a7fd3034278c0b3ce5ce07f0284587e7b01353ef830f9be6a",
+   "content_type": "application/javascript; charset=UTF-8",
+   "error": null,
+   "hits": {
+    "len": 415047,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://web.archive.org/web/20221225154800id_/https://artex.io/_nuxt/fc52b34.js",
+   "region": null,
+   "location": null,
+   "server": "nginx"
+  },
+  {
+   "name": "wb_snap_artex_io_domain_20221016010250",
+   "url": "https://web.archive.org/web/20221016010250id_/https://artex.io/share_meta_visual.jpg",
+   "status": 200,
+   "bytes": 460567,
+   "sha256": "db9a4b12f82bb38c090df8766275783129d55417a84826a02060f2fb3cf04f7e",
+   "content_type": "image/jpeg",
+   "error": null,
+   "hits": {
+    "len": 434828,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://web.archive.org/web/20221016010250id_/https://artex.io/share_meta_visual.jpg",
+   "region": null,
+   "location": null,
+   "server": "nginx"
+  },
+  {
+   "name": "wb_snap_artex_io_domain_20221225154748",
+   "url": "https://web.archive.org/web/20221225154748id_/https://artex.io/sitemap.xml",
+   "status": 200,
+   "bytes": 5754,
+   "sha256": "d8be732bc3cb3003439d33d57ebbf36f296338929aee047b0daccbd375b93a3b",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "hits": {
+    "len": 5754,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://web.archive.org/web/20221225154748id_/https://artex.io/sitemap.xml",
+   "region": null,
+   "location": null,
+   "server": "nginx"
+  },
+  {
+   "name": "wb_cdx_prefix_www_artex_io",
+   "url": "http://web.archive.org/cdx/search/cdx",
+   "status": 200,
+   "bytes": 4524,
+   "sha256": "94724938b2a2ff3834f019ea3696f80312f47d8498f14e1e58a04b069cb4bc7a",
+   "content_type": "application/json",
+   "error": null,
+   "hits": {
+    "len": 4524,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "http://web.archive.org/cdx/search/cdx?url=www.artex.io&matchType=prefix&output=json&limit=1000&collapse=urlkey",
+   "region": null,
+   "location": null,
+   "server": "nginx",
+   "parsed": {
+    "rows": 28,
+    "header": [
+     "urlkey",
+     "timestamp",
+     "original",
+     "mimetype",
+     "statuscode",
+     "digest",
+     "length"
+    ],
+    "sample": [
+     [
+      "io,artex)/",
+      "20190323085801",
+      "http://artex.io:80/",
+      "text/plain",
+      "302",
+      "3I42H3S6NNFQ2MSVX7XZKYAYSCX5QBYJ",
+      "166"
+     ],
+     [
+      "io,artex)/&quot;,&quot;followupbuttonenabled&quot;:true,&quot;tierlabel&quot;:&quot;in",
+      "20230521002259",
+      "https://www.artex.io/&quot;,&quot;followUpButtonEnabled&quot;:true,&quot;tierLabel&quot;:&quot;In",
+      "text/html",
+      "200",
+      "TIZ4FJ6L64YV6RLYUVKBD7SWYP5AVNIW",
+      "2803"
+     ],
+     [
+      "io,artex)/_nuxt/3799706.js",
+      "20221013220709",
+      "https://www.artex.io/_nuxt/3799706.js",
+      "application/javascript",
+      "200",
+      "WBEXPFYOGEAOPDJFCZOTEUTEEJ6H5BRF",
+      "86266"
+     ],
+     [
+      "io,artex)/_nuxt/4454014.js",
+      "20230118073724",
+      "https://www.artex.io/_nuxt/4454014.js",
+      "application/javascript",
+      "200",
+      "P5WTE46BSSJMZ65NHQR762NNZ2FI3QTI",
+      "2224"
+     ],
+     [
+      "io,artex)/_nuxt/4bc594a.js",
+      "20230419213719",
+      "https://www.artex.io/_nuxt/4bc594a.js",
+      "application/javascript",
+      "200",
+      "AGG5HYZWBCYIY5QL2AF3YC5GHVPUNDVC",
+      "2227"
+     ]
+    ],
+    "snapshots_fetched": 11
+   }
+  },
+  {
+   "name": "wb_snap_www_artex_io_20220218175523",
+   "url": "https://web.archive.org/web/20220218175523id_/https://artex.io/_nuxt/4d75708.js",
+   "status": 200,
+   "bytes": 137680,
+   "sha256": "48312c8b2acca962a180e22aeb055cf29a89b9adc92e8f70e6edd649e95cd941",
+   "content_type": "application/javascript; charset=UTF-8",
+   "error": null,
+   "hits": {
+    "len": 137680,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://web.archive.org/web/20220218175523id_/https://artex.io/_nuxt/4d75708.js",
+   "region": null,
+   "location": null,
+   "server": "nginx"
+  },
+  {
+   "name": "wb_snap_www_artex_io_20230310140155",
+   "url": "https://web.archive.org/web/20230310140155id_/https://artex.io/_nuxt/5194708.js",
+   "status": 200,
+   "bytes": 136283,
+   "sha256": "2a802a737b5f38d355fc3d94d7b1fb9758e160c81d3d8752d0af8468ef73ec01",
+   "content_type": "application/javascript; charset=UTF-8",
+   "error": null,
+   "hits": {
+    "len": 136283,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://web.archive.org/web/20230310140155id_/https://artex.io/_nuxt/5194708.js",
+   "region": null,
+   "location": null,
+   "server": "nginx"
+  },
+  {
+   "name": "wb_snap_www_artex_io_20221225154756",
+   "url": "https://web.archive.org/web/20221225154756id_/https://artex.io/_nuxt/52e3ae8.js",
+   "status": 200,
+   "bytes": 4176,
+   "sha256": "9db7f0db017f592ac6dd68cf16e69e23da96bed73fe8b71338bf397552dba6c4",
+   "content_type": "application/javascript; charset=UTF-8",
+   "error": null,
+   "hits": {
+    "len": 4176,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://web.archive.org/web/20221225154756id_/https://artex.io/_nuxt/52e3ae8.js",
+   "region": null,
+   "location": null,
+   "server": "nginx"
+  },
+  {
+   "name": "wb_snap_www_artex_io_20230310140251",
+   "url": "https://web.archive.org/web/20230310140251id_/https://artex.io/_nuxt/5f8f1c3.js",
+   "status": 200,
+   "bytes": 3966,
+   "sha256": "45984cce4ad3aa7c8fa3c60c26f4bd6614902ad00345c3be259f7081d905f17b",
+   "content_type": "application/javascript; charset=UTF-8",
+   "error": null,
+   "hits": {
+    "len": 3966,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://web.archive.org/web/20230310140251id_/https://artex.io/_nuxt/5f8f1c3.js",
+   "region": null,
+   "location": null,
+   "server": "nginx"
+  },
+  {
+   "name": "wb_snap_www_artex_io_20221225154806",
+   "url": "https://web.archive.org/web/20221225154806id_/https://artex.io/_nuxt/6428a90.js",
+   "status": 200,
+   "bytes": 249958,
+   "sha256": "5564a5cc5e0ce8fe3a87ccf816084ca6249e6b856190976156cc10dae897aa33",
+   "content_type": "application/javascript; charset=UTF-8",
+   "error": null,
+   "hits": {
+    "len": 249913,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://web.archive.org/web/20221225154806id_/https://artex.io/_nuxt/6428a90.js",
+   "region": null,
+   "location": null,
+   "server": "nginx"
+  },
+  {
+   "name": "wb_snap_www_artex_io_20230310140240",
+   "url": "https://web.archive.org/web/20230310140240id_/https://artex.io/_nuxt/8549778.js",
+   "status": 200,
+   "bytes": 403301,
+   "sha256": "ceb449d4c5979d0240a267e0e97586c17823de97ea8e83fcee1e4bf167093955",
+   "content_type": "application/javascript; charset=UTF-8",
+   "error": null,
+   "hits": {
+    "len": 403301,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://web.archive.org/web/20230310140240id_/https://artex.io/_nuxt/8549778.js",
+   "region": null,
+   "location": null,
+   "server": "nginx"
+  },
+  {
+   "name": "wb_snap_www_artex_io_20221225154754",
+   "url": "https://web.archive.org/web/20221225154754id_/https://artex.io/_nuxt/90860a1.js",
+   "status": 200,
+   "bytes": 1646666,
+   "sha256": "6c091fe374a6370337582dd99f037f01f724aaead7698e3d1b955d859bf6e3e9",
+   "content_type": "application/javascript; charset=UTF-8",
+   "error": null,
+   "hits": {
+    "len": 1642562,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://web.archive.org/web/20221225154754id_/https://artex.io/_nuxt/90860a1.js",
+   "region": null,
+   "location": null,
+   "server": "nginx"
+  },
+  {
+   "name": "wb_snap_www_artex_io_20220125020303",
+   "url": "https://web.archive.org/web/20220125020303id_/https://artex.io/_nuxt/9ce091b.js",
+   "status": 200,
+   "bytes": 3070,
+   "sha256": "bd7194efdf5faa2f36f967ab533c8b2a8ea94973c005c10e5ae494d94bbde36e",
+   "content_type": "application/javascript; charset=UTF-8",
+   "error": null,
+   "hits": {
+    "len": 3070,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://web.archive.org/web/20220125020303id_/https://artex.io/_nuxt/9ce091b.js",
+   "region": null,
+   "location": null,
+   "server": "nginx"
+  },
+  {
+   "name": "wb_snap_www_artex_io_20221225154800",
+   "url": "https://web.archive.org/web/20221225154800id_/https://artex.io/_nuxt/fc52b34.js",
+   "status": 200,
+   "bytes": 415047,
+   "sha256": "9d43b827b3e3494a7fd3034278c0b3ce5ce07f0284587e7b01353ef830f9be6a",
+   "content_type": "application/javascript; charset=UTF-8",
+   "error": null,
+   "hits": {
+    "len": 415047,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://web.archive.org/web/20221225154800id_/https://artex.io/_nuxt/fc52b34.js",
+   "region": null,
+   "location": null,
+   "server": "nginx"
+  },
+  {
+   "name": "wb_snap_www_artex_io_20221016010250",
+   "url": "https://web.archive.org/web/20221016010250id_/https://artex.io/share_meta_visual.jpg",
+   "status": 200,
+   "bytes": 460567,
+   "sha256": "db9a4b12f82bb38c090df8766275783129d55417a84826a02060f2fb3cf04f7e",
+   "content_type": "image/jpeg",
+   "error": null,
+   "hits": {
+    "len": 434828,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://web.archive.org/web/20221016010250id_/https://artex.io/share_meta_visual.jpg",
+   "region": null,
+   "location": null,
+   "server": "nginx"
+  },
+  {
+   "name": "wb_snap_www_artex_io_20221225154748",
+   "url": "https://web.archive.org/web/20221225154748id_/https://artex.io/sitemap.xml",
+   "status": 200,
+   "bytes": 5754,
+   "sha256": "d8be732bc3cb3003439d33d57ebbf36f296338929aee047b0daccbd375b93a3b",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "hits": {
+    "len": 5754,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://web.archive.org/web/20221225154748id_/https://artex.io/sitemap.xml",
+   "region": null,
+   "location": null,
+   "server": "nginx"
+  },
+  {
+   "name": "wb_exact_github_oracle_signer_yml",
+   "url": "http://web.archive.org/cdx/search/cdx",
+   "status": 200,
+   "bytes": 3,
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "content_type": "application/json",
+   "error": null,
+   "hits": {
+    "len": 3,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "http://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fgithub.com%2Fartex%2Foracle-signer%2Fblob%2Fmain%2F.github%2Fworkflows%2Foracle-signer.yml&output=json&limit=200",
+   "region": null,
+   "location": null,
+   "server": "nginx",
+   "parsed": {
+    "rows": 0,
+    "sample": []
+   }
+  },
+  {
+   "name": "wb_exact_github_deploy_yml",
+   "url": "http://web.archive.org/cdx/search/cdx",
+   "status": 200,
+   "bytes": 3,
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "content_type": "application/json",
+   "error": null,
+   "hits": {
+    "len": 3,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "http://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fgithub.com%2Fartex%2Foracle-signer%2Fblob%2Fmain%2F.github%2Fworkflows%2Fdeploy.yml&output=json&limit=200",
+   "region": null,
+   "location": null,
+   "server": "nginx",
+   "parsed": {
+    "rows": 0,
+    "sample": []
+   }
+  },
+  {
+   "name": "wb_exact_github_release_yml",
+   "url": "http://web.archive.org/cdx/search/cdx",
+   "status": 200,
+   "bytes": 3,
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "content_type": "application/json",
+   "error": null,
+   "hits": {
+    "len": 3,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "http://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fgithub.com%2Fartex%2Foracle-signer%2Fblob%2Fmain%2F.github%2Fworkflows%2Frelease.yml&output=json&limit=200",
+   "region": null,
+   "location": null,
+   "server": "nginx",
+   "parsed": {
+    "rows": 0,
+    "sample": []
+   }
+  },
+  {
+   "name": "wb_exact_github_production_yml",
+   "url": "http://web.archive.org/cdx/search/cdx",
+   "status": 200,
+   "bytes": 3,
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "content_type": "application/json",
+   "error": null,
+   "hits": {
+    "len": 3,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "http://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fgithub.com%2Fartex%2Foracle-signer%2Fblob%2Fmain%2F.github%2Fworkflows%2Fproduction.yml&output=json&limit=200",
+   "region": null,
+   "location": null,
+   "server": "nginx",
+   "parsed": {
+    "rows": 0,
+    "sample": []
+   }
+  },
+  {
+   "name": "wb_exact_raw_oracle_signer_yml",
+   "url": "http://web.archive.org/cdx/search/cdx",
+   "status": 200,
+   "bytes": 3,
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "content_type": "application/json",
+   "error": null,
+   "hits": {
+    "len": 3,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "http://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fraw.githubusercontent.com%2Fartex%2Foracle-signer%2Fmain%2F.github%2Fworkflows%2Foracle-signer.yml&output=json&limit=200",
+   "region": null,
+   "location": null,
+   "server": "nginx",
+   "parsed": {
+    "rows": 0,
+    "sample": []
+   }
+  },
+  {
+   "name": "wb_exact_raw_deploy_yml",
+   "url": "http://web.archive.org/cdx/search/cdx",
+   "status": 200,
+   "bytes": 3,
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "content_type": "application/json",
+   "error": null,
+   "hits": {
+    "len": 3,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "http://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fraw.githubusercontent.com%2Fartex%2Foracle-signer%2Fmain%2F.github%2Fworkflows%2Fdeploy.yml&output=json&limit=200",
+   "region": null,
+   "location": null,
+   "server": "nginx",
+   "parsed": {
+    "rows": 0,
+    "sample": []
+   }
+  },
+  {
+   "name": "wb_exact_raw_release_yml",
+   "url": "http://web.archive.org/cdx/search/cdx",
+   "status": 200,
+   "bytes": 3,
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "content_type": "application/json",
+   "error": null,
+   "hits": {
+    "len": 3,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "http://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fraw.githubusercontent.com%2Fartex%2Foracle-signer%2Fmain%2F.github%2Fworkflows%2Frelease.yml&output=json&limit=200",
+   "region": null,
+   "location": null,
+   "server": "nginx",
+   "parsed": {
+    "rows": 0,
+    "sample": []
+   }
+  },
+  {
+   "name": "wb_exact_raw_production_yml",
+   "url": "http://web.archive.org/cdx/search/cdx",
+   "status": 200,
+   "bytes": 3,
+   "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+   "content_type": "application/json",
+   "error": null,
+   "hits": {
+    "len": 3,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "http://web.archive.org/cdx/search/cdx?url=https%3A%2F%2Fraw.githubusercontent.com%2Fartex%2Foracle-signer%2Fmain%2F.github%2Fworkflows%2Fproduction.yml&output=json&limit=200",
+   "region": null,
+   "location": null,
+   "server": "nginx",
+   "parsed": {
+    "rows": 0,
+    "sample": []
+   }
+  },
+  {
+   "name": "wb_avail_artex_io",
+   "url": "https://archive.org/wayback/available",
+   "status": 200,
+   "bytes": 197,
+   "sha256": "7685a12e967865405f1952807859bc6a48436dac7b66821546585b099f84ffe1",
+   "content_type": "application/json",
+   "error": null,
+   "hits": {
+    "len": 197,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://archive.org/wayback/available?url=artex.io",
+   "region": null,
+   "location": null,
+   "server": "nginx/1.26.3",
+   "parsed": {
+    "url": "artex.io",
+    "archived_snapshots": {
+     "closest": {
+      "status": "200",
+      "available": true,
+      "url": "http://web.archive.org/web/20230419214437/https://www.artex.io/",
+      "timestamp": "20230419214437"
+     }
+    }
+   }
+  },
+  {
+   "name": "wb_avail_www_artex_io",
+   "url": "https://archive.org/wayback/available",
+   "status": 200,
+   "bytes": 201,
+   "sha256": "2da91fcdcdcd7b5db9355f68ab2ffc7d3639123ddc7706bce85d018199af8c56",
+   "content_type": "application/json",
+   "error": null,
+   "hits": {
+    "len": 201,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://archive.org/wayback/available?url=www.artex.io",
+   "region": null,
+   "location": null,
+   "server": "nginx/1.26.3",
+   "parsed": {
+    "url": "www.artex.io",
+    "archived_snapshots": {
+     "closest": {
+      "status": "200",
+      "available": true,
+      "url": "http://web.archive.org/web/20230419214437/https://www.artex.io/",
+      "timestamp": "20230419214437"
+     }
+    }
+   }
+  },
+  {
+   "name": "wb_avail_api_artex_io",
+   "url": "https://archive.org/wayback/available",
+   "status": 200,
+   "bytes": 49,
+   "sha256": "73b5bafa7c36e229b1a7b7260d4ee19ce244c6c936a502162160fdc2a7a3c79e",
+   "content_type": "application/json",
+   "error": null,
+   "hits": {
+    "len": 49,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://archive.org/wayback/available?url=api.artex.io",
+   "region": null,
+   "location": null,
+   "server": "nginx/1.26.3",
+   "parsed": {
+    "url": "api.artex.io",
+    "archived_snapshots": {}
+   }
+  },
+  {
+   "name": "wb_avail_oracle-signer_artex_io",
+   "url": "https://archive.org/wayback/available",
+   "status": 200,
+   "bytes": 59,
+   "sha256": "41ae06638a52a0eae35c85bcd31e2fd72aafb5000e605d928840786d5d7067ca",
+   "content_type": "application/json",
+   "error": null,
+   "hits": {
+    "len": 59,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://archive.org/wayback/available?url=oracle-signer.artex.io",
+   "region": null,
+   "location": null,
+   "server": "nginx/1.26.3",
+   "parsed": {
+    "url": "oracle-signer.artex.io",
+    "archived_snapshots": {}
+   }
+  },
+  {
+   "name": "wb_avail_signer_artex_io",
+   "url": "https://archive.org/wayback/available",
+   "status": 200,
+   "bytes": 52,
+   "sha256": "0fdd593742ca8786ca811acc8794f8ba64c90998d5a24a0b67f376a8f5374559",
+   "content_type": "application/json",
+   "error": null,
+   "hits": {
+    "len": 52,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://archive.org/wayback/available?url=signer.artex.io",
+   "region": null,
+   "location": null,
+   "server": "nginx/1.26.3",
+   "parsed": {
+    "url": "signer.artex.io",
+    "archived_snapshots": {}
+   }
+  },
+  {
+   "name": "swh_origin_get_artex_oracle_signer",
+   "url": "https://archive.softwareheritage.org/api/1/origin/https://github.com/artex/oracle-signer/get/",
+   "status": 404,
+   "bytes": 104,
+   "error": null,
+   "hits": {
+    "len": 104,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "parsed": {
+    "exception": "NotFoundExc",
+    "reason": "Origin with url https://github.com/artex/oracle-signer not found!"
+   }
+  },
+  {
+   "name": "swh_origin_get_artex_io_oracle_signer",
+   "url": "https://archive.softwareheritage.org/api/1/origin/https://github.com/artex-io/oracle-signer/get/",
+   "status": 404,
+   "bytes": 107,
+   "error": null,
+   "hits": {
+    "len": 107,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "parsed": {
+    "exception": "NotFoundExc",
+    "reason": "Origin with url https://github.com/artex-io/oracle-signer not found!"
+   }
+  },
+  {
+   "name": "swh_origin_get_artex_oracle_signer_git",
+   "url": "https://archive.softwareheritage.org/api/1/origin/https://github.com/artex/oracle-signer.git/get/",
+   "status": 404,
+   "bytes": 108,
+   "error": null,
+   "hits": {
+    "len": 108,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "parsed": {
+    "exception": "NotFoundExc",
+    "reason": "Origin with url https://github.com/artex/oracle-signer.git not found!"
+   }
+  },
+  {
+   "name": "swh_origin_get_artex_io",
+   "url": "https://archive.softwareheritage.org/api/1/origin/https://artex.io/get/",
+   "status": 404,
+   "bytes": 82,
+   "error": null,
+   "hits": {
+    "len": 82,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "parsed": {
+    "exception": "NotFoundExc",
+    "reason": "Origin with url https://artex.io not found!"
+   }
+  },
+  {
+   "name": "swh_origin_get_www_artex_io",
+   "url": "https://archive.softwareheritage.org/api/1/origin/https://www.artex.io/get/",
+   "status": 404,
+   "bytes": 86,
+   "error": null,
+   "hits": {
+    "len": 86,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "parsed": {
+    "exception": "NotFoundExc",
+    "reason": "Origin with url https://www.artex.io not found!"
+   }
+  },
+  {
+   "name": "swh_origin_search_oracle_signer",
+   "url": "https://archive.softwareheritage.org/api/1/origin/search/oracle-signer/?limit=50",
+   "status": 200,
+   "bytes": 1046,
+   "error": null,
+   "hits": {
+    "len": 1046,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "parsed": [
+    {
+     "url": "https://github.com/farcoin-protocol/oracle-signer",
+     "visit_types": [
+      "git"
+     ],
+     "has_visits": false,
+     "nb_visits": 0,
+     "snapshot_id": null,
+     "last_visit_date": null,
+     "last_eventful_visit_date": null,
+     "origin_visits_url": "https://archive.softwareheritage.org/api/1/origin/https://github.com/farcoin-protocol/oracle-signer/visits/",
+     "metadata_authorities_url": "https://archive.softwareheritage.org/api/1/raw-extrinsic-metadata/swhid/swh:1:ori:907f27a0674c858810dbb74b52501ca6bf11cfda/authorities/"
+    },
+    {
+     "url": "https://gitlab.com/envelop/oracle/signer.git",
+     "visit_types": [
+      "git"
+     ],
+     "has_visits": true,
+     "nb_visits": 2,
+     "snapshot_id": "46be23dc984617156577d548ece4eb565a9c3f64",
+     "last_visit_date": "2025-01-13T09:08:53.280303Z",
+     "last_eventful_visit_date": "2025-01-13T09:08:53.280303Z",
+     "origin_visits_url": "https://archive.softwareheritage.org/api/1/origin/https://gitlab.com/envelop/oracle/signer.git/visits/",
+     "metadata_authorities_url": "https://archive.softwareheritage.org/api/1/raw-extrinsic-metadata/swhid/swh:1:ori:cd02f759f0b70aaa80ab77ad26e4f4e4e7eb5e6f/authorities/"
+    }
+   ]
+  },
+  {
+   "name": "swh_origin_search_artex",
+   "url": "https://archive.softwareheritage.org/api/1/origin/search/artex/?limit=50",
+   "status": 200,
+   "bytes": 27375,
+   "error": null,
+   "hits": {
+    "len": 27375,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "parsed": [
+    {
+     "url": "https://github.com/ArtexCoder/weather-react-application",
+     "visit_types": [
+      "git"
+     ],
+     "has_visits": true,
+     "nb_visits": 1,
+     "snapshot_id": "004d03a9bbb163c610ce2b29c83dcbe6749602b6",
+     "last_visit_date": "2023-07-08T22:38:36.197658+00:00",
+     "last_eventful_visit_date": "2023-07-08T22:38:36.197658Z",
+     "origin_visits_url": "https://archive.softwareheritage.org/api/1/origin/https://github.com/ArtexCoder/weather-react-application/visits/",
+     "metadata_authorities_url": "https://archive.softwareheritage.org/api/1/raw-extrinsic-metadata/swhid/swh:1:ori:00279caf1060f2654dbc632e5eec1e5f6dbcc485/authorities/"
+    },
+    {
+     "url": "https://github.com/markzhong88/ARText",
+     "visit_types": [
+      "git"
+     ],
+     "has_visits": true,
+     "nb_visits": 2,
+     "snapshot_id": "eff791173eba450d107f83a10309adacbacdceb0",
+     "last_visit_date": "2024-06-21T14:10:29.759000+00:00",
+     "last_eventful_visit_date": "2021-06-23T07:09:49.622675Z",
+     "origin_visits_url": "https://archive.softwareheritage.org/api/1/origin/https://github.com/markzhong88/ARText/visits/",
+     "metadata_authorities_url": "https://archive.softwareheritage.org/api/1/raw-extrinsic-metadata/swhid/swh:1:ori:004ad5212c4ab03e1bab66a61afdfffa9cfcca3f/authorities/"
+    },
+    {
+     "url": "https://github.com/ArtexRBLX/SylonXgui",
+     "visit_types": [
+      "git"
+     ],
+     "has_visits": true,
+     "nb_visits": 1,
+     "snapshot_id": "40b228061c89c9eea42d50c3c8b1aa8d6afaa12c",
+     "last_visit_date": "2025-03-18T00:58:34.853329+00:00",
+     "last_eventful_visit_date": "2025-03-18T00:58:34.853329Z",
+     "origin_visits_url": "https://archive.softwareheritage.org/api/1/origin/https://github.com/ArtexRBLX/SylonXgui/visits/",
+     "metadata_authorities_url": "https://archive.softwareheritage.org/api/1/raw-extrinsic-metadata/swhid/swh:1:ori:0071e426f99bce24c63fec6c313d95d7b72d3133/authorities/"
+    },
+    {
+     "url": "https://pkg.go.dev/github.com/artexis10/endstate/go-engine",
+     "visit_types": [
+      "golang"
+     ],
+     "has_visits": true,
+     "nb_visits": 5,
+     "snapshot_id": "4a8b441e5ae4f4b76433bc19e95108ac1e2ec6c1",
+     "last_visit_date": "2026-11-25T09:59:31.103734Z",
+     "last_eventful_visit_date": "2026-11-25T09:59:31.103734Z",
+     "origin_visits_url": "https://archive.softwareheritage.org/api/1/origin/https://pkg.go.dev/github.com/artexis10/endstate/go-engine/visits/",
+     "metadata_authorities_url": "https://archive.softwareheritage.org/api/1/raw-extrinsic-metadata/swhid/swh:1:ori:007e67a5075fdcca6c207cddd6c1cb74d03df3ba/authorities/"
+    },
+    {
+     "url": "https://github.com/PauloMarquesG/ecomerce-artexotics-java",
+     "visit_types": [
+      "git"
+     ],
+     "has_visits": true,
+     "nb_visits": 1,
+     "snapshot_id": "1a1ed6a83ce31b52751f6f7b55add4db1f7ef8b1",
+     "last_visit_date": "2026-01-22T23:44:19.585428+00:00",
+     "last_eventful_visit_date": "2026-01-22T23:44:19.585428+00:00",
+     "origin_visits_url": "https://archive.softwareheritage.org/api/1/origin/https://github.com/PauloMarquesG/ecomerce-artexotics-java/visits/",
+     "metadata_authorities_url": "https://archive.softwareheritage.org/api/1/raw-extrinsic-metadata/swhid/swh:1:ori:008577c42a8ea200a8c7485a8caeda2bae299f97/authorities/"
+    },
+    {
+     "url": "https://atomgit.com/DracoUnion2/artex-pyqt",
+     "visit_types": [
+      "git"
+     ],
+     "has_visits": true,
+     "nb_visits": 1,
+     "snapshot_id": "01a287c79c6f7744d324d937635d27063a877ec9",
+     "last_visit_date": "2026-12-07T17:33:58.407540+00:00",
+     "last_eventful_visit_date": "2026-12-07T17:33:58.40754Z",
+     "origin_visits_url": "https://archive.softwareheritage.org/api/1/origin/https://atomgit.com/DracoUnion2/artex-pyqt/visits/",
+     "metadata_authorities_url": "https://archive.softwareheritage.org/api/1/raw-extrinsic-metadata/swhid/swh:1:ori:00ca74238ad6ff1477ad03c43842cdf81cd84992/authorities/"
+    },
+    {
+     "url": "https://github.com/SavchikN/artExploreApp",
+     "visit_types": [
+      "git"
+     ],
+     "has_visits": true,
+     "nb_visits": 1,
+     "snapshot_id": "c84179bef7a0baf0467cfa6333b301c15535ccce",
+     "last_visit_date": "2025-12-31T11:19:42.945707+00:00",
+     "last_eventful_visit_date": "2025-12-31T11:19:42.945707+00:00",
+     "origin_visits_url": "https://archive.softwareheritage.org/api/1/origin/https://github.com/SavchikN/artExploreApp/visits/",
+     "metadata_authorities_url": "https://archive.softwareheritage.org/api/1/raw-extrinsic-metadata/swhid/swh:1:ori:010be00de1bf39f0ba956b4e5561a8ed046a5a97/authorities/"
+    },
+    {
+     "url": "https://github.com/artex29/Learning-App-M5",
+     "visit_types": [
+      "git"
+     ],
+     "has_visits": true,
+     "nb_visits": 1,
+     "snapshot_id": "30289da0fbe8dda929aedebbbb4daa53253fab08",
+     "last_visit_date": "2023-11-30T15:16:44.688608+00:00",
+     "last_eventful_visit_date": "2023-11-30T15:16:44.688608+00:00",
+     "origin_visits_url": "https://archive.softwareheritage.org/api/1/origin/https://github.com/artex29/Learning-App-M5/visits/",
+     "metadata_authorities_url": "https://archive.softwareheritage.org/api/1/raw-extrinsic-metadata/swhid/swh:1:ori:01215b8a95f79ee81591afff9d957b278a162a22/authorities/"
+    },
+    {
+     "url": "https://github.com/jluo117/ARTextBook3.0",
+     "visit_types": [
+      "git"
+     ],
+     "has_visits": true,
+     "nb_visits": 2,
+     "snapshot_id": "b7fe6a677cfee9dd802505636b87fd2d512c1f55",
+     "last_visit_date": "2024-06-27T14:09:26.223944+00:00",
+     "last_eventful_visit_date": "2020-07-22T03:40:29.127272Z",
+     "origin_visits_url": "https://archive.softwareheritage.org/api/1/origin/https://github.com/jluo117/ARTextBook3.0/visits/",
+     "metadata_authorities_url": "https://archive.softwareheritage.org/api/1/raw-extrinsic-metadata/swhid/swh:1:ori:0128bca96ccf4c3b661696cd38021d8a064df5ff/authorities/"
+    },
+    {
+     "url": "https://atomgit.com/gh_mirrors/arte/ARTEX",
+     "visit_types": [
+      "git"
+     ],
+     "has_visits": true,
+     "nb_visits": 1,
+     "snapshot_id": "fd47deea9e1ace590347cad0b764a9330349d444",
+     "last_visit_date": "2026-12-07T17:34:35.293039+00:00",
+     "last_eventful_visit_date": "2026-12-07T17:34:35.293039Z",
+     "origin_visits_url": "https://archive.softwareheritage.org/api/1/origin/https://atomgit.com/gh_mirrors/arte/ARTEX/visits/",
+     "metadata_authorities_url": "https://archive.softwareheritage.org/api/1/raw-extrinsic-metadata/swhid/swh:1:ori:0135483754ee7a234c176223594ce8899556fc6f/authorities/"
+    },
+    {
+     "url": "https://github.com/fbedirhan/artexhibition",
+     "visit_types": [
+      "git"
+     ],
+     "has_visits": true,
+     "nb_visits": 1,
+     "snapshot_id": "7d38267863138c4d5d45beddd199f5368d851193",
+     "last_visit_date": "2025-05-07T02:08:01.603919+00:00",
+     "last_eventful_visit_date": "2025-05-07T02:08:01.603919Z",
+     "origin_visits_url": "https://archive.softwareheritage.org/api/1/origin/https://github.com/fbedirhan/artexhibition/visits/",
+     "metadata_authorities_url": "https://archive.softwareheritage.org/api/1/raw-extrinsic-metadata/swhid/swh:1:ori:0135a7111e50f6acb884bda7e38b8c5b7c53da16/authorities/"
+    },
+    {
+     "url": "https://github.com/htn3d/arText",
+     "visit_types": [],
+     "has_visits": false,
+     "nb_visits": 0,
+     "snapshot_id": null,
+     "last_visit_date": null,
+     "last_eventful_visit_date": null,
+     "origin_visits_url": "https://archive.softwareheritage.org/api/1/origin/https://github.com/htn3d/arText/visits/",
+     "metadata_authorities_url": "https://archive.softwareheritage.org/api/1/raw-extrinsic-metadata/swhid/swh:1:ori:016708e3e94ff512928f1b5d094f348122093865/authorities/"
+    },
+    {
+     "url": "https://github.com/gokipon/ArtExhibition",
+     "visit_types": [
+      "git"
+     ],
+     "has_visits": true,
+     "nb_visits": 1,
+     "snapshot_id": "e3ee73877a078ed156ba3e3f52ce5685bb736f5c",
+     "last_visit_date": "2025-09-24T04:20:33.839064+00:00",
+     "last_eventful_visit_date": "2025-09-24T04:20:33.839064+00:00",
+     "origin_visits_url": "https://archive.softwareheritage.org/api/1/origin/https://github.com/gokipon/ArtExhibition/visits/",
+     "metadata_authorities_url": "https://archive.softwareheritage.org/api/1/raw-extrinsic-metadata/swhid/swh:1:ori:01c798584a463c516c701b22a947eca58bd6d0a3/authorities/"
+    },
+    {
+     "url": "https://github.com/wnduddld0513/ARTEX",
+     "visit_types": [
+      "git"
+     ],
+     "has_visits": true,
+     "nb_visits": 1,
+     "snapshot_id": "a10e9bab4d997aa832e85c3094efa851a72be46e",
+     "last_visit_date": "2026-12-05T16:37:39.822280+00:00",
+     "last_eventful_visit_date": "2026-12-05T16:37:39.82228Z",
+     "origin_visits_url": "https://archive.softwareheritage.org/api/1/origin/https://github.com/wnduddld0513/ARTEX/visits/",
+     "metadata_authorities_url": "https://archive.softwareheritage.org/api/1/raw-extrinsic-metadata/swhid/swh:1:ori:01dda4807e99ce931569cf33bf41e4375656ed86/authorities/"
+    },
+    {
+     "url": "https://github.com/AchodoBismark/artexchange",
+     "visit_types": [
+      "git"
+     ],
+     "has_visits": true,
+     "nb_visits": 1,
+     "snapshot_id": "db3a8f56960a33cd58e635afb94d77f7b04b4f4d",
+     "last_visit_date": "2020-12-18T11:06:22.530439+00:00",
+     "last_eventful_visit_date": "2020-12-18T11:06:22.530439+00:00",
+     "origin_visits_url": "https://archive.softwareheritage.org/api/1/origin/https://github.com/AchodoBismark/artexchange/visits/",
+     "metadata_authorities_url": "https://archive.softwareheritage.org/api/1/raw-extrinsic-metadata/swhid/swh:1:ori:01e9578b2200d28ad6e47cbc7949f26439f92c71/authorities/"
+    },
+    {
+     "url": "https://github.com/keyan1984/ARTEX.bk",
+     "visit_types": [
+      "git"
+     ],
+     "has_visits": true,
+     "nb_visits": 1,
+     "snapshot_id": "a10e9bab4d997aa832e85c3094efa851a72be46e",
+     "last_visit_date": "2026-12-05T15:33:15.592639+00:00",
+     "last_eventful_visit_date": "2026-12-05T15:33:15.592639Z",
+     "origin_visits_url": "https://archive.softwareheritage.org/api/1/origin/https://github.com/keyan1984/ARTEX.bk/visits/",
+     "metadata_authorities_url": "https://archive.softwareheritage.org/api/1/raw-extrinsic-metadata/swhid/swh:1:ori:01f58cf6861401356040ce5a3a9b6c698f4029e2/authorities/"
+    },
+    {
+     "url": "https://github.com/Artexusm/TP3",
+     "visit_types": [
+      "git"
+     ],
+     "has_visits": true,
+     "nb_visits": 1,
+     "snapshot_id": "c91942292f86213e9c4ffa7436b47da7a6b787fa",
+     "last_visit_date": "2025-12-05T19:57:31.244900+00:00",
+     "last_eventful_visit_date": "2025-12-05T19:57:31.2449Z",
+     "origin_visits_url": "https://archive.softwareheritage.org/api/1/origin/https://github.com/Artexusm/TP3/visits/",
+     "metadata_authorities_url": "https://archive.softwareheritage.org/api/1/raw-extrinsic-metadata/swhid/swh:1:ori:022ce8b35d3ed222d9a749896224bba103b49732/authorities/"
+    },
+    {
+     "url": "https://atomgit.com/DracoUnion1/artex-pyqt",
+     "visit_types": [
+      "git"
+     ],
+     "has_visits": true,
+     "nb_visits": 1,
+     "snapshot_id": "01a287c79c6f7744d324d937635d27063a877ec9",
+     "last_visit_date": "2026-12-07T18:33:55.114210+00:00",
+     "last_eventful_visit_date": "2026-12-07T18:33:55.11421Z",
+     "origin_visits_url": "https://archive.softwareheritage.org/api/1/origin/https://atomgit.com/DracoUnion1/artex-pyqt/visits/",
+     "metadata_authorities_url": "https://archive.softwareheritage.org/api/1/raw-extrinsic-metadata/swhid/swh:1:ori:0236fb18d38b4b34d1881a0596d86bf504ceae27/authorities/"
+    },
+    {
+     "url": "https://github.com/sylr/artex-graphql-schemas",
+     "visit_types": [
+      "git"
+     ],
+     "has_visits": false,
+     "nb_visits": 0,
+     "snapshot_id": null,
+     "last_visit_date": null,
+     "last_eventful_visit_date": null,
+     "origin_visits_url": "https://archive.softwareheritage.org/api/1/origin/https://github.com/sylr/artex-graphql-schemas/visits/",
+     "metadata_authorities_url": "https://archive.softwareheritage.org/api/1/raw-extrinsic-metadata/swhid/swh:1:ori:0291f7abcca19af07646c13857e30c33606c253d/authorities/"
+    },
+    {
+     "url": "https://github.com/zestlark/artex",
+     "visit_types": [
+      "git"
+     ],
+     "has_visits": true,
+     "nb_visits": 1,
+     "snapshot_id": "a5e1607582945bff0d574fa0c4c69aef55564c59",
+     "last_visit_date": "2025-11-07T18:49:40.001267+00:00",
+     "last_eventful_visit_date": "2025-11-07T18:49:40.001267+00:00",
+     "origin_visits_url": "https://archive.softwareheritage.org/api/1/origin/https://github.com/zestlark/artex/visits/",
+     "metadata_authorities_url": "https://archive.softwareheritage.org/api/1/raw-extrinsic-metadata/swhid/swh:1:ori:02f2f8c4c03e5f958e97831b64b2e047204475ba/authorities/"
+    },
+    {
+     "url": "https://github.com/aqoonraadiye-arch/ARTEX-en",
+     "visit_types": [
+      "git"
+     ],
+     "has_visits": true,
+     "nb_visits": 1,
+     "snapshot_id": "fa940a2647dede30794fb131c3f8991d381ef0f1",
+     "last_visit_date": "2026-12-05T13:36:41.050295+00:00",
+     "last_eventful_visit_date": "2026-12-05T13:36:41.050295Z",
+     "origin_visits_url": "https://archive.softwareheritage.org/api/1/origin/https://github.com/aqoonraadiye-arch/ARTEX-en/visits/",
+     "metadata_authorities_url": "https://archive.softwareheritage.org/api/1/raw-extrinsic-metadata/swhid/swh:1:ori:02f988f8809455d50e5909c85c0e8d29e9311387/authorities/"
+    },
+    {
+     "url": "https://github.com/Ashish3510/Artexibation",
+     "visit_types": [
+      "git"
+     ],
+     "has_visits": false,
+     "nb_visits": 0,
+     "snapshot_id": null,
+     "last_visit_date": null,
+     "last_eventful_visit_date": null,
+     "origin_visits_url": "https://archive.softwareheritage.org/api/1/origin/https://github.com/Ashish3510/Artexibation/visits/",
+     "metadata_authorities_url": "https://archive.softwareheritage.org/api/1/raw-extrinsic-metadata/swhid/swh:1:ori:038611c3bb81fc8625190aa80afb022ed9be2607/authorities/"
+    },
+    {
+     "url": "https://github.com/ColoradoJay303/Cloned_ARTEX_BaaRai",
+     "visit_types": [
+      "git"
+     ],
+     "has_visits": true,
+     "nb_visits": 1,
+     "snapshot_id": "92c0d9a70db071c085a6d6cdf9ef971f017cdc75",
+     "last_visit_date": "2026-12-05T13:36:56.533334+00:00",
+     "last_eventful_visit_date": "2026-12-05T13:36:56.533334Z",
+     "origin_visits_url": "https://archive.softwareheritage.org/api/1/origin/https://github.com/ColoradoJay303/Cloned_ARTEX_BaaRai/visits/",
+     "metadata_authorities_url": "https://archive.softwareheritage.org/api/1/raw-extrinsic-metadata/swhid/swh:1:ori:038717fccc6be24e6795dfbadabb44b3ba998d04/authorities/"
+    },
+    {
+     "url": "https://github.com/Artextrim5/VFX",
+     "visit_types": [
+      "git"
+     ],
+     "has_visits": true,
+     "nb_visits": 1,
+     "snapshot_id": "343b2325ab8e2a6a77569671bc07b59e207aa2c6",
+     "last_visit_date": "2023-07-03T21:59:46.046189+00:00",
+     "last_eventful_visit_date": "2023-07-03T21:59:46.046189Z",
+     "origin_visits_url": "https://archive.softwareheritage.org/api/1/origin/https://github.com/Artextrim5/VFX/visits/",
+     "metadata_authorities_url": "https://archive.softwareheritage.org/api/1/raw-extrinsic-metadata/swhid/swh:1:ori:038b97a9970e7b7d995ca511ea15bdf307b263a1/authorities/"
+    },
+    {
+     "url": "https://github.com/acheong08/artex",
+     "visit_types": [
+      "git"
+     ],
+     "has_visits": true,
+     "nb_visits": 1,
+     "snapshot_id": "02fd39da420ad1c47896dd55ad9d27d5a68bd57e",
+     "last_visit_date": "2026-12-04T13:18:36.242686+00:00",
+     "last_eventful_visit_date": "2026-12-04T13:18:36.242686Z",
+     "origin_visits_url": "https://archive.softwareheritage.org/api/1/origin/https://github.com/acheong08/artex/visits/",
+     "metadata_authorities_url": "https://archive.softwareheritage.org/api/1/raw-extrinsic-metadata/swhid/swh:1:ori:03ac703f5f957decf50c4a4af46bfa5cbc98e711/authorities/"
+    },
+    {
+     "url": "https://github.com/zhuzhuzihan/ARTEX",
+     "visit_types": [
+      "git"
+     ],
+     "has_visits": true,
+     "nb_visits": 1,
+     "snapshot_id": "08a4240788647d17dd46dc72e296ea2649092342",
+     "last_visit_date": "2026-12-05T16:50:49.592678+00:00",
+     "last_eventful_visit_date": "2026-12-05T16:50:49.592678Z",
+     "origin_visits_url": "https://archive.softwareheritage.org/api/1/origin/https://github.com/zhuzhuzihan/ARTEX/visits/",
+     "metadata_authorities_url": "https://archive.softwareheritage.org/api/1/raw-extrinsic-metadata/swhid/swh:1:ori:03c886ec92cf888a5fdaa820c7562ec67be131bb/authorities/"
+    },
+    {
+     "url": "https://github.com/panda0x123/artex-ymh",
+     "visit_types": [
+      "git"
+     ],
+     "has_visits": true,
+     "nb_visits": 1,
+     "snapshot_id": "583cf5d09c86405f825d61a417feaa23c5d7794c",
+     "last_visit_date": "2026-10-23T01:32:35.247309+00:00",
+     "last_eventful_visit_date": "2026-10-23T01:32:35.247309+00:00",
+     "origin_visits_url": "https://archive.softwareheritage.org/api/1/origin/https://github.com/panda0x123/artex-ymh/visits/",
+     "metadata_authorities_url": "https://archive.softwareheritage.org/api/1/raw-extrinsic-metadata/swhid/swh:1:ori:03e650c91b69f8d7a082dacf1740fa8c84035e20/authorities/"
+    },
+    {
+     "url": "https://github.com/artexmedia/bio-wp",
+     "visit_types": [
+      "git"
+     ],
+     "has_visits": false,
+     "nb_visits": 0,
+     "snapshot_id": null,
+     "last_visit_date": null,
+     "last_eventful_visit_date": null,
+     "origin_visits_url": "https://archive.softwareheritage.org/api/1/origin/https://github.com/artexmedia/bio-wp/visits/",
+     "metadata_authorities_url": "https://archive.softwareheritage.org/api/1/raw-extrinsic-metadata/swhid/swh:1:ori:03e679879f6b6f0638c561160b8e32fefcfba52a/authorities/"
+    },
+    {
+     "url": "https://github.com/bagas199/ARTEX-fork",
+     "visit_types": [
+      "git"
+     ],
+     "has_visits": true,
+     "nb_visits": 1,
+     "snapshot_id": "bbe222ecbfb980b25741113133423c34f4630fa3",
+     "last_visit_date": "2026-12-05T14:36:45.828945+00:00",
+     "last_eventful_visit_date": "2026-12-05T14:36:45.828945Z",
+     "origin_visits_url": "https://archive.softwareheritage.org/api/1/origin/https://github.com/bagas199/ARTEX-fork/visits/",
+     "metadata_authorities_url": "https://archive.softwareheritage.org/api/1/raw-extrinsic-metadata/swhid/swh:1:ori:03f7ac4ebd2a69e02265d87796674099e39962e0/authorities/"
+    },
+    {
+     "url": "https://github.com/rahatdevops/ArtExhibition",
+     "visit_types": [
+      "git"
+     ],
+     "has_visits": true,
+     "nb_visits": 1,
+     "snapshot_id": "34f2d283f914d0b6a4f4f12942e5aeb99933efe6",
+     "last_visit_date": "2025-02-09T09:36:54.409501+00:00",
+     "last_eventful_visit_date": "2025-02-09T09:36:54.409501+00:00",
+     "origin_visits_url": "https://archive.softwareheritage.org/api/1/origin/https://github.com/rahatdevops/ArtExhibition/visits/",
+     "metadata_authorities_url": "https://archive.softwareheritage.org/api/1/raw-extrinsic-metadata/swhid/swh:1:ori:043eeea4e015592297c2664b61f0ec334d9b29dc/authorities/"
+    },
+    {
+     "url": "https://github.com/wpsec/ARTEX-Pro",
+     "visit_types": [
+      "git"
+     ],
+     "has_visits": true,
+     "nb_visits": 1,
+     "snapshot_id": "07a2bd91ab958c6cf56f729ed7493e9fb3812e14",
+     "last_visit_date": "2026-12-04T13:18:00.652420+00:00",
+     "last_eventful_visit_date": "2026-12-04T13:18:00.65242Z",
+     "origin_visits_url": "https://archive.softwareheritage.org/api/1/origin/https://github.com/wpsec/ARTEX-Pro/visits/",
+     "metadata_authorities_url": "https://archive.softwareheritage.org/api/1/raw-extrinsic-metadata/swhid/swh:1:ori:04514da247377a52dcb3419e6a25f2f10850dcbb/authorities/"
+    },
+    {
+     "url": "https://github.com/asrafulshaheed-oss/ARTEX-copy",
+     "visit_types": [
+      "git"
+     ],
+     "has_visits": true,
+     "nb_visits": 2,
+     "snapshot_id": "3b12770e6fed40727759f9fbd14ab05b6f1b73d4",
+     "last_visit_date": "2026-12-24T23:55:20.409462+00:00",
+     "last_eventful_visit_date": "2026-12-24T23:55:20.409462Z",
+     "origin_visits_url": "https://archive.softwareheritage.org/api/1/origin/https://github.com/asrafulshaheed-oss/ARTEX-copy/visits/",
+     "metadata_authorities_url": "https://archive.softwareheritage.org/api/1/raw-extrinsic-metadata/swhid/swh:1:ori:04bfd82f9dc926609aa59532fc92616873cd0988/authorities/"
+    },
+    {
+     "url": "https://pypi.org/project/ArtexTTS/",
+     "visit_types": [
+      "pypi"
+     ],
+     "has_visits": true,
+     "nb_visits": 2,
+     "snapshot_id": "35bd1c182730a131eca6fc63c1a38f4d3bcc0d16",
+     "last_visit_date": "2024-07-31T15:47:48.374969+00:00",
+     "last_eventful_visit_date": "2024-07-31T15:47:48.374969Z",
+     "origin_visits_url": "https://archive.softwareheritage.org/api/1/origin/https://pypi.org/project/ArtexTTS//visits/",
+     "metadata_authorities_url": "https://archive.softwareheritage.org/api/1/raw-extrinsic-metadata/swhid/swh:1:ori:04ea2f9b62bdc61077dfd3ba3480e8748dd98cee/authorities/"
+    },
+    {
+     "url": "https://github.com/vnmslf/artex",
+     "visit_types": [
+      "git"
+     ],
+     "has_visits": true,
+     "nb_visits": 1,
+     "snapshot_id": "9f3de020453c14bec7b689658e80ab8a2e78d780",
+     "last_visit_date": "2026-12-12T01:19:23.286790+00:00",
+     "last_eventful_visit_date": "2026-12-12T01:19:23.286790+00:00",
+     "origin_visits_url": "https://archive.softwareheritage.org/api/1/origin/https://github.com/vnmslf/artex/visits/",
+     "metadata_authorities_url": "https://archive.softwareheritage.org/api/1/raw-extrinsic-metadata/swhid/swh:1:ori:04f110f3896e46f4027fd52736121a4358e3c297/authorities/"
+    },
+    {
+     "url": "https://github.com/Artexlap/skillbox",
+     "visit_types": [
+      "git"
+     ],
+     "has_visits": true,
+     "nb_visits": 1,
+     "snapshot_id": "54684dfa81bb226f9519b414664de53da7cc045a",
+     "last_visit_date": "2025-07-17T02:15:51.608533+00:00",
+     "last_eventful_visit_date": "2025-07-17T02:15:51.608533+00:00",
+     "origin_visits_url": "https://archive.softwareheritage.org/api/1/origin/https://github.com/Artexlap/skillbox/visits/",
+     "metadata_authorities_url": "https://archive.softwareheritage.org/api/1/raw-extrinsic-metadata/swhid/swh:1:ori:04f50e0569623b87fc57c78547a46fa0804b76a5/authorities/"
+    },
+    {
+     "url": "https://github.com/AntonioSilva00/artex",
+     "visit_types": [
+      "git"
+     ],
+     "has_visits": true,
+     "nb_visits": 1,
+     "snapshot_id": "4666f9f291bdae18354185da42613218b9153931",
+     "last_visit_date": "2025-10-15T17:53:18.637022+00:00",
+     "last_eventful_visit_date": "2025-10-15T17:53:18.637022Z",
+     "origin_visits_url": "https://archive.softwareheritage.org/api/1/origin/https://github.com/AntonioSilva00/artex/visits/",
+     "metadata_authorities_url": "https://archive.softwareheritage.org/api/1/raw-extrinsic-metadata/swhid/swh:1:ori:0528e15964df789aa6516c316bd8b0ab9b10b984/authorities/"
+    },
+    {
+     "url": "https://github.com/artexxx0/boba-1",
+     "visit_types": [
+      "git"
+     ],
+     "has_visits": true,
+     "nb_visits": 1,
+     "snapshot_id": "a6c7538da2c47a5955a24e2f83ced3b1d6e992eb",
+     "last_visit_date": "2026-09-12T18:37:03.180050+00:00",
+     "last_eventful_visit_date": "2026-09-12T18:37:03.18005Z",
+     "origin_visits_url": "https://archive.softwareheritage.org/api/1/origin/https://github.com/artexxx0/boba-1/visits/",
+     "metadata_authorities_url": "https://archive.softwareheritage.org/api/1/raw-extrinsic-metadata/swhid/swh:1:ori:0585a1ce24d83e11f3d53e9e303d618af8c2d4c7/authorities/"
+    },
+    {
+     "url": "https://github.com/hatekon/artExhibit",
+     "visit_types": [
+      "git"
+     ],
+     "has_visits": true,
+     "nb_visits": 1,
+     "snapshot_id": "b90f49d0eb2b6c57c68f1f6f96a279305635970e",
+     "last_visit_date": "2020-03-10T10:09:50.889610+00:00",
+     "last_eventful_visit_date": "2020-03-10T10:09:50.889610+00:00",
+     "origin_visits_url": "https://archive.softwareheritage.org/api/1/origin/https://github.com/hatekon/artExhibit/visits/",
+     "metadata_authorities_url": "https://archive.softwareheritage.org/api/1/raw-extrinsic-metadata/swhid/swh:1:ori:05a002699eab228fe05d69f108a2887fd3e13664/authorities/"
+    },
+    {
+     "url": "https://github.com/pfgq/artex",
+     "visit_types": [
+      "git"
+     ],
+     "has_visits": true,
+     "nb_visits": 1,
+     "snapshot_id": "13ac86627648caede717ed0d82aa1a5076c0f076",
+     "last_visit_date": "2026-12-05T15:51:21.449443+00:00",
+     "last_eventful_visit_date": "2026-12-05T15:51:21.449443Z",
+     "origin_visits_url": "https://archive.softwareheritage.org/api/1/origin/https://github.com/pfgq/artex/visits/",
+     "metadata_authorities_url": "https://archive.softwareheritage.org/api/1/raw-extrinsic-metadata/swhid/swh:1:ori:05aafc082cb753e941bd8f659d000927c1f0f01a/authorities/"
+    },
+    {
+     "url": "https://github.com/vv-get-ti/ARTEX",
+     "visit_types": [
+      "git"
+     ],
+     "has_visits": true,
+     "nb_visits": 1,
+     "snapshot_id": "d7f3a460cd82837787119a9d4071731ac35ab96b",
+     "last_visit_date": "2026-12-05T11:39:27.315404+00:00",
+     "last_eventful_visit_date": "2026-12-05T11:39:27.315404Z",
+     "origin_visits_url": "https://archive.softwareheritage.org/api/1/origin/https://github.com/vv-get-ti/ARTEX/visits/",
+     "metadata_authorities_url": "https://archive.softwareheritage.org/api/1/raw-extrinsic-metadata/swhid/swh:1:ori:0615a4b224721aa55a96ade4ab26b2416167a24e/authorities/"
+    },
+    {
+     "url": "https://github.com/artexdeveloper/artexdeveloper.github.io",
+     "visit_types": [
+      "git"
+     ],
+     "has_visits": false,
+     "nb_visits": 0,
+     "snapshot_id": null,
+     "last_visit_date": null,
+     "last_eventful_visit_date": null,
+     "origin_visits_url": "https://archive.softwareheritage.org/api/1/origin/https://github.com/artexdeveloper/artexdeveloper.github.io/visits/",
+     "metadata_authorities_url": "https://archive.softwareheritage.org/api/1/raw-extrinsic-metadata/swhid/swh:1:ori:0641ea8a64edf36921dfb973668b369c6ef92505/authorities/"
+    },
+    {
+     "url": "https://github.com/artexdevelopment/Olympia",
+     "visit_types": [
+      "git"
+     ],
+     "has_visits": false,
+     "nb_visits": 0,
+     "snapshot_id": null,
+     "last_visit_date": null,
+     "last_eventful_visit_date": null,
+     "origin_visits_url": "https://archive.softwareheritage.org/api/1/origin/https://github.com/artexdevelopment/Olympia/visits/",
+     "metadata_authorities_url": "https://archive.softwareheritage.org/api/1/raw-extrinsic-metadata/swhid/swh:1:ori:064aee547dcaf6ea9ff75808090574b9547e08c5/authorities/"
+    },
+    {
+     "url": "https://github.com/artex/Ruby_Vue_frontend",
+     "visit_types": [
+      "git"
+     ],
+     "has_visits": true,
+     "nb_visits": 1,
+     "snapshot_id": "128bf2ab741b981b25f047ae476b70c081365873",
+     "last_visit_date": "2023-08-15T22:41:13.490866+00:00",
+     "last_eventful_visit_date": "2023-08-15T22:41:13.490866Z",
+     "origin_visits_url": "https://archive.softwareheritage.org/api/1/origin/https://github.com/artex/Ruby_Vue_frontend/visits/",
+     "metadata_authorities_url": "https://archive.softwareheritage.org/api/1/raw-extrinsic-metadata/swhid/swh:1:ori:068f2c0e77d8a427841d4d2ddf8db13bce980baa/authorities/"
+    },
+    {
+     "url": "https://github.com/artexorgi3562/artex-r3567-cmp",
+     "visit_types": [
+      "git"
+     ],
+     "has_visits": true,
+     "nb_visits": 1,
+     "snapshot_id": "2753e0a19bb833c449e232e6ad0b4527aef57ef0",
+     "last_visit_date": "2026-12-05T16:33:15.275565+00:00",
+     "last_eventful_visit_date": "2026-12-05T16:33:15.275565Z",
+     "origin_visits_url": "https://archive.softwareheritage.org/api/1/origin/https://github.com/artexorgi3562/artex-r3567-cmp/visits/",
+     "metadata_authorities_url": "https://archive.softwareheritage.org/api/1/raw-extrinsic-metadata/swhid/swh:1:ori:06c74bfcbe88d78676ca9f3c7b9e773c1bffdb8e/authorities/"
+    },
+    {
+     "url": "https://github.com/dx86683-lab/ARTEX",
+     "visit_types": [
+      "git"
+     ],
+     "has_visits": true,
+     "nb_visits": 1,
+     "snapshot_id": "8e3c64d4450160fa5e33dc9c01155915c1b0b2bf",
+     "last_visit_date": "2026-12-05T13:51:39.895072+00:00",
+     "last_eventful_visit_date": "2026-12-05T13:51:39.895072Z",
+     "origin_visits_url": "https://archive.softwareheritage.org/api/1/origin/https://github.com/dx86683-lab/ARTEX/visits/",
+     "metadata_authorities_url": "https://archive.softwareheritage.org/api/1/raw-extrinsic-metadata/swhid/swh:1:ori:0709597b3c89e2879b14ac0bedaa372d6573bbdf/authorities/"
+    },
+    {
+     "url": "https://github.com/Artex01/web-browser",
+     "visit_types": [
+      "git"
+     ],
+     "has_visits": true,
+     "nb_visits": 1,
+     "snapshot_id": "1a8893e6a86f444e8be8e7bda6cb34fb1735a00e",
+     "last_visit_date": "2024-04-17T07:50:17.248604+00:00",
+     "last_eventful_visit_date": "2024-04-17T07:50:17.248604Z",
+     "origin_visits_url": "https://archive.softwareheritage.org/api/1/origin/https://github.com/Artex01/web-browser/visits/",
+     "metadata_authorities_url": "https://archive.softwareheritage.org/api/1/raw-extrinsic-metadata/swhid/swh:1:ori:073fadccb1b6df525b0a39e36454c37513d782e0/authorities/"
+    },
+    {
+     "url": "https://github.com/Artextrim5/BackYardGarden",
+     "visit_types": [
+      "git"
+     ],
+     "has_visits": true,
+     "nb_visits": 1,
+     "snapshot_id": "b2e0acdac38e378a8bc3d5006fc1df3079678bff",
+     "last_visit_date": "2023-07-03T07:10:17.465790+00:00",
+     "last_eventful_visit_date": "2023-07-03T07:10:17.46579Z",
+     "origin_visits_url": "https://archive.softwareheritage.org/api/1/origin/https://github.com/Artextrim5/BackYardGarden/visits/",
+     "metadata_authorities_url": "https://archive.softwareheritage.org/api/1/raw-extrinsic-metadata/swhid/swh:1:ori:0792b3abd4b2aa26c4a1b790413135502ba30f6b/authorities/"
+    },
+    {
+     "url": "https://github.com/KarinGuedel/artex-tello",
+     "visit_types": [
+      "git"
+     ],
+     "has_visits": true,
+     "nb_visits": 1,
+     "snapshot_id": "d5d916fd7e4f9c7d064ae3d94b49be022aa4df76",
+     "last_visit_date": "2026-10-05T17:07:05.453345+00:00",
+     "last_eventful_visit_date": "2026-10-05T17:07:05.453345+00:00",
+     "origin_visits_url": "https://archive.softwareheritage.org/api/1/origin/https://github.com/KarinGuedel/artex-tello/visits/",
+     "metadata_authorities_url": "https://archive.softwareheritage.org/api/1/raw-extrinsic-metadata/swhid/swh:1:ori:0813834bc72b9cc9b1befd67b2bd73089e0304af/authorities/"
+    },
+    {
+     "url": "https://github.com/blah-blah-cell/artex-nexus",
+     "visit_types": [
+      "git"
+     ],
+     "has_visits": true,
+     "nb_visits": 1,
+     "snapshot_id": "c9e41aaaeea2fd953fcc881d33f654b89e9f209e",
+     "last_visit_date": "2026-12-04T13:22:04.700694+00:00",
+     "last_eventful_visit_date": "2026-12-04T13:22:04.700694Z",
+     "origin_visits_url": "https://archive.softwareheritage.org/api/1/origin/https://github.com/blah-blah-cell/artex-nexus/visits/",
+     "metadata_authorities_url": "https://archive.softwareheritage.org/api/1/raw-extrinsic-metadata/swhid/swh:1:ori:0827379696956c51f6c99ca120069f7e7b4e1267/authorities/"
+    },
+    {
+     "url": "https://github.com/artexxcode/RDP-FREE-JAGOAN-STORE",
+     "visit_types": [
+      "git"
+     ],
+     "has_visits": false,
+     "nb_visits": 0,
+     "snapshot_id": null,
+     "last_visit_date": null,
+     "last_eventful_visit_date": null,
+     "origin_visits_url": "https://archive.softwareheritage.org/api/1/origin/https://github.com/artexxcode/RDP-FREE-JAGOAN-STORE/visits/",
+     "metadata_authorities_url": "https://archive.softwareheritage.org/api/1/raw-extrinsic-metadata/swhid/swh:1:ori:08281f1927ed532e5b12934eda63dc2f86b94927/authorities/"
+    }
+   ]
+  },
+  {
+   "name": "swh_origin_search_artex_io",
+   "url": "https://archive.softwareheritage.org/api/1/origin/search/artex.io/?limit=50",
+   "status": 200,
+   "bytes": 11771,
+   "error": null,
+   "hits": {
+    "len": 11771,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "parsed": [
+    {
+     "url": "https://github.com/artex-files/artex-files.github.io",
+     "visit_types": [
+      "git"
+     ],
+     "has_visits": true,
+     "nb_visits": 8,
+     "snapshot_id": "a1bff1f334c5dc68f3e0890766f638e08e476e29",
+     "last_visit_date": "2021-07-11T03:23:23.620309+00:00",
+     "last_eventful_visit_date": "2021-07-11T03:23:23.620309Z",
+     "origin_visits_url": "https://archive.softwareheritage.org/api/1/origin/https://github.com/artex-files/artex-files.github.io/visits/",
+     "metadata_authorities_url": "https://archive.softwareheritage.org/api/1/raw-extrinsic-metadata/swhid/swh:1:ori:53a37cc2f08427f1539e535225dac62f3ee294d5/authorities/"
+    },
+    {
+     "url": "https://github.com/lalalala5678/Artex-IoVuln",
+     "visit_types": [
+      "git"
+     ],
+     "has_visits": true,
+     "nb_visits": 1,
+     "snapshot_id": "2f9e6027c3c8807b4f2a517635409454d2d8dbeb",
+     "last_visit_date": "2026-12-05T11:37:31.499421+00:00",
+     "last_eventful_visit_date": "2026-12-05T11:37:31.499421Z",
+     "origin_visits_url": "https://archive.softwareheritage.org/api/1/origin/https://github.com/lalalala5678/Artex-IoVuln/visits/",
+     "metadata_authorities_url": "https://archive.softwareheritage.org/api/1/raw-extrinsic-metadata/swhid/swh:1:ori:164e9f356b01e79e650c686ad96ebffcd38509f8/authorities/"
+    },
+    {
+     "url": "https://github.com/buobo/ARTEX-IOT",
+     "visit_types": [
+      "git"
+     ],
+     "has_visits": true,
+     "nb_visits": 1,
+     "snapshot_id": "c0efc5946b044a78e2bad16c135c3657d08a2add",
+     "last_visit_date": "2026-12-04T13:16:49.861329+00:00",
+     "last_eventful_visit_date": "2026-12-04T13:16:49.861329Z",
+     "origin_visits_url": "https://archive.softwareheritage.org/api/1/origin/https://github.com/buobo/ARTEX-IOT/visits/",
+     "metadata_authorities_url": "https://archive.softwareheritage.org/api/1/raw-extrinsic-metadata/swhid/swh:1:ori:19a70058d6d355141b93332a001ef4177a8515ed/authorities/"
+    },
+    {
+     "url": "https://github.com/ioriyameng/ARTEX",
+     "visit_types": [
+      "git"
+     ],
+     "has_visits": true,
+     "nb_visits": 1,
+     "snapshot_id": "9d7904b4a26e27e6beed6f38a003ac9847332011",
+     "last_visit_date": "2026-12-05T15:37:43.465511+00:00",
+     "last_eventful_visit_date": "2026-12-05T15:37:43.465511Z",
+     "origin_visits_url": "https://archive.softwareheritage.org/api/1/origin/https://github.com/ioriyameng/ARTEX/visits/",
+     "metadata_authorities_url": "https://archive.softwareheritage.org/api/1/raw-extrinsic-metadata/swhid/swh:1:ori:4d40bc29eaf8a116e9e1663e85dde622a796f916/authorities/"
+    },
+    {
+     "url": "https://github.com/artex-development/artex-development.github.io",
+     "visit_types": [],
+     "has_visits": false,
+     "nb_visits": 0,
+     "snapshot_id": null,
+     "last_visit_date": null,
+     "last_eventful_visit_date": null,
+     "origin_visits_url": "https://archive.softwareheritage.org/api/1/origin/https://github.com/artex-development/artex-development.github.io/visits/",
+     "metadata_authorities_url": "https://archive.softwareheritage.org/api/1/raw-extrinsic-metadata/swhid/swh:1:ori:5b5aaaf747b0833c8a5dfeb68b83e6d0df6f4f1b/authorities/"
+    },
+    {
+     "url": "https://crates.io/crates/artex",
+     "visit_types": [
+      "crates"
+     ],
+     "has_visits": true,
+     "nb_visits": 1,
+     "snapshot_id": "4073ace0036157ef714ed3f0919811157978d895",
+     "last_visit_date": "2026-03-02T11:31:40.293171+00:00",
+     "last_eventful_visit_date": "2026-03-02T11:31:40.293171+00:00",
+     "origin_visits_url": "https://archive.softwareheritage.org/api/1/origin/https://crates.io/crates/artex/visits/",
+     "metadata_authorities_url": "https://archive.softwareheritage.org/api/1/raw-extrinsic-metadata/swhid/swh:1:ori:1065d00fc3f16a4d32f1d272fcd326e6f11cd87c/authorities/"
+    },
+    {
+     "url": "https://pkg.go.dev/github.com/artex-io/fix",
+     "visit_types": [
+      "golang"
+     ],
+     "has_visits": true,
+     "nb_visits": 1,
+     "snapshot_id": "06c8ea825e48953f1e5787fd5a99ba1a451d9bd6",
+     "last_visit_date": "2023-10-09T13:16:31.491441+00:00",
+     "last_eventful_visit_date": "2023-10-09T13:16:31.491441+00:00",
+     "origin_visits_url": "https://archive.softwareheritage.org/api/1/origin/https://pkg.go.dev/github.com/artex-io/fix/visits/",
+     "metadata_authorities_url": "https://archive.softwareheritage.org/api/1/raw-extrinsic-metadata/swhid/swh:1:ori:0aa34f04b79a7ec84a278e1b8cca1acce4f63153/authorities/"
+    },
+    {
+     "url": "https://github.com/momsis-io/artex-ko",
+     "visit_types": [
+      "git"
+     ],
+     "has_visits": true,
+     "nb_visits": 1,
+     "snapshot_id": "ad3ca2ffce155d15dc9eb345c2c4cd4b14ac2e75",
+     "last_visit_date": "2026-12-05T15:50:56.681534+00:00",
+     "last_eventful_visit_date": "2026-12-05T15:50:56.681534Z",
+     "origin_visits_url": "https://archive.softwareheritage.org/api/1/origin/https://github.com/momsis-io/artex-ko/visits/",
+     "metadata_authorities_url": "https://archive.softwareheritage.org/api/1/raw-extrinsic-metadata/swhid/swh:1:ori:215dfa93455a9fb2f72db0d79fd629381b9afac0/authorities/"
+    },
+    {
+     "url": "https://github.com/featherbear/UNSW-COMP6845-ios-artex",
+     "visit_types": [
+      "git"
+     ],
+     "has_visits": true,
+     "nb_visits": 1,
+     "snapshot_id": "6d26e9b2889376d31248f3689e5ca33a17f0156a",
+     "last_visit_date": "2025-05-06T18:53:21.229952+00:00",
+     "last_eventful_visit_date": "2025-05-06T18:53:21.229952+00:00",
+     "origin_visits_url": "https://archive.softwareheritage.org/api/1/origin/https://github.com/featherbear/UNSW-COMP6845-ios-artex/visits/",
+     "metadata_authorities_url": "https://archive.softwareheritage.org/api/1/raw-extrinsic-metadata/swhid/swh:1:ori:fec4863a83d0dc1e3a8aea8f6aab51df561c26c6/authorities/"
+    },
+    {
+     "url": "https://pkg.go.dev/github.com/artex-io/quickfix-go",
+     "visit_types": [
+      "golang"
+     ],
+     "has_visits": true,
+     "nb_visits": 5,
+     "snapshot_id": "0f7a9df84281ca646d9aeb9993f313e87b540ce2",
+     "last_visit_date": "2026-07-03T19:08:21.131245+00:00",
+     "last_eventful_visit_date": "2024-04-23T17:02:20.900218Z",
+     "origin_visits_url": "https://archive.softwareheritage.org/api/1/origin/https://pkg.go.dev/github.com/artex-io/quickfix-go/visits/",
+     "metadata_authorities_url": "https://archive.softwareheritage.org/api/1/raw-extrinsic-metadata/swhid/swh:1:ori:63247c13d3a8ab3987c9d0932d1f9a77d016a218/authorities/"
+    },
+    {
+     "url": "https://github.com/abluelark/artex-files.github.io",
+     "visit_types": [
+      "git"
+     ],
+     "has_visits": true,
+     "nb_visits": 1,
+     "snapshot_id": "a1bff1f334c5dc68f3e0890766f638e08e476e29",
+     "last_visit_date": "2022-11-26T04:46:45.262537+00:00",
+     "last_eventful_visit_date": "2022-11-26T04:46:45.262537+00:00",
+     "origin_visits_url": "https://archive.softwareheritage.org/api/1/origin/https://github.com/abluelark/artex-files.github.io/visits/",
+     "metadata_authorities_url": "https://archive.softwareheritage.org/api/1/raw-extrinsic-metadata/swhid/swh:1:ori:40616eac778f26f51fefbc0e6aa370fbcb91187e/authorities/"
+    },
+    {
+     "url": "https://github.com/iooxxh/ARTEX",
+     "visit_types": [
+      "git"
+     ],
+     "has_visits": true,
+     "nb_visits": 1,
+     "snapshot_id": "a6f1a10d6b67fd034e8610ad265131de740f8e15",
+     "last_visit_date": "2026-12-04T13:27:06.084344+00:00",
+     "last_eventful_visit_date": "2026-12-04T13:27:06.084344Z",
+     "origin_visits_url": "https://archive.softwareheritage.org/api/1/origin/https://github.com/iooxxh/ARTEX/visits/",
+     "metadata_authorities_url": "https://archive.softwareheritage.org/api/1/raw-extrinsic-metadata/swhid/swh:1:ori:12067037f1d6a86eb88c703c9e4c7e9f47eb748a/authorities/"
+    },
+    {
+     "url": "https://github.com/mssky9527/ARTEX-IOT",
+     "visit_types": [
+      "git"
+     ],
+     "has_visits": true,
+     "nb_visits": 1,
+     "snapshot_id": "1c315c09a574e87fb5bfe63e1ece0a001f338072",
+     "last_visit_date": "2026-12-06T22:35:57.851697+00:00",
+     "last_eventful_visit_date": "2026-12-06T22:35:57.851697Z",
+     "origin_visits_url": "https://archive.softwareheritage.org/api/1/origin/https://github.com/mssky9527/ARTEX-IOT/visits/",
+     "metadata_authorities_url": "https://archive.softwareheritage.org/api/1/raw-extrinsic-metadata/swhid/swh:1:ori:05822c82f355a0a21d562288132107af10bf41b3/authorities/"
+    },
+    {
+     "url": "https://github.com/artex-io/codimd-helm",
+     "visit_types": [
+      "git"
+     ],
+     "has_visits": true,
+     "nb_visits": 1,
+     "snapshot_id": "a2418f281f8c2dee5e1d63c8c78fcbd98f802469",
+     "last_visit_date": "2024-10-08T14:53:28.348325+00:00",
+     "last_eventful_visit_date": "2024-10-08T14:53:28.348325Z",
+     "origin_visits_url": "https://archive.softwareheritage.org/api/1/origin/https://github.com/artex-io/codimd-helm/visits/",
+     "metadata_authorities_url": "https://archive.softwareheritage.org/api/1/raw-extrinsic-metadata/swhid/swh:1:ori:9877006a7d7811f3fbc48a9564232dc22eccd080/authorities/"
+    },
+    {
+     "url": "https://github.com/artex-io/quickfix",
+     "visit_types": [
+      "git"
+     ],
+     "has_visits": true,
+     "nb_visits": 5,
+     "snapshot_id": "b9ad55fe5ae8e55f267bf3901c430423442a9e81",
+     "last_visit_date": "2026-02-23T20:03:20.915602Z",
+     "last_eventful_visit_date": "2026-02-23T20:03:20.915602Z",
+     "origin_visits_url": "https://archive.softwareheritage.org/api/1/origin/https://github.com/artex-io/quickfix/visits/",
+     "metadata_authorities_url": "https://archive.softwareheritage.org/api/1/raw-extrinsic-metadata/swhid/swh:1:ori:0ecfa9f84969bb3089085b6cecd50d8b614fe172/authorities/"
+    },
+    {
+     "url": "https://github.com/artex-io/quickfix-go-examples",
+     "visit_types": [
+      "git"
+     ],
+     "has_visits": true,
+     "nb_visits": 2,
+     "snapshot_id": "738df237359c71b9a534b2f86768b0c9943a54ab",
+     "last_visit_date": "2024-07-25T07:08:36.780103Z",
+     "last_eventful_visit_date": "2024-07-25T07:08:36.780103Z",
+     "origin_visits_url": "https://archive.softwareheritage.org/api/1/origin/https://github.com/artex-io/quickfix-go-examples/visits/",
+     "metadata_authorities_url": "https://archive.softwareheritage.org/api/1/raw-extrinsic-metadata/swhid/swh:1:ori:3c3d1efe9a47ec051ce6c4696071288315d8a4fa/authorities/"
+    },
+    {
+     "url": "https://github.com/iOSDevAkash/ARTEX",
+     "visit_types": [
+      "git"
+     ],
+     "has_visits": true,
+     "nb_visits": 1,
+     "snapshot_id": "22f8919899a08eb46ede4e41e51379d84e69e3ca",
+     "last_visit_date": "2026-12-06T00:34:41.678973+00:00",
+     "last_eventful_visit_date": "2026-12-06T00:34:41.678973Z",
+     "origin_visits_url": "https://archive.softwareheritage.org/api/1/origin/https://github.com/iOSDevAkash/ARTEX/visits/",
+     "metadata_authorities_url": "https://archive.softwareheritage.org/api/1/raw-extrinsic-metadata/swhid/swh:1:ori:dc08041683d931d25021002d347ec4e3b0ceddab/authorities/"
+    },
+    {
+     "url": "https://github.com/artex-io/actions-checkout",
+     "visit_types": [
+      "git"
+     ],
+     "has_visits": true,
+     "nb_visits": 1,
+     "snapshot_id": "f06257063e3a8844fe7ca0767903cec241f346d1",
+     "last_visit_date": "2026-10-09T18:42:24.304550+00:00",
+     "last_eventful_visit_date": "2026-10-09T18:42:24.30455Z",
+     "origin_visits_url": "https://archive.softwareheritage.org/api/1/origin/https://github.com/artex-io/actions-checkout/visits/",
+     "metadata_authorities_url": "https://archive.softwareheritage.org/api/1/raw-extrinsic-metadata/swhid/swh:1:ori:d8638d71e2da13f601ee6ef40c10e3a5584c7511/authorities/"
+    },
+    {
+     "url": "https://github.com/artex-io/quickfix-go",
+     "visit_types": [
+      "git"
+     ],
+     "has_visits": true,
+     "nb_visits": 11,
+     "snapshot_id": "df782d7842a4d31f6b0c99a1c803c8054c39c54d",
+     "last_visit_date": "2024-11-19T21:32:32.243209Z",
+     "last_eventful_visit_date": "2024-11-19T21:32:32.243209Z",
+     "origin_visits_url": "https://archive.softwareheritage.org/api/1/origin/https://github.com/artex-io/quickfix-go/visits/",
+     "metadata_authorities_url": "https://archive.softwareheritage.org/api/1/raw-extrinsic-metadata/swhid/swh:1:ori:9db9bdf6307eb8d293989a9e274cd63ef017b9da/authorities/"
+    },
+    {
+     "url": "https://github.com/artex-io/ghaction-github-runtime",
+     "visit_types": [
+      "git"
+     ],
+     "has_visits": true,
+     "nb_visits": 1,
+     "snapshot_id": "2c60d9fabefe0a26066bdac2ad8af1963b51879c",
+     "last_visit_date": "2023-08-15T19:56:38.250178+00:00",
+     "last_eventful_visit_date": "2023-08-15T19:56:38.250178Z",
+     "origin_visits_url": "https://archive.softwareheritage.org/api/1/origin/https://github.com/artex-io/ghaction-github-runtime/visits/",
+     "metadata_authorities_url": "https://archive.softwareheritage.org/api/1/raw-extrinsic-metadata/swhid/swh:1:ori:479cfbd9e72eab89dac43fd5e85e59f2873777b6/authorities/"
+    },
+    {
+     "url": "https://github.com/artex-io/docker-nginx-fpm-alpine",
+     "visit_types": [
+      "git"
+     ],
+     "has_visits": true,
+     "nb_visits": 1,
+     "snapshot_id": "17ed5260dad789aee51b0487bf589f0328103249",
+     "last_visit_date": "2023-08-30T13:17:56.900514+00:00",
+     "last_eventful_visit_date": "2023-08-30T13:17:56.900514+00:00",
+     "origin_visits_url": "https://archive.softwareheritage.org/api/1/origin/https://github.com/artex-io/docker-nginx-fpm-alpine/visits/",
+     "metadata_authorities_url": "https://archive.softwareheritage.org/api/1/raw-extrinsic-metadata/swhid/swh:1:ori:180b992158fc27b43dc0fc5cd12e9c1301746373/authorities/"
+    }
+   ]
+  },
+  {
+   "name": "swh_content_search_ORACLE_SIGNER_PRIVATE_KEY",
+   "url": "https://archive.softwareheritage.org/api/1/content/search/?q=ORACLE_SIGNER_PRIVATE_KEY&limit=50",
+   "status": 404,
+   "bytes": 12375,
+   "error": null,
+   "hits": {
+    "len": 12359,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 1,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "parsed": "<!doctype html><html class=no-js lang=en><meta charset=utf-8><meta content=\"IE=edge\" http-equiv=X-UA-Compatible><meta content=\"width=device-width,initial-scale=1,shrink-to-fit=no\" name=viewport><title>\n      \n        \n  Error 404\n\n\n        \u2013\n        \n          Software Heritage archive\n        \n    "
+  },
+  {
+   "name": "swh_content_search_ORACLE_SIGNER_KEYSTORE_JSON",
+   "url": "https://archive.softwareheritage.org/api/1/content/search/?q=ORACLE_SIGNER_KEYSTORE_JSON&limit=50",
+   "status": 404,
+   "bytes": 12377,
+   "error": null,
+   "hits": {
+    "len": 12361,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 1,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "parsed": "<!doctype html><html class=no-js lang=en><meta charset=utf-8><meta content=\"IE=edge\" http-equiv=X-UA-Compatible><meta content=\"width=device-width,initial-scale=1,shrink-to-fit=no\" name=viewport><title>\n      \n        \n  Error 404\n\n\n        \u2013\n        \n          Software Heritage archive\n        \n    "
+  },
+  {
+   "name": "swh_visit_latest_artex_oracle_signer",
+   "url": "https://archive.softwareheritage.org/api/1/origin/https://github.com/artex/oracle-signer/visit/latest/",
+   "status": 404,
+   "bytes": 104,
+   "error": null,
+   "hits": {
+    "len": 104,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "parsed": {
+    "exception": "NotFoundExc",
+    "reason": "Origin with url https://github.com/artex/oracle-signer not found!"
+   }
+  },
+  {
+   "name": "grepapp_ORACLE_SIGNER_PRIVATE_KEY",
+   "url": "https://grep.app/api/search",
+   "status": 429,
+   "bytes": 164,
+   "sha256": "c4d7e5a2c152923d0dd4e80ff180b4af1a0633919790356b499e312c4d505ea8",
+   "content_type": "application/json",
+   "error": null,
+   "hits": {
+    "len": 164,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://grep.app/api/search?q=ORACLE_SIGNER_PRIVATE_KEY",
+   "region": null,
+   "location": null,
+   "server": "Vercel",
+   "parsed": {
+    "total": null,
+    "sample": []
+   }
+  },
+  {
+   "name": "grepapp_ORACLE_SIGNER_KEYSTORE_JSON",
+   "url": "https://grep.app/api/search",
+   "status": 429,
+   "bytes": 164,
+   "sha256": "fc87a08243b656d4433111a6fcf08c388aad15cc476a6ab9c41d4b625440f715",
+   "content_type": "application/json",
+   "error": null,
+   "hits": {
+    "len": 164,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://grep.app/api/search?q=ORACLE_SIGNER_KEYSTORE_JSON",
+   "region": null,
+   "location": null,
+   "server": "Vercel",
+   "parsed": {
+    "total": null,
+    "sample": []
+   }
+  },
+  {
+   "name": "grepapp_oracle_signer_production",
+   "url": "https://grep.app/api/search",
+   "status": 429,
+   "bytes": 164,
+   "sha256": "f4e4fc1821566ca7baf331c413ba1306a3c7e1ee90ae270bc9a4bc626b0710c0",
+   "content_type": "application/json",
+   "error": null,
+   "hits": {
+    "len": 164,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://grep.app/api/search?q=oracle-signer-production",
+   "region": null,
+   "location": null,
+   "server": "Vercel",
+   "parsed": {
+    "total": null,
+    "sample": []
+   }
+  },
+  {
+   "name": "grepapp_artex_oracle_signer",
+   "url": "https://grep.app/api/search",
+   "status": 429,
+   "bytes": 164,
+   "sha256": "da13dc9d428f0d1aeebbe92c2fa1b71cdf19e783366dc3bdfd5c576703175ab6",
+   "content_type": "application/json",
+   "error": null,
+   "hits": {
+    "len": 164,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://grep.app/api/search?q=artex%2Foracle-signer",
+   "region": null,
+   "location": null,
+   "server": "Vercel",
+   "parsed": {
+    "total": null,
+    "sample": []
+   }
+  },
+  {
+   "name": "sourcegraph_stream_ORACLE_SIGNER_PRIVATE_KEY",
+   "url": "https://sourcegraph.com/.api/search/stream",
+   "status": 200,
+   "bytes": 18326,
+   "sha256": "cf55ce66ad0e35b10ac22be942b01ea536bb8bdd4f4bffa1890563168a6e35a0",
+   "content_type": "text/event-stream",
+   "error": null,
+   "hits": {
+    "len": 18326,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 1,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://sourcegraph.com/.api/search/stream?q=context%3Aglobal+ORACLE_SIGNER_PRIVATE_KEY+count%3A50&v=V3",
+   "region": null,
+   "location": null,
+   "server": "cloudflare",
+   "parsed": {
+    "content_match_events": 0,
+    "repos": [],
+    "matchCount": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ]
+   }
+  },
+  {
+   "name": "sourcegraph_stream_ORACLE_SIGNER_KEYSTORE_JSON",
+   "url": "https://sourcegraph.com/.api/search/stream",
+   "status": 200,
+   "bytes": 9775,
+   "sha256": "31a08a523b6e7c37fd64496e1e34196b1cbea1df322d3884be035de64b6550d1",
+   "content_type": "text/event-stream",
+   "error": null,
+   "hits": {
+    "len": 9775,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://sourcegraph.com/.api/search/stream?q=context%3Aglobal+ORACLE_SIGNER_KEYSTORE_JSON+count%3A50&v=V3",
+   "region": null,
+   "location": null,
+   "server": "cloudflare",
+   "parsed": {
+    "content_match_events": 0,
+    "repos": [],
+    "matchCount": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ]
+   }
+  },
+  {
+   "name": "sourcegraph_stream_oracle_signer_production",
+   "url": "https://sourcegraph.com/.api/search/stream",
+   "status": 200,
+   "bytes": 11087,
+   "sha256": "2bef798b29b135478b281af222727cc3e224b6bdc95207ded0556fc34e61a917",
+   "content_type": "text/event-stream",
+   "error": null,
+   "hits": {
+    "len": 11087,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://sourcegraph.com/.api/search/stream?q=context%3Aglobal+oracle-signer-production+count%3A50&v=V3",
+   "region": null,
+   "location": null,
+   "server": "cloudflare",
+   "parsed": {
+    "content_match_events": 0,
+    "repos": [],
+    "matchCount": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ]
+   }
+  },
+  {
+   "name": "sourcegraph_stream_artex_oracle_signer",
+   "url": "https://sourcegraph.com/.api/search/stream",
+   "status": 200,
+   "bytes": 9060,
+   "sha256": "6cf0e7cb0ff4038133c4f9d83817f75eb334e6aa816e26cc4e5cdba3bc47115a",
+   "content_type": "text/event-stream",
+   "error": null,
+   "hits": {
+    "len": 9060,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://sourcegraph.com/.api/search/stream?q=context%3Aglobal+artex%2Foracle-signer+count%3A50&v=V3",
+   "region": null,
+   "location": null,
+   "server": "cloudflare",
+   "parsed": {
+    "content_match_events": 0,
+    "repos": [],
+    "matchCount": [
+     "0",
+     "0",
+     "0",
+     "0",
+     "0"
+    ]
+   }
+  },
+  {
+   "name": "sourcegraph_stream_type_repo_artex_oracle_signer",
+   "url": "https://sourcegraph.com/.api/search/stream",
+   "status": 200,
+   "bytes": 964,
+   "sha256": "0a531eb442a59e227072de0ecf8b8d632c219713d3e878f354228d5199e7772d",
+   "content_type": "text/event-stream",
+   "error": null,
+   "hits": {
+    "len": 964,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://sourcegraph.com/.api/search/stream?q=context%3Aglobal+type%3Arepo+artex%2Foracle-signer+count%3A50&v=V3",
+   "region": null,
+   "location": null,
+   "server": "cloudflare",
+   "parsed": {
+    "content_match_events": 0,
+    "repos": [],
+    "matchCount": [
+     "0"
+    ]
+   }
+  },
+  {
+   "name": "searchcode_ORACLE_SIGNER_PRIVATE_KEY",
+   "url": "https://searchcode.com/api/codesearch_I/",
+   "status": 404,
+   "bytes": 19,
+   "sha256": "b16e15764b8bc06c5c3f9f19bc8b99fa48e7894aa5a6ccdad65da49bbf564793",
+   "content_type": "text/plain; charset=utf-8",
+   "error": null,
+   "hits": {
+    "len": 19,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://searchcode.com/api/codesearch_I/?q=ORACLE_SIGNER_PRIVATE_KEY",
+   "region": null,
+   "location": null,
+   "server": null,
+   "parsed": {
+    "raw_head": "404 page not found\n"
+   }
+  },
+  {
+   "name": "searchcode_ORACLE_SIGNER_KEYSTORE_JSON",
+   "url": "https://searchcode.com/api/codesearch_I/",
+   "status": 404,
+   "bytes": 19,
+   "sha256": "b16e15764b8bc06c5c3f9f19bc8b99fa48e7894aa5a6ccdad65da49bbf564793",
+   "content_type": "text/plain; charset=utf-8",
+   "error": null,
+   "hits": {
+    "len": 19,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://searchcode.com/api/codesearch_I/?q=ORACLE_SIGNER_KEYSTORE_JSON",
+   "region": null,
+   "location": null,
+   "server": null,
+   "parsed": {
+    "raw_head": "404 page not found\n"
+   }
+  },
+  {
+   "name": "searchcode_oracle_signer_production",
+   "url": "https://searchcode.com/api/codesearch_I/",
+   "status": 404,
+   "bytes": 19,
+   "sha256": "b16e15764b8bc06c5c3f9f19bc8b99fa48e7894aa5a6ccdad65da49bbf564793",
+   "content_type": "text/plain; charset=utf-8",
+   "error": null,
+   "hits": {
+    "len": 19,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://searchcode.com/api/codesearch_I/?q=oracle-signer-production",
+   "region": null,
+   "location": null,
+   "server": null,
+   "parsed": {
+    "raw_head": "404 page not found\n"
+   }
+  },
+  {
+   "name": "searchcode_artex_oracle_signer",
+   "url": "https://searchcode.com/api/codesearch_I/",
+   "status": 404,
+   "bytes": 19,
+   "sha256": "b16e15764b8bc06c5c3f9f19bc8b99fa48e7894aa5a6ccdad65da49bbf564793",
+   "content_type": "text/plain; charset=utf-8",
+   "error": null,
+   "hits": {
+    "len": 19,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://searchcode.com/api/codesearch_I/?q=artex%2Foracle-signer",
+   "region": null,
+   "location": null,
+   "server": null,
+   "parsed": {
+    "raw_head": "404 page not found\n"
+   }
+  },
+  {
+   "name": "s3_vh_artex",
+   "url": "https://artex.s3.amazonaws.com/",
+   "status": 403,
+   "bytes": 263,
+   "sha256": "1263d57fc4db9f2459bc2bf0f6faa901c6b141e35d3694a1aadce0c2252382ae",
+   "content_type": "application/xml",
+   "error": null,
+   "hits": {
+    "len": 263,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://artex.s3.amazonaws.com/?list-type=2&max-keys=1000",
+   "region": "us-east-2",
+   "location": null,
+   "server": "AmazonS3",
+   "parsed": {
+    "keys_n": 0,
+    "is_truncated": null,
+    "sample_keys": [],
+    "interesting_keys": []
+   }
+  },
+  {
+   "name": "SECTION_ERROR_c_s3",
+   "error": "Traceback (most recent call last):\n  File \"/home/runner/work/tkprobe/tkprobe/scripts/arch_sweep_140226.py\", line 766, in main\n    fn()\n    ~~^^\n  File \"/home/runner/work/tkprobe/tkprobe/scripts/arch_sweep_140226.py\", line 698, in part_s3\n    if rec[\"status\"] in (403, 404) and not (rec.get(\"_body\") and b\"<Key>\" in rec[\"_body\"]):\n       ~~~^^^^^^^^^^\nTypeError: 'NoneType' object is not subscriptable\n",
+   "status": null
+  },
+  {
+   "name": "dns_artex_io_A",
+   "url": "https://dns.google/resolve",
+   "status": 200,
+   "bytes": 348,
+   "sha256": "b9c96b4e8f71b9e12581da5d8bbad1711dd32eae0cc315dfbd005a2ecdd6f09d",
+   "content_type": "application/json; charset=UTF-8",
+   "error": null,
+   "hits": {
+    "len": 348,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://dns.google/resolve?name=artex.io&type=A",
+   "region": null,
+   "location": null,
+   "server": "HTTP server (unknown)",
+   "parsed": {
+    "Status": 0,
+    "answers": [
+     {
+      "name": "artex.io.",
+      "type": 1,
+      "TTL": 300,
+      "data": "104.26.1.195"
+     },
+     {
+      "name": "artex.io.",
+      "type": 1,
+      "TTL": 300,
+      "data": "172.67.69.63"
+     },
+     {
+      "name": "artex.io.",
+      "type": 1,
+      "TTL": 300,
+      "data": "104.26.0.195"
+     }
+    ]
+   }
+  },
+  {
+   "name": "dns_artex_io_AAAA",
+   "url": "https://dns.google/resolve",
+   "status": 200,
+   "bytes": 379,
+   "sha256": "84d814bf6e62e5e88463dd12321064d56eb1aa4fcd13ce9ce0d9e243d3ed714a",
+   "content_type": "application/json; charset=UTF-8",
+   "error": null,
+   "hits": {
+    "len": 379,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://dns.google/resolve?name=artex.io&type=AAAA",
+   "region": null,
+   "location": null,
+   "server": "HTTP server (unknown)",
+   "parsed": {
+    "Status": 0,
+    "answers": [
+     {
+      "name": "artex.io.",
+      "type": 28,
+      "TTL": 300,
+      "data": "2606:4700:20::681a:1c3"
+     },
+     {
+      "name": "artex.io.",
+      "type": 28,
+      "TTL": 300,
+      "data": "2606:4700:20::ac43:453f"
+     },
+     {
+      "name": "artex.io.",
+      "type": 28,
+      "TTL": 300,
+      "data": "2606:4700:20::681a:c3"
+     }
+    ]
+   }
+  },
+  {
+   "name": "dns_artex_io_CNAME",
+   "url": "https://dns.google/resolve",
+   "status": 200,
+   "bytes": 297,
+   "sha256": "68372a3a4498c0f185ae75dde90e93f04258c59ba489b9a228bdadd483d490d0",
+   "content_type": "application/json; charset=UTF-8",
+   "error": null,
+   "hits": {
+    "len": 297,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://dns.google/resolve?name=artex.io&type=CNAME",
+   "region": null,
+   "location": null,
+   "server": "HTTP server (unknown)",
+   "parsed": {
+    "Status": 0,
+    "answers": []
+   }
+  },
+  {
+   "name": "dns_artex_io_TXT",
+   "url": "https://dns.google/resolve",
+   "status": 200,
+   "bytes": 1543,
+   "sha256": "f7551dca6047fe1e10f50b526ea584e1998d2ef2cea9221748f4c78bdb17d903",
+   "content_type": "application/json; charset=UTF-8",
+   "error": null,
+   "hits": {
+    "len": 1543,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://dns.google/resolve?name=artex.io&type=TXT",
+   "region": null,
+   "location": null,
+   "server": "HTTP server (unknown)",
+   "parsed": {
+    "Status": 0,
+    "answers": [
+     {
+      "name": "artex.io.",
+      "type": 16,
+      "TTL": 300,
+      "data": "anthropic-domain-verification-bj3z4r=wUHHGDmDQBsPfG8XvqwLndc2T"
+     },
+     {
+      "name": "artex.io.",
+      "type": 16,
+      "TTL": 300,
+      "data": "hcp-domain-verification=85564c5c9ca73781804c3bcabb3b9aac8ef367a3d41bfe7b0e1f91358116b7d6"
+     },
+     {
+      "name": "artex.io.",
+      "type": 16,
+      "TTL": 300,
+      "data": "google-site-verification=c_-6CkK4xUYEOnm3HGrvzHcWTCfJZK5WfxrhmLJvTkI"
+     },
+     {
+      "name": "artex.io.",
+      "type": 16,
+      "TTL": 300,
+      "data": "google-site-verification=9kAiKOSbcffBmoAeiYLz5Lrbr-nT_Y7nrWv6x-O7FYY"
+     },
+     {
+      "name": "artex.io.",
+      "type": 16,
+      "TTL": 300,
+      "data": "1password-site-verification=YSPB7OOEKRG2ZKBJPGBXKEHMLE"
+     },
+     {
+      "name": "artex.io.",
+      "type": 16,
+      "TTL": 300,
+      "data": "atlassian-domain-verification=mttEQCdp8PjGItOgSBHB7DKMrrHawsy6dbEcAfPsZ5IDOXWLbAuax/AcKsW9tIFb"
+     },
+     {
+      "name": "artex.io.",
+      "type": 16,
+      "TTL": 300,
+      "data": "amazon-business-verification=06992969a437f8838097418d8c64ecba1cf7ffbc4fa6aa003e19ff969aad491f"
+     },
+     {
+      "name": "artex.io.",
+      "type": 16,
+      "TTL": 300,
+      "data": "0ed1fe018a7136a983b3434e07aa83724d3b052cdb"
+     },
+     {
+      "name": "artex.io.",
+      "type": 16,
+      "TTL": 300,
+      "data": "v=spf1 include:spf.protection.outlook.com include:amazonses.com ip4:130.61.40.69 include:spf.mandrillapp.com include:spf.mailjet.com include:spf.exclaimer.net  ~all"
+     },
+     {
+      "name": "artex.io.",
+      "type": 16,
+      "TTL": 300,
+      "data": "apple-domain-verification=gd1DNC0HKDSoQxEf"
+     },
+     {
+      "name": "artex.io.",
+      "type": 16,
+      "TTL": 300,
+      "data": "jamf-site-verification=e8kJhNWtODkjfrkE_DN48Q"
+     }
+    ]
+   }
+  },
+  {
+   "name": "dns_artex_io_MX",
+   "url": "https://dns.google/resolve",
+   "status": 200,
+   "bytes": 252,
+   "sha256": "e7d37b0de3a0ff886cfbf30d38d51a0eea11cc1ec3d3f7de4d443b5745106aab",
+   "content_type": "application/json; charset=UTF-8",
+   "error": null,
+   "hits": {
+    "len": 252,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://dns.google/resolve?name=artex.io&type=MX",
+   "region": null,
+   "location": null,
+   "server": "HTTP server (unknown)",
+   "parsed": {
+    "Status": 0,
+    "answers": [
+     {
+      "name": "artex.io.",
+      "type": 15,
+      "TTL": 3600,
+      "data": "0 artex-io.mail.protection.outlook.com."
+     }
+    ]
+   }
+  },
+  {
+   "name": "dns_artex_io_NS",
+   "url": "https://dns.google/resolve",
+   "status": 200,
+   "bytes": 317,
+   "sha256": "534941915c17b8331d1e69a7ad945d2d8a7328760acf9ad2bf1bf813f52c59bc",
+   "content_type": "application/json; charset=UTF-8",
+   "error": null,
+   "hits": {
+    "len": 317,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://dns.google/resolve?name=artex.io&type=NS",
+   "region": null,
+   "location": null,
+   "server": "HTTP server (unknown)",
+   "parsed": {
+    "Status": 0,
+    "answers": [
+     {
+      "name": "artex.io.",
+      "type": 2,
+      "TTL": 21600,
+      "data": "watson.ns.cloudflare.com."
+     },
+     {
+      "name": "artex.io.",
+      "type": 2,
+      "TTL": 21600,
+      "data": "christina.ns.cloudflare.com."
+     }
+    ]
+   }
+  },
+  {
+   "name": "dns_artex_io_SOA",
+   "url": "https://dns.google/resolve",
+   "status": 200,
+   "bytes": 294,
+   "sha256": "f40a72685879b9d1e242f61b6bc94585bdffdbec2018b4f703f372a09777f758",
+   "content_type": "application/json; charset=UTF-8",
+   "error": null,
+   "hits": {
+    "len": 294,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://dns.google/resolve?name=artex.io&type=SOA",
+   "region": null,
+   "location": null,
+   "server": "HTTP server (unknown)",
+   "parsed": {
+    "Status": 0,
+    "answers": [
+     {
+      "name": "artex.io.",
+      "type": 6,
+      "TTL": 1800,
+      "data": "christina.ns.cloudflare.com. dns.cloudflare.com. 2423944868 10000 2400 604800 1800"
+     }
+    ]
+   }
+  },
+  {
+   "name": "dns_artex_io_CAA",
+   "url": "https://dns.google/resolve",
+   "status": 200,
+   "bytes": 298,
+   "sha256": "964f4945f78812e220015ebdaa10cc26ca8e7e0886c84c238fcf32bd41bd13d1",
+   "content_type": "application/json; charset=UTF-8",
+   "error": null,
+   "hits": {
+    "len": 298,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://dns.google/resolve?name=artex.io&type=CAA",
+   "region": null,
+   "location": null,
+   "server": "HTTP server (unknown)",
+   "parsed": {
+    "Status": 0,
+    "answers": []
+   }
+  },
+  {
+   "name": "dns_www_artex_io_A",
+   "url": "https://dns.google/resolve",
+   "status": 200,
+   "bytes": 362,
+   "sha256": "7f7690c3c91b765329518d6c2259580ba45a2b94570569d94ae1c7bf4d67ed5a",
+   "content_type": "application/json; charset=UTF-8",
+   "error": null,
+   "hits": {
+    "len": 362,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://dns.google/resolve?name=www.artex.io&type=A",
+   "region": null,
+   "location": null,
+   "server": "HTTP server (unknown)",
+   "parsed": {
+    "Status": 0,
+    "answers": [
+     {
+      "name": "www.artex.io.",
+      "type": 1,
+      "TTL": 300,
+      "data": "172.67.69.63"
+     },
+     {
+      "name": "www.artex.io.",
+      "type": 1,
+      "TTL": 300,
+      "data": "104.26.1.195"
+     },
+     {
+      "name": "www.artex.io.",
+      "type": 1,
+      "TTL": 300,
+      "data": "104.26.0.195"
+     }
+    ]
+   }
+  },
+  {
+   "name": "dns_www_artex_io_AAAA",
+   "url": "https://dns.google/resolve",
+   "status": 200,
+   "bytes": 396,
+   "sha256": "99ccf5bf01a2e83189e5ee159dc6a3c15262dcc3ad47737fb44325768dcc307b",
+   "content_type": "application/json; charset=UTF-8",
+   "error": null,
+   "hits": {
+    "len": 396,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://dns.google/resolve?name=www.artex.io&type=AAAA",
+   "region": null,
+   "location": null,
+   "server": "HTTP server (unknown)",
+   "parsed": {
+    "Status": 0,
+    "answers": [
+     {
+      "name": "www.artex.io.",
+      "type": 28,
+      "TTL": 300,
+      "data": "2606:4700:20::681a:c3"
+     },
+     {
+      "name": "www.artex.io.",
+      "type": 28,
+      "TTL": 300,
+      "data": "2606:4700:20::ac43:453f"
+     },
+     {
+      "name": "www.artex.io.",
+      "type": 28,
+      "TTL": 300,
+      "data": "2606:4700:20::681a:1c3"
+     }
+    ]
+   }
+  },
+  {
+   "name": "dns_www_artex_io_CNAME",
+   "url": "https://dns.google/resolve",
+   "status": 200,
+   "bytes": 299,
+   "sha256": "9f01bdbb4d011c8561396810ef4b36617baab552a593bab41b68e1ab95709820",
+   "content_type": "application/json; charset=UTF-8",
+   "error": null,
+   "hits": {
+    "len": 299,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://dns.google/resolve?name=www.artex.io&type=CNAME",
+   "region": null,
+   "location": null,
+   "server": "HTTP server (unknown)",
+   "parsed": {
+    "Status": 0,
+    "answers": []
+   }
+  },
+  {
+   "name": "dns_www_artex_io_TXT",
+   "url": "https://dns.google/resolve",
+   "status": 200,
+   "bytes": 303,
+   "sha256": "62c11c96833eefd06fdf23c6f110d176049a118a211af454a838a4d975bceee2",
+   "content_type": "application/json; charset=UTF-8",
+   "error": null,
+   "hits": {
+    "len": 303,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://dns.google/resolve?name=www.artex.io&type=TXT",
+   "region": null,
+   "location": null,
+   "server": "HTTP server (unknown)",
+   "parsed": {
+    "Status": 0,
+    "answers": []
+   }
+  },
+  {
+   "name": "dns_api_artex_io_A",
+   "url": "https://dns.google/resolve",
+   "status": 200,
+   "bytes": 361,
+   "sha256": "904ce6f83a53d500690816ddc7dd68e4172092da10e5d8bebfb8c5d753cf7f65",
+   "content_type": "application/json; charset=UTF-8",
+   "error": null,
+   "hits": {
+    "len": 361,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://dns.google/resolve?name=api.artex.io&type=A",
+   "region": null,
+   "location": null,
+   "server": "HTTP server (unknown)",
+   "parsed": {
+    "Status": 0,
+    "answers": [
+     {
+      "name": "api.artex.io.",
+      "type": 1,
+      "TTL": 300,
+      "data": "104.26.1.195"
+     },
+     {
+      "name": "api.artex.io.",
+      "type": 1,
+      "TTL": 300,
+      "data": "104.26.0.195"
+     },
+     {
+      "name": "api.artex.io.",
+      "type": 1,
+      "TTL": 300,
+      "data": "172.67.69.63"
+     }
+    ]
+   }
+  },
+  {
+   "name": "dns_api_artex_io_AAAA",
+   "url": "https://dns.google/resolve",
+   "status": 200,
+   "bytes": 398,
+   "sha256": "09c68c625607cbe24f5e0679d787c9f8cea4f78142caafc61e4ce19069f61a09",
+   "content_type": "application/json; charset=UTF-8",
+   "error": null,
+   "hits": {
+    "len": 398,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://dns.google/resolve?name=api.artex.io&type=AAAA",
+   "region": null,
+   "location": null,
+   "server": "HTTP server (unknown)",
+   "parsed": {
+    "Status": 0,
+    "answers": [
+     {
+      "name": "api.artex.io.",
+      "type": 28,
+      "TTL": 300,
+      "data": "2606:4700:20::681a:1c3"
+     },
+     {
+      "name": "api.artex.io.",
+      "type": 28,
+      "TTL": 300,
+      "data": "2606:4700:20::681a:c3"
+     },
+     {
+      "name": "api.artex.io.",
+      "type": 28,
+      "TTL": 300,
+      "data": "2606:4700:20::ac43:453f"
+     }
+    ]
+   }
+  },
+  {
+   "name": "dns_api_artex_io_CNAME",
+   "url": "https://dns.google/resolve",
+   "status": 200,
+   "bytes": 301,
+   "sha256": "2702f8b070aa2de0de66a43dead738fb5c70c2dc46645317a2db4d3a82fa5019",
+   "content_type": "application/json; charset=UTF-8",
+   "error": null,
+   "hits": {
+    "len": 301,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://dns.google/resolve?name=api.artex.io&type=CNAME",
+   "region": null,
+   "location": null,
+   "server": "HTTP server (unknown)",
+   "parsed": {
+    "Status": 0,
+    "answers": []
+   }
+  },
+  {
+   "name": "dns_api_artex_io_TXT",
+   "url": "https://dns.google/resolve",
+   "status": 200,
+   "bytes": 300,
+   "sha256": "1c38a71cb3349e8b510830561d3fd979b9eab2dd097c9c8f8a41537146870ffd",
+   "content_type": "application/json; charset=UTF-8",
+   "error": null,
+   "hits": {
+    "len": 300,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://dns.google/resolve?name=api.artex.io&type=TXT",
+   "region": null,
+   "location": null,
+   "server": "HTTP server (unknown)",
+   "parsed": {
+    "Status": 0,
+    "answers": []
+   }
+  },
+  {
+   "name": "dns_oracle-signer_artex_io_A",
+   "url": "https://dns.google/resolve",
+   "status": 200,
+   "bytes": 310,
+   "sha256": "3d4c5fc962e7e37626eeb1c3b0ac019758f22c8040edce8204e1283631761ce2",
+   "content_type": "application/json; charset=UTF-8",
+   "error": null,
+   "hits": {
+    "len": 310,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://dns.google/resolve?name=oracle-signer.artex.io&type=A",
+   "region": null,
+   "location": null,
+   "server": "HTTP server (unknown)",
+   "parsed": {
+    "Status": 3,
+    "answers": []
+   }
+  },
+  {
+   "name": "dns_oracle-signer_artex_io_AAAA",
+   "url": "https://dns.google/resolve",
+   "status": 200,
+   "bytes": 311,
+   "sha256": "a5a802ac955f3ac62110b343a1591f4f7f3daf9ca2a8db18e425a2e65f5a37c6",
+   "content_type": "application/json; charset=UTF-8",
+   "error": null,
+   "hits": {
+    "len": 311,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://dns.google/resolve?name=oracle-signer.artex.io&type=AAAA",
+   "region": null,
+   "location": null,
+   "server": "HTTP server (unknown)",
+   "parsed": {
+    "Status": 3,
+    "answers": []
+   }
+  },
+  {
+   "name": "dns_oracle-signer_artex_io_CNAME",
+   "url": "https://dns.google/resolve",
+   "status": 200,
+   "bytes": 310,
+   "sha256": "b83b0a7fb56bae5638c23cbe33f3151c80901064c20fc66f56240309b12ceb93",
+   "content_type": "application/json; charset=UTF-8",
+   "error": null,
+   "hits": {
+    "len": 310,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://dns.google/resolve?name=oracle-signer.artex.io&type=CNAME",
+   "region": null,
+   "location": null,
+   "server": "HTTP server (unknown)",
+   "parsed": {
+    "Status": 3,
+    "answers": []
+   }
+  },
+  {
+   "name": "dns_oracle-signer_artex_io_TXT",
+   "url": "https://dns.google/resolve",
+   "status": 200,
+   "bytes": 311,
+   "sha256": "feac7e5f0ca2064b83a50ce7d039518674411675cc68cbc9e64938e6814d3c9f",
+   "content_type": "application/json; charset=UTF-8",
+   "error": null,
+   "hits": {
+    "len": 311,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://dns.google/resolve?name=oracle-signer.artex.io&type=TXT",
+   "region": null,
+   "location": null,
+   "server": "HTTP server (unknown)",
+   "parsed": {
+    "Status": 3,
+    "answers": []
+   }
+  },
+  {
+   "name": "dns_signer_artex_io_A",
+   "url": "https://dns.google/resolve",
+   "status": 200,
+   "bytes": 304,
+   "sha256": "ad95c3f6e9b60e6f7fb486fa31df75ef8886797b4d300d86262bf297aeaaa583",
+   "content_type": "application/json; charset=UTF-8",
+   "error": null,
+   "hits": {
+    "len": 304,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://dns.google/resolve?name=signer.artex.io&type=A",
+   "region": null,
+   "location": null,
+   "server": "HTTP server (unknown)",
+   "parsed": {
+    "Status": 3,
+    "answers": []
+   }
+  },
+  {
+   "name": "dns_signer_artex_io_AAAA",
+   "url": "https://dns.google/resolve",
+   "status": 200,
+   "bytes": 305,
+   "sha256": "34de1587e77cb025b2b6c5fc856a67f36f6a286c1a8b37e9cb798f89bc4ac45f",
+   "content_type": "application/json; charset=UTF-8",
+   "error": null,
+   "hits": {
+    "len": 305,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://dns.google/resolve?name=signer.artex.io&type=AAAA",
+   "region": null,
+   "location": null,
+   "server": "HTTP server (unknown)",
+   "parsed": {
+    "Status": 3,
+    "answers": []
+   }
+  },
+  {
+   "name": "dns_signer_artex_io_CNAME",
+   "url": "https://dns.google/resolve",
+   "status": 200,
+   "bytes": 304,
+   "sha256": "035d8a22a87ffa6b9171ab91a52733425d7ee0f47f75685cec449ab19c0a5e68",
+   "content_type": "application/json; charset=UTF-8",
+   "error": null,
+   "hits": {
+    "len": 304,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://dns.google/resolve?name=signer.artex.io&type=CNAME",
+   "region": null,
+   "location": null,
+   "server": "HTTP server (unknown)",
+   "parsed": {
+    "Status": 3,
+    "answers": []
+   }
+  },
+  {
+   "name": "dns_signer_artex_io_TXT",
+   "url": "https://dns.google/resolve",
+   "status": 200,
+   "bytes": 304,
+   "sha256": "4840ad2706b6cab3a794b7aa870297a4555ff2b738fef0bd47faf442a3355157",
+   "content_type": "application/json; charset=UTF-8",
+   "error": null,
+   "hits": {
+    "len": 304,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://dns.google/resolve?name=signer.artex.io&type=TXT",
+   "region": null,
+   "location": null,
+   "server": "HTTP server (unknown)",
+   "parsed": {
+    "Status": 3,
+    "answers": []
+   }
+  },
+  {
+   "name": "https_artex_io",
+   "url": "https://artex.io/",
+   "status": 200,
+   "bytes": 11348,
+   "final_url": "https://www.artexgm.com/",
+   "content_type": "text/html;charset=utf-8",
+   "server": "cloudflare",
+   "sha256": "380b1ca29113fe67f7bc93366500b295c3fa6e6fb92167a79c001025a5cf9584",
+   "error": null,
+   "hits": {
+    "len": 11348,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "parsed": {
+    "title": null,
+    "headers": {
+     "Content-Type": "text/html;charset=utf-8",
+     "x-powered-by": "Nuxt",
+     "Strict-Transport-Security": "max-age=31536000",
+     "Server": "cloudflare",
+     "CF-RAY": "a716196a0b27e5f8-IAD"
+    }
+   }
+  },
+  {
+   "name": "http_artex_io",
+   "url": "http://artex.io/",
+   "status": 200,
+   "bytes": 11348,
+   "final_url": "https://www.artexgm.com/",
+   "content_type": "text/html;charset=utf-8",
+   "server": "cloudflare",
+   "sha256": "b8aeede886863485ab3f497b8ef34da66cabf50cbccd410a7e6ac4bcf797c23d",
+   "error": null,
+   "hits": {
+    "len": 11348,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "parsed": {
+    "title": null,
+    "headers": {
+     "Content-Type": "text/html;charset=utf-8",
+     "x-powered-by": "Nuxt",
+     "Strict-Transport-Security": "max-age=31536000",
+     "Server": "cloudflare",
+     "CF-RAY": "a716196dfa79e5f8-IAD"
+    }
+   }
+  },
+  {
+   "name": "https_www_artex_io",
+   "url": "https://www.artex.io/",
+   "status": 200,
+   "bytes": 11348,
+   "final_url": "https://www.artexgm.com/",
+   "content_type": "text/html;charset=utf-8",
+   "server": "cloudflare",
+   "sha256": "68ef417115ad97d3d0a637227a427deedb5381ffa4b59e90fad42f56f0d89888",
+   "error": null,
+   "hits": {
+    "len": 11348,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "parsed": {
+    "title": null,
+    "headers": {
+     "Content-Type": "text/html;charset=utf-8",
+     "x-powered-by": "Nuxt",
+     "Strict-Transport-Security": "max-age=31536000",
+     "Server": "cloudflare",
+     "CF-RAY": "a716197129bde5f8-IAD"
+    }
+   }
+  },
+  {
+   "name": "http_www_artex_io",
+   "url": "http://www.artex.io/",
+   "status": 200,
+   "bytes": 11348,
+   "final_url": "https://www.artexgm.com/",
+   "content_type": "text/html;charset=utf-8",
+   "server": "cloudflare",
+   "sha256": "9812db49789549bc62dabd44284747416b28416de8895184a434ba0298b483c1",
+   "error": null,
+   "hits": {
+    "len": 11348,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "parsed": {
+    "title": null,
+    "headers": {
+     "Content-Type": "text/html;charset=utf-8",
+     "x-powered-by": "Nuxt",
+     "Strict-Transport-Security": "max-age=31536000",
+     "Server": "cloudflare",
+     "CF-RAY": "a7161972dd3ce5f8-IAD"
+    }
+   }
+  },
+  {
+   "name": "https_api_artex_io",
+   "url": "https://api.artex.io/",
+   "status": 200,
+   "bytes": 51365,
+   "final_url": "https://artex.cloudflareaccess.com/cdn-cgi/access/login/api.artex.io?kid=18ee2d73a7303a7bd7062e42cdc3e90384cc2a96cce197083d84ada077ef89e7&meta=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsImtpZCI6IjJlNzZiNzg2NzBiYjVmY2E0MjEyMGIxYjIxZWY3ZTEwZDEzZTJiYzM5NzUzNzc2OWYxZDMzMmUwMmFkNDYwNzQifQ.eyJ0eXBlIjoibWV0YSIsImF1ZCI6IjE4ZWUyZDczYTczMDNhN2JkNzA2MmU0MmNkYzNlOTAzODRjYzJhOTZjY2UxOTcwODNkODRhZGEwNzdlZjg5ZTciLCJob3N0bmFtZSI6ImFwaS5hcnRleC5pbyIsInJlZGlyZWN0X3VybCI6Ii8iLCJzZXJ2aWNlX3Rva2VuX3N0YXR1cyI6ZmFsc2UsImlzX3dhcnAiOmZhbHNlLCJpc19nYXRld2F5IjpmYWxzZSwiZXhwIjoxNzk4NTE5MjQwLCJuYmYiOjE3OTg1MTg5NDAsImlhdCI6MTc5ODUxODk0MCwiYXV0aF9zdGF0dXMiOiJOT05FIiwibXRsc19hdXRoIjp7ImNlcnRfaXNzdWVyX2RuIjoiIiwiY2VydF9zZXJpYWwiOiIiLCJjZXJ0X2lzc3Vlcl9za2kiOiIiLCJjZXJ0X3ByZXNlbnRlZCI6ZmFsc2UsImNvbW1vbl9uYW1lIjoiIiwiYXV0aF9zdGF0dXMiOiJOT05FIn0sInJlYWxfY291bnRyeSI6IlVTIiwiYXBwX3Nlc3Npb25faGFzaCI6IjIzNDBlNDhmOTQzMjhjMWU0ZWFjNjFmZjExODJhNWIwNDE3MjhiMDA0NmQ4MGRkMjE4OTYwOWUyM2NhMjJiNTAifQ.dNI0y3JOzxSJ9TsyGCrziLv90juCxSnusFr3rTSdj1ollDMTuJcWzaHSOXPwrakhdRPd0TnpN_vG-JWvS8w6wG4-ls06WZnDmA2EyWyzczITAAMslpnaJd1mhWT5L8Hl6R9YwwHcnxMFFbEAOexNdPatr66veIlhhUPJ15IMwdAdd1bKvNUeRTTPpk-XLSuvrQiRmk7IJSVxlkrScn3V1IKWR1OZxbWzuPbEglVbJT0sMm3MwrdUF1WwfII9RAUSu4iv1uhGGl5CEN2x3_wKbmJuA_hvGxOatHn-2GX8XCH79mXx-jvU3FtvLSNyH8hEvIJoGFKrzdIW1Xx6raJFsg&redirect_url=%2F",
+   "content_type": "text/html;charset=UTF-8",
+   "server": "cloudflare",
+   "sha256": "18d38a286c64c4224d458116f87e725e7703056036518ce7c9aad2ae26ac2e2a",
+   "error": null,
+   "hits": {
+    "len": 51359,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "parsed": {
+    "title": "Sign in \u30fb Cloudflare Access",
+    "headers": {
+     "Content-Type": "text/html;charset=UTF-8",
+     "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+     "Server": "cloudflare",
+     "CF-RAY": "a71619746de04078-IAD"
+    }
+   }
+  },
+  {
+   "name": "http_api_artex_io",
+   "url": "http://api.artex.io/",
+   "status": 200,
+   "bytes": 51365,
+   "final_url": "https://artex.cloudflareaccess.com/cdn-cgi/access/login/api.artex.io?kid=18ee2d73a7303a7bd7062e42cdc3e90384cc2a96cce197083d84ada077ef89e7&meta=eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiIsImtpZCI6IjJlNzZiNzg2NzBiYjVmY2E0MjEyMGIxYjIxZWY3ZTEwZDEzZTJiYzM5NzUzNzc2OWYxZDMzMmUwMmFkNDYwNzQifQ.eyJ0eXBlIjoibWV0YSIsImF1ZCI6IjE4ZWUyZDczYTczMDNhN2JkNzA2MmU0MmNkYzNlOTAzODRjYzJhOTZjY2UxOTcwODNkODRhZGEwNzdlZjg5ZTciLCJob3N0bmFtZSI6ImFwaS5hcnRleC5pbyIsInJlZGlyZWN0X3VybCI6Ii8iLCJzZXJ2aWNlX3Rva2VuX3N0YXR1cyI6ZmFsc2UsImlzX3dhcnAiOmZhbHNlLCJpc19nYXRld2F5IjpmYWxzZSwiZXhwIjoxNzk4NTE5MjQxLCJuYmYiOjE3OTg1MTg5NDEsImlhdCI6MTc5ODUxODk0MSwiYXV0aF9zdGF0dXMiOiJOT05FIiwibXRsc19hdXRoIjp7ImNlcnRfaXNzdWVyX2RuIjoiIiwiY2VydF9zZXJpYWwiOiIiLCJjZXJ0X2lzc3Vlcl9za2kiOiIiLCJjZXJ0X3ByZXNlbnRlZCI6ZmFsc2UsImNvbW1vbl9uYW1lIjoiIiwiYXV0aF9zdGF0dXMiOiJOT05FIn0sInJlYWxfY291bnRyeSI6IlVTIiwiYXBwX3Nlc3Npb25faGFzaCI6IjIzNDBlNDhmOTQzMjhjMWU0ZWFjNjFmZjExODJhNWIwNDE3MjhiMDA0NmQ4MGRkMjE4OTYwOWUyM2NhMjJiNTAifQ.SqKAfkNQd6hoAAiy7feh991Iuud0pBEu236v0iIKgo9mEgyRRBnZDdYDW74fmro_tt6cupuEpYCuXaqpSTmnk2fuHBt8ggMSkjVMPZhrbVPUkNYuOtzVT2vvvqDMIvSor-3YVFeAAxAB_TXB16FR2_tD_yzgj3-jQBCOWEX_IO9vfF4EoUi2-SQ7bUA3f_BC8zvPAluzXdLy03LHV5G5xgYsiSIzYtXPLr0gjXnwwj0G8Jdyy0sNq9FNU6L4daqzC9iw4O0rZ-yt2VMUDjOmSlbZYcNZ9GZq3qksf-Aozax2lBre7KJqI0b0Dz-zFdj8Q-eUo8FaV7XEjqV4-7eEiQ&redirect_url=%2F",
+   "content_type": "text/html;charset=UTF-8",
+   "server": "cloudflare",
+   "sha256": "170ddc041e7c8377db55cf252d88007a513c7f9d8a58ed830fc938325d9c220e",
+   "error": null,
+   "hits": {
+    "len": 51359,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "parsed": {
+    "title": "Sign in \u30fb Cloudflare Access",
+    "headers": {
+     "Content-Type": "text/html;charset=UTF-8",
+     "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
+     "Server": "cloudflare",
+     "CF-RAY": "a71619777ff84078-IAD"
+    }
+   }
+  },
+  {
+   "name": "https_oracle-signer_artex_io",
+   "url": "https://oracle-signer.artex.io/",
+   "status": null,
+   "error": "ConnectionError: HTTPSConnectionPool(host='oracle-signer.artex.io', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='oracle-signer.artex.io', port=443): Failed to resolve 'oracle-signer.artex.io' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+   "name": "http_oracle-signer_artex_io",
+   "url": "http://oracle-signer.artex.io/",
+   "status": null,
+   "error": "ConnectionError: HTTPConnectionPool(host='oracle-signer.artex.io', port=80): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPConnection(host='oracle-signer.artex.io', port=80): Failed to resolve 'oracle-signer.artex.io' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+   "name": "https_signer_artex_io",
+   "url": "https://signer.artex.io/",
+   "status": null,
+   "error": "ConnectionError: HTTPSConnectionPool(host='signer.artex.io', port=443): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPSConnection(host='signer.artex.io', port=443): Failed to resolve 'signer.artex.io' ([Errno -2] Name or service not known)\"))"
+  },
+  {
+   "name": "http_signer_artex_io",
+   "url": "http://signer.artex.io/",
+   "status": null,
+   "error": "ConnectionError: HTTPConnectionPool(host='signer.artex.io', port=80): Max retries exceeded with url: / (Caused by NameResolutionError(\"HTTPConnection(host='signer.artex.io', port=80): Failed to resolve 'signer.artex.io' ([Errno -2] Name or service not known)\"))"
+  }
+ ],
+ "hits": {
+  "keys": [],
+  "oracle_vars": [
+   {
+    "source": "https://archive.softwareheritage.org/api/1/content/search/?q=ORACLE_SIGNER_PRIVATE_KEY&limit=50",
+    "name": "swh_content_search_ORACLE_SIGNER_PRIVATE_KEY",
+    "snippet": "ORACLE_SIGNER_PRIVATE_KEY%26limit%3D50\" id=swh-login>login</a></ul></div><ul class=\"navbar-nav flex-row\" role=list><li class=nav-item><a aria-label=\"Collapse sidebar\" class=\"nav-link swh-push-menu\" ar"
+   },
+   {
+    "source": "https://archive.softwareheritage.org/api/1/content/search/?q=ORACLE_SIGNER_KEYSTORE_JSON&limit=50",
+    "name": "swh_content_search_ORACLE_SIGNER_KEYSTORE_JSON",
+    "snippet": "ORACLE_SIGNER_KEYSTORE_JSON%26limit%3D50\" id=swh-login>login</a></ul></div><ul class=\"navbar-nav flex-row\" role=list><li class=nav-item><a aria-label=\"Collapse sidebar\" class=\"nav-link swh-push-menu\" "
+   },
+   {
+    "source": "https://sourcegraph.com/.api/search/stream",
+    "name": "sourcegraph_stream_ORACLE_SIGNER_PRIVATE_KEY",
+    "snippet": "ORACLE_SIGNER_PRIVATE_KEY patternType:standard\"}]}  event: done data: {}  "
+   }
+  ],
+  "tokens": [],
+  "oprefs": [],
+  "keystore_blocks": [],
+  "aws": [],
+  "known_addresses_hits": [],
+  "key_candidate_count": 0
+ }
+}
