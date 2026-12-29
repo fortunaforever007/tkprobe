@@ -1,0 +1,27 @@
+name: wayback-probe-140163
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - name: install deps
+        run: python3 -m pip install --quiet requests cryptography
+      - name: run wayback probe 140163
+        run: python3 scripts/wayback_probe_140163.py
+      - name: commit results
+        if: always()
+        run: |
+          git config user.email "actions@users.noreply.github.com"
+          git config user.name "github-actions"
+          git add -A results-140163 scripts || true
+          git commit -m "wayback-probe-140163 results $(date -u +%FT%TZ)" || true
+          for i in 1 2 3 4 5 6; do
+            git pull --rebase --autostash origin main || true
+            if git push origin HEAD:main; then break; fi
+            sleep 5
+          done
