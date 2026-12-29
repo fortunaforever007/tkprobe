@@ -1,0 +1,92 @@
+INTENT 140226 ROUND B started=2026-12-29T04:37:12.732401+00:00 finished=2026-12-29T04:39:19.077004+00:00 requests=61
+keys_in_context=0 oracle_vars=2 tokens=0 keystore=0 addr_hits=0
+
+== KEY-FOUND ==
+== ORACLE_SIGNER_* ==
+ORACLE | ORACLE_SIGNER_PRIVATE_KEY  Warning: Target URL returned error 429: Too Many Requests  Markdown Content: Vercel Security Checkpoint  |  cle1::1798519061-nKn4rmF3VgavM7Xh2G2rVQnDsEY9nIWC-582027a44f99  | SOURCE=https://r.jina.ai/https://grep.app/search?q=ORACLE_SIGNER_PRIVATE_KEY
+ORACLE | ORACLE_SIGNER_KEYSTORE_JSON  Markdown Content: [](https://vercel.com/?utm_medium=third_party&utm_source=grep&utm_campaign=PGR)[](https://grep.app/)  No results found Try entering a different search te | SOURCE=https://r.jina.ai/https://grep.app/search?q=ORACLE_SIGNER_KEYSTORE_JSON
+== TOKENS ==
+== KNOWN ADDR HITS ==
+
+== PER-REQUEST ==
+403 | s3_vh_artex | 263b | https://artex.s3.amazonaws.com/ | err=None | parsed={"error_code": "AccessDenied", "error_msg": "Access Denied", "name": null, "owner": null, "keys_n": 0, "is_truncated": null, "sample_keys": [], "interesting_keys": []}
+301 | s3_path_artex | 437b | https://s3.amazonaws.com/artex | err=None | parsed=
+403 | s3_path_artex_us-east-2 | 263b | https://s3.us-east-2.amazonaws.com/artex | err=None | parsed={"error_code": "AccessDenied", "error_msg": "Access Denied", "name": null, "owner": null, "keys_n": 0, "is_truncated": null, "sample_keys": [], "interesting_keys": []}
+404 | s3_vh_artex-io | 318b | https://artex-io.s3.amazonaws.com/ | err=None | parsed={"error_code": "NoSuchBucket", "error_msg": "The specified bucket does not exist", "name": null, "owner": null, "keys_n": 0, "is_truncated": null, "sample_keys": [], "interesting_keys": []}
+404 | s3_path_artex-io | 298b | https://s3.amazonaws.com/artex-io | err=None | parsed={"error_code": "NoSuchBucket", "error_msg": "The specified bucket does not exist", "name": null, "owner": null, "keys_n": 0, "is_truncated": null, "sample_keys": [], "interesting_keys": []}
+403 | s3_vh_artex-terraform-state | 243b | https://artex-terraform-state.s3.amazonaws.com/ | err=None | parsed={"error_code": "AccessDenied", "error_msg": "Access Denied", "name": null, "owner": null, "keys_n": 0, "is_truncated": null, "sample_keys": [], "interesting_keys": []}
+301 | s3_path_artex-terraform-state | 469b | https://s3.amazonaws.com/artex-terraform-state | err=None | parsed=
+403 | s3_path_artex-terraform-state_eu-central-1 | 263b | https://s3.eu-central-1.amazonaws.com/artex-terraform-state | err=None | parsed={"error_code": "AccessDenied", "error_msg": "Access Denied", "name": null, "owner": null, "keys_n": 0, "is_truncated": null, "sample_keys": [], "interesting_keys": []}
+404 | s3_vh_artex-tfstate | 303b | https://artex-tfstate.s3.amazonaws.com/ | err=None | parsed={"error_code": "NoSuchBucket", "error_msg": "The specified bucket does not exist", "name": null, "owner": null, "keys_n": 0, "is_truncated": null, "sample_keys": [], "interesting_keys": []}
+404 | s3_path_artex-tfstate | 303b | https://s3.amazonaws.com/artex-tfstate | err=None | parsed={"error_code": "NoSuchBucket", "error_msg": "The specified bucket does not exist", "name": null, "owner": null, "keys_n": 0, "is_truncated": null, "sample_keys": [], "interesting_keys": []}
+404 | s3_vh_artex-infra | 321b | https://artex-infra.s3.amazonaws.com/ | err=None | parsed={"error_code": "NoSuchBucket", "error_msg": "The specified bucket does not exist", "name": null, "owner": null, "keys_n": 0, "is_truncated": null, "sample_keys": [], "interesting_keys": []}
+404 | s3_path_artex-infra | 301b | https://s3.amazonaws.com/artex-infra | err=None | parsed={"error_code": "NoSuchBucket", "error_msg": "The specified bucket does not exist", "name": null, "owner": null, "keys_n": 0, "is_truncated": null, "sample_keys": [], "interesting_keys": []}
+404 | s3_vh_oracle-signer | 323b | https://oracle-signer.s3.amazonaws.com/ | err=None | parsed={"error_code": "NoSuchBucket", "error_msg": "The specified bucket does not exist", "name": null, "owner": null, "keys_n": 0, "is_truncated": null, "sample_keys": [], "interesting_keys": []}
+404 | s3_path_oracle-signer | 303b | https://s3.amazonaws.com/oracle-signer | err=None | parsed={"error_code": "NoSuchBucket", "error_msg": "The specified bucket does not exist", "name": null, "owner": null, "keys_n": 0, "is_truncated": null, "sample_keys": [], "interesting_keys": []}
+404 | s3_vh_oracle-signer-production | 334b | https://oracle-signer-production.s3.amazonaws.com/ | err=None | parsed={"error_code": "NoSuchBucket", "error_msg": "The specified bucket does not exist", "name": null, "owner": null, "keys_n": 0, "is_truncated": null, "sample_keys": [], "interesting_keys": []}
+404 | s3_path_oracle-signer-production | 314b | https://s3.amazonaws.com/oracle-signer-production | err=None | parsed={"error_code": "NoSuchBucket", "error_msg": "The specified bucket does not exist", "name": null, "owner": null, "keys_n": 0, "is_truncated": null, "sample_keys": [], "interesting_keys": []}
+404 | s3_vh_artex-production | 326b | https://artex-production.s3.amazonaws.com/ | err=None | parsed={"error_code": "NoSuchBucket", "error_msg": "The specified bucket does not exist", "name": null, "owner": null, "keys_n": 0, "is_truncated": null, "sample_keys": [], "interesting_keys": []}
+404 | s3_path_artex-production | 306b | https://s3.amazonaws.com/artex-production | err=None | parsed={"error_code": "NoSuchBucket", "error_msg": "The specified bucket does not exist", "name": null, "owner": null, "keys_n": 0, "is_truncated": null, "sample_keys": [], "interesting_keys": []}
+404 | s3_vh_artex-ops | 319b | https://artex-ops.s3.amazonaws.com/ | err=None | parsed={"error_code": "NoSuchBucket", "error_msg": "The specified bucket does not exist", "name": null, "owner": null, "keys_n": 0, "is_truncated": null, "sample_keys": [], "interesting_keys": []}
+404 | s3_path_artex-ops | 299b | https://s3.amazonaws.com/artex-ops | err=None | parsed={"error_code": "NoSuchBucket", "error_msg": "The specified bucket does not exist", "name": null, "owner": null, "keys_n": 0, "is_truncated": null, "sample_keys": [], "interesting_keys": []}
+404 | s3_vh_wrfcoin-pact-artifacts | 312b | https://wrfcoin-pact-artifacts.s3.amazonaws.com/ | err=None | parsed={"error_code": "NoSuchBucket", "error_msg": "The specified bucket does not exist", "name": null, "owner": null, "keys_n": 0, "is_truncated": null, "sample_keys": [], "interesting_keys": []}
+404 | s3_path_wrfcoin-pact-artifacts | 312b | https://s3.amazonaws.com/wrfcoin-pact-artifacts | err=None | parsed={"error_code": "NoSuchBucket", "error_msg": "The specified bucket does not exist", "name": null, "owner": null, "keys_n": 0, "is_truncated": null, "sample_keys": [], "interesting_keys": []}
+404 | s3_vh_wrfcoin-backups | 325b | https://wrfcoin-backups.s3.amazonaws.com/ | err=None | parsed={"error_code": "NoSuchBucket", "error_msg": "The specified bucket does not exist", "name": null, "owner": null, "keys_n": 0, "is_truncated": null, "sample_keys": [], "interesting_keys": []}
+404 | s3_path_wrfcoin-backups | 305b | https://s3.amazonaws.com/wrfcoin-backups | err=None | parsed={"error_code": "NoSuchBucket", "error_msg": "The specified bucket does not exist", "name": null, "owner": null, "keys_n": 0, "is_truncated": null, "sample_keys": [], "interesting_keys": []}
+403 | s3_vh_quickfixn | 263b | https://quickfixn.s3.amazonaws.com/ | err=None | parsed={"error_code": "AccessDenied", "error_msg": "Access Denied", "name": null, "owner": null, "keys_n": 0, "is_truncated": null, "sample_keys": [], "interesting_keys": []}
+403 | s3_path_quickfixn | 243b | https://s3.amazonaws.com/quickfixn | err=None | parsed={"error_code": "AccessDenied", "error_msg": "Access Denied", "name": null, "owner": null, "keys_n": 0, "is_truncated": null, "sample_keys": [], "interesting_keys": []}
+403 | s3_vh_quickfix | 243b | https://quickfix.s3.amazonaws.com/ | err=None | parsed={"error_code": "AccessDenied", "error_msg": "Access Denied", "name": null, "owner": null, "keys_n": 0, "is_truncated": null, "sample_keys": [], "interesting_keys": []}
+403 | s3_path_quickfix | 243b | https://s3.amazonaws.com/quickfix | err=None | parsed={"error_code": "AccessDenied", "error_msg": "Access Denied", "name": null, "owner": null, "keys_n": 0, "is_truncated": null, "sample_keys": [], "interesting_keys": []}
+403 | s3_vh_awsie-frosty-manifests-prod | 243b | https://awsie-frosty-manifests-prod.s3.amazonaws.com/ | err=None | parsed={"error_code": "AccessDenied", "error_msg": "Access Denied", "name": null, "owner": null, "keys_n": 0, "is_truncated": null, "sample_keys": [], "interesting_keys": []}
+403 | s3_path_awsie-frosty-manifests-prod | 243b | https://s3.amazonaws.com/awsie-frosty-manifests-prod | err=None | parsed={"error_code": "AccessDenied", "error_msg": "Access Denied", "name": null, "owner": null, "keys_n": 0, "is_truncated": null, "sample_keys": [], "interesting_keys": []}
+200 | s3_vh_noaa-gfs-bdp-pds | 253510b | https://noaa-gfs-bdp-pds.s3.amazonaws.com/ | err=None | parsed={"error_code": null, "error_msg": null, "name": "noaa-gfs-bdp-pds", "owner": null, "keys_n": 1000, "is_truncated": "true", "sample_keys": ["enkfgdas.20210212/00/mem001/gdas.t00z.sfcf003.nemsio", "enkfgdas.20210212/00/mem001/gdas.t00z.sfcf006.nemsio", "enkfgdas.20210212/00/mem001/gdas.t00z.sfcf009.nemsio", "enkfgdas.20210212/00/mem002/gdas.t00z.sfcf003.nemsio", "enkfgdas.20210212/00/mem002/gdas.t00z.sfcf006.nemsio", "enkfgdas.20210212/00/mem002/gdas.t00z.sfcf009.nemsio", "enkfgdas.20210212/00/mem003/gdas.t00z.sfcf003.nemsio", "enkfgdas.20210212/00/mem003/gdas.t00z.sfcf006.nemsio", "enkfgdas.20210212/00/mem003/gdas.t00z.sfcf009.nemsio", "enkfgdas.20210212/00/mem004/gdas.t00z.sfcf003.nemsio", "
+429 | grepapp2_ORACLE_SIGNER_PRIVATE_KEY | 164b | https://grep.app/api/search | err=None | parsed={"keys": ["error"], "total": null, "error": {"code": "challenge", "message": "This request requires a challenge to be completed.", "id": "cle1::1798519057-IyoAZvoqCfU1oHrHDosM7zKpDuthp5Yh-0332af413c48"}}
+429 | grepapp_html_ORACLE_SIGNER_PRIVATE_KEY | 25201b | https://grep.app/search | err=None | parsed={"has_private_key_str": false, "title": "Vercel Security Checkpoint", "len": 21237}
+200 | grepapp_jina_ORACLE_SIGNER_PRIVATE_KEY | 271b | https://r.jina.ai/https://grep.app/search?q=ORACLE_SIGNER_PRIVATE_KEY | err=None | parsed={"has_ORACLE_SIGNER": true, "len": 271, "head": "Title: Vercel Security Checkpoint  URL Source: https://grep.app/search?q=ORACLE_SIGNER_PRIVATE_KEY  Warning: Target URL returned error 429: Too Many Requests  M"}
+429 | grepapp2_ORACLE_SIGNER_KEYSTORE_JSON | 164b | https://grep.app/api/search | err=None | parsed={"keys": ["error"], "total": null, "error": {"code": "challenge", "message": "This request requires a challenge to be completed.", "id": "cle1::1798519097-IyoAZvoqCfU1oHrHDosM7zKpDuthp5Yh-a21b6f57a9d0"}}
+429 | grepapp_html_ORACLE_SIGNER_KEYSTORE_JSON | 25201b | https://grep.app/search | err=None | parsed={"has_private_key_str": false, "title": "Vercel Security Checkpoint", "len": 21237}
+200 | grepapp_jina_ORACLE_SIGNER_KEYSTORE_JSON | 309b | https://r.jina.ai/https://grep.app/search?q=ORACLE_SIGNER_KEYSTORE_JSON | err=None | parsed={"has_ORACLE_SIGNER": true, "len": 309, "head": "Title: Code Search | Grep by Vercel  URL Source: https://grep.app/search?q=ORACLE_SIGNER_KEYSTORE_JSON  Markdown Content: [](https://vercel.com/?utm_medium=thir"}
+429 | grepapp2_oracle_signer_production | 164b | https://grep.app/api/search | err=None | parsed={"keys": ["error"], "total": null, "error": {"code": "challenge", "message": "This request requires a challenge to be completed.", "id": "cle1::1798519124-IyoAZvoqCfU1oHrHDosM7zKpDuthp5Yh-d2a00b3d68b8"}}
+429 | grepapp_html_oracle_signer_production | 25201b | https://grep.app/search | err=None | parsed={"has_private_key_str": false, "title": "Vercel Security Checkpoint", "len": 21237}
+200 | grepapp_jina_oracle_signer_production | 306b | https://r.jina.ai/https://grep.app/search?q=oracle-signer-production | err=None | parsed={"has_ORACLE_SIGNER": false, "len": 306, "head": "Title: Code Search | Grep by Vercel  URL Source: https://grep.app/search?q=oracle-signer-production  Markdown Content: [](https://vercel.com/?utm_medium=third_p"}
+429 | grepapp2_artex_oracle_signer | 164b | https://grep.app/api/search | err=None | parsed={"keys": ["error"], "total": null, "error": {"code": "challenge", "message": "This request requires a challenge to be completed.", "id": "cle1::1798519151-IyoAZvoqCfU1oHrHDosM7zKpDuthp5Yh-ef921da282b5"}}
+429 | grepapp_html_artex_oracle_signer | 25201b | https://grep.app/search | err=None | parsed={"has_private_key_str": false, "title": "Vercel Security Checkpoint", "len": 21237}
+200 | grepapp_jina_artex_oracle_signer | 419b | https://r.jina.ai/https://grep.app/search?q=artex/oracle-signer | err=None | parsed={"has_ORACLE_SIGNER": false, "len": 419, "head": "Title: Code Search | Grep by Vercel  URL Source: https://grep.app/search?q=artex/oracle-signer  Warning: This page contains shadow DOM that are currently hidden"}
+404 | sc_probe_codesearch_I | 19b | https://searchcode.com/api/codesearch_I/ | err=None | parsed={"raw_head": "404 page not found\n"}
+404 | sc_probe_codesearch | 19b | https://searchcode.com/api/codesearch/ | err=None | parsed={"raw_head": "404 page not found\n"}
+404 | sc_probe_v1_codesearch | 19b | https://searchcode.com/api/v1/codesearch/ | err=None | parsed={"raw_head": "404 page not found\n"}
+404 | sc_probe_search_api | 19b | https://searchcode.com/api/search/ | err=None | parsed={"raw_head": "404 page not found\n"}
+200 | sc_probe_html_search | 60729b | https://searchcode.com/ | err=None | parsed={"raw_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <tit"}
+
+== S3 SUMMARY ==
+S3BUCKET | s3_vh_artex | status=403 | name=None | owner=None | code=AccessDenied | keys=0 | trunc=None | sample=[] | inter=[]
+S3BUCKET | s3_path_artex | status=301 | name=None | owner=None | code=None | keys=None | trunc=None | sample=[] | inter=[]
+S3BUCKET | s3_path_artex_us-east-2 | status=403 | name=None | owner=None | code=AccessDenied | keys=0 | trunc=None | sample=[] | inter=[]
+S3BUCKET | s3_vh_artex-io | status=404 | name=None | owner=None | code=NoSuchBucket | keys=0 | trunc=None | sample=[] | inter=[]
+S3BUCKET | s3_path_artex-io | status=404 | name=None | owner=None | code=NoSuchBucket | keys=0 | trunc=None | sample=[] | inter=[]
+S3BUCKET | s3_vh_artex-terraform-state | status=403 | name=None | owner=None | code=AccessDenied | keys=0 | trunc=None | sample=[] | inter=[]
+S3BUCKET | s3_path_artex-terraform-state | status=301 | name=None | owner=None | code=None | keys=None | trunc=None | sample=[] | inter=[]
+S3BUCKET | s3_path_artex-terraform-state_eu-central-1 | status=403 | name=None | owner=None | code=AccessDenied | keys=0 | trunc=None | sample=[] | inter=[]
+S3BUCKET | s3_vh_artex-tfstate | status=404 | name=None | owner=None | code=NoSuchBucket | keys=0 | trunc=None | sample=[] | inter=[]
+S3BUCKET | s3_path_artex-tfstate | status=404 | name=None | owner=None | code=NoSuchBucket | keys=0 | trunc=None | sample=[] | inter=[]
+S3BUCKET | s3_vh_artex-infra | status=404 | name=None | owner=None | code=NoSuchBucket | keys=0 | trunc=None | sample=[] | inter=[]
+S3BUCKET | s3_path_artex-infra | status=404 | name=None | owner=None | code=NoSuchBucket | keys=0 | trunc=None | sample=[] | inter=[]
+S3BUCKET | s3_vh_oracle-signer | status=404 | name=None | owner=None | code=NoSuchBucket | keys=0 | trunc=None | sample=[] | inter=[]
+S3BUCKET | s3_path_oracle-signer | status=404 | name=None | owner=None | code=NoSuchBucket | keys=0 | trunc=None | sample=[] | inter=[]
+S3BUCKET | s3_vh_oracle-signer-production | status=404 | name=None | owner=None | code=NoSuchBucket | keys=0 | trunc=None | sample=[] | inter=[]
+S3BUCKET | s3_path_oracle-signer-production | status=404 | name=None | owner=None | code=NoSuchBucket | keys=0 | trunc=None | sample=[] | inter=[]
+S3BUCKET | s3_vh_artex-production | status=404 | name=None | owner=None | code=NoSuchBucket | keys=0 | trunc=None | sample=[] | inter=[]
+S3BUCKET | s3_path_artex-production | status=404 | name=None | owner=None | code=NoSuchBucket | keys=0 | trunc=None | sample=[] | inter=[]
+S3BUCKET | s3_vh_artex-ops | status=404 | name=None | owner=None | code=NoSuchBucket | keys=0 | trunc=None | sample=[] | inter=[]
+S3BUCKET | s3_path_artex-ops | status=404 | name=None | owner=None | code=NoSuchBucket | keys=0 | trunc=None | sample=[] | inter=[]
+S3BUCKET | s3_vh_wrfcoin-pact-artifacts | status=404 | name=None | owner=None | code=NoSuchBucket | keys=0 | trunc=None | sample=[] | inter=[]
+S3BUCKET | s3_path_wrfcoin-pact-artifacts | status=404 | name=None | owner=None | code=NoSuchBucket | keys=0 | trunc=None | sample=[] | inter=[]
+S3BUCKET | s3_vh_wrfcoin-backups | status=404 | name=None | owner=None | code=NoSuchBucket | keys=0 | trunc=None | sample=[] | inter=[]
+S3BUCKET | s3_path_wrfcoin-backups | status=404 | name=None | owner=None | code=NoSuchBucket | keys=0 | trunc=None | sample=[] | inter=[]
+S3BUCKET | s3_vh_quickfixn | status=403 | name=None | owner=None | code=AccessDenied | keys=0 | trunc=None | sample=[] | inter=[]
+S3BUCKET | s3_path_quickfixn | status=403 | name=None | owner=None | code=AccessDenied | keys=0 | trunc=None | sample=[] | inter=[]
+S3BUCKET | s3_vh_quickfix | status=403 | name=None | owner=None | code=AccessDenied | keys=0 | trunc=None | sample=[] | inter=[]
+S3BUCKET | s3_path_quickfix | status=403 | name=None | owner=None | code=AccessDenied | keys=0 | trunc=None | sample=[] | inter=[]
+S3BUCKET | s3_vh_awsie-frosty-manifests-prod | status=403 | name=None | owner=None | code=AccessDenied | keys=0 | trunc=None | sample=[] | inter=[]
+S3BUCKET | s3_path_awsie-frosty-manifests-prod | status=403 | name=None | owner=None | code=AccessDenied | keys=0 | trunc=None | sample=[] | inter=[]
+S3BUCKET | s3_vh_noaa-gfs-bdp-pds | status=200 | name=noaa-gfs-bdp-pds | owner=None | code=None | keys=1000 | trunc=true | sample=['enkfgdas.20210212/00/mem001/gdas.t00z.sfcf003.nemsio', 'enkfgdas.20210212/00/mem001/gdas.t00z.sfcf006.nemsio', 'enkfgdas.20210212/00/mem001/gdas.t00z.sfcf009.nemsio', 'enkfgdas.20210212/00/mem002/gdas.t00z.sfcf003.nemsio', 'enkfgdas.20210212/00/mem002/gdas.t00z.sfcf006.nemsio', 'enkfgdas.20210212/00/mem002/gdas.t00z.sfcf009.nemsio'] | inter=[]

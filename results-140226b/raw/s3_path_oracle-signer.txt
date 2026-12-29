@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Error><Code>NoSuchBucket</Code><Message>The specified bucket does not exist</Message><BucketName>oracle-signer</BucketName><RequestId>GZGR35685XBH1E9J</RequestId><HostId>BqNKGLe1rnX+pdkxKp7U4pev/NC9D76eXonO47X0CwJUtXXeXKDJgCM6p2h/JGG0tHoC47Y690Q=</HostId></Error>

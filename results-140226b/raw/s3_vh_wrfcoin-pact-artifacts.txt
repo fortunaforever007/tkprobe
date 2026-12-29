@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Error><Code>NoSuchBucket</Code><Message>The specified bucket does not exist</Message><BucketName>wrfcoin-pact-artifacts</BucketName><RequestId>KH5R1RKAFDSP5NYC</RequestId><HostId>GH+V/22uEVEJ6LzG9twXR/xKTvrFwnkIRQ/KkNC19jd2OJMKjlLjmUmRSr1BQpoggMuqcDq/trk=</HostId></Error>

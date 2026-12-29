@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Error><Code>NoSuchBucket</Code><Message>The specified bucket does not exist</Message><BucketName>wrfcoin-backups</BucketName><RequestId>KH5PQMEM6KY68B5C</RequestId><HostId>ElZVWYTiXwt7028rifyJV4rh4WQBRfm/e19hrFM/0mcgBBLlQ7y2fALhVQwI7pgviwMB0MNl9SY=</HostId></Error>

@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Error><Code>PermanentRedirect</Code><Message>The bucket you are attempting to access must be addressed using the specified endpoint. Please send all future requests to this endpoint.</Message><Endpoint>artex.s3.amazonaws.com</Endpoint><Bucket>artex</Bucket><RequestId>6B3TRJN6J8DEMXYQ</RequestId><HostId>4Zt428V0lz4xOLIRxfzHikuhMc/LC78D7y1sLgWrWvlC52QvZqf4akHvYvi23ttMFyiBlKQIyME=</HostId></Error>

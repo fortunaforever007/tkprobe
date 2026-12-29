@@ -1,0 +1,1458 @@
+{
+ "intent": 140226,
+ "round": "b",
+ "started": "2026-12-29T04:37:12.732401+00:00",
+ "finished": "2026-12-29T04:39:19.077004+00:00",
+ "requests": 61,
+ "records": [
+  {
+   "name": "s3_vh_artex",
+   "url": "https://artex.s3.amazonaws.com/",
+   "status": 403,
+   "bytes": 263,
+   "sha256": "e0e0c8a293b9ea037c4f209d626601df9e14e7bd91167e66ae445c2084176b2f",
+   "content_type": "application/xml",
+   "error": null,
+   "hits": {
+    "len": 263,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://artex.s3.amazonaws.com/?list-type=2&max-keys=1000",
+   "region": "us-east-2",
+   "location": null,
+   "server": "AmazonS3",
+   "parsed": {
+    "error_code": "AccessDenied",
+    "error_msg": "Access Denied",
+    "name": null,
+    "owner": null,
+    "keys_n": 0,
+    "is_truncated": null,
+    "sample_keys": [],
+    "interesting_keys": []
+   }
+  },
+  {
+   "name": "s3_path_artex",
+   "url": "https://s3.amazonaws.com/artex",
+   "status": 301,
+   "bytes": 437,
+   "sha256": "2ae8b56c21e8980cac180ecbe0d56d70e1a148aa6d0ee35e28cf5b5f470a43d0",
+   "content_type": "application/xml",
+   "error": null,
+   "hits": {
+    "len": 437,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://s3.amazonaws.com/artex?list-type=2&max-keys=1000",
+   "region": "us-east-2",
+   "location": null,
+   "server": "AmazonS3"
+  },
+  {
+   "name": "s3_path_artex_us-east-2",
+   "url": "https://s3.us-east-2.amazonaws.com/artex",
+   "status": 403,
+   "bytes": 263,
+   "sha256": "6c7d8b9284dcabe83c930a812a69c85f0f244e95958f620f5997965f73787326",
+   "content_type": "application/xml",
+   "error": null,
+   "hits": {
+    "len": 263,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://s3.us-east-2.amazonaws.com/artex?list-type=2&max-keys=1000",
+   "region": "us-east-2",
+   "location": null,
+   "server": "AmazonS3",
+   "parsed": {
+    "error_code": "AccessDenied",
+    "error_msg": "Access Denied",
+    "name": null,
+    "owner": null,
+    "keys_n": 0,
+    "is_truncated": null,
+    "sample_keys": [],
+    "interesting_keys": []
+   }
+  },
+  {
+   "name": "s3_vh_artex-io",
+   "url": "https://artex-io.s3.amazonaws.com/",
+   "status": 404,
+   "bytes": 318,
+   "sha256": "13add07e3613d7dfa9a0d06e9d36256eac9fce6a57f7c3cbfd792f1276d95797",
+   "content_type": "application/xml",
+   "error": null,
+   "hits": {
+    "len": 318,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://artex-io.s3.amazonaws.com/?list-type=2&max-keys=1000",
+   "region": null,
+   "location": null,
+   "server": "AmazonS3",
+   "parsed": {
+    "error_code": "NoSuchBucket",
+    "error_msg": "The specified bucket does not exist",
+    "name": null,
+    "owner": null,
+    "keys_n": 0,
+    "is_truncated": null,
+    "sample_keys": [],
+    "interesting_keys": []
+   }
+  },
+  {
+   "name": "s3_path_artex-io",
+   "url": "https://s3.amazonaws.com/artex-io",
+   "status": 404,
+   "bytes": 298,
+   "sha256": "75af93eb9f0c7d79594face4d20a2349faab84dbc7b644ffe00e0e4f8cd15f56",
+   "content_type": "application/xml",
+   "error": null,
+   "hits": {
+    "len": 298,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://s3.amazonaws.com/artex-io?list-type=2&max-keys=1000",
+   "region": null,
+   "location": null,
+   "server": "AmazonS3",
+   "parsed": {
+    "error_code": "NoSuchBucket",
+    "error_msg": "The specified bucket does not exist",
+    "name": null,
+    "owner": null,
+    "keys_n": 0,
+    "is_truncated": null,
+    "sample_keys": [],
+    "interesting_keys": []
+   }
+  },
+  {
+   "name": "s3_vh_artex-terraform-state",
+   "url": "https://artex-terraform-state.s3.amazonaws.com/",
+   "status": 403,
+   "bytes": 243,
+   "sha256": "88066692b2192fa55cbd1636fad268d2cbeb22db0d7c4b8a8ad2f5d6c9216887",
+   "content_type": "application/xml",
+   "error": null,
+   "hits": {
+    "len": 243,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://artex-terraform-state.s3.amazonaws.com/?list-type=2&max-keys=1000",
+   "region": "eu-central-1",
+   "location": null,
+   "server": "AmazonS3",
+   "parsed": {
+    "error_code": "AccessDenied",
+    "error_msg": "Access Denied",
+    "name": null,
+    "owner": null,
+    "keys_n": 0,
+    "is_truncated": null,
+    "sample_keys": [],
+    "interesting_keys": []
+   }
+  },
+  {
+   "name": "s3_path_artex-terraform-state",
+   "url": "https://s3.amazonaws.com/artex-terraform-state",
+   "status": 301,
+   "bytes": 469,
+   "sha256": "804920406daac37201fe80a9fd1d2bb2ffb5a61550bf39f61545100df33ead34",
+   "content_type": "application/xml",
+   "error": null,
+   "hits": {
+    "len": 469,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://s3.amazonaws.com/artex-terraform-state?list-type=2&max-keys=1000",
+   "region": "eu-central-1",
+   "location": null,
+   "server": "AmazonS3"
+  },
+  {
+   "name": "s3_path_artex-terraform-state_eu-central-1",
+   "url": "https://s3.eu-central-1.amazonaws.com/artex-terraform-state",
+   "status": 403,
+   "bytes": 263,
+   "sha256": "8aa2f3bdc8dfc964d85715b1ddb40ef53bad34bbec7d52c1972e52b069009902",
+   "content_type": "application/xml",
+   "error": null,
+   "hits": {
+    "len": 263,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://s3.eu-central-1.amazonaws.com/artex-terraform-state?list-type=2&max-keys=1000",
+   "region": "eu-central-1",
+   "location": null,
+   "server": "AmazonS3",
+   "parsed": {
+    "error_code": "AccessDenied",
+    "error_msg": "Access Denied",
+    "name": null,
+    "owner": null,
+    "keys_n": 0,
+    "is_truncated": null,
+    "sample_keys": [],
+    "interesting_keys": []
+   }
+  },
+  {
+   "name": "s3_vh_artex-tfstate",
+   "url": "https://artex-tfstate.s3.amazonaws.com/",
+   "status": 404,
+   "bytes": 303,
+   "sha256": "33f85852bd9eb3cacbf4537eea5afcef88c189df26ed04ebc8a509a02586ec63",
+   "content_type": "application/xml",
+   "error": null,
+   "hits": {
+    "len": 303,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://artex-tfstate.s3.amazonaws.com/?list-type=2&max-keys=1000",
+   "region": null,
+   "location": null,
+   "server": "AmazonS3",
+   "parsed": {
+    "error_code": "NoSuchBucket",
+    "error_msg": "The specified bucket does not exist",
+    "name": null,
+    "owner": null,
+    "keys_n": 0,
+    "is_truncated": null,
+    "sample_keys": [],
+    "interesting_keys": []
+   }
+  },
+  {
+   "name": "s3_path_artex-tfstate",
+   "url": "https://s3.amazonaws.com/artex-tfstate",
+   "status": 404,
+   "bytes": 303,
+   "sha256": "79bddad5acfda70713ab2aa844b9cf3dda5a86a40bc18b72151a9faab6a7e3a3",
+   "content_type": "application/xml",
+   "error": null,
+   "hits": {
+    "len": 303,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://s3.amazonaws.com/artex-tfstate?list-type=2&max-keys=1000",
+   "region": null,
+   "location": null,
+   "server": "AmazonS3",
+   "parsed": {
+    "error_code": "NoSuchBucket",
+    "error_msg": "The specified bucket does not exist",
+    "name": null,
+    "owner": null,
+    "keys_n": 0,
+    "is_truncated": null,
+    "sample_keys": [],
+    "interesting_keys": []
+   }
+  },
+  {
+   "name": "s3_vh_artex-infra",
+   "url": "https://artex-infra.s3.amazonaws.com/",
+   "status": 404,
+   "bytes": 321,
+   "sha256": "ff7f4119975993bac3f95e010d3db510aed6e3bf0de3c08845a7d9821947779f",
+   "content_type": "application/xml",
+   "error": null,
+   "hits": {
+    "len": 321,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://artex-infra.s3.amazonaws.com/?list-type=2&max-keys=1000",
+   "region": null,
+   "location": null,
+   "server": "AmazonS3",
+   "parsed": {
+    "error_code": "NoSuchBucket",
+    "error_msg": "The specified bucket does not exist",
+    "name": null,
+    "owner": null,
+    "keys_n": 0,
+    "is_truncated": null,
+    "sample_keys": [],
+    "interesting_keys": []
+   }
+  },
+  {
+   "name": "s3_path_artex-infra",
+   "url": "https://s3.amazonaws.com/artex-infra",
+   "status": 404,
+   "bytes": 301,
+   "sha256": "544a6238efb44b8ac6e94b9743dac5acffabe05d5cd96033199d169a219449d5",
+   "content_type": "application/xml",
+   "error": null,
+   "hits": {
+    "len": 301,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://s3.amazonaws.com/artex-infra?list-type=2&max-keys=1000",
+   "region": null,
+   "location": null,
+   "server": "AmazonS3",
+   "parsed": {
+    "error_code": "NoSuchBucket",
+    "error_msg": "The specified bucket does not exist",
+    "name": null,
+    "owner": null,
+    "keys_n": 0,
+    "is_truncated": null,
+    "sample_keys": [],
+    "interesting_keys": []
+   }
+  },
+  {
+   "name": "s3_vh_oracle-signer",
+   "url": "https://oracle-signer.s3.amazonaws.com/",
+   "status": 404,
+   "bytes": 323,
+   "sha256": "29db81b2871eab6b4d40c6eb9c9bd7bdd96fa70e91df6779df0fcc6994ac709c",
+   "content_type": "application/xml",
+   "error": null,
+   "hits": {
+    "len": 323,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://oracle-signer.s3.amazonaws.com/?list-type=2&max-keys=1000",
+   "region": null,
+   "location": null,
+   "server": "AmazonS3",
+   "parsed": {
+    "error_code": "NoSuchBucket",
+    "error_msg": "The specified bucket does not exist",
+    "name": null,
+    "owner": null,
+    "keys_n": 0,
+    "is_truncated": null,
+    "sample_keys": [],
+    "interesting_keys": []
+   }
+  },
+  {
+   "name": "s3_path_oracle-signer",
+   "url": "https://s3.amazonaws.com/oracle-signer",
+   "status": 404,
+   "bytes": 303,
+   "sha256": "863fffa0fbdb2a965f159d07adc1ade4ab1cb8933daf68f9e88849f246603de5",
+   "content_type": "application/xml",
+   "error": null,
+   "hits": {
+    "len": 303,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://s3.amazonaws.com/oracle-signer?list-type=2&max-keys=1000",
+   "region": null,
+   "location": null,
+   "server": "AmazonS3",
+   "parsed": {
+    "error_code": "NoSuchBucket",
+    "error_msg": "The specified bucket does not exist",
+    "name": null,
+    "owner": null,
+    "keys_n": 0,
+    "is_truncated": null,
+    "sample_keys": [],
+    "interesting_keys": []
+   }
+  },
+  {
+   "name": "s3_vh_oracle-signer-production",
+   "url": "https://oracle-signer-production.s3.amazonaws.com/",
+   "status": 404,
+   "bytes": 334,
+   "sha256": "1c79c5d2eac20f78653a9ab9afbaa397772ddd019ce628e54d0e7fa2c642b8eb",
+   "content_type": "application/xml",
+   "error": null,
+   "hits": {
+    "len": 334,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://oracle-signer-production.s3.amazonaws.com/?list-type=2&max-keys=1000",
+   "region": null,
+   "location": null,
+   "server": "AmazonS3",
+   "parsed": {
+    "error_code": "NoSuchBucket",
+    "error_msg": "The specified bucket does not exist",
+    "name": null,
+    "owner": null,
+    "keys_n": 0,
+    "is_truncated": null,
+    "sample_keys": [],
+    "interesting_keys": []
+   }
+  },
+  {
+   "name": "s3_path_oracle-signer-production",
+   "url": "https://s3.amazonaws.com/oracle-signer-production",
+   "status": 404,
+   "bytes": 314,
+   "sha256": "c33d9b281966a81165ce5001695600da45e089168ba489e3daf86c3a01b1843b",
+   "content_type": "application/xml",
+   "error": null,
+   "hits": {
+    "len": 314,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://s3.amazonaws.com/oracle-signer-production?list-type=2&max-keys=1000",
+   "region": null,
+   "location": null,
+   "server": "AmazonS3",
+   "parsed": {
+    "error_code": "NoSuchBucket",
+    "error_msg": "The specified bucket does not exist",
+    "name": null,
+    "owner": null,
+    "keys_n": 0,
+    "is_truncated": null,
+    "sample_keys": [],
+    "interesting_keys": []
+   }
+  },
+  {
+   "name": "s3_vh_artex-production",
+   "url": "https://artex-production.s3.amazonaws.com/",
+   "status": 404,
+   "bytes": 326,
+   "sha256": "69dc4dec361ffae18d0f002f1a0f5dbe06f65b18b2ed5037fb7b8b01095ca26a",
+   "content_type": "application/xml",
+   "error": null,
+   "hits": {
+    "len": 326,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://artex-production.s3.amazonaws.com/?list-type=2&max-keys=1000",
+   "region": null,
+   "location": null,
+   "server": "AmazonS3",
+   "parsed": {
+    "error_code": "NoSuchBucket",
+    "error_msg": "The specified bucket does not exist",
+    "name": null,
+    "owner": null,
+    "keys_n": 0,
+    "is_truncated": null,
+    "sample_keys": [],
+    "interesting_keys": []
+   }
+  },
+  {
+   "name": "s3_path_artex-production",
+   "url": "https://s3.amazonaws.com/artex-production",
+   "status": 404,
+   "bytes": 306,
+   "sha256": "827f19dbe15fc5f481427e02e9bbd00959e2cf1acbd18f9fd3ff475cae7a0d07",
+   "content_type": "application/xml",
+   "error": null,
+   "hits": {
+    "len": 306,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://s3.amazonaws.com/artex-production?list-type=2&max-keys=1000",
+   "region": null,
+   "location": null,
+   "server": "AmazonS3",
+   "parsed": {
+    "error_code": "NoSuchBucket",
+    "error_msg": "The specified bucket does not exist",
+    "name": null,
+    "owner": null,
+    "keys_n": 0,
+    "is_truncated": null,
+    "sample_keys": [],
+    "interesting_keys": []
+   }
+  },
+  {
+   "name": "s3_vh_artex-ops",
+   "url": "https://artex-ops.s3.amazonaws.com/",
+   "status": 404,
+   "bytes": 319,
+   "sha256": "a34413623d302ed059b19db9b6e535cbe09c90301614ea2dc63de64a0444c639",
+   "content_type": "application/xml",
+   "error": null,
+   "hits": {
+    "len": 319,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://artex-ops.s3.amazonaws.com/?list-type=2&max-keys=1000",
+   "region": null,
+   "location": null,
+   "server": "AmazonS3",
+   "parsed": {
+    "error_code": "NoSuchBucket",
+    "error_msg": "The specified bucket does not exist",
+    "name": null,
+    "owner": null,
+    "keys_n": 0,
+    "is_truncated": null,
+    "sample_keys": [],
+    "interesting_keys": []
+   }
+  },
+  {
+   "name": "s3_path_artex-ops",
+   "url": "https://s3.amazonaws.com/artex-ops",
+   "status": 404,
+   "bytes": 299,
+   "sha256": "fba2e39b5b964b4b12d737db30206445bd9c0068d66042689d95966c32c10bf0",
+   "content_type": "application/xml",
+   "error": null,
+   "hits": {
+    "len": 299,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://s3.amazonaws.com/artex-ops?list-type=2&max-keys=1000",
+   "region": null,
+   "location": null,
+   "server": "AmazonS3",
+   "parsed": {
+    "error_code": "NoSuchBucket",
+    "error_msg": "The specified bucket does not exist",
+    "name": null,
+    "owner": null,
+    "keys_n": 0,
+    "is_truncated": null,
+    "sample_keys": [],
+    "interesting_keys": []
+   }
+  },
+  {
+   "name": "s3_vh_wrfcoin-pact-artifacts",
+   "url": "https://wrfcoin-pact-artifacts.s3.amazonaws.com/",
+   "status": 404,
+   "bytes": 312,
+   "sha256": "8e353926f277ffd4221540e82c8af38b6db30aba1c18dbda3018dc7dd323d7f0",
+   "content_type": "application/xml",
+   "error": null,
+   "hits": {
+    "len": 312,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://wrfcoin-pact-artifacts.s3.amazonaws.com/?list-type=2&max-keys=1000",
+   "region": null,
+   "location": null,
+   "server": "AmazonS3",
+   "parsed": {
+    "error_code": "NoSuchBucket",
+    "error_msg": "The specified bucket does not exist",
+    "name": null,
+    "owner": null,
+    "keys_n": 0,
+    "is_truncated": null,
+    "sample_keys": [],
+    "interesting_keys": []
+   }
+  },
+  {
+   "name": "s3_path_wrfcoin-pact-artifacts",
+   "url": "https://s3.amazonaws.com/wrfcoin-pact-artifacts",
+   "status": 404,
+   "bytes": 312,
+   "sha256": "36f9de3d132cb4ef1b04dd7812c03f5316eb7c16ffe62d81b05047f3d57b0fe7",
+   "content_type": "application/xml",
+   "error": null,
+   "hits": {
+    "len": 312,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://s3.amazonaws.com/wrfcoin-pact-artifacts?list-type=2&max-keys=1000",
+   "region": null,
+   "location": null,
+   "server": "AmazonS3",
+   "parsed": {
+    "error_code": "NoSuchBucket",
+    "error_msg": "The specified bucket does not exist",
+    "name": null,
+    "owner": null,
+    "keys_n": 0,
+    "is_truncated": null,
+    "sample_keys": [],
+    "interesting_keys": []
+   }
+  },
+  {
+   "name": "s3_vh_wrfcoin-backups",
+   "url": "https://wrfcoin-backups.s3.amazonaws.com/",
+   "status": 404,
+   "bytes": 325,
+   "sha256": "642f221889bd9d9391ec84576db51f464b35cf0e3b25b727b3b65b3d3cda7872",
+   "content_type": "application/xml",
+   "error": null,
+   "hits": {
+    "len": 325,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://wrfcoin-backups.s3.amazonaws.com/?list-type=2&max-keys=1000",
+   "region": null,
+   "location": null,
+   "server": "AmazonS3",
+   "parsed": {
+    "error_code": "NoSuchBucket",
+    "error_msg": "The specified bucket does not exist",
+    "name": null,
+    "owner": null,
+    "keys_n": 0,
+    "is_truncated": null,
+    "sample_keys": [],
+    "interesting_keys": []
+   }
+  },
+  {
+   "name": "s3_path_wrfcoin-backups",
+   "url": "https://s3.amazonaws.com/wrfcoin-backups",
+   "status": 404,
+   "bytes": 305,
+   "sha256": "b818a90897c460866556b1bd35934aaed808334796ce3d0c32a455d1678f61a3",
+   "content_type": "application/xml",
+   "error": null,
+   "hits": {
+    "len": 305,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://s3.amazonaws.com/wrfcoin-backups?list-type=2&max-keys=1000",
+   "region": null,
+   "location": null,
+   "server": "AmazonS3",
+   "parsed": {
+    "error_code": "NoSuchBucket",
+    "error_msg": "The specified bucket does not exist",
+    "name": null,
+    "owner": null,
+    "keys_n": 0,
+    "is_truncated": null,
+    "sample_keys": [],
+    "interesting_keys": []
+   }
+  },
+  {
+   "name": "s3_vh_quickfixn",
+   "url": "https://quickfixn.s3.amazonaws.com/",
+   "status": 403,
+   "bytes": 263,
+   "sha256": "f8ca3793537bd035885dc55e79aed7df795469c73e1045de3a8487c315a9b9a1",
+   "content_type": "application/xml",
+   "error": null,
+   "hits": {
+    "len": 263,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://quickfixn.s3.amazonaws.com/?list-type=2&max-keys=1000",
+   "region": "us-east-1",
+   "location": null,
+   "server": "AmazonS3",
+   "parsed": {
+    "error_code": "AccessDenied",
+    "error_msg": "Access Denied",
+    "name": null,
+    "owner": null,
+    "keys_n": 0,
+    "is_truncated": null,
+    "sample_keys": [],
+    "interesting_keys": []
+   }
+  },
+  {
+   "name": "s3_path_quickfixn",
+   "url": "https://s3.amazonaws.com/quickfixn",
+   "status": 403,
+   "bytes": 243,
+   "sha256": "0dfb886b05da2548d3ff529185e79d54d552718d73cbff5d0bdfe21ea54d78ba",
+   "content_type": "application/xml",
+   "error": null,
+   "hits": {
+    "len": 243,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://s3.amazonaws.com/quickfixn?list-type=2&max-keys=1000",
+   "region": "us-east-1",
+   "location": null,
+   "server": "AmazonS3",
+   "parsed": {
+    "error_code": "AccessDenied",
+    "error_msg": "Access Denied",
+    "name": null,
+    "owner": null,
+    "keys_n": 0,
+    "is_truncated": null,
+    "sample_keys": [],
+    "interesting_keys": []
+   }
+  },
+  {
+   "name": "s3_vh_quickfix",
+   "url": "https://quickfix.s3.amazonaws.com/",
+   "status": 403,
+   "bytes": 243,
+   "sha256": "c73f6240c46f71a0c2c5f22c4ed3cb3f9d1e2150e8f673afb83b9fbe88a1014f",
+   "content_type": "application/xml",
+   "error": null,
+   "hits": {
+    "len": 243,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://quickfix.s3.amazonaws.com/?list-type=2&max-keys=1000",
+   "region": "us-east-1",
+   "location": null,
+   "server": "AmazonS3",
+   "parsed": {
+    "error_code": "AccessDenied",
+    "error_msg": "Access Denied",
+    "name": null,
+    "owner": null,
+    "keys_n": 0,
+    "is_truncated": null,
+    "sample_keys": [],
+    "interesting_keys": []
+   }
+  },
+  {
+   "name": "s3_path_quickfix",
+   "url": "https://s3.amazonaws.com/quickfix",
+   "status": 403,
+   "bytes": 243,
+   "sha256": "5563be386e92774de7e362ce149627d3e1cdc14cf977cdd2ed0238e1c8d453b4",
+   "content_type": "application/xml",
+   "error": null,
+   "hits": {
+    "len": 243,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://s3.amazonaws.com/quickfix?list-type=2&max-keys=1000",
+   "region": "us-east-1",
+   "location": null,
+   "server": "AmazonS3",
+   "parsed": {
+    "error_code": "AccessDenied",
+    "error_msg": "Access Denied",
+    "name": null,
+    "owner": null,
+    "keys_n": 0,
+    "is_truncated": null,
+    "sample_keys": [],
+    "interesting_keys": []
+   }
+  },
+  {
+   "name": "s3_vh_awsie-frosty-manifests-prod",
+   "url": "https://awsie-frosty-manifests-prod.s3.amazonaws.com/",
+   "status": 403,
+   "bytes": 243,
+   "sha256": "79a8f13434b1cfd9215a9ce4676e15f8a2f3bf82c651f6d93ba317c442d41dc0",
+   "content_type": "application/xml",
+   "error": null,
+   "hits": {
+    "len": 243,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://awsie-frosty-manifests-prod.s3.amazonaws.com/?list-type=2&max-keys=1000",
+   "region": "us-east-1",
+   "location": null,
+   "server": "AmazonS3",
+   "parsed": {
+    "error_code": "AccessDenied",
+    "error_msg": "Access Denied",
+    "name": null,
+    "owner": null,
+    "keys_n": 0,
+    "is_truncated": null,
+    "sample_keys": [],
+    "interesting_keys": []
+   }
+  },
+  {
+   "name": "s3_path_awsie-frosty-manifests-prod",
+   "url": "https://s3.amazonaws.com/awsie-frosty-manifests-prod",
+   "status": 403,
+   "bytes": 243,
+   "sha256": "e0df6fa5c61b7d36dcc9e37303a5572f48841549924c5b10e15f5beaddf4e62f",
+   "content_type": "application/xml",
+   "error": null,
+   "hits": {
+    "len": 243,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://s3.amazonaws.com/awsie-frosty-manifests-prod?list-type=2&max-keys=1000",
+   "region": "us-east-1",
+   "location": null,
+   "server": "AmazonS3",
+   "parsed": {
+    "error_code": "AccessDenied",
+    "error_msg": "Access Denied",
+    "name": null,
+    "owner": null,
+    "keys_n": 0,
+    "is_truncated": null,
+    "sample_keys": [],
+    "interesting_keys": []
+   }
+  },
+  {
+   "name": "s3_vh_noaa-gfs-bdp-pds",
+   "url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/",
+   "status": 200,
+   "bytes": 253510,
+   "sha256": "4f8d4e1c5e7a0f5a3c0574b75f7b835aa34259aa4addf5b061bbc4b39d1ae4f6",
+   "content_type": "application/xml",
+   "error": null,
+   "hits": {
+    "len": 253510,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://noaa-gfs-bdp-pds.s3.amazonaws.com/?list-type=2&max-keys=1000",
+   "region": "us-east-1",
+   "location": null,
+   "server": "AmazonS3",
+   "parsed": {
+    "error_code": null,
+    "error_msg": null,
+    "name": "noaa-gfs-bdp-pds",
+    "owner": null,
+    "keys_n": 1000,
+    "is_truncated": "true",
+    "sample_keys": [
+     "enkfgdas.20210212/00/mem001/gdas.t00z.sfcf003.nemsio",
+     "enkfgdas.20210212/00/mem001/gdas.t00z.sfcf006.nemsio",
+     "enkfgdas.20210212/00/mem001/gdas.t00z.sfcf009.nemsio",
+     "enkfgdas.20210212/00/mem002/gdas.t00z.sfcf003.nemsio",
+     "enkfgdas.20210212/00/mem002/gdas.t00z.sfcf006.nemsio",
+     "enkfgdas.20210212/00/mem002/gdas.t00z.sfcf009.nemsio",
+     "enkfgdas.20210212/00/mem003/gdas.t00z.sfcf003.nemsio",
+     "enkfgdas.20210212/00/mem003/gdas.t00z.sfcf006.nemsio",
+     "enkfgdas.20210212/00/mem003/gdas.t00z.sfcf009.nemsio",
+     "enkfgdas.20210212/00/mem004/gdas.t00z.sfcf003.nemsio",
+     "enkfgdas.20210212/00/mem004/gdas.t00z.sfcf006.nemsio",
+     "enkfgdas.20210212/00/mem004/gdas.t00z.sfcf009.nemsio",
+     "enkfgdas.20210212/00/mem005/gdas.t00z.sfcf003.nemsio",
+     "enkfgdas.20210212/00/mem005/gdas.t00z.sfcf006.nemsio",
+     "enkfgdas.20210212/00/mem005/gdas.t00z.sfcf009.nemsio",
+     "enkfgdas.20210212/00/mem006/gdas.t00z.sfcf003.nemsio",
+     "enkfgdas.20210212/00/mem006/gdas.t00z.sfcf006.nemsio",
+     "enkfgdas.20210212/00/mem006/gdas.t00z.sfcf009.nemsio",
+     "enkfgdas.20210212/00/mem007/gdas.t00z.sfcf003.nemsio",
+     "enkfgdas.20210212/00/mem007/gdas.t00z.sfcf006.nemsio",
+     "enkfgdas.20210212/00/mem007/gdas.t00z.sfcf009.nemsio",
+     "enkfgdas.20210212/00/mem008/gdas.t00z.sfcf003.nemsio",
+     "enkfgdas.20210212/00/mem008/gdas.t00z.sfcf006.nemsio",
+     "enkfgdas.20210212/00/mem008/gdas.t00z.sfcf009.nemsio",
+     "enkfgdas.20210212/00/mem009/gdas.t00z.sfcf003.nemsio",
+     "enkfgdas.20210212/00/mem009/gdas.t00z.sfcf006.nemsio",
+     "enkfgdas.20210212/00/mem009/gdas.t00z.sfcf009.nemsio",
+     "enkfgdas.20210212/00/mem010/gdas.t00z.sfcf003.nemsio",
+     "enkfgdas.20210212/00/mem010/gdas.t00z.sfcf006.nemsio",
+     "enkfgdas.20210212/00/mem010/gdas.t00z.sfcf009.nemsio"
+    ],
+    "interesting_keys": []
+   }
+  },
+  {
+   "name": "grepapp2_ORACLE_SIGNER_PRIVATE_KEY",
+   "url": "https://grep.app/api/search",
+   "status": 429,
+   "bytes": 164,
+   "sha256": "30aab54851f496a1678acde661b0d2bd81bbdd1c6b69b76ba73e740a06682021",
+   "content_type": "application/json",
+   "error": null,
+   "hits": {
+    "len": 164,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://grep.app/api/search?q=ORACLE_SIGNER_PRIVATE_KEY",
+   "region": null,
+   "location": null,
+   "server": "Vercel",
+   "parsed": {
+    "keys": [
+     "error"
+    ],
+    "total": null,
+    "error": {
+     "code": "challenge",
+     "message": "This request requires a challenge to be completed.",
+     "id": "cle1::1798519057-IyoAZvoqCfU1oHrHDosM7zKpDuthp5Yh-0332af413c48"
+    }
+   }
+  },
+  {
+   "name": "grepapp_html_ORACLE_SIGNER_PRIVATE_KEY",
+   "url": "https://grep.app/search",
+   "status": 429,
+   "bytes": 25201,
+   "sha256": "367cd1dd42751b804b1bd48d7c1a2a73a2f188883bdadc47b345d5985942099f",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "hits": {
+    "len": 21237,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://grep.app/search?q=ORACLE_SIGNER_PRIVATE_KEY",
+   "region": null,
+   "location": null,
+   "server": "Vercel",
+   "parsed": {
+    "has_private_key_str": false,
+    "title": "Vercel Security Checkpoint",
+    "len": 21237
+   }
+  },
+  {
+   "name": "grepapp_jina_ORACLE_SIGNER_PRIVATE_KEY",
+   "url": "https://r.jina.ai/https://grep.app/search?q=ORACLE_SIGNER_PRIVATE_KEY",
+   "status": 200,
+   "bytes": 271,
+   "sha256": "8bea3a316af670894101da3a26aee1f60a3dcbe0be165ae3342d708869857a74",
+   "content_type": "text/plain; charset=utf-8",
+   "error": null,
+   "hits": {
+    "len": 271,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 1,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://r.jina.ai/https://grep.app/search?q=ORACLE_SIGNER_PRIVATE_KEY",
+   "region": null,
+   "location": null,
+   "server": "cloudflare",
+   "parsed": {
+    "has_ORACLE_SIGNER": true,
+    "len": 271,
+    "head": "Title: Vercel Security Checkpoint  URL Source: https://grep.app/search?q=ORACLE_SIGNER_PRIVATE_KEY  Warning: Target URL returned error 429: Too Many Requests  M"
+   }
+  },
+  {
+   "name": "grepapp2_ORACLE_SIGNER_KEYSTORE_JSON",
+   "url": "https://grep.app/api/search",
+   "status": 429,
+   "bytes": 164,
+   "sha256": "6f4c6546b73e6c1c5ae8762982f7be4da54c4300474c8f5b672fff77712019ae",
+   "content_type": "application/json",
+   "error": null,
+   "hits": {
+    "len": 164,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://grep.app/api/search?q=ORACLE_SIGNER_KEYSTORE_JSON",
+   "region": null,
+   "location": null,
+   "server": "Vercel",
+   "parsed": {
+    "keys": [
+     "error"
+    ],
+    "total": null,
+    "error": {
+     "code": "challenge",
+     "message": "This request requires a challenge to be completed.",
+     "id": "cle1::1798519097-IyoAZvoqCfU1oHrHDosM7zKpDuthp5Yh-a21b6f57a9d0"
+    }
+   }
+  },
+  {
+   "name": "grepapp_html_ORACLE_SIGNER_KEYSTORE_JSON",
+   "url": "https://grep.app/search",
+   "status": 429,
+   "bytes": 25201,
+   "sha256": "9ab8bddba78fc5f5fdb97c6fbf5b149441a6d172d9109f99b70f7dc55208894a",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "hits": {
+    "len": 21237,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://grep.app/search?q=ORACLE_SIGNER_KEYSTORE_JSON",
+   "region": null,
+   "location": null,
+   "server": "Vercel",
+   "parsed": {
+    "has_private_key_str": false,
+    "title": "Vercel Security Checkpoint",
+    "len": 21237
+   }
+  },
+  {
+   "name": "grepapp_jina_ORACLE_SIGNER_KEYSTORE_JSON",
+   "url": "https://r.jina.ai/https://grep.app/search?q=ORACLE_SIGNER_KEYSTORE_JSON",
+   "status": 200,
+   "bytes": 309,
+   "sha256": "49a491ef9cabbd4660208699d1aeb13ae6baa2053810a31ef7af68d6ed425acd",
+   "content_type": "text/plain; charset=utf-8",
+   "error": null,
+   "hits": {
+    "len": 309,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 1,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://r.jina.ai/https://grep.app/search?q=ORACLE_SIGNER_KEYSTORE_JSON",
+   "region": null,
+   "location": null,
+   "server": "cloudflare",
+   "parsed": {
+    "has_ORACLE_SIGNER": true,
+    "len": 309,
+    "head": "Title: Code Search | Grep by Vercel  URL Source: https://grep.app/search?q=ORACLE_SIGNER_KEYSTORE_JSON  Markdown Content: [](https://vercel.com/?utm_medium=thir"
+   }
+  },
+  {
+   "name": "grepapp2_oracle_signer_production",
+   "url": "https://grep.app/api/search",
+   "status": 429,
+   "bytes": 164,
+   "sha256": "96d1284d6ef35382a091f4a10301de7406a8fae1d7d8445e8da08867c0d7b30a",
+   "content_type": "application/json",
+   "error": null,
+   "hits": {
+    "len": 164,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://grep.app/api/search?q=oracle-signer-production",
+   "region": null,
+   "location": null,
+   "server": "Vercel",
+   "parsed": {
+    "keys": [
+     "error"
+    ],
+    "total": null,
+    "error": {
+     "code": "challenge",
+     "message": "This request requires a challenge to be completed.",
+     "id": "cle1::1798519124-IyoAZvoqCfU1oHrHDosM7zKpDuthp5Yh-d2a00b3d68b8"
+    }
+   }
+  },
+  {
+   "name": "grepapp_html_oracle_signer_production",
+   "url": "https://grep.app/search",
+   "status": 429,
+   "bytes": 25201,
+   "sha256": "9d38f4f813053fb2a9c78525355de6e8db86742a1ebfe220c825f2a2c9e2892a",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "hits": {
+    "len": 21237,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://grep.app/search?q=oracle-signer-production",
+   "region": null,
+   "location": null,
+   "server": "Vercel",
+   "parsed": {
+    "has_private_key_str": false,
+    "title": "Vercel Security Checkpoint",
+    "len": 21237
+   }
+  },
+  {
+   "name": "grepapp_jina_oracle_signer_production",
+   "url": "https://r.jina.ai/https://grep.app/search?q=oracle-signer-production",
+   "status": 200,
+   "bytes": 306,
+   "sha256": "b1f1094fd29b0f32043e82b43528c6d96191afc491d52d8575c607a2de5b74ca",
+   "content_type": "text/plain; charset=utf-8",
+   "error": null,
+   "hits": {
+    "len": 306,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://r.jina.ai/https://grep.app/search?q=oracle-signer-production",
+   "region": null,
+   "location": null,
+   "server": "cloudflare",
+   "parsed": {
+    "has_ORACLE_SIGNER": false,
+    "len": 306,
+    "head": "Title: Code Search | Grep by Vercel  URL Source: https://grep.app/search?q=oracle-signer-production  Markdown Content: [](https://vercel.com/?utm_medium=third_p"
+   }
+  },
+  {
+   "name": "grepapp2_artex_oracle_signer",
+   "url": "https://grep.app/api/search",
+   "status": 429,
+   "bytes": 164,
+   "sha256": "98112957c36f345f12092c25a834eda5cb10eef04cc89efc9806520c8086cefc",
+   "content_type": "application/json",
+   "error": null,
+   "hits": {
+    "len": 164,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://grep.app/api/search?q=artex%2Foracle-signer",
+   "region": null,
+   "location": null,
+   "server": "Vercel",
+   "parsed": {
+    "keys": [
+     "error"
+    ],
+    "total": null,
+    "error": {
+     "code": "challenge",
+     "message": "This request requires a challenge to be completed.",
+     "id": "cle1::1798519151-IyoAZvoqCfU1oHrHDosM7zKpDuthp5Yh-ef921da282b5"
+    }
+   }
+  },
+  {
+   "name": "grepapp_html_artex_oracle_signer",
+   "url": "https://grep.app/search",
+   "status": 429,
+   "bytes": 25201,
+   "sha256": "9cd87232d8fccd1cd059eb0ed90e2517efa21153505782d41076ce8af1bd72a9",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "hits": {
+    "len": 21237,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://grep.app/search?q=artex%2Foracle-signer",
+   "region": null,
+   "location": null,
+   "server": "Vercel",
+   "parsed": {
+    "has_private_key_str": false,
+    "title": "Vercel Security Checkpoint",
+    "len": 21237
+   }
+  },
+  {
+   "name": "grepapp_jina_artex_oracle_signer",
+   "url": "https://r.jina.ai/https://grep.app/search?q=artex/oracle-signer",
+   "status": 200,
+   "bytes": 419,
+   "sha256": "e9958da27c1449f88eb76c031ea42d960ff5d18ed901138f6283d8d8d5f71b53",
+   "content_type": "text/plain; charset=utf-8",
+   "error": null,
+   "hits": {
+    "len": 419,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://r.jina.ai/https://grep.app/search?q=artex/oracle-signer",
+   "region": null,
+   "location": null,
+   "server": "cloudflare",
+   "parsed": {
+    "has_ORACLE_SIGNER": false,
+    "len": 419,
+    "head": "Title: Code Search | Grep by Vercel  URL Source: https://grep.app/search?q=artex/oracle-signer  Warning: This page contains shadow DOM that are currently hidden"
+   }
+  },
+  {
+   "name": "sc_probe_codesearch_I",
+   "url": "https://searchcode.com/api/codesearch_I/",
+   "status": 404,
+   "bytes": 19,
+   "sha256": "b16e15764b8bc06c5c3f9f19bc8b99fa48e7894aa5a6ccdad65da49bbf564793",
+   "content_type": "text/plain; charset=utf-8",
+   "error": null,
+   "hits": {
+    "len": 19,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://searchcode.com/api/codesearch_I/?q=ORACLE_SIGNER_PRIVATE_KEY",
+   "region": null,
+   "location": null,
+   "server": null,
+   "parsed": {
+    "raw_head": "404 page not found\n"
+   }
+  },
+  {
+   "name": "sc_probe_codesearch",
+   "url": "https://searchcode.com/api/codesearch/",
+   "status": 404,
+   "bytes": 19,
+   "sha256": "b16e15764b8bc06c5c3f9f19bc8b99fa48e7894aa5a6ccdad65da49bbf564793",
+   "content_type": "text/plain; charset=utf-8",
+   "error": null,
+   "hits": {
+    "len": 19,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://searchcode.com/api/codesearch/?q=ORACLE_SIGNER_PRIVATE_KEY",
+   "region": null,
+   "location": null,
+   "server": null,
+   "parsed": {
+    "raw_head": "404 page not found\n"
+   }
+  },
+  {
+   "name": "sc_probe_v1_codesearch",
+   "url": "https://searchcode.com/api/v1/codesearch/",
+   "status": 404,
+   "bytes": 19,
+   "sha256": "b16e15764b8bc06c5c3f9f19bc8b99fa48e7894aa5a6ccdad65da49bbf564793",
+   "content_type": "text/plain; charset=utf-8",
+   "error": null,
+   "hits": {
+    "len": 19,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://searchcode.com/api/v1/codesearch/?q=ORACLE_SIGNER_PRIVATE_KEY",
+   "region": null,
+   "location": null,
+   "server": null,
+   "parsed": {
+    "raw_head": "404 page not found\n"
+   }
+  },
+  {
+   "name": "sc_probe_search_api",
+   "url": "https://searchcode.com/api/search/",
+   "status": 404,
+   "bytes": 19,
+   "sha256": "b16e15764b8bc06c5c3f9f19bc8b99fa48e7894aa5a6ccdad65da49bbf564793",
+   "content_type": "text/plain; charset=utf-8",
+   "error": null,
+   "hits": {
+    "len": 19,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://searchcode.com/api/search/?q=ORACLE_SIGNER_PRIVATE_KEY",
+   "region": null,
+   "location": null,
+   "server": null,
+   "parsed": {
+    "raw_head": "404 page not found\n"
+   }
+  },
+  {
+   "name": "sc_probe_html_search",
+   "url": "https://searchcode.com/",
+   "status": 200,
+   "bytes": 60729,
+   "sha256": "a99f6a2088126941d9cdfe5d40617d5573b30745a45acede72a43e28572b2dde",
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "hits": {
+    "len": 60699,
+    "keys": 0,
+    "addrs": 0,
+    "oracle": 0,
+    "tokens": 0,
+    "keystore": 0
+   },
+   "final_url": "https://searchcode.com/?q=ORACLE_SIGNER_PRIVATE_KEY",
+   "region": null,
+   "location": null,
+   "server": null,
+   "parsed": {
+    "raw_head": "<!DOCTYPE html>\n<html lang=\"en\">\n<head>\n    <meta charset=\"UTF-8\">\n    <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">\n    <tit"
+   }
+  }
+ ],
+ "hits": {
+  "keys": [],
+  "oracle_vars": [
+   {
+    "source": "https://r.jina.ai/https://grep.app/search?q=ORACLE_SIGNER_PRIVATE_KEY",
+    "name": "grepapp_jina_ORACLE_SIGNER_PRIVATE_KEY",
+    "snippet": "ORACLE_SIGNER_PRIVATE_KEY  Warning: Target URL returned error 429: Too Many Requests  Markdown Content: Vercel Security Checkpoint  |  cle1::1798519061-nKn4rmF3VgavM7Xh2G2rVQnDsEY9nIWC-582027a44f99 "
+   },
+   {
+    "source": "https://r.jina.ai/https://grep.app/search?q=ORACLE_SIGNER_KEYSTORE_JSON",
+    "name": "grepapp_jina_ORACLE_SIGNER_KEYSTORE_JSON",
+    "snippet": "ORACLE_SIGNER_KEYSTORE_JSON  Markdown Content: [](https://vercel.com/?utm_medium=third_party&utm_source=grep&utm_campaign=PGR)[](https://grep.app/)  No results found Try entering a different search te"
+   }
+  ],
+  "tokens": [],
+  "oprefs": [],
+  "keystore_blocks": [],
+  "aws": [],
+  "addresses": [],
+  "key_candidates": 0
+ }
+}

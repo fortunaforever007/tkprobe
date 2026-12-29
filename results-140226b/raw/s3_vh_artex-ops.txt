@@ -1,0 +1,2 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Error><Code>NoSuchBucket</Code><Message>The specified bucket does not exist</Message><BucketName>artex-ops</BucketName><RequestId>KH5J0KYS1APJ39ME</RequestId><HostId>4tOuu9henqIqvQJThdExJfvOx3LvsLBfK6YW7T5CebERXj2gyNLoiItUqoJUOguVBL3LqwB9J9jP4E58Kam8auKd7GdXniZ2</HostId></Error>
