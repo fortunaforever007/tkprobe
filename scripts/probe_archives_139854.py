@@ -10,6 +10,7 @@ Runs on a GitHub Actions runner (egress relay); results committed to the repo.
 import base64
 import gzip
 import hashlib
+import http.client
 import json
 import os
 import re
@@ -22,9 +23,9 @@ import urllib.request
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
 START = time.time()
-DEADLINE = START + 680
-CDX_PHASE1_DEADLINE = START + 400
-CDX_PHASE2_DEADLINE = START + 560
+DEADLINE = START + 250
+CDX_PHASE1_DEADLINE = START + 140
+CDX_PHASE2_DEADLINE = START + 230
 OUT = "results-139854"
 for d in (OUT, os.path.join(OUT, "raw")):
     os.makedirs(d, exist_ok=True)
@@ -221,19 +222,43 @@ SHORT_PATTERNS = [
     ("gh_slash_prefix", "github.com/artex/oracle-signer/", "matchType=prefix"),
     ("gh_artex_prefix", "github.com/artex/*", ""),
     ("raw_artex_prefix", "raw.githubusercontent.com/artex/*", ""),
-    ("gh_domain_filter", "github.com", "matchType=domain&filter=url:.*oracle-signer.*"),
-    ("raw_domain_filter", "raw.githubusercontent.com", "matchType=domain&filter=url:.*oracle-signer.*"),
 ]
 
+_tls = threading.local()
 
-def cdx_query(coll_id, cdx_api, qname, pat, extra, timeout=12):
+
+def cdx_http_get(url, timeout=20):
+    """Keep-alive HTTPS GET to index.commoncrawl.org per worker thread."""
+    rest = url.split("index.commoncrawl.org", 1)[1]
+    for attempt in range(2):
+        conn = getattr(_tls, "conn", None)
+        if conn is None:
+            conn = http.client.HTTPSConnection("index.commoncrawl.org", timeout=timeout)
+            _tls.conn = conn
+        try:
+            conn.request("GET", rest, headers={"User-Agent": UA, "Accept": "*/*", "Connection": "keep-alive"})
+            resp = conn.getresponse()
+            body = resp.read()
+            return resp.status, body, ""
+        except Exception as e:
+            try:
+                conn.close()
+            except Exception:
+                pass
+            _tls.conn = None
+            if attempt == 1:
+                return 0, b"", repr(e)[:120]
+    return 0, b"", "fail"
+
+
+def cdx_query(coll_id, cdx_api, qname, pat, extra, timeout=20):
     qs = "url=" + urllib.parse.quote(pat, safe="*/:")
     if extra:
         qs += "&" + extra
     qs += "&output=json"
     qs += "&limit=200" if "domain" not in extra else "&limit=50"
     url = cdx_api + "?" + qs
-    st, body, err = http_get(url, timeout=timeout, retries=1)
+    st, body, err = cdx_http_get(url, timeout=timeout)
     records = []
     note = ""
     if st == 200:
@@ -284,7 +309,7 @@ def run_cdx_phase(cols, patterns, phase_deadline, label):
         for (qname, pat, extra) in patterns:
             tasks.append((c["id"], c["cdx-api"], qname, pat, extra))
     done = 0
-    ex = ThreadPoolExecutor(max_workers=16)
+    ex = ThreadPoolExecutor(max_workers=6)
     try:
         futs = {ex.submit(cdx_query, *t): t for t in tasks}
         for fut in as_completed(futs):
