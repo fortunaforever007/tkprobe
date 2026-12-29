@@ -1,0 +1,715 @@
+﻿2026-12-08T10:26:41.1425343Z Current runner version: '2.338.2'
+2026-12-08T10:26:41.1447395Z ##[group]Runner Image Provisioner
+2026-12-08T10:26:41.1448109Z Hosted Compute Agent
+2026-12-08T10:26:41.1448664Z Version: 20261111.635
+2026-12-08T10:26:41.1449273Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-12-08T10:26:41.1450209Z Build Date: 2026-11-11T01:49:01Z
+2026-12-08T10:26:41.1451087Z Worker ID: {1e42df78-c2a1-436b-afa5-04183de510d8}
+2026-12-08T10:26:41.1451816Z Region: centralus
+2026-12-08T10:26:41.1452306Z Cloud: Azure
+2026-12-08T10:26:41.1452773Z ##[endgroup]
+2026-12-08T10:26:41.1454338Z ##[group]Operating System
+2026-12-08T10:26:41.1454987Z Ubuntu
+2026-12-08T10:26:41.1455417Z 26.04.1
+2026-12-08T10:26:41.1455872Z LTS
+2026-12-08T10:26:41.1456332Z ##[endgroup]
+2026-12-08T10:26:41.1456792Z ##[group]Runner Image
+2026-12-08T10:26:41.1457339Z Image: ubuntu-26.04
+2026-12-08T10:26:41.1457807Z Version: 20261129.15.1
+2026-12-08T10:26:41.1458903Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261129.15/images/ubuntu/Ubuntu2604-Readme.md
+2026-12-08T10:26:41.1460416Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261129.15
+2026-12-08T10:26:41.1461267Z ##[endgroup]
+2026-12-08T10:26:41.1462205Z ##[group]GITHUB_TOKEN Permissions
+2026-12-08T10:26:41.1464468Z Contents: read
+2026-12-08T10:26:41.1464973Z Metadata: read
+2026-12-08T10:26:41.1465456Z ##[endgroup]
+2026-12-08T10:26:41.1467479Z Secret source: Actions
+2026-12-08T10:26:41.1468279Z Cache mode: write
+2026-12-08T10:26:41.1469208Z Prepare workflow directory
+2026-12-08T10:26:41.1738171Z Prepare all required actions
+2026-12-08T10:26:41.1792971Z Getting action download info
+2026-12-08T10:26:41.3849719Z Download action repository 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+2026-12-08T10:26:41.4533195Z Download action repository 'actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5' (SHA:d8cbb8045d7f43706b9177cceb36c1f91a6644d5)
+2026-12-08T10:26:41.8742511Z Download action repository 'ruby/setup-ruby@7eaac3fe3108dfb746bef3a3c1a21344d57923c7' (SHA:7eaac3fe3108dfb746bef3a3c1a21344d57923c7)
+2026-12-08T10:26:42.2820950Z Complete job name: build (1.27, file, fix50)
+2026-12-08T10:26:42.3528561Z ##[group]Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+2026-12-08T10:26:42.3529609Z with:
+2026-12-08T10:26:42.3530043Z   persist-credentials: false
+2026-12-08T10:26:42.3530519Z   repository: artex-io/quickfix-go
+2026-12-08T10:26:42.3534059Z   token: ***
+2026-12-08T10:26:42.3534444Z   ssh-strict: true
+2026-12-08T10:26:42.3534829Z   ssh-user: git
+2026-12-08T10:26:42.3535199Z   clean: true
+2026-12-08T10:26:42.3535582Z   sparse-checkout-cone-mode: true
+2026-12-08T10:26:42.3536042Z   fetch-depth: 1
+2026-12-08T10:26:42.3536419Z   fetch-tags: false
+2026-12-08T10:26:42.3536802Z   show-progress: true
+2026-12-08T10:26:42.3537191Z   lfs: false
+2026-12-08T10:26:42.3537556Z   submodules: false
+2026-12-08T10:26:42.3537955Z   set-safe-directory: true
+2026-12-08T10:26:42.3538384Z   allow-unsafe-pr-checkout: false
+2026-12-08T10:26:42.3539058Z ##[endgroup]
+2026-12-08T10:26:42.5607463Z Syncing repository: artex-io/quickfix-go
+2026-12-08T10:26:42.5609379Z ##[group]Getting Git version info
+2026-12-08T10:26:42.5610664Z Working directory is '/home/runner/work/quickfix-go/quickfix-go'
+2026-12-08T10:26:42.5612227Z [command]/usr/bin/git version
+2026-12-08T10:26:42.5623213Z git version 2.56.1
+2026-12-08T10:26:42.5640140Z ##[endgroup]
+2026-12-08T10:26:42.5648971Z Temporarily overriding HOME='/home/runner/work/_temp/61ade56b-933e-4c17-9ba3-9b3054591867' before making global git config changes
+2026-12-08T10:26:42.5652864Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-08T10:26:42.5654080Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/quickfix-go/quickfix-go
+2026-12-08T10:26:42.6036619Z Deleting the contents of '/home/runner/work/quickfix-go/quickfix-go'
+2026-12-08T10:26:42.6039318Z ##[group]Determining repository object format
+2026-12-08T10:26:42.6041347Z ##[endgroup]
+2026-12-08T10:26:42.6042443Z ##[group]Initializing the repository
+2026-12-08T10:26:42.6046035Z [command]/usr/bin/git init /home/runner/work/quickfix-go/quickfix-go
+2026-12-08T10:26:42.6257433Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-08T10:26:42.6258393Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-08T10:26:42.6259271Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-08T10:26:42.6260505Z hint: call:
+2026-12-08T10:26:42.6261093Z hint:
+2026-12-08T10:26:42.6261795Z hint: 	git config --global init.defaultBranch <name>
+2026-12-08T10:26:42.6262407Z hint:
+2026-12-08T10:26:42.6262965Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-08T10:26:42.6264306Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-08T10:26:42.6265378Z hint:
+2026-12-08T10:26:42.6266056Z hint: 	git branch -m <name>
+2026-12-08T10:26:42.6266857Z hint:
+2026-12-08T10:26:42.6267838Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-08T10:26:42.6269639Z Initialized empty Git repository in /home/runner/work/quickfix-go/quickfix-go/.git/
+2026-12-08T10:26:42.6275269Z [command]/usr/bin/git remote add origin https://github.com/artex-io/quickfix-go
+2026-12-08T10:26:42.6320641Z ##[endgroup]
+2026-12-08T10:26:42.6322203Z ##[group]Disabling automatic garbage collection
+2026-12-08T10:26:42.6323721Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-08T10:26:42.6351177Z ##[endgroup]
+2026-12-08T10:26:42.6351998Z ##[group]Setting up auth
+2026-12-08T10:26:42.6352504Z Removing SSH command configuration
+2026-12-08T10:26:42.6355337Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-08T10:26:42.6382620Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-08T10:26:42.6779887Z Removing HTTP extra header
+2026-12-08T10:26:42.6785536Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-08T10:26:42.6824480Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-08T10:26:42.7055866Z Removing includeIf entries pointing to credentials config files
+2026-12-08T10:26:42.7056811Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-08T10:26:42.7083852Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-08T10:26:42.7334343Z [command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-c3e1e0ed-da8e-4f93-80b5-fe27656a7def.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-08T10:26:42.7370775Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/quickfix-go/quickfix-go/.git.path /home/runner/work/_temp/git-credentials-c3e1e0ed-da8e-4f93-80b5-fe27656a7def.config
+2026-12-08T10:26:42.7402187Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/quickfix-go/quickfix-go/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-c3e1e0ed-da8e-4f93-80b5-fe27656a7def.config
+2026-12-08T10:26:42.7435553Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-c3e1e0ed-da8e-4f93-80b5-fe27656a7def.config
+2026-12-08T10:26:42.7466181Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-c3e1e0ed-da8e-4f93-80b5-fe27656a7def.config
+2026-12-08T10:26:42.7495403Z ##[endgroup]
+2026-12-08T10:26:42.7496087Z ##[group]Fetching the repository
+2026-12-08T10:26:42.7501080Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +84a659325a4027d42ddf9efac0fb56a85b495cf5:refs/remotes/pull/8/merge
+2026-12-08T10:26:43.1421559Z From https://github.com/artex-io/quickfix-go
+2026-12-08T10:26:43.1422615Z  * [new ref]         84a659325a4027d42ddf9efac0fb56a85b495cf5 -> pull/8/merge
+2026-12-08T10:26:43.1425521Z ##[endgroup]
+2026-12-08T10:26:43.1426681Z ##[group]Determining the checkout info
+2026-12-08T10:26:43.1427796Z ##[endgroup]
+2026-12-08T10:26:43.1431078Z [command]/usr/bin/git sparse-checkout disable
+2026-12-08T10:26:43.1476968Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-08T10:26:43.1504146Z ##[group]Checking out the ref
+2026-12-08T10:26:43.1505920Z [command]/usr/bin/git checkout --progress --force refs/remotes/pull/8/merge
+2026-12-08T10:26:43.1815189Z Note: switching to 'refs/remotes/pull/8/merge'.
+2026-12-08T10:26:43.1816130Z 
+2026-12-08T10:26:43.1816843Z You are in 'detached HEAD' state. You can look around, make experimental
+2026-12-08T10:26:43.1818896Z changes and commit them, and you can discard any commits you make in this
+2026-12-08T10:26:43.1820740Z state without impacting any branches by switching back to a branch.
+2026-12-08T10:26:43.1821590Z 
+2026-12-08T10:26:43.1822284Z If you want to create a new branch to retain commits you create, you may
+2026-12-08T10:26:43.1824018Z do so (now or later) by using -c with the switch command. Example:
+2026-12-08T10:26:43.1824990Z 
+2026-12-08T10:26:43.1825602Z   git switch -c <new-branch-name>
+2026-12-08T10:26:43.1826291Z 
+2026-12-08T10:26:43.1826875Z Or undo this operation with:
+2026-12-08T10:26:43.1827513Z 
+2026-12-08T10:26:43.1828100Z   git switch -
+2026-12-08T10:26:43.1828643Z 
+2026-12-08T10:26:43.1829837Z Turn off this advice by setting config variable advice.detachedHead to false
+2026-12-08T10:26:43.1831095Z 
+2026-12-08T10:26:43.1832677Z HEAD is now at 84a6593 Merge 9b68452ddf5635e82b94a6540abac419deca887c into 7cf005c4c281609c8c68d6ff69a09e9d0e8d6580
+2026-12-08T10:26:43.1848370Z ##[endgroup]
+2026-12-08T10:26:43.1895591Z [command]/usr/bin/git log -1 --format=%H
+2026-12-08T10:26:43.1920437Z 84a659325a4027d42ddf9efac0fb56a85b495cf5
+2026-12-08T10:26:43.1931555Z ##[group]Removing auth
+2026-12-08T10:26:43.1933262Z Removing SSH command configuration
+2026-12-08T10:26:43.1935339Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-08T10:26:43.1964226Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-08T10:26:43.2210130Z Removing HTTP extra header
+2026-12-08T10:26:43.2212799Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-08T10:26:43.2242627Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-08T10:26:43.2471852Z Removing includeIf entries pointing to credentials config files
+2026-12-08T10:26:43.2474611Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-08T10:26:43.2495517Z includeif.gitdir:/home/runner/work/quickfix-go/quickfix-go/.git.path
+2026-12-08T10:26:43.2498184Z includeif.gitdir:/home/runner/work/quickfix-go/quickfix-go/.git/worktrees/*.path
+2026-12-08T10:26:43.2500518Z includeif.gitdir:/github/workspace/.git.path
+2026-12-08T10:26:43.2502021Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+2026-12-08T10:26:43.2505422Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/quickfix-go/quickfix-go/.git.path
+2026-12-08T10:26:43.2522907Z /home/runner/work/_temp/git-credentials-c3e1e0ed-da8e-4f93-80b5-fe27656a7def.config
+2026-12-08T10:26:43.2614705Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/quickfix-go/quickfix-go/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-c3e1e0ed\-da8e\-4f93\-80b5\-fe27656a7def\.config
+2026-12-08T10:26:43.2623084Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/quickfix-go/quickfix-go/.git/worktrees/*.path
+2026-12-08T10:26:43.2626621Z /home/runner/work/_temp/git-credentials-c3e1e0ed-da8e-4f93-80b5-fe27656a7def.config
+2026-12-08T10:26:43.2633277Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/quickfix-go/quickfix-go/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-c3e1e0ed\-da8e\-4f93\-80b5\-fe27656a7def\.config
+2026-12-08T10:26:43.2639274Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+2026-12-08T10:26:43.2647915Z /github/runner_temp/git-credentials-c3e1e0ed-da8e-4f93-80b5-fe27656a7def.config
+2026-12-08T10:26:43.2655653Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-c3e1e0ed\-da8e\-4f93\-80b5\-fe27656a7def\.config
+2026-12-08T10:26:43.2685129Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+2026-12-08T10:26:43.2708072Z /github/runner_temp/git-credentials-c3e1e0ed-da8e-4f93-80b5-fe27656a7def.config
+2026-12-08T10:26:43.2714715Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-c3e1e0ed\-da8e\-4f93\-80b5\-fe27656a7def\.config
+2026-12-08T10:26:43.2743458Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-08T10:26:43.2968192Z Removing credentials config '/home/runner/work/_temp/git-credentials-c3e1e0ed-da8e-4f93-80b5-fe27656a7def.config'
+2026-12-08T10:26:43.2976703Z ##[endgroup]
+2026-12-08T10:26:43.3283151Z ##[group]Run actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5
+2026-12-08T10:26:43.3284457Z with:
+2026-12-08T10:26:43.3285158Z   go-version: 1.27
+2026-12-08T10:26:43.3285934Z   check-latest: false
+2026-12-08T10:26:43.3293978Z   token: ***
+2026-12-08T10:26:43.3294712Z   cache: true
+2026-12-08T10:26:43.3295435Z ##[endgroup]
+2026-12-08T10:26:43.4248697Z ##[group]Installed version
+2026-12-08T10:26:43.4250384Z Setup go version spec 1.27
+2026-12-08T10:26:43.4363235Z Found in cache @ /opt/hostedtoolcache/go/1.27.4/x64
+2026-12-08T10:26:43.4364606Z Added go to the path
+2026-12-08T10:26:43.4365470Z Successfully set up Go version 1.27
+2026-12-08T10:26:43.4366900Z ##[endgroup]
+2026-12-08T10:26:44.7608146Z [command]/opt/hostedtoolcache/go/1.27.4/x64/bin/go env GOMODCACHE
+2026-12-08T10:26:44.7638654Z [command]/opt/hostedtoolcache/go/1.27.4/x64/bin/go env GOCACHE
+2026-12-08T10:26:44.7671703Z /home/runner/go/pkg/mod
+2026-12-08T10:26:44.7683654Z /home/runner/.cache/go-build
+2026-12-08T10:26:44.9322864Z Cache hit for: setup-go-Linux-x64-ubuntu26-go-1.27.4-0b6e59555b158c9a25db47a23b24efebbfe81e53c07c0cef2560f292284a2229
+2026-12-08T10:26:45.2424234Z Received 7533 of 7533 (100.0%), 0.1 MBs/sec
+2026-12-08T10:26:45.2424792Z Cache Size: ~0 MB (7533 B)
+2026-12-08T10:26:45.2453908Z [command]/usr/bin/tar -xf /home/runner/work/_temp/25676ca3-73c2-4b7f-ba95-e78066822775/cache.tzst -P -C /home/runner/work/quickfix-go/quickfix-go --use-compress-program unzstd
+2026-12-08T10:26:45.2531044Z Cache restored successfully
+2026-12-08T10:26:45.2534168Z Cache restored from key: setup-go-Linux-x64-ubuntu26-go-1.27.4-0b6e59555b158c9a25db47a23b24efebbfe81e53c07c0cef2560f292284a2229
+2026-12-08T10:26:45.2555708Z go version go1.27.4 linux/amd64
+2026-12-08T10:26:45.2555898Z 
+2026-12-08T10:26:45.2556167Z ##[group]go env
+2026-12-08T10:26:45.2619241Z AR='ar'
+2026-12-08T10:26:45.2619638Z CC='gcc'
+2026-12-08T10:26:45.2619935Z CGO_CFLAGS='-O2 -g'
+2026-12-08T10:26:45.2620209Z CGO_CPPFLAGS=''
+2026-12-08T10:26:45.2620503Z CGO_CXXFLAGS='-O2 -g'
+2026-12-08T10:26:45.2620765Z CGO_ENABLED='1'
+2026-12-08T10:26:45.2621035Z CGO_FFLAGS='-O2 -g'
+2026-12-08T10:26:45.2621293Z CGO_LDFLAGS='-O2 -g'
+2026-12-08T10:26:45.2621532Z CXX='g++'
+2026-12-08T10:26:45.2621759Z GCCGO='gccgo'
+2026-12-08T10:26:45.2622238Z GO111MODULE=''
+2026-12-08T10:26:45.2622482Z GOAMD64='v1'
+2026-12-08T10:26:45.2622725Z GOARCH='amd64'
+2026-12-08T10:26:45.2622962Z GOAUTH='netrc'
+2026-12-08T10:26:45.2623273Z GOBIN='/home/runner/go/bin'
+2026-12-08T10:26:45.2623605Z GOCACHE='/home/runner/.cache/go-build'
+2026-12-08T10:26:45.2623964Z GOCACHEPROG=''
+2026-12-08T10:26:45.2624231Z GODEBUG=''
+2026-12-08T10:26:45.2624527Z GOENV='/home/runner/.config/go/env'
+2026-12-08T10:26:45.2624834Z GOEXE=''
+2026-12-08T10:26:45.2625056Z GOEXPERIMENT=''
+2026-12-08T10:26:45.2625297Z GOFIPS140='off'
+2026-12-08T10:26:45.2625528Z GOFLAGS=''
+2026-12-08T10:26:45.2626341Z GOGCCFLAGS='-fPIC -m64 -pthread -Wl,--no-gc-sections -fmessage-length=0 -ffile-prefix-map=/tmp/go-build953172569=/tmp/go-build -gno-record-gcc-switches'
+2026-12-08T10:26:45.2627133Z GOHOSTARCH='amd64'
+2026-12-08T10:26:45.2627400Z GOHOSTOS='linux'
+2026-12-08T10:26:45.2627659Z GOINSECURE=''
+2026-12-08T10:26:45.2628042Z GOMOD='/home/runner/work/quickfix-go/quickfix-go/go.mod'
+2026-12-08T10:26:45.2628502Z GOMODCACHE='/home/runner/go/pkg/mod'
+2026-12-08T10:26:45.2628840Z GONOPROXY=''
+2026-12-08T10:26:45.2629120Z GONOSUMDB=''
+2026-12-08T10:26:45.2629373Z GOOS='linux'
+2026-12-08T10:26:45.2629799Z GOPACKAGESDRIVER=''
+2026-12-08T10:26:45.2630088Z GOPATH='/home/runner/go'
+2026-12-08T10:26:45.2630375Z GOPRIVATE=''
+2026-12-08T10:26:45.2630711Z GOPROXY='https://proxy.golang.org,direct'
+2026-12-08T10:26:45.2631143Z GOROOT='/opt/hostedtoolcache/go/1.27.4/x64'
+2026-12-08T10:26:45.2631519Z GOSUMDB='sum.golang.org'
+2026-12-08T10:26:45.2631818Z GOTELEMETRY='local'
+2026-12-08T10:26:45.2632145Z GOTELEMETRYDIR='/home/runner/.config/go/telemetry'
+2026-12-08T10:26:45.2632501Z GOTMPDIR=''
+2026-12-08T10:26:45.2632762Z GOTOOLCHAIN='local'
+2026-12-08T10:26:45.2633405Z GOTOOLDIR='/opt/hostedtoolcache/go/1.27.4/x64/pkg/tool/linux_amd64'
+2026-12-08T10:26:45.2633861Z GOVCS=''
+2026-12-08T10:26:45.2634080Z GOVERSION='go1.27.4'
+2026-12-08T10:26:45.2634332Z GOWORK=''
+2026-12-08T10:26:45.2634567Z PKG_CONFIG='pkg-config'
+2026-12-08T10:26:45.2634778Z 
+2026-12-08T10:26:45.2635123Z ##[endgroup]
+2026-12-08T10:26:45.2784038Z ##[group]Run ruby/setup-ruby@7eaac3fe3108dfb746bef3a3c1a21344d57923c7
+2026-12-08T10:26:45.2784366Z with:
+2026-12-08T10:26:45.2784534Z   ruby-version: 3.4
+2026-12-08T10:26:45.2784729Z   bundler-cache: false
+2026-12-08T10:26:45.2786895Z   token: ***
+2026-12-08T10:26:45.2787068Z env:
+2026-12-08T10:26:45.2787243Z   GOTOOLCHAIN: local
+2026-12-08T10:26:45.2787428Z ##[endgroup]
+2026-12-08T10:26:45.4036034Z ##[group]Modifying PATH
+2026-12-08T10:26:45.4036713Z Entries added to PATH to use selected Ruby:
+2026-12-08T10:26:45.4037751Z   /opt/hostedtoolcache/Ruby/3.4.13/x64/bin
+2026-12-08T10:26:45.4041183Z ##[endgroup]
+2026-12-08T10:26:45.4041769Z ##[group]Print Ruby version
+2026-12-08T10:26:45.4129369Z [command]/opt/hostedtoolcache/Ruby/3.4.13/x64/bin/ruby --version
+2026-12-08T10:26:45.6408613Z ruby 3.4.13 (2026-11-19 revision 48857d6f2e) +PRISM [x86_64-linux]
+2026-12-08T10:26:45.6428570Z Took   0.24 seconds
+2026-12-08T10:26:45.6429215Z ##[endgroup]
+2026-12-08T10:26:45.6430630Z ##[group]Installing Bundler
+2026-12-08T10:26:45.6434277Z Using Bundler shipped with ruby-3.4.13
+2026-12-08T10:26:45.6434733Z Took   0.00 seconds
+2026-12-08T10:26:45.6435396Z ##[endgroup]
+2026-12-08T10:26:45.6551725Z ##[group]Run if [ -z "$FIX_TEST" ] && [ -z "$STORE_TYPE" ]; then make build-src && make test-ci; fi
+2026-12-08T10:26:45.6552270Z [36;1mif [ -z "$FIX_TEST" ] && [ -z "$STORE_TYPE" ]; then make build-src && make test-ci; fi[0m
+2026-12-08T10:26:45.6585911Z shell: /usr/bin/bash -e {0}
+2026-12-08T10:26:45.6586132Z env:
+2026-12-08T10:26:45.6586305Z   GOTOOLCHAIN: local
+2026-12-08T10:26:45.6586492Z   FIX_TEST: fix50
+2026-12-08T10:26:45.6586676Z   STORE_TYPE: file
+2026-12-08T10:26:45.6586851Z ##[endgroup]
+2026-12-08T10:26:45.6678957Z ##[group]Run if [ -n "$FIX_TEST" ] && [ -n "$STORE_TYPE" ]; then make generate-ci && make build && make "$FIX_TEST"; fi
+2026-12-08T10:26:45.6679706Z [36;1mif [ -n "$FIX_TEST" ] && [ -n "$STORE_TYPE" ]; then make generate-ci && make build && make "$FIX_TEST"; fi[0m
+2026-12-08T10:26:45.6705893Z shell: /usr/bin/bash -e {0}
+2026-12-08T10:26:45.6706110Z env:
+2026-12-08T10:26:45.6706275Z   GOTOOLCHAIN: local
+2026-12-08T10:26:45.6706470Z   GO111MODULE: on
+2026-12-08T10:26:45.6706641Z   FIX_TEST: fix50
+2026-12-08T10:26:45.6706807Z   STORE_TYPE: file
+2026-12-08T10:26:45.6706990Z ##[endgroup]
+2026-12-08T10:26:45.6936686Z rm -rf gen
+2026-12-08T10:26:45.6976774Z mkdir -p gen; cd gen; go run ../cmd/generate-fix/generate-fix.go -pkg-root=github.com/quickfixgo/quickfix/gen ../spec/FIX50.xml; 
+2026-12-08T10:26:46.0609717Z go: downloading github.com/pkg/errors v0.9.1
+2026-12-08T10:26:55.8694991Z go build -v `go list ./...`
+2026-12-08T10:26:55.9045162Z go: downloading github.com/shopspring/decimal v1.3.1
+2026-12-08T10:26:55.9048310Z go: downloading github.com/stretchr/testify v1.8.4
+2026-12-08T10:26:56.0700324Z go: downloading go.mongodb.org/mongo-driver v1.13.0
+2026-12-08T10:26:56.3576590Z go: downloading github.com/armon/go-proxyproto v0.1.0
+2026-12-08T10:26:56.4190061Z go: downloading golang.org/x/net v0.18.0
+2026-12-08T10:26:56.6275130Z go: downloading github.com/davecgh/go-spew v1.1.1
+2026-12-08T10:26:56.6559306Z go: downloading github.com/pmezard/go-difflib v1.0.0
+2026-12-08T10:26:56.6772882Z go: downloading gopkg.in/yaml.v3 v3.0.1
+2026-12-08T10:26:57.2595672Z go: downloading github.com/youmark/pkcs8 v0.0.0-20201027041543-1326539a0a0a
+2026-12-08T10:26:57.5667273Z go: downloading github.com/golang/snappy v0.0.4
+2026-12-08T10:26:57.5673498Z go: downloading github.com/klauspost/compress v1.15.12
+2026-12-08T10:26:57.5675060Z go: downloading github.com/montanaflynn/stats v0.6.6
+2026-12-08T10:26:57.5833531Z go: downloading golang.org/x/crypto v0.15.0
+2026-12-08T10:26:57.7102403Z go: downloading github.com/xdg-go/scram v1.1.2
+2026-12-08T10:26:57.7127363Z go: downloading github.com/xdg-go/stringprep v1.0.4
+2026-12-08T10:26:57.7331479Z go: downloading golang.org/x/sync v0.1.0
+2026-12-08T10:26:57.7606235Z go: downloading github.com/xdg-go/pbkdf2 v1.0.0
+2026-12-08T10:26:57.7803904Z go: downloading golang.org/x/text v0.14.0
+2026-12-08T10:26:58.8238437Z container/list
+2026-12-08T10:26:58.8263434Z crypto/internal/fips140/alias
+2026-12-08T10:26:58.8266456Z crypto/internal/fips140deps/byteorder
+2026-12-08T10:26:58.8352261Z crypto/internal/fips140deps/cpu
+2026-12-08T10:26:58.8418032Z hash
+2026-12-08T10:26:58.8426368Z context
+2026-12-08T10:26:58.8427011Z crypto/internal/fips140deps/godebug
+2026-12-08T10:26:58.8496197Z crypto/internal/impl
+2026-12-08T10:26:58.8570369Z crypto
+2026-12-08T10:26:58.8682572Z crypto/internal/fips140
+2026-12-08T10:26:58.8710234Z crypto/internal/constanttime
+2026-12-08T10:26:58.8794918Z crypto/internal/fips140deps/time
+2026-12-08T10:26:58.8824196Z crypto/internal/fips140/subtle
+2026-12-08T10:26:58.8845842Z crypto/internal/entropy/v1.0.0
+2026-12-08T10:26:58.8964260Z crypto/internal/fips140/sha256
+2026-12-08T10:26:58.9162537Z crypto/internal/fips140/sha512
+2026-12-08T10:26:58.9235461Z crypto/internal/sysrand
+2026-12-08T10:26:58.9250828Z crypto/internal/fips140/sha3
+2026-12-08T10:26:58.9471896Z crypto/subtle
+2026-12-08T10:26:58.9507003Z crypto/internal/boring/sig
+2026-12-08T10:26:58.9591307Z math/rand/v2
+2026-12-08T10:26:58.9822696Z crypto/internal/fips140cache
+2026-12-08T10:26:58.9850415Z math/rand
+2026-12-08T10:26:59.0092285Z internal/saferio
+2026-12-08T10:26:59.0132897Z crypto/internal/randutil
+2026-12-08T10:26:59.0215718Z unicode/utf16
+2026-12-08T10:26:59.0267090Z crypto/internal/fips140/hmac
+2026-12-08T10:26:59.0324652Z crypto/sha3
+2026-12-08T10:26:59.0421828Z vendor/golang.org/x/crypto/cryptobyte/asn1
+2026-12-08T10:26:59.0544406Z encoding/binary
+2026-12-08T10:26:59.0678599Z math/big
+2026-12-08T10:26:59.0690880Z crypto/internal/fips140/check
+2026-12-08T10:26:59.0715983Z crypto/internal/fips140hash
+2026-12-08T10:26:59.0817142Z vendor/golang.org/x/crypto/internal/alias
+2026-12-08T10:26:59.0911687Z crypto/internal/fips140/aes
+2026-12-08T10:26:59.0922124Z crypto/fips140
+2026-12-08T10:26:59.1260790Z crypto/internal/fips140/nistec/fiat
+2026-12-08T10:26:59.2180465Z crypto/internal/fips140/drbg
+2026-12-08T10:26:59.2624531Z crypto/internal/fips140/edwards25519/field
+2026-12-08T10:26:59.2664338Z crypto/internal/fips140/aes/gcm
+2026-12-08T10:26:59.3511374Z crypto/internal/fips140only
+2026-12-08T10:26:59.3580262Z crypto/internal/fips140/bigmod
+2026-12-08T10:26:59.3750590Z crypto/cipher
+2026-12-08T10:26:59.4815555Z crypto/internal/boring
+2026-12-08T10:26:59.5230697Z crypto/aes
+2026-12-08T10:26:59.5470429Z crypto/des
+2026-12-08T10:26:59.5572120Z crypto/internal/rand
+2026-12-08T10:26:59.5835668Z crypto/sha512
+2026-12-08T10:26:59.5970462Z crypto/internal/fips140/nistec
+2026-12-08T10:26:59.6120630Z crypto/internal/fips140/hkdf
+2026-12-08T10:26:59.6130664Z crypto/internal/fips140/edwards25519
+2026-12-08T10:26:59.6333292Z crypto/hkdf
+2026-12-08T10:26:59.6442380Z crypto/internal/boring/bbig
+2026-12-08T10:26:59.6501922Z encoding/asn1
+2026-12-08T10:26:59.6600404Z crypto/rand
+2026-12-08T10:26:59.7072067Z crypto/hmac
+2026-12-08T10:26:59.7119456Z crypto/internal/fips140/ed25519
+2026-12-08T10:26:59.7290116Z crypto/internal/fips140/mlkem
+2026-12-08T10:26:59.7651216Z crypto/ed25519
+2026-12-08T10:26:59.8450569Z vendor/golang.org/x/crypto/cryptobyte
+2026-12-08T10:26:59.8780957Z crypto/mlkem
+2026-12-08T10:26:59.9127445Z crypto/sha256
+2026-12-08T10:26:59.9337789Z vendor/golang.org/x/crypto/chacha20
+2026-12-08T10:26:59.9439174Z vendor/golang.org/x/crypto/internal/poly1305
+2026-12-08T10:26:59.9745657Z vendor/golang.org/x/sys/cpu
+2026-12-08T10:26:59.9903581Z crypto/internal/fips140/tls12
+2026-12-08T10:26:59.9947415Z crypto/internal/fips140/tls13
+2026-12-08T10:27:00.0200906Z crypto/md5
+2026-12-08T10:27:00.0333672Z crypto/internal/fips140/mldsa
+2026-12-08T10:27:00.1449209Z crypto/mldsa
+2026-12-08T10:27:00.1616169Z crypto/rc4
+2026-12-08T10:27:00.1709114Z crypto/internal/fips140/rsa
+2026-12-08T10:27:00.2686781Z crypto/rsa
+2026-12-08T10:27:00.3244944Z crypto/sha1
+2026-12-08T10:27:00.3666954Z crypto/tls/internal/fips140tls
+2026-12-08T10:27:00.3700235Z crypto/dsa
+2026-12-08T10:27:00.3710293Z vendor/golang.org/x/crypto/chacha20poly1305
+2026-12-08T10:27:00.3770773Z crypto/internal/fips140/ecdh
+2026-12-08T10:27:00.3799005Z crypto/elliptic
+2026-12-08T10:27:00.4066919Z crypto/internal/fips140/ecdsa
+2026-12-08T10:27:00.4119024Z crypto/ecdh
+2026-12-08T10:27:00.4636251Z encoding/hex
+2026-12-08T10:27:00.4837326Z crypto/hpke
+2026-12-08T10:27:00.5120859Z encoding/base64
+2026-12-08T10:27:00.5181011Z crypto/ecdsa
+2026-12-08T10:27:00.5191700Z crypto/x509/pkix
+2026-12-08T10:27:00.5710790Z encoding/pem
+2026-12-08T10:27:00.5780620Z vendor/golang.org/x/net/dns/dnsmessage
+2026-12-08T10:27:00.6183859Z internal/nettrace
+2026-12-08T10:27:00.6240918Z internal/singleflight
+2026-12-08T10:27:00.6414566Z github.com/quickfixgo/quickfix/config
+2026-12-08T10:27:00.6496641Z github.com/quickfixgo/quickfix/internal
+2026-12-08T10:27:00.6748346Z database/sql/internal
+2026-12-08T10:27:00.6871320Z uuid
+2026-12-08T10:27:00.7375775Z database/sql/driver
+2026-12-08T10:27:00.8527666Z regexp/syntax
+2026-12-08T10:27:00.8652314Z runtime/debug
+2026-12-08T10:27:00.9110874Z github.com/quickfixgo/quickfix/cmd/generate-fix
+2026-12-08T10:27:01.4344267Z regexp
+2026-12-08T10:27:01.4931806Z github.com/quickfixgo/quickfix/gen/enum
+2026-12-08T10:27:01.5547706Z encoding/json/internal
+2026-12-08T10:27:01.5680505Z encoding/json/internal/jsonflags
+2026-12-08T10:27:01.5790400Z encoding/json/internal/jsonopts
+2026-12-08T10:27:01.6050504Z encoding/json/internal/jsonwire
+2026-12-08T10:27:01.6093347Z runtime/cgo
+2026-12-08T10:27:01.7229731Z github.com/shopspring/decimal
+2026-12-08T10:27:01.7318637Z encoding/json/jsontext
+2026-12-08T10:27:01.7446385Z encoding/base32
+2026-12-08T10:27:01.8056321Z github.com/davecgh/go-spew/spew
+2026-12-08T10:27:01.8761129Z github.com/pmezard/go-difflib/difflib
+2026-12-08T10:27:01.9580916Z gopkg.in/yaml.v3
+2026-12-08T10:27:01.9840284Z compress/flate
+2026-12-08T10:27:02.2820768Z encoding/json/v2
+2026-12-08T10:27:02.4370538Z hash/crc32
+2026-12-08T10:27:02.6971216Z compress/gzip
+2026-12-08T10:27:02.7003071Z vendor/golang.org/x/text/transform
+2026-12-08T10:27:02.7819432Z vendor/golang.org/x/text/unicode/bidi
+2026-12-08T10:27:02.8010348Z vendor/golang.org/x/text/unicode/norm
+2026-12-08T10:27:02.8155553Z net
+2026-12-08T10:27:03.0355587Z vendor/golang.org/x/text/secure/bidirule
+2026-12-08T10:27:03.0741552Z mime
+2026-12-08T10:27:03.1710815Z encoding/json
+2026-12-08T10:27:03.2770900Z vendor/golang.org/x/net/idna
+2026-12-08T10:27:03.3444537Z mime/quotedprintable
+2026-12-08T10:27:03.3521916Z net/http/internal
+2026-12-08T10:27:03.3742417Z net/http/internal/ascii
+2026-12-08T10:27:03.3909373Z vendor/golang.org/x/net/http2/hpack
+2026-12-08T10:27:03.4055924Z net/http/internal/httpsfv
+2026-12-08T10:27:03.5376031Z internal/gate
+2026-12-08T10:27:03.5450576Z net/http/internal/testcert
+2026-12-08T10:27:03.5640461Z internal/sysinfo
+2026-12-08T10:27:03.5707058Z runtime/trace
+2026-12-08T10:27:03.5771214Z github.com/quickfixgo/quickfix/store/memory
+2026-12-08T10:27:03.5995450Z go.mongodb.org/mongo-driver/bson/bsonoptions
+2026-12-08T10:27:03.6090250Z go.mongodb.org/mongo-driver/bson/bsontype
+2026-12-08T10:27:03.6370441Z go.mongodb.org/mongo-driver/bson/primitive
+2026-12-08T10:27:03.6596224Z go.mongodb.org/mongo-driver/internal/handshake
+2026-12-08T10:27:03.6660311Z go.mongodb.org/mongo-driver/internal/ptrutil
+2026-12-08T10:27:03.6741211Z go.mongodb.org/mongo-driver/tag
+2026-12-08T10:27:03.6990782Z go.mongodb.org/mongo-driver/mongo/readpref
+2026-12-08T10:27:03.7572160Z go.mongodb.org/mongo-driver/internal/csot
+2026-12-08T10:27:03.7750391Z go.mongodb.org/mongo-driver/internal/rand
+2026-12-08T10:27:03.8130854Z go.mongodb.org/mongo-driver/x/bsonx/bsoncore
+2026-12-08T10:27:03.8172630Z testing
+2026-12-08T10:27:03.8194108Z go.mongodb.org/mongo-driver/internal/logger
+2026-12-08T10:27:03.8781704Z github.com/armon/go-proxyproto
+2026-12-08T10:27:03.8847111Z crypto/x509
+2026-12-08T10:27:03.9350860Z golang.org/x/net/internal/socks
+2026-12-08T10:27:04.0464330Z golang.org/x/net/proxy
+2026-12-08T10:27:04.1060588Z net/textproto
+2026-12-08T10:27:04.1320623Z vendor/golang.org/x/net/http/httpproxy
+2026-12-08T10:27:04.1940744Z vendor/golang.org/x/net/http/httpguts
+2026-12-08T10:27:04.2070723Z mime/multipart
+2026-12-08T10:27:04.2250792Z internal/nettest
+2026-12-08T10:27:04.3500518Z go.mongodb.org/mongo-driver/bson/bsonrw
+2026-12-08T10:27:04.4570547Z go.mongodb.org/mongo-driver/mongo/address
+2026-12-08T10:27:04.4881085Z go.mongodb.org/mongo-driver/internal/csfle
+2026-12-08T10:27:04.4963939Z go.mongodb.org/mongo-driver/internal/randutil
+2026-12-08T10:27:04.5189746Z go.mongodb.org/mongo-driver/internal/uuid
+2026-12-08T10:27:04.5230446Z golang.org/x/crypto/pbkdf2
+2026-12-08T10:27:04.5436408Z go.mongodb.org/mongo-driver/mongo/readconcern
+2026-12-08T10:27:04.5446435Z golang.org/x/crypto/scrypt
+2026-12-08T10:27:04.5749814Z hash/adler32
+2026-12-08T10:27:04.5780377Z github.com/golang/snappy
+2026-12-08T10:27:04.5970678Z compress/zlib
+2026-12-08T10:27:04.6380514Z github.com/youmark/pkcs8
+2026-12-08T10:27:04.6500275Z github.com/klauspost/compress
+2026-12-08T10:27:04.6560220Z crypto/tls
+2026-12-08T10:27:04.6630511Z github.com/klauspost/compress/fse
+2026-12-08T10:27:04.7100866Z github.com/klauspost/compress/internal/cpuinfo
+2026-12-08T10:27:04.7260480Z github.com/klauspost/compress/internal/snapref
+2026-12-08T10:27:04.8104051Z github.com/klauspost/compress/zstd/internal/xxhash
+2026-12-08T10:27:04.8112633Z github.com/klauspost/compress/huff0
+2026-12-08T10:27:04.8369823Z go.mongodb.org/mongo-driver/bson/bsoncodec
+2026-12-08T10:27:04.8549768Z go.mongodb.org/mongo-driver/internal/driverutil
+2026-12-08T10:27:04.8699699Z go.mongodb.org/mongo-driver/x/mongo/driver/wiremessage
+2026-12-08T10:27:04.9561105Z go.mongodb.org/mongo-driver/x/mongo/driver/dns
+2026-12-08T10:27:04.9821079Z github.com/klauspost/compress/zstd
+2026-12-08T10:27:04.9910347Z io/ioutil
+2026-12-08T10:27:05.0531489Z go.mongodb.org/mongo-driver/version
+2026-12-08T10:27:05.0591712Z github.com/montanaflynn/stats
+2026-12-08T10:27:05.2003835Z github.com/xdg-go/pbkdf2
+2026-12-08T10:27:05.2145895Z golang.org/x/text/transform
+2026-12-08T10:27:05.3020734Z golang.org/x/text/unicode/norm
+2026-12-08T10:27:05.7721614Z go.mongodb.org/mongo-driver/bson
+2026-12-08T10:27:05.9991178Z github.com/xdg-go/stringprep
+2026-12-08T10:27:06.0427344Z go.mongodb.org/mongo-driver/internal/aws/awserr
+2026-12-08T10:27:06.0960903Z golang.org/x/sync/singleflight
+2026-12-08T10:27:06.1381186Z go.mongodb.org/mongo-driver/internal/aws/credentials
+2026-12-08T10:27:06.1900468Z go.mongodb.org/mongo-driver/internal/aws
+2026-12-08T10:27:06.1959609Z go.mongodb.org/mongo-driver/internal/bsonutil
+2026-12-08T10:27:06.2282159Z go.mongodb.org/mongo-driver/internal/codecutil
+2026-12-08T10:27:06.3650761Z go.mongodb.org/mongo-driver/mongo/description
+2026-12-08T10:27:06.3843771Z github.com/quickfixgo/quickfix
+2026-12-08T10:27:06.3844684Z net/http/httptrace
+2026-12-08T10:27:06.4490694Z net/http/internal/httpcommon
+2026-12-08T10:27:06.5670922Z go.mongodb.org/mongo-driver/mongo/writeconcern
+2026-12-08T10:27:06.6572618Z net/http/internal/http2
+2026-12-08T10:27:06.6600285Z go.mongodb.org/mongo-driver/event
+2026-12-08T10:27:06.6718168Z go.mongodb.org/mongo-driver/x/mongo/driver/session
+2026-12-08T10:27:06.8000751Z go.mongodb.org/mongo-driver/x/mongo/driver/connstring
+2026-12-08T10:27:06.8840621Z github.com/xdg-go/scram
+2026-12-08T10:27:06.9600183Z golang.org/x/crypto/ocsp
+2026-12-08T10:27:06.9732696Z golang.org/x/sync/errgroup
+2026-12-08T10:27:07.0122045Z os/exec
+2026-12-08T10:27:07.0492644Z database/sql
+2026-12-08T10:27:07.2030739Z github.com/quickfixgo/quickfix/gen/tag
+2026-12-08T10:27:07.2047428Z github.com/quickfixgo/quickfix/store/file
+2026-12-08T10:27:07.2771406Z github.com/quickfixgo/quickfix/gen/field
+2026-12-08T10:27:07.5669188Z github.com/quickfixgo/quickfix/store/sql
+2026-12-08T10:27:07.6382416Z net/http
+2026-12-08T10:27:08.5276252Z go.mongodb.org/mongo-driver/internal/httputil
+2026-12-08T10:27:08.5277230Z go.mongodb.org/mongo-driver/x/mongo/driver/mongocrypt/options
+2026-12-08T10:27:08.5291825Z net/http/httptest
+2026-12-08T10:27:08.5596347Z go.mongodb.org/mongo-driver/internal/aws/signer/v4
+2026-12-08T10:27:08.5615085Z go.mongodb.org/mongo-driver/x/mongo/driver/mongocrypt
+2026-12-08T10:27:08.5909401Z go.mongodb.org/mongo-driver/x/mongo/driver
+2026-12-08T10:27:08.6382630Z go.mongodb.org/mongo-driver/internal/credproviders
+2026-12-08T10:27:08.6470221Z github.com/stretchr/testify/assert
+2026-12-08T10:27:08.7260748Z go.mongodb.org/mongo-driver/x/mongo/driver/auth/creds
+2026-12-08T10:27:08.7780757Z go.mongodb.org/mongo-driver/x/mongo/driver/ocsp
+2026-12-08T10:27:09.0550483Z go.mongodb.org/mongo-driver/mongo/options
+2026-12-08T10:27:09.0660918Z go.mongodb.org/mongo-driver/x/mongo/driver/operation
+2026-12-08T10:27:09.1931654Z github.com/stretchr/testify/require
+2026-12-08T10:27:09.4890881Z github.com/stretchr/testify/suite
+2026-12-08T10:27:09.6457736Z github.com/quickfixgo/quickfix/internal/testsuite
+2026-12-08T10:27:09.6756759Z go.mongodb.org/mongo-driver/x/mongo/driver/auth
+2026-12-08T10:27:09.8431062Z go.mongodb.org/mongo-driver/x/mongo/driver/topology
+2026-12-08T10:27:10.2074836Z go.mongodb.org/mongo-driver/mongo
+2026-12-08T10:27:10.7969682Z github.com/quickfixgo/quickfix/store/mongo
+2026-12-08T10:27:15.8198199Z github.com/quickfixgo/quickfix/gen/fixt11
+2026-12-08T10:27:15.9106472Z github.com/quickfixgo/quickfix/gen/fix50/adjustedpositionreport
+2026-12-08T10:27:15.9107746Z github.com/quickfixgo/quickfix/gen/fix50/allocationinstructionack
+2026-12-08T10:27:15.9108587Z github.com/quickfixgo/quickfix/gen/fix50/allocationinstruction
+2026-12-08T10:27:15.9109352Z github.com/quickfixgo/quickfix/gen/fix50/advertisement
+2026-12-08T10:27:16.3680704Z github.com/quickfixgo/quickfix/gen/fix50/allocationinstructionalert
+2026-12-08T10:27:16.6116056Z github.com/quickfixgo/quickfix/gen/fix50/allocationreport
+2026-12-08T10:27:16.9700605Z github.com/quickfixgo/quickfix/gen/fix50/allocationreportack
+2026-12-08T10:27:17.3860765Z github.com/quickfixgo/quickfix/gen/fix50/assignmentreport
+2026-12-08T10:27:18.7920759Z github.com/quickfixgo/quickfix/gen/fix50/bidrequest
+2026-12-08T10:27:19.4598179Z github.com/quickfixgo/quickfix/gen/fix50/bidresponse
+2026-12-08T10:27:19.5263693Z github.com/quickfixgo/quickfix/gen/fix50/businessmessagereject
+2026-12-08T10:27:19.5310998Z github.com/quickfixgo/quickfix/gen/fix50/collateralassignment
+2026-12-08T10:27:19.6566112Z github.com/quickfixgo/quickfix/gen/fix50/collateralinquiry
+2026-12-08T10:27:19.6835397Z github.com/quickfixgo/quickfix/gen/fix50/collateralinquiryack
+2026-12-08T10:27:19.7366695Z github.com/quickfixgo/quickfix/gen/fix50/collateralreport
+2026-12-08T10:27:21.6643945Z github.com/quickfixgo/quickfix/gen/fix50/collateralrequest
+2026-12-08T10:27:21.6937283Z github.com/quickfixgo/quickfix/gen/fix50/collateralresponse
+2026-12-08T10:27:21.7969389Z github.com/quickfixgo/quickfix/gen/fix50/confirmation
+2026-12-08T10:27:21.8780715Z github.com/quickfixgo/quickfix/gen/fix50/confirmationack
+2026-12-08T10:27:22.0186603Z github.com/quickfixgo/quickfix/gen/fix50/confirmationrequest
+2026-12-08T10:27:22.3798008Z github.com/quickfixgo/quickfix/gen/fix50/contraryintentionreport
+2026-12-08T10:27:23.4730731Z github.com/quickfixgo/quickfix/gen/fix50/crossordercancelreplacerequest
+2026-12-08T10:27:23.4982745Z github.com/quickfixgo/quickfix/gen/fix50/crossordercancelrequest
+2026-12-08T10:27:23.5897066Z github.com/quickfixgo/quickfix/gen/fix50/derivativesecuritylist
+2026-12-08T10:27:24.4480911Z github.com/quickfixgo/quickfix/gen/fix50/derivativesecuritylistrequest
+2026-12-08T10:27:24.8335387Z github.com/quickfixgo/quickfix/gen/fix50/dontknowtrade
+2026-12-08T10:27:25.0659803Z github.com/quickfixgo/quickfix/gen/fix50/email
+2026-12-08T10:27:25.0990980Z github.com/quickfixgo/quickfix/gen/fix50/executionacknowledgement
+2026-12-08T10:27:25.9980643Z github.com/quickfixgo/quickfix/gen/fix50/executionreport
+2026-12-08T10:27:26.4760535Z github.com/quickfixgo/quickfix/gen/fix50/ioi
+2026-12-08T10:27:26.5904626Z github.com/quickfixgo/quickfix/gen/fix50/listcancelrequest
+2026-12-08T10:27:26.7390627Z github.com/quickfixgo/quickfix/gen/fix50/listexecute
+2026-12-08T10:27:26.7865158Z github.com/quickfixgo/quickfix/gen/fix50/liststatus
+2026-12-08T10:27:26.8950807Z github.com/quickfixgo/quickfix/gen/fix50/liststatusrequest
+2026-12-08T10:27:27.0150149Z github.com/quickfixgo/quickfix/gen/fix50/liststrikeprice
+2026-12-08T10:27:27.0348884Z github.com/quickfixgo/quickfix/gen/fix50/marketdataincrementalrefresh
+2026-12-08T10:27:28.5040632Z github.com/quickfixgo/quickfix/gen/fix50/marketdatarequestreject
+2026-12-08T10:27:28.5060346Z github.com/quickfixgo/quickfix/gen/fix50/marketdatarequest
+2026-12-08T10:27:28.7461904Z github.com/quickfixgo/quickfix/gen/fix50/marketdatasnapshotfullrefresh
+2026-12-08T10:27:28.8837456Z github.com/quickfixgo/quickfix/gen/fix50/massquote
+2026-12-08T10:27:28.9060753Z github.com/quickfixgo/quickfix/gen/fix50/massquoteacknowledgement
+2026-12-08T10:27:30.0900706Z github.com/quickfixgo/quickfix/gen/fix50/multilegordercancelreplace
+2026-12-08T10:27:30.5275936Z github.com/quickfixgo/quickfix/gen/fix50/networkcounterpartysystemstatusrequest
+2026-12-08T10:27:30.5460823Z github.com/quickfixgo/quickfix/gen/fix50/networkcounterpartysystemstatusresponse
+2026-12-08T10:27:30.5749111Z github.com/quickfixgo/quickfix/gen/fix50/newordercross
+2026-12-08T10:27:30.7139408Z github.com/quickfixgo/quickfix/gen/fix50/neworderlist
+2026-12-08T10:27:30.7231134Z github.com/quickfixgo/quickfix/gen/fix50/newordermultileg
+2026-12-08T10:27:33.0665193Z github.com/quickfixgo/quickfix/gen/fix50/newordersingle
+2026-12-08T10:27:33.1660912Z github.com/quickfixgo/quickfix/gen/fix50/news
+2026-12-08T10:27:33.1794172Z github.com/quickfixgo/quickfix/gen/fix50/ordercancelreject
+2026-12-08T10:27:33.2500969Z github.com/quickfixgo/quickfix/gen/fix50/ordercancelreplacerequest
+2026-12-08T10:27:33.3263136Z github.com/quickfixgo/quickfix/gen/fix50/ordercancelrequest
+2026-12-08T10:27:34.5601178Z github.com/quickfixgo/quickfix/gen/fix50/ordermasscancelreport
+2026-12-08T10:27:34.7130690Z github.com/quickfixgo/quickfix/gen/fix50/ordermasscancelrequest
+2026-12-08T10:27:35.1580720Z github.com/quickfixgo/quickfix/gen/fix50/ordermassstatusrequest
+2026-12-08T10:27:35.3465383Z github.com/quickfixgo/quickfix/gen/fix50/orderstatusrequest
+2026-12-08T10:27:35.8370975Z github.com/quickfixgo/quickfix/gen/fix50/positionmaintenancereport
+2026-12-08T10:27:35.8420401Z github.com/quickfixgo/quickfix/gen/fix50/positionmaintenancerequest
+2026-12-08T10:27:36.4562302Z github.com/quickfixgo/quickfix/gen/fix50/positionreport
+2026-12-08T10:27:36.4880474Z github.com/quickfixgo/quickfix/gen/fix50/quote
+2026-12-08T10:27:37.6990785Z github.com/quickfixgo/quickfix/gen/fix50/quotecancel
+2026-12-08T10:27:37.9434029Z github.com/quickfixgo/quickfix/gen/fix50/quoterequest
+2026-12-08T10:27:38.3457122Z github.com/quickfixgo/quickfix/gen/fix50/quoterequestreject
+2026-12-08T10:27:38.3640615Z github.com/quickfixgo/quickfix/gen/fix50/quoteresponse
+2026-12-08T10:27:39.2720766Z github.com/quickfixgo/quickfix/gen/fix50/quotestatusreport
+2026-12-08T10:27:39.6010815Z github.com/quickfixgo/quickfix/gen/fix50/quotestatusrequest
+2026-12-08T10:27:40.7455769Z github.com/quickfixgo/quickfix/gen/fix50/registrationinstructions
+2026-12-08T10:27:41.1050959Z github.com/quickfixgo/quickfix/gen/fix50/registrationinstructionsresponse
+2026-12-08T10:27:41.2351040Z github.com/quickfixgo/quickfix/gen/fix50/requestforpositions
+2026-12-08T10:27:41.2580994Z github.com/quickfixgo/quickfix/gen/fix50/requestforpositionsack
+2026-12-08T10:27:41.3280568Z github.com/quickfixgo/quickfix/gen/fix50/securitydefinition
+2026-12-08T10:27:41.3281175Z github.com/quickfixgo/quickfix/gen/fix50/rfqrequest
+2026-12-08T10:27:42.7520587Z github.com/quickfixgo/quickfix/gen/fix50/securitydefinitionrequest
+2026-12-08T10:27:42.7650825Z github.com/quickfixgo/quickfix/gen/fix50/securitydefinitionupdatereport
+2026-12-08T10:27:42.7904902Z github.com/quickfixgo/quickfix/gen/fix50/securitylist
+2026-12-08T10:27:42.7959367Z github.com/quickfixgo/quickfix/gen/fix50/securitylistrequest
+2026-12-08T10:27:43.8923080Z github.com/quickfixgo/quickfix/gen/fix50/securitylistupdatereport
+2026-12-08T10:27:44.1420689Z github.com/quickfixgo/quickfix/gen/fix50/securitystatus
+2026-12-08T10:27:44.3598829Z github.com/quickfixgo/quickfix/gen/fix50/securitystatusrequest
+2026-12-08T10:27:44.6412635Z github.com/quickfixgo/quickfix/gen/fix50/securitytyperequest
+2026-12-08T10:27:44.9111004Z github.com/quickfixgo/quickfix/gen/fix50/securitytypes
+2026-12-08T10:27:45.2590602Z github.com/quickfixgo/quickfix/gen/fix50/settlementinstructionrequest
+2026-12-08T10:27:45.4460848Z github.com/quickfixgo/quickfix/gen/fix50/settlementinstructions
+2026-12-08T10:27:45.5022916Z github.com/quickfixgo/quickfix/gen/fix50/tradecapturereport
+2026-12-08T10:27:45.5338729Z github.com/quickfixgo/quickfix/gen/fix50/tradecapturereportack
+2026-12-08T10:27:45.9108595Z github.com/quickfixgo/quickfix/gen/fix50/tradecapturereportrequest
+2026-12-08T10:27:45.9594456Z github.com/quickfixgo/quickfix/gen/fix50/tradecapturereportrequestack
+2026-12-08T10:27:47.6200618Z github.com/quickfixgo/quickfix/gen/fix50/tradingsessionlist
+2026-12-08T10:27:47.7526605Z github.com/quickfixgo/quickfix/gen/fix50/tradingsessionlistrequest
+2026-12-08T10:27:48.0522942Z github.com/quickfixgo/quickfix/gen/fix50/tradingsessionstatus
+2026-12-08T10:27:48.0539263Z github.com/quickfixgo/quickfix/gen/fix50/tradingsessionstatusrequest
+2026-12-08T10:27:48.1876020Z github.com/quickfixgo/quickfix/gen/fix50/userrequest
+2026-12-08T10:27:48.3381348Z github.com/quickfixgo/quickfix/gen/fix50/userresponse
+2026-12-08T10:27:48.4430756Z github.com/quickfixgo/quickfix/gen/fixt11/heartbeat
+2026-12-08T10:27:48.4832488Z github.com/quickfixgo/quickfix/gen/fixt11/logon
+2026-12-08T10:27:48.5395471Z github.com/quickfixgo/quickfix/gen/fixt11/logout
+2026-12-08T10:27:48.5440392Z github.com/quickfixgo/quickfix/gen/fixt11/reject
+2026-12-08T10:27:48.5720567Z github.com/quickfixgo/quickfix/gen/fixt11/resendrequest
+2026-12-08T10:27:48.6880990Z github.com/quickfixgo/quickfix/gen/fixt11/sequencereset
+2026-12-08T10:27:48.6990533Z github.com/quickfixgo/quickfix/gen/fixt11/testrequest
+2026-12-08T10:27:49.0328555Z cd _test; go build -o echo_server ./test-server/
+2026-12-08T10:27:49.6763531Z cd _test; ./runat.sh fix50.cfg 5006 file "definitions/server/fix50/*.def"
+2026-12-08T10:27:49.6802083Z starting test server
+2026-12-08T10:27:50.1888360Z <at>
+2026-12-08T10:27:50.1888917Z <test name='definitions/server/fix50/10_MsgSeqNumEqual.def' result='success'/>
+2026-12-08T10:27:50.3570610Z <test name='definitions/server/fix50/10_MsgSeqNumGreater.def' result='success'/>
+2026-12-08T10:27:50.5038034Z <test name='definitions/server/fix50/10_MsgSeqNumLess.def' result='success'/>
+2026-12-08T10:27:51.4645059Z <test name='definitions/server/fix50/11a_NewSeqNoGreater.def' result='success'/>
+2026-12-08T10:27:51.6530016Z <test name='definitions/server/fix50/11b_NewSeqNoEqual.def' result='success'/>
+2026-12-08T10:27:51.8667995Z <test name='definitions/server/fix50/11c_NewSeqNoLess.def' result='success'/>
+2026-12-08T10:27:51.9712025Z <test name='definitions/server/fix50/13b_UnsolicitedLogoutMessage.def' result='success'/>
+2026-12-08T10:27:52.0908873Z <test name='definitions/server/fix50/14a_BadField.def' result='success'/>
+2026-12-08T10:27:52.1971194Z <test name='definitions/server/fix50/14b_RequiredFieldMissing.def' result='success'/>
+2026-12-08T10:27:52.3327406Z <test name='definitions/server/fix50/14c_TagNotDefinedForMsgType.def' result='success'/>
+2026-12-08T10:27:52.4419885Z <test name='definitions/server/fix50/14d_TagSpecifiedWithoutValue.def' result='success'/>
+2026-12-08T10:27:52.5489993Z <test name='definitions/server/fix50/14e_IncorrectEnumValue.def' result='success'/>
+2026-12-08T10:27:52.6543719Z <test name='definitions/server/fix50/14f_IncorrectDataFormat.def' result='success'/>
+2026-12-08T10:27:52.7607742Z <test name='definitions/server/fix50/14g_HeaderBodyTrailerFieldsOutOfOrder.def' result='success'/>
+2026-12-08T10:27:52.8863835Z <test name='definitions/server/fix50/14h_RepeatedTag.def' result='success'/>
+2026-12-08T10:27:52.9914475Z <test name='definitions/server/fix50/14i_RepeatingGroupCountNotEqual.def' result='success'/>
+2026-12-08T10:27:53.0978151Z <test name='definitions/server/fix50/15_HeaderAndBodyFieldsOrderedDifferently.def' result='success'/>
+2026-12-08T10:27:53.2504299Z <test name='definitions/server/fix50/19a_PossResendMessageThatHAsAlreadyBeenSent.def' result='success'/>
+2026-12-08T10:27:53.3558830Z <test name='definitions/server/fix50/19b_PossResendMessageThatHasNotBeenSent.def' result='success'/>
+2026-12-08T10:27:53.4605689Z <test name='definitions/server/fix50/1a_ValidLogonMsgSeqNumTooHigh.def' result='success'/>
+2026-12-08T10:27:53.5673421Z <test name='definitions/server/fix50/1a_ValidLogonWithCorrectMsgSeqNum.def' result='success'/>
+2026-12-08T10:27:53.6713005Z <test name='definitions/server/fix50/1b_DuplicateIdentity.def' result='success'/>
+2026-12-08T10:27:53.7721342Z <test name='definitions/server/fix50/1c_InvalidSenderCompID.def' result='success'/>
+2026-12-08T10:27:53.8729122Z <test name='definitions/server/fix50/1c_InvalidTargetCompID.def' result='success'/>
+2026-12-08T10:27:53.9841622Z <test name='definitions/server/fix50/1d_InvalidLogonBadSendingTime.def' result='success'/>
+2026-12-08T10:27:54.0848127Z <test name='definitions/server/fix50/1d_InvalidLogonLengthInvalid.def' result='success'/>
+2026-12-08T10:27:54.1856688Z <test name='definitions/server/fix50/1d_InvalidLogonNoDefaultApplVerID.def' result='success'/>
+2026-12-08T10:27:54.2877049Z <test name='definitions/server/fix50/1d_InvalidLogonWrongBeginString.def' result='success'/>
+2026-12-08T10:27:54.3885275Z <test name='definitions/server/fix50/1e_NotLogonMessage.def' result='success'/>
+2026-12-08T10:27:54.7698554Z <test name='definitions/server/fix50/20_SimultaneousResendRequest.def' result='success'/>
+2026-12-08T10:27:55.1536372Z <test name='definitions/server/fix50/21_RepeatingGroupSpecifierWithValueOfZero.def' result='success'/>
+2026-12-08T10:27:55.3016609Z <test name='definitions/server/fix50/2a_MsgSeqNumCorrect.def' result='success'/>
+2026-12-08T10:27:55.6138750Z <test name='definitions/server/fix50/2b_MsgSeqNumTooHigh.def' result='success'/>
+2026-12-08T10:27:55.7745569Z <test name='definitions/server/fix50/2c_MsgSeqNumTooLow.def' result='success'/>
+2026-12-08T10:27:55.9304760Z <test name='definitions/server/fix50/2d_GarbledMessage.def' result='success'/>
+2026-12-08T10:27:56.0755174Z <test name='definitions/server/fix50/2e_PossDupAlreadyReceived.def' result='success'/>
+2026-12-08T10:27:56.2214828Z <test name='definitions/server/fix50/2e_PossDupNotReceived.def' result='success'/>
+2026-12-08T10:27:56.3387973Z <test name='definitions/server/fix50/2f_PossDupOrigSendingTimeTooHigh.def' result='success'/>
+2026-12-08T10:27:56.4492591Z <test name='definitions/server/fix50/2g_PossDupNoOrigSendingTime.def' result='success'/>
+2026-12-08T10:27:57.5264949Z <test name='definitions/server/fix50/2i_BeginStringValueUnexpected.def' result='success'/>
+2026-12-08T10:27:57.6451462Z <test name='definitions/server/fix50/2k_CompIDDoesNotMatchProfile.def' result='success'/>
+2026-12-08T10:27:57.8383351Z <test name='definitions/server/fix50/2m_BodyLengthValueNotCorrect.def' result='success'/>
+2026-12-08T10:27:57.9487259Z <test name='definitions/server/fix50/2o_SendingTimeValueOutOfRange.def' result='success'/>
+2026-12-08T10:27:58.0539100Z <test name='definitions/server/fix50/2q_MsgTypeNotValid.def' result='success'/>
+2026-12-08T10:27:58.1666331Z <test name='definitions/server/fix50/2r_UnregisteredMsgType.def' result='success'/>
+2026-12-08T10:27:58.3993997Z <test name='definitions/server/fix50/2t_FirstThreeFieldsOutOfOrder.def' result='success'/>
+2026-12-08T10:27:58.5495587Z <test name='definitions/server/fix50/3b_InvalidChecksum.def' result='success'/>
+2026-12-08T10:27:58.7158556Z <test name='definitions/server/fix50/3c_GarbledMessage.def' result='success'/>
+2026-12-08T10:28:10.8249327Z <test name='definitions/server/fix50/4a_NoDataSentDuringHeartBtInt.def' result='success'/>
+2026-12-08T10:28:10.9300862Z <test name='definitions/server/fix50/4b_ReceivedTestRequest.def' result='success'/>
+2026-12-08T10:28:44.6994844Z <test name='definitions/server/fix50/6_SendTestRequest.def' result='success'/>
+2026-12-08T10:28:44.8452910Z <test name='definitions/server/fix50/7_ReceiveRejectMessage.def' result='success'/>
+2026-12-08T10:28:44.9576284Z <test name='definitions/server/fix50/8_AdminAndApplicationMessages.def' result='success'/>
+2026-12-08T10:28:45.0650857Z <test name='definitions/server/fix50/8_OnlyAdminMessages.def' result='success'/>
+2026-12-08T10:28:45.1990603Z <test name='definitions/server/fix50/8_OnlyApplicationMessages.def' result='success'/>
+2026-12-08T10:28:45.3090280Z <test name='definitions/server/fix50/AlreadyLoggedOn.def' result='success'/>
+2026-12-08T10:28:45.4174105Z <test name='definitions/server/fix50/RejectResentMessage.def' result='success'/>
+2026-12-08T10:28:45.5258763Z <test name='definitions/server/fix50/ReverseRoute.def' result='success'/>
+2026-12-08T10:28:45.6340675Z <test name='definitions/server/fix50/ReverseRouteWithEmptyRoutingTags.def' result='success'/>
+2026-12-08T10:28:45.7855743Z <test name='definitions/server/fix50/SessionReset.def' result='success'/>
+2026-12-08T10:28:45.7860178Z 
+2026-12-08T10:28:45.7860333Z <results total='60' failures='0'/>
+2026-12-08T10:28:45.7860761Z </at>
+2026-12-08T10:28:45.7958200Z Post job cleanup.
+2026-12-08T10:28:45.8905922Z [command]/opt/hostedtoolcache/go/1.27.4/x64/bin/go env GOMODCACHE
+2026-12-08T10:28:45.8948594Z [command]/opt/hostedtoolcache/go/1.27.4/x64/bin/go env GOCACHE
+2026-12-08T10:28:45.8988601Z /home/runner/go/pkg/mod
+2026-12-08T10:28:45.9002817Z /home/runner/.cache/go-build
+2026-12-08T10:28:45.9007714Z Cache hit occurred on the primary key setup-go-Linux-x64-ubuntu26-go-1.27.4-0b6e59555b158c9a25db47a23b24efebbfe81e53c07c0cef2560f292284a2229, not saving cache.
+2026-12-08T10:28:45.9156895Z Post job cleanup.
+2026-12-08T10:28:45.9889751Z [command]/usr/bin/git version
+2026-12-08T10:28:45.9927535Z git version 2.56.1
+2026-12-08T10:28:45.9954777Z Temporarily overriding HOME='/home/runner/work/_temp/2bdf34e5-6e81-49be-b403-08651795ac1e' before making global git config changes
+2026-12-08T10:28:45.9955405Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-08T10:28:45.9959681Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/quickfix-go/quickfix-go
+2026-12-08T10:28:45.9989039Z Removing SSH command configuration
+2026-12-08T10:28:45.9993772Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-08T10:28:46.0023435Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-08T10:28:46.0262200Z Removing HTTP extra header
+2026-12-08T10:28:46.0266494Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-08T10:28:46.0297243Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-08T10:28:46.0530873Z Removing includeIf entries pointing to credentials config files
+2026-12-08T10:28:46.0536244Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-08T10:28:46.0567170Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-08T10:28:46.0958271Z Cleaning up orphan processes

@@ -1,0 +1,894 @@
+﻿2026-10-22T10:13:37.3088547Z Current runner version: '2.338.0'
+2026-10-22T10:13:37.3105559Z ##[group]Runner Image Provisioner
+2026-10-22T10:13:37.3106235Z Hosted Compute Agent
+2026-10-22T10:13:37.3106824Z Version: 20261015.610
+2026-10-22T10:13:37.3107425Z Commit: 267fdb4e8bbec4ab5ea31367f3a00d5c480c7656
+2026-10-22T10:13:37.3108081Z Build Date: 2026-10-14T17:06:54Z
+2026-10-22T10:13:37.3108671Z Worker ID: {dafc87c2-52e0-434b-8d0e-8ff9c0222de5}
+2026-10-22T10:13:37.3109306Z Region: westus3
+2026-10-22T10:13:37.3109851Z Cloud: Azure
+2026-10-22T10:13:37.3110339Z ##[endgroup]
+2026-10-22T10:13:37.3111380Z ##[group]Operating System
+2026-10-22T10:13:37.3111912Z Ubuntu
+2026-10-22T10:13:37.3112333Z 24.04.5
+2026-10-22T10:13:37.3113018Z LTS
+2026-10-22T10:13:37.3113481Z ##[endgroup]
+2026-10-22T10:13:37.3113919Z ##[group]Runner Image
+2026-10-22T10:13:37.3114445Z Image: ubuntu-24.04
+2026-10-22T10:13:37.3114950Z Version: 20261018.339.1
+2026-10-22T10:13:37.3116054Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261018.339/images/ubuntu/Ubuntu2404-Readme.md
+2026-10-22T10:13:37.3117056Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261018.339
+2026-10-22T10:13:37.3117690Z ##[endgroup]
+2026-10-22T10:13:37.3118355Z ##[group]GITHUB_TOKEN Permissions
+2026-10-22T10:13:37.3119772Z Contents: read
+2026-10-22T10:13:37.3120116Z Metadata: read
+2026-10-22T10:13:37.3120489Z Packages: read
+2026-10-22T10:13:37.3120822Z ##[endgroup]
+2026-10-22T10:13:37.3122005Z Secret source: Actions
+2026-10-22T10:13:37.3122823Z Cache mode: write
+2026-10-22T10:13:37.3123336Z Prepare workflow directory
+2026-10-22T10:13:37.3342973Z Prepare all required actions
+2026-10-22T10:13:37.3371356Z Getting action download info
+2026-10-22T10:13:37.6389895Z Download action repository 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+2026-10-22T10:13:37.7418937Z Download action repository 'actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e' (SHA:b7ad1dad31e06c5925ef5d2fc7ad053ef454303e)
+2026-10-22T10:13:38.4636246Z Complete job name: test-unit
+2026-10-22T10:13:38.5070041Z ##[group]Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+2026-10-22T10:13:38.5070634Z with:
+2026-10-22T10:13:38.5070878Z   fetch-depth: 0
+2026-10-22T10:13:38.5071136Z   filter: tree:0
+2026-10-22T10:13:38.5071414Z   repository: artex-io/traefik
+2026-10-22T10:13:38.5073671Z   token: ***
+2026-10-22T10:13:38.5073928Z   ssh-strict: true
+2026-10-22T10:13:38.5074189Z   ssh-user: git
+2026-10-22T10:13:38.5074458Z   persist-credentials: true
+2026-10-22T10:13:38.5074747Z   clean: true
+2026-10-22T10:13:38.5075011Z   sparse-checkout-cone-mode: true
+2026-10-22T10:13:38.5075323Z   fetch-tags: false
+2026-10-22T10:13:38.5075596Z   show-progress: true
+2026-10-22T10:13:38.5075863Z   lfs: false
+2026-10-22T10:13:38.5076115Z   submodules: false
+2026-10-22T10:13:38.5076384Z   set-safe-directory: true
+2026-10-22T10:13:38.5076689Z   allow-unsafe-pr-checkout: false
+2026-10-22T10:13:38.5077069Z env:
+2026-10-22T10:13:38.5077306Z   GO_VERSION: 1.26
+2026-10-22T10:13:38.5077585Z   CGO_ENABLED: 0
+2026-10-22T10:13:38.5077866Z ##[endgroup]
+2026-10-22T10:13:38.5713075Z Syncing repository: artex-io/traefik
+2026-10-22T10:13:38.5714175Z ##[group]Getting Git version info
+2026-10-22T10:13:38.5714569Z Working directory is '/home/runner/work/traefik/traefik'
+2026-10-22T10:13:38.5715169Z [command]/usr/bin/git version
+2026-10-22T10:13:38.5761170Z git version 2.55.0
+2026-10-22T10:13:38.5772142Z ##[endgroup]
+2026-10-22T10:13:38.5778871Z Temporarily overriding HOME='/home/runner/work/_temp/ba3941fb-2321-4d9b-9799-bfa050328836' before making global git config changes
+2026-10-22T10:13:38.5780154Z Adding repository directory to the temporary git global config as a safe directory
+2026-10-22T10:13:38.5782084Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/traefik/traefik
+2026-10-22T10:13:38.5817773Z Deleting the contents of '/home/runner/work/traefik/traefik'
+2026-10-22T10:13:38.5819661Z ##[group]Determining repository object format
+2026-10-22T10:13:38.5820547Z ##[endgroup]
+2026-10-22T10:13:38.5821025Z ##[group]Initializing the repository
+2026-10-22T10:13:38.5822943Z [command]/usr/bin/git init /home/runner/work/traefik/traefik
+2026-10-22T10:13:38.5893095Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-10-22T10:13:38.5893954Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-10-22T10:13:38.5895037Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-10-22T10:13:38.5895765Z hint: call:
+2026-10-22T10:13:38.5896125Z hint:
+2026-10-22T10:13:38.5896631Z hint: 	git config --global init.defaultBranch <name>
+2026-10-22T10:13:38.5897210Z hint:
+2026-10-22T10:13:38.5897757Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-10-22T10:13:38.5898652Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-10-22T10:13:38.5899359Z hint:
+2026-10-22T10:13:38.5899745Z hint: 	git branch -m <name>
+2026-10-22T10:13:38.5900220Z hint:
+2026-10-22T10:13:38.5900831Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-10-22T10:13:38.5901790Z Initialized empty Git repository in /home/runner/work/traefik/traefik/.git/
+2026-10-22T10:13:38.5903579Z [command]/usr/bin/git remote add origin https://github.com/artex-io/traefik
+2026-10-22T10:13:38.5940595Z ##[endgroup]
+2026-10-22T10:13:38.5941326Z ##[group]Disabling automatic garbage collection
+2026-10-22T10:13:38.5942937Z [command]/usr/bin/git config --local gc.auto 0
+2026-10-22T10:13:38.5968258Z ##[endgroup]
+2026-10-22T10:13:38.5969068Z ##[group]Setting up auth
+2026-10-22T10:13:38.5969640Z Removing SSH command configuration
+2026-10-22T10:13:38.5971844Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-10-22T10:13:38.5997271Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-10-22T10:13:38.6245776Z Removing HTTP extra header
+2026-10-22T10:13:38.6248751Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-10-22T10:13:38.6272182Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-10-22T10:13:38.6435287Z Removing includeIf entries pointing to credentials config files
+2026-10-22T10:13:38.6438622Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-10-22T10:13:38.6467224Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-10-22T10:13:38.6636777Z [command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-ac8808ce-c561-41ea-b7e9-0704c7cf7e6e.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-10-22T10:13:38.6663948Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/traefik/traefik/.git.path /home/runner/work/_temp/git-credentials-ac8808ce-c561-41ea-b7e9-0704c7cf7e6e.config
+2026-10-22T10:13:38.6688700Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/traefik/traefik/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-ac8808ce-c561-41ea-b7e9-0704c7cf7e6e.config
+2026-10-22T10:13:38.6717075Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-ac8808ce-c561-41ea-b7e9-0704c7cf7e6e.config
+2026-10-22T10:13:38.6741574Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-ac8808ce-c561-41ea-b7e9-0704c7cf7e6e.config
+2026-10-22T10:13:38.6765263Z ##[endgroup]
+2026-10-22T10:13:38.6765982Z ##[group]Fetching the repository
+2026-10-22T10:13:38.6769994Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --filter=tree:0 origin +refs/heads/*:refs/remotes/origin/* +refs/tags/*:refs/tags/*
+2026-10-22T10:13:39.6444635Z From https://github.com/artex-io/traefik
+2026-10-22T10:13:39.6446273Z  * [new branch]      dependabot/go_modules/go_modules-6b971a9d7e -> origin/dependabot/go_modules/go_modules-6b971a9d7e
+2026-10-22T10:13:39.6448675Z  * [new branch]      dependabot/npm_and_yarn/webui/npm_and_yarn-ec947913ff -> origin/dependabot/npm_and_yarn/webui/npm_and_yarn-ec947913ff
+2026-10-22T10:13:39.6451007Z  * [new branch]      dependabot/pip/docs/pip-d9bbda99d0 -> origin/dependabot/pip/docs/pip-d9bbda99d0
+2026-10-22T10:13:39.6452739Z  * [new branch]      master            -> origin/master
+2026-10-22T10:13:39.6453838Z  * [new branch]      master-artex      -> origin/master-artex
+2026-10-22T10:13:39.6455108Z  * [new branch]      master-artex-v3.7 -> origin/master-artex-v3.7
+2026-10-22T10:13:39.6456412Z  * [new branch]      master-artex-v3.8 -> origin/master-artex-v3.8
+2026-10-22T10:13:39.6457603Z  * [new branch]      test-3-6-7        -> origin/test-3-6-7
+2026-10-22T10:13:39.6458810Z  * [new tag]         v0.0.0-artex      -> v0.0.0-artex
+2026-10-22T10:13:39.6459932Z  * [new tag]         v0.0.1-artex      -> v0.0.1-artex
+2026-10-22T10:13:39.6461043Z  * [new tag]         v0.0.2-artex      -> v0.0.2-artex
+2026-10-22T10:13:39.6462331Z  * [new tag]         v0.0.3-artex      -> v0.0.3-artex
+2026-10-22T10:13:39.6463339Z  * [new tag]         v0.0.4-artex      -> v0.0.4-artex
+2026-10-22T10:13:39.6464203Z  * [new tag]         v3.6.7-artex      -> v3.6.7-artex
+2026-10-22T10:13:39.6465028Z  * [new tag]         v3.6.7.1-artex    -> v3.6.7.1-artex
+2026-10-22T10:13:39.6465859Z  * [new tag]         v3.7.12-artex     -> v3.7.12-artex
+2026-10-22T10:13:39.6466664Z  * [new tag]         v3.7.16-artex     -> v3.7.16-artex
+2026-10-22T10:13:39.6468781Z [command]/usr/bin/git tag --list v3.7.16-artex
+2026-10-22T10:13:39.6482740Z v3.7.16-artex
+2026-10-22T10:13:39.6489114Z [command]/usr/bin/git rev-parse refs/tags/v3.7.16-artex^{commit}
+2026-10-22T10:13:39.6510236Z 4168182a2ed79c84e8d719ecee5be463966ab424
+2026-10-22T10:13:39.6514583Z ##[endgroup]
+2026-10-22T10:13:39.6516103Z ##[group]Determining the checkout info
+2026-10-22T10:13:39.6517657Z ##[endgroup]
+2026-10-22T10:13:39.6518327Z [command]/usr/bin/git sparse-checkout disable
+2026-10-22T10:13:39.6558442Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-10-22T10:13:39.6582790Z ##[group]Checking out the ref
+2026-10-22T10:13:39.6584660Z [command]/usr/bin/git checkout --progress --force refs/tags/v3.7.16-artex
+2026-10-22T10:13:41.6687853Z Updating files:   0% (1/2298)
+2026-10-22T10:13:41.6711765Z Updating files:   1% (23/2298)
+2026-10-22T10:13:41.6971332Z Updating files:   2% (46/2298)
+2026-10-22T10:13:41.7034895Z Updating files:   3% (69/2298)
+2026-10-22T10:13:41.7046223Z Updating files:   4% (92/2298)
+2026-10-22T10:13:41.7057572Z Updating files:   5% (115/2298)
+2026-10-22T10:13:41.7070996Z Updating files:   6% (138/2298)
+2026-10-22T10:13:41.7088468Z Updating files:   7% (161/2298)
+2026-10-22T10:13:41.7099566Z Updating files:   8% (184/2298)
+2026-10-22T10:13:41.7109570Z Updating files:   9% (207/2298)
+2026-10-22T10:13:41.7124698Z Updating files:  10% (230/2298)
+2026-10-22T10:13:41.7136767Z Updating files:  11% (253/2298)
+2026-10-22T10:13:41.7146786Z Updating files:  12% (276/2298)
+2026-10-22T10:13:41.7159689Z Updating files:  13% (299/2298)
+2026-10-22T10:13:41.7166104Z Updating files:  14% (322/2298)
+2026-10-22T10:13:41.7201671Z Updating files:  15% (345/2298)
+2026-10-22T10:13:41.7207344Z Updating files:  16% (368/2298)
+2026-10-22T10:13:41.7212444Z Updating files:  17% (391/2298)
+2026-10-22T10:13:41.7218080Z Updating files:  18% (414/2298)
+2026-10-22T10:13:41.7276428Z Updating files:  19% (437/2298)
+2026-10-22T10:13:41.7296400Z Updating files:  20% (460/2298)
+2026-10-22T10:13:41.7302388Z Updating files:  21% (483/2298)
+2026-10-22T10:13:41.7307851Z Updating files:  22% (506/2298)
+2026-10-22T10:13:41.7314057Z Updating files:  23% (529/2298)
+2026-10-22T10:13:41.7320767Z Updating files:  24% (552/2298)
+2026-10-22T10:13:41.7331083Z Updating files:  25% (575/2298)
+2026-10-22T10:13:41.7336113Z Updating files:  26% (598/2298)
+2026-10-22T10:13:41.7343744Z Updating files:  27% (621/2298)
+2026-10-22T10:13:41.7352171Z Updating files:  28% (644/2298)
+2026-10-22T10:13:41.7361318Z Updating files:  29% (667/2298)
+2026-10-22T10:13:41.7365931Z Updating files:  30% (690/2298)
+2026-10-22T10:13:41.7370719Z Updating files:  31% (713/2298)
+2026-10-22T10:13:41.7375788Z Updating files:  32% (736/2298)
+2026-10-22T10:13:41.7384607Z Updating files:  33% (759/2298)
+2026-10-22T10:13:41.7396301Z Updating files:  34% (782/2298)
+2026-10-22T10:13:41.7407487Z Updating files:  35% (805/2298)
+2026-10-22T10:13:41.7417092Z Updating files:  36% (828/2298)
+2026-10-22T10:13:41.7427661Z Updating files:  37% (851/2298)
+2026-10-22T10:13:41.7438930Z Updating files:  38% (874/2298)
+2026-10-22T10:13:41.7448364Z Updating files:  39% (897/2298)
+2026-10-22T10:13:41.7458102Z Updating files:  40% (920/2298)
+2026-10-22T10:13:41.7468694Z Updating files:  41% (943/2298)
+2026-10-22T10:13:41.7475893Z Updating files:  42% (966/2298)
+2026-10-22T10:13:41.7486126Z Updating files:  43% (989/2298)
+2026-10-22T10:13:41.7503426Z Updating files:  44% (1012/2298)
+2026-10-22T10:13:41.7512148Z Updating files:  45% (1035/2298)
+2026-10-22T10:13:41.7522876Z Updating files:  46% (1058/2298)
+2026-10-22T10:13:41.7529568Z Updating files:  47% (1081/2298)
+2026-10-22T10:13:41.7536605Z Updating files:  48% (1104/2298)
+2026-10-22T10:13:41.7541139Z Updating files:  49% (1127/2298)
+2026-10-22T10:13:41.7546257Z Updating files:  50% (1149/2298)
+2026-10-22T10:13:41.7550814Z Updating files:  51% (1172/2298)
+2026-10-22T10:13:41.7555997Z Updating files:  52% (1195/2298)
+2026-10-22T10:13:41.7560962Z Updating files:  53% (1218/2298)
+2026-10-22T10:13:41.7568849Z Updating files:  54% (1241/2298)
+2026-10-22T10:13:41.7575240Z Updating files:  55% (1264/2298)
+2026-10-22T10:13:41.7582009Z Updating files:  56% (1287/2298)
+2026-10-22T10:13:41.7590645Z Updating files:  57% (1310/2298)
+2026-10-22T10:13:41.7597072Z Updating files:  58% (1333/2298)
+2026-10-22T10:13:41.7605524Z Updating files:  59% (1356/2298)
+2026-10-22T10:13:41.7621463Z Updating files:  60% (1379/2298)
+2026-10-22T10:13:41.7630158Z Updating files:  61% (1402/2298)
+2026-10-22T10:13:41.7634996Z Updating files:  62% (1425/2298)
+2026-10-22T10:13:41.7639989Z Updating files:  63% (1448/2298)
+2026-10-22T10:13:41.7645326Z Updating files:  64% (1471/2298)
+2026-10-22T10:13:41.7657607Z Updating files:  65% (1494/2298)
+2026-10-22T10:13:41.7657945Z Updating files:  66% (1517/2298)
+2026-10-22T10:13:41.7680579Z Updating files:  67% (1540/2298)
+2026-10-22T10:13:41.7685414Z Updating files:  68% (1563/2298)
+2026-10-22T10:13:41.7690367Z Updating files:  69% (1586/2298)
+2026-10-22T10:13:41.7695501Z Updating files:  70% (1609/2298)
+2026-10-22T10:13:41.7700833Z Updating files:  71% (1632/2298)
+2026-10-22T10:13:41.7706146Z Updating files:  72% (1655/2298)
+2026-10-22T10:13:41.7711169Z Updating files:  73% (1678/2298)
+2026-10-22T10:13:41.7723740Z Updating files:  74% (1701/2298)
+2026-10-22T10:13:41.7728507Z Updating files:  75% (1724/2298)
+2026-10-22T10:13:41.7733372Z Updating files:  76% (1747/2298)
+2026-10-22T10:13:41.7738501Z Updating files:  77% (1770/2298)
+2026-10-22T10:13:41.7752238Z Updating files:  78% (1793/2298)
+2026-10-22T10:13:41.7761062Z Updating files:  79% (1816/2298)
+2026-10-22T10:13:41.7766574Z Updating files:  80% (1839/2298)
+2026-10-22T10:13:41.7772665Z Updating files:  81% (1862/2298)
+2026-10-22T10:13:41.7781846Z Updating files:  82% (1885/2298)
+2026-10-22T10:13:41.7791301Z Updating files:  83% (1908/2298)
+2026-10-22T10:13:41.7802728Z Updating files:  84% (1931/2298)
+2026-10-22T10:13:41.7812668Z Updating files:  85% (1954/2298)
+2026-10-22T10:13:41.7824130Z Updating files:  86% (1977/2298)
+2026-10-22T10:13:41.7831624Z Updating files:  87% (2000/2298)
+2026-10-22T10:13:41.7840035Z Updating files:  88% (2023/2298)
+2026-10-22T10:13:41.7846907Z Updating files:  89% (2046/2298)
+2026-10-22T10:13:41.7859484Z Updating files:  90% (2069/2298)
+2026-10-22T10:13:41.7870206Z Updating files:  91% (2092/2298)
+2026-10-22T10:13:41.7879680Z Updating files:  92% (2115/2298)
+2026-10-22T10:13:41.7886870Z Updating files:  93% (2138/2298)
+2026-10-22T10:13:41.7952131Z Updating files:  94% (2161/2298)
+2026-10-22T10:13:41.7952658Z Updating files:  95% (2184/2298)
+2026-10-22T10:13:41.7967564Z Updating files:  96% (2207/2298)
+2026-10-22T10:13:41.7968008Z Updating files:  97% (2230/2298)
+2026-10-22T10:13:41.7968234Z Updating files:  98% (2253/2298)
+2026-10-22T10:13:41.7968449Z Updating files:  99% (2276/2298)
+2026-10-22T10:13:41.7968651Z Updating files: 100% (2298/2298)
+2026-10-22T10:13:41.7968854Z Updating files: 100% (2298/2298), done.
+2026-10-22T10:13:41.7969099Z Note: switching to 'refs/tags/v3.7.16-artex'.
+2026-10-22T10:13:41.7969269Z 
+2026-10-22T10:13:41.7969426Z You are in 'detached HEAD' state. You can look around, make experimental
+2026-10-22T10:13:41.7969805Z changes and commit them, and you can discard any commits you make in this
+2026-10-22T10:13:41.7970215Z state without impacting any branches by switching back to a branch.
+2026-10-22T10:13:41.7970427Z 
+2026-10-22T10:13:41.7970572Z If you want to create a new branch to retain commits you create, you may
+2026-10-22T10:13:41.7970917Z do so (now or later) by using -c with the switch command. Example:
+2026-10-22T10:13:41.7971114Z 
+2026-10-22T10:13:41.7971201Z   git switch -c <new-branch-name>
+2026-10-22T10:13:41.7971340Z 
+2026-10-22T10:13:41.7971423Z Or undo this operation with:
+2026-10-22T10:13:41.7971551Z 
+2026-10-22T10:13:41.7971622Z   git switch -
+2026-10-22T10:13:41.7971722Z 
+2026-10-22T10:13:41.7971891Z Turn off this advice by setting config variable advice.detachedHead to false
+2026-10-22T10:13:41.7972134Z 
+2026-10-22T10:13:41.7972322Z HEAD is now at 4168182 Apply artex-io customizations on Traefik v3.7.16 (stable)
+2026-10-22T10:13:41.7973562Z ##[endgroup]
+2026-10-22T10:13:41.8009904Z [command]/usr/bin/git log -1 --format=%H
+2026-10-22T10:13:41.8031920Z 4168182a2ed79c84e8d719ecee5be463966ab424
+2026-10-22T10:13:41.8216288Z ##[group]Run actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e
+2026-10-22T10:13:41.8216520Z with:
+2026-10-22T10:13:41.8216631Z   go-version: 1.26
+2026-10-22T10:13:41.8216753Z   check-latest: true
+2026-10-22T10:13:41.8218215Z   token: ***
+2026-10-22T10:13:41.8218322Z   cache: true
+2026-10-22T10:13:41.8218424Z env:
+2026-10-22T10:13:41.8218524Z   GO_VERSION: 1.26
+2026-10-22T10:13:41.8218632Z   CGO_ENABLED: 0
+2026-10-22T10:13:41.8218741Z ##[endgroup]
+2026-10-22T10:13:41.8989059Z Setup go version spec 1.26
+2026-10-22T10:13:41.8990487Z Attempting to resolve the latest version from the manifest...
+2026-10-22T10:13:42.9273185Z matching 1.26...
+2026-10-22T10:13:42.9281602Z Resolved as '1.26.10'
+2026-10-22T10:13:42.9289703Z Attempting to download 1.26.10...
+2026-10-22T10:13:43.9124676Z matching 1.26.10...
+2026-10-22T10:13:43.9131414Z Acquiring 1.26.10 from https://github.com/actions/go-versions/releases/download/1.26.10-39437851726/go-1.26.10-linux-x64.tar.gz
+2026-10-22T10:13:44.3537492Z Extracting Go...
+2026-10-22T10:13:44.3620184Z [command]/usr/bin/tar xz --warning=no-unknown-keyword --overwrite -C /home/runner/work/_temp/d2a08f28-2bc8-436c-9077-416b038638ea -f /home/runner/work/_temp/bfc996d5-4b3a-4957-9bdd-f46556399571
+2026-10-22T10:13:45.5528241Z Successfully extracted go to /home/runner/work/_temp/d2a08f28-2bc8-436c-9077-416b038638ea
+2026-10-22T10:13:45.5528668Z Adding to the cache ...
+2026-10-22T10:13:48.6140050Z Successfully cached go to /opt/hostedtoolcache/go/1.26.10/x64
+2026-10-22T10:13:48.6141478Z Added go to the path
+2026-10-22T10:13:48.6142955Z Successfully set up Go version 1.26
+2026-10-22T10:13:48.6299480Z [command]/opt/hostedtoolcache/go/1.26.10/x64/bin/go env GOMODCACHE
+2026-10-22T10:13:48.6330422Z [command]/opt/hostedtoolcache/go/1.26.10/x64/bin/go env GOCACHE
+2026-10-22T10:13:48.6360256Z /home/runner/go/pkg/mod
+2026-10-22T10:13:48.6372413Z /home/runner/.cache/go-build
+2026-10-22T10:13:48.8639753Z Cache is not found
+2026-10-22T10:13:48.8658316Z go version go1.26.10 linux/amd64
+2026-10-22T10:13:48.8658722Z 
+2026-10-22T10:13:48.8658986Z ##[group]go env
+2026-10-22T10:13:49.4367100Z AR='ar'
+2026-10-22T10:13:49.4367320Z CC='gcc'
+2026-10-22T10:13:49.4367553Z CGO_CFLAGS='-O2 -g'
+2026-10-22T10:13:49.4367762Z CGO_CPPFLAGS=''
+2026-10-22T10:13:49.4367946Z CGO_CXXFLAGS='-O2 -g'
+2026-10-22T10:13:49.4368140Z CGO_ENABLED='0'
+2026-10-22T10:13:49.4368308Z CGO_FFLAGS='-O2 -g'
+2026-10-22T10:13:49.4368485Z CGO_LDFLAGS='-O2 -g'
+2026-10-22T10:13:49.4368660Z CXX='g++'
+2026-10-22T10:13:49.4368845Z GCCGO='gccgo'
+2026-10-22T10:13:49.4369013Z GO111MODULE=''
+2026-10-22T10:13:49.4369176Z GOAMD64='v1'
+2026-10-22T10:13:49.4369335Z GOARCH='amd64'
+2026-10-22T10:13:49.4369505Z GOAUTH='netrc'
+2026-10-22T10:13:49.4369670Z GOBIN=''
+2026-10-22T10:13:49.4369857Z GOCACHE='/home/runner/.cache/go-build'
+2026-10-22T10:13:49.4370084Z GOCACHEPROG=''
+2026-10-22T10:13:49.4370249Z GODEBUG=''
+2026-10-22T10:13:49.4370422Z GOENV='/home/runner/.config/go/env'
+2026-10-22T10:13:49.4370636Z GOEXE=''
+2026-10-22T10:13:49.4370866Z GOEXPERIMENT=''
+2026-10-22T10:13:49.4371034Z GOFIPS140='off'
+2026-10-22T10:13:49.4371200Z GOFLAGS=''
+2026-10-22T10:13:49.4371706Z GOGCCFLAGS='-fPIC -m64 -Wl,--no-gc-sections -fmessage-length=0 -ffile-prefix-map=/tmp/go-build3775732331=/tmp/go-build -gno-record-gcc-switches'
+2026-10-22T10:13:49.4372228Z GOHOSTARCH='amd64'
+2026-10-22T10:13:49.4372403Z GOHOSTOS='linux'
+2026-10-22T10:13:49.4372734Z GOINSECURE=''
+2026-10-22T10:13:49.4372988Z GOMOD='/home/runner/work/traefik/traefik/go.mod'
+2026-10-22T10:13:49.4373256Z GOMODCACHE='/home/runner/go/pkg/mod'
+2026-10-22T10:13:49.4373471Z GONOPROXY=''
+2026-10-22T10:13:49.4373631Z GONOSUMDB=''
+2026-10-22T10:13:49.4373790Z GOOS='linux'
+2026-10-22T10:13:49.4373963Z GOPATH='/home/runner/go'
+2026-10-22T10:13:49.4374149Z GOPRIVATE=''
+2026-10-22T10:13:49.4374379Z GOPROXY='https://proxy.golang.org,direct'
+2026-10-22T10:13:49.4374659Z GOROOT='/opt/hostedtoolcache/go/1.26.10/x64'
+2026-10-22T10:13:49.4374908Z GOSUMDB='sum.golang.org'
+2026-10-22T10:13:49.4375387Z GOTELEMETRY='local'
+2026-10-22T10:13:49.4375618Z GOTELEMETRYDIR='/home/runner/.config/go/telemetry'
+2026-10-22T10:13:49.4375869Z GOTMPDIR=''
+2026-10-22T10:13:49.4376039Z GOTOOLCHAIN='local'
+2026-10-22T10:13:49.4376315Z GOTOOLDIR='/opt/hostedtoolcache/go/1.26.10/x64/pkg/tool/linux_amd64'
+2026-10-22T10:13:49.4376617Z GOVCS=''
+2026-10-22T10:13:49.4376777Z GOVERSION='go1.26.10'
+2026-10-22T10:13:49.4376948Z GOWORK=''
+2026-10-22T10:13:49.4377114Z PKG_CONFIG='pkg-config'
+2026-10-22T10:13:49.4377237Z 
+2026-10-22T10:13:49.4377573Z ##[endgroup]
+2026-10-22T10:13:49.4538971Z ##[group]Run go test -timeout 25m ./pkg/... ./cmd/...
+2026-10-22T10:13:49.4539227Z [36;1mgo test -timeout 25m ./pkg/... ./cmd/...[0m
+2026-10-22T10:13:49.4660737Z shell: /usr/bin/bash -e {0}
+2026-10-22T10:13:49.4660889Z env:
+2026-10-22T10:13:49.4661000Z   GO_VERSION: 1.26
+2026-10-22T10:13:49.4661114Z   CGO_ENABLED: 0
+2026-10-22T10:13:49.4661224Z   GOTOOLCHAIN: local
+2026-10-22T10:13:49.4661341Z ##[endgroup]
+2026-10-22T10:13:49.5496455Z go: downloading github.com/containous/mux v0.0.0-20250523120546-41b6ec3aed59
+2026-10-22T10:13:49.5497017Z go: downloading github.com/rs/zerolog v1.34.0
+2026-10-22T10:13:49.5497356Z go: downloading github.com/stretchr/testify v1.12.1
+2026-10-22T10:13:49.6522262Z go: downloading github.com/traefik/paerser v0.2.2
+2026-10-22T10:13:49.6651084Z go: downloading google.golang.org/grpc v1.83.2
+2026-10-22T10:13:49.6665029Z go: downloading github.com/BurntSushi/toml v1.6.0
+2026-10-22T10:13:49.6745564Z go: downloading github.com/kvtools/valkeyrie v1.0.0
+2026-10-22T10:13:49.7234739Z go: downloading github.com/go-acme/lego/v5 v5.5.2
+2026-10-22T10:13:49.7235429Z go: downloading github.com/samber/slog-zerolog/v2 v2.9.2
+2026-10-22T10:13:49.7636830Z go: downloading github.com/go-kit/kit v0.13.0
+2026-10-22T10:13:49.7640308Z go: downloading golang.org/x/sync v0.23.0
+2026-10-22T10:13:50.0099271Z go: downloading github.com/cenkalti/backoff/v4 v4.3.0
+2026-10-22T10:13:50.0113771Z go: downloading github.com/vulcand/oxy/v2 v2.1.0
+2026-10-22T10:13:50.0122031Z go: downloading github.com/mitchellh/hashstructure v1.0.0
+2026-10-22T10:13:50.0363306Z go: downloading github.com/containous/alice v0.0.0-20181107144136-d83ebdd94cbd
+2026-10-22T10:13:50.0475715Z go: downloading github.com/sirupsen/logrus v1.10.2
+2026-10-22T10:13:50.0477211Z go: downloading go.opentelemetry.io/contrib/bridges/otellogrus v0.20.1
+2026-10-22T10:13:50.0567043Z go: downloading go.opentelemetry.io/otel/trace v1.46.0
+2026-10-22T10:13:50.0600767Z go: downloading go.opentelemetry.io/collector/pdata v1.41.0
+2026-10-22T10:13:50.0727942Z go: downloading go.opentelemetry.io/otel v1.46.0
+2026-10-22T10:13:50.3062192Z go: downloading github.com/andybalholm/brotli v1.2.2
+2026-10-22T10:13:50.3062881Z go: downloading github.com/klauspost/compress v1.19.2
+2026-10-22T10:13:50.3073753Z go: downloading k8s.io/utils v0.0.0-20260319190234-28399d86e0b5
+2026-10-22T10:13:50.3489216Z go: downloading golang.org/x/net v0.60.0
+2026-10-22T10:13:50.3697589Z go: downloading github.com/traefik/grpc-web v0.17.0
+2026-10-22T10:13:50.4285960Z go: downloading github.com/unrolled/secure v1.0.9
+2026-10-22T10:13:50.4508277Z go: downloading github.com/tufanbarisyildirim/gonginx v0.0.0-20250620092546-c3e307e36701
+2026-10-22T10:13:50.4875301Z go: downloading go.opentelemetry.io/otel/sdk/metric v1.46.0
+2026-10-22T10:13:50.5127376Z go: downloading go.opentelemetry.io/otel/sdk v1.46.0
+2026-10-22T10:13:50.5466133Z go: downloading golang.org/x/time v0.16.0
+2026-10-22T10:13:50.5466507Z go: downloading github.com/redis/go-redis/v9 v9.21.0
+2026-10-22T10:13:50.5681047Z go: downloading github.com/yuin/gopher-lua v1.1.1
+2026-10-22T10:13:50.6033489Z go: downloading github.com/miekg/dns v1.1.73
+2026-10-22T10:13:50.6213415Z go: downloading github.com/patrickmn/go-cache v2.1.0+incompatible
+2026-10-22T10:13:50.6399988Z go: downloading github.com/gorilla/websocket v1.5.4-0.20250319132907-e064f32e3674
+2026-10-22T10:13:50.6451039Z go: downloading github.com/vulcand/predicate v1.3.0
+2026-10-22T10:13:50.6685750Z go: downloading github.com/aws/smithy-go v1.28.1
+2026-10-22T10:13:50.6695470Z go: downloading github.com/go-kit/log v0.2.1
+2026-10-22T10:13:50.7006683Z go: downloading github.com/http-wasm/http-wasm-host-go v0.7.0
+2026-10-22T10:13:50.7319847Z go: downloading go.opentelemetry.io/otel/log v0.22.0
+2026-10-22T10:13:50.7373315Z go: downloading github.com/containous/go-http-auth v0.4.1-0.20260804094822-b975dcaa8c48
+2026-10-22T10:13:50.7524464Z go: downloading go.opentelemetry.io/contrib/propagators/autoprop v0.63.0
+2026-10-22T10:13:50.7530639Z go: downloading go.opentelemetry.io/otel/exporters/otlp/otlplog/otlploggrpc v0.22.0
+2026-10-22T10:13:50.7555509Z go: downloading go.opentelemetry.io/otel/exporters/otlp/otlplog/otlploghttp v0.22.0
+2026-10-22T10:13:50.7593604Z go: downloading go.opentelemetry.io/otel/exporters/otlp/otlptrace v1.46.0
+2026-10-22T10:13:50.7751218Z go: downloading go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracegrpc v1.46.0
+2026-10-22T10:13:50.7782968Z go: downloading go.opentelemetry.io/otel/exporters/otlp/otlptrace/otlptracehttp v1.46.0
+2026-10-22T10:13:50.7802853Z go: downloading go.opentelemetry.io/otel/sdk/log v0.22.0
+2026-10-22T10:13:50.7922950Z go: downloading github.com/influxdata/influxdb-client-go/v2 v2.7.0
+2026-10-22T10:13:50.8252205Z go: downloading github.com/influxdata/influxdb1-client v0.0.0-20200827194710-b269163b24ab
+2026-10-22T10:13:50.8252842Z go: downloading github.com/prometheus/client_golang v1.23.2
+2026-10-22T10:13:50.8500318Z go: downloading go.opentelemetry.io/otel/exporters/otlp/otlpmetric/otlpmetricgrpc v1.46.0
+2026-10-22T10:13:50.8691495Z go: downloading go.opentelemetry.io/otel/exporters/otlp/otlpmetric/otlpmetrichttp v1.46.0
+2026-10-22T10:13:50.8691967Z go: downloading go.opentelemetry.io/otel/metric v1.46.0
+2026-10-22T10:13:50.8693579Z go: downloading github.com/prometheus/client_model v0.6.2
+2026-10-22T10:13:50.8758622Z go: downloading github.com/stvp/go-udp-testing v0.0.0-20201019212854-469649b16807
+2026-10-22T10:13:50.8940649Z go: downloading github.com/Masterminds/sprig/v3 v3.2.3
+2026-10-22T10:13:50.8941244Z go: downloading github.com/huandu/xstrings v1.5.0
+2026-10-22T10:13:50.8972828Z go: downloading github.com/hashicorp/consul/api v1.26.1
+2026-10-22T10:13:50.9182019Z go: downloading github.com/hashicorp/go-hclog v1.6.3
+2026-10-22T10:13:50.9208098Z go: downloading github.com/mitchellh/mapstructure v1.5.1-0.20231216201459-8508981c8b6c
+2026-10-22T10:13:50.9294776Z go: downloading github.com/stealthrocket/wasi-go v0.8.0
+2026-10-22T10:13:50.9422986Z go: downloading github.com/stealthrocket/wazergo v0.19.1
+2026-10-22T10:13:50.9445481Z go: downloading github.com/tetratelabs/wazero v1.8.0
+2026-10-22T10:13:50.9858434Z go: downloading github.com/traefik/yaegi v0.16.1
+2026-10-22T10:13:51.2329963Z go: downloading golang.org/x/mod v0.41.0
+2026-10-22T10:13:51.2699188Z go: downloading gopkg.in/yaml.v3 v3.0.1
+2026-10-22T10:13:51.2699587Z go: downloading github.com/fsnotify/fsnotify v1.10.1
+2026-10-22T10:13:51.3020094Z go: downloading github.com/aws/aws-sdk-go-v2 v1.47.0
+2026-10-22T10:13:51.3040212Z go: downloading github.com/aws/aws-sdk-go-v2/config v1.33.4
+2026-10-22T10:13:51.3765063Z go: downloading github.com/aws/aws-sdk-go-v2/credentials v1.20.4
+2026-10-22T10:13:51.3769271Z go: downloading github.com/aws/aws-sdk-go-v2/service/ec2 v1.203.1
+2026-10-22T10:13:51.5894032Z go: downloading github.com/aws/aws-sdk-go-v2/service/ecs v1.53.15
+2026-10-22T10:13:51.6343264Z go: downloading github.com/aws/aws-sdk-go-v2/service/ssm v1.56.13
+2026-10-22T10:13:51.6919301Z go: downloading github.com/moby/moby/api v1.56.0
+2026-10-22T10:13:51.6921771Z go: downloading github.com/containerd/errdefs v1.0.0
+2026-10-22T10:13:51.6965277Z go: downloading github.com/docker/cli v29.8.1+incompatible
+2026-10-22T10:13:51.6965909Z go: downloading github.com/docker/go-connections v0.8.1
+2026-10-22T10:13:51.8470607Z go: downloading github.com/moby/moby/client v0.6.0
+2026-10-22T10:13:51.8473195Z go: downloading k8s.io/apimachinery v0.36.3
+2026-10-22T10:13:51.8977931Z go: downloading sigs.k8s.io/structured-merge-diff/v6 v6.4.0
+2026-10-22T10:13:51.9706254Z go: downloading k8s.io/client-go v0.36.3
+2026-10-22T10:13:51.9795514Z go: downloading k8s.io/apiextensions-apiserver v0.36.3
+2026-10-22T10:13:52.2796672Z go: downloading k8s.io/api v0.36.3
+2026-10-22T10:13:52.2801142Z go: downloading sigs.k8s.io/gateway-api v1.6.3
+2026-10-22T10:13:52.6873974Z go: downloading knative.dev/networking v0.0.0-20251217020127-11890a5dabea
+2026-10-22T10:13:52.7393397Z go: downloading github.com/kvtools/consul v1.0.2
+2026-10-22T10:13:52.7622289Z go: downloading knative.dev/pkg v0.0.0-20251216153728-9c8140b780d1
+2026-10-22T10:13:52.8139915Z go: downloading github.com/kvtools/etcdv3 v1.0.3
+2026-10-22T10:13:52.8140504Z go: downloading github.com/kvtools/redis v1.2.1
+2026-10-22T10:13:52.8143351Z go: downloading github.com/kvtools/zookeeper v1.0.2
+2026-10-22T10:13:52.8407702Z go: downloading github.com/hashicorp/nomad/api v0.0.0-20231213195942-64e3dca9274b
+2026-10-22T10:13:52.8417738Z go: downloading github.com/unrolled/render v1.0.2
+2026-10-22T10:13:52.8424580Z go: downloading github.com/tailscale/tscert v0.0.0-20230806124524-28a91b69a046
+2026-10-22T10:13:52.8706367Z go: downloading github.com/valyala/fasthttp v1.73.0
+2026-10-22T10:13:52.8729436Z go: downloading github.com/mitchellh/copystructure v1.2.0
+2026-10-22T10:13:52.8765560Z go: downloading mvdan.cc/xurls/v2 v2.5.0
+2026-10-22T10:13:52.8961145Z go: downloading github.com/armon/go-socks5 v0.0.0-20160902184237-e75332964ef5
+2026-10-22T10:13:52.8993194Z go: downloading golang.org/x/text v0.42.0
+2026-10-22T10:13:52.9203770Z go: downloading github.com/coreos/go-systemd/v22 v22.7.0
+2026-10-22T10:13:52.9559163Z go: downloading github.com/pires/go-proxyproto v0.12.0
+2026-10-22T10:13:52.9603985Z go: downloading github.com/quic-go/quic-go v0.62.0
+2026-10-22T10:13:53.0474126Z go: downloading golang.org/x/sys v0.48.0
+2026-10-22T10:13:53.0521379Z go: downloading github.com/spiffe/go-spiffe/v2 v2.7.0
+2026-10-22T10:13:53.0968836Z go: downloading golang.org/x/crypto v0.57.0
+2026-10-22T10:13:53.2033491Z go: downloading github.com/google/go-github/v90 v90.0.0
+2026-10-22T10:13:53.2201016Z go: downloading github.com/hashicorp/go-version v1.9.0
+2026-10-22T10:13:53.2453369Z go: downloading golang.org/x/tools v0.49.0
+2026-10-22T10:13:53.2453800Z go: downloading github.com/hashicorp/go-retryablehttp v0.7.8
+2026-10-22T10:13:53.2473372Z go: downloading gopkg.in/natefinch/lumberjack.v2 v2.2.1
+2026-10-22T10:13:53.2873743Z go: downloading github.com/samber/slog-common v0.21.0
+2026-10-22T10:13:53.2874371Z go: downloading google.golang.org/protobuf v1.36.12
+2026-10-22T10:13:53.3111891Z go: downloading google.golang.org/genproto/googleapis/rpc v0.0.0-20260819154853-08b0e4226688
+2026-10-22T10:13:53.3362463Z go: downloading github.com/mattn/go-colorable v0.1.14
+2026-10-22T10:13:53.3650487Z go: downloading github.com/mailgun/multibuf v0.2.0
+2026-10-22T10:13:53.3883178Z go: downloading github.com/coder/websocket v1.8.15
+2026-10-22T10:13:53.4233475Z go: downloading github.com/desertbit/timer v0.0.0-20180107155436-c41aec40b27f
+2026-10-22T10:13:53.4464068Z go: downloading github.com/rs/cors v1.7.0
+2026-10-22T10:13:53.4741516Z go: downloading github.com/gravitational/trace v1.5.1
+2026-10-22T10:13:53.4810224Z go: downloading github.com/go-logfmt/logfmt v0.5.1
+2026-10-22T10:13:53.4810590Z go: downloading github.com/go-logr/logr v1.4.4
+2026-10-22T10:13:53.4993079Z go: downloading go.opentelemetry.io/contrib/propagators/aws v1.38.0
+2026-10-22T10:13:53.5032866Z go: downloading go.opentelemetry.io/contrib/propagators/b3 v1.38.0
+2026-10-22T10:13:53.5111130Z go: downloading go.opentelemetry.io/contrib/propagators/jaeger v1.38.0
+2026-10-22T10:13:53.5222825Z go: downloading go.opentelemetry.io/contrib/propagators/ot v1.38.0
+2026-10-22T10:13:53.5260471Z go: downloading go.opentelemetry.io/proto/otlp v1.11.0
+2026-10-22T10:13:53.5438446Z go: downloading github.com/google/uuid v1.6.0
+2026-10-22T10:13:53.5522372Z go: downloading github.com/influxdata/line-protocol v0.0.0-20200327222509-2487e7298839
+2026-10-22T10:13:53.5523192Z go: downloading github.com/beorn7/perks v1.0.1
+2026-10-22T10:13:53.5523576Z go: downloading github.com/cespare/xxhash/v2 v2.3.0
+2026-10-22T10:13:53.5667270Z go: downloading github.com/prometheus/common v0.67.5
+2026-10-22T10:13:53.5757780Z go: downloading github.com/prometheus/procfs v0.20.1
+2026-10-22T10:13:53.5803400Z go: downloading github.com/VividCortex/gohistogram v1.0.0
+2026-10-22T10:13:53.6045963Z go: downloading go.uber.org/multierr v1.11.0
+2026-10-22T10:13:53.6046635Z go: downloading software.sslmate.com/src/go-pkcs12 v0.7.3
+2026-10-22T10:13:53.6065612Z go: downloading github.com/Masterminds/goutils v1.1.1
+2026-10-22T10:13:53.6286833Z go: downloading github.com/Masterminds/semver/v3 v3.4.0
+2026-10-22T10:13:53.6300927Z go: downloading github.com/imdario/mergo v0.3.16
+2026-10-22T10:13:53.6303717Z go: downloading github.com/shopspring/decimal v1.4.0
+2026-10-22T10:13:53.6310346Z go: downloading github.com/spf13/cast v1.7.0
+2026-10-22T10:13:53.6521611Z go: downloading github.com/hashicorp/go-cleanhttp v0.5.2
+2026-10-22T10:13:53.6533024Z go: downloading github.com/hashicorp/go-multierror v1.1.1
+2026-10-22T10:13:53.6545040Z go: downloading github.com/hashicorp/go-rootcerts v1.0.2
+2026-10-22T10:13:53.6549834Z go: downloading github.com/hashicorp/serf v0.10.1
+2026-10-22T10:13:53.6741178Z go: downloading golang.org/x/exp v0.0.0-20260410095643-746e56fc9e2f
+2026-10-22T10:13:53.6760561Z go: downloading github.com/fatih/color v1.19.0
+2026-10-22T10:13:53.6775473Z go: downloading github.com/mattn/go-isatty v0.0.24
+2026-10-22T10:13:53.7132923Z go: downloading github.com/aws/aws-sdk-go-v2/feature/ec2/imds v1.20.0
+2026-10-22T10:13:53.7136649Z go: downloading github.com/aws/aws-sdk-go-v2/service/signin v1.10.0
+2026-10-22T10:13:53.7137549Z go: downloading github.com/aws/aws-sdk-go-v2/service/sso v1.38.0
+2026-10-22T10:13:53.7384765Z go: downloading github.com/aws/aws-sdk-go-v2/service/ssooidc v1.43.0
+2026-10-22T10:13:53.7398468Z go: downloading github.com/aws/aws-sdk-go-v2/service/sts v1.50.0
+2026-10-22T10:13:53.7421130Z go: downloading github.com/aws/aws-sdk-go-v2/internal/configsources v1.5.3
+2026-10-22T10:13:53.7530738Z go: downloading github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding v1.13.19
+2026-10-22T10:13:53.7652457Z go: downloading github.com/aws/aws-sdk-go-v2/service/internal/presigned-url v1.14.3
+2026-10-22T10:13:53.7658714Z go: downloading github.com/docker/go-units v0.5.0
+2026-10-22T10:13:53.7674572Z go: downloading github.com/moby/docker-image-spec v1.3.1
+2026-10-22T10:13:53.7766359Z go: downloading github.com/opencontainers/image-spec v1.1.1
+2026-10-22T10:13:53.7948562Z go: downloading github.com/containerd/errdefs/pkg v0.3.0
+2026-10-22T10:13:53.7948890Z go: downloading github.com/distribution/reference v0.6.0
+2026-10-22T10:13:53.7949119Z go: downloading github.com/opencontainers/go-digest v1.0.0
+2026-10-22T10:13:53.8095424Z go: downloading go.opentelemetry.io/contrib/instrumentation/net/http/otelhttp v0.70.0
+2026-10-22T10:13:53.8200942Z go: downloading go.yaml.in/yaml/v2 v2.4.4
+2026-10-22T10:13:53.8230613Z go: downloading k8s.io/klog/v2 v2.140.0
+2026-10-22T10:13:53.8230967Z go: downloading k8s.io/kube-openapi v0.0.0-20260501160325-927ab1f70cd6
+2026-10-22T10:13:53.9548107Z go: downloading sigs.k8s.io/randfill v1.0.0
+2026-10-22T10:13:53.9551065Z go: downloading github.com/google/gnostic-models v0.7.1
+2026-10-22T10:13:53.9551296Z go: downloading gopkg.in/evanphx/json-patch.v4 v4.13.0
+2026-10-22T10:13:53.9551484Z go: downloading sigs.k8s.io/yaml v1.6.0
+2026-10-22T10:13:53.9795334Z go: downloading github.com/munnerz/goautoneg v0.0.0-20191010083416-a7dc8b61c822
+2026-10-22T10:13:53.9808598Z go: downloading github.com/spf13/pflag v1.0.10
+2026-10-22T10:13:53.9835235Z go: downloading golang.org/x/term v0.46.0
+2026-10-22T10:13:53.9905154Z go: downloading go.etcd.io/etcd/client/v3 v3.6.14
+2026-10-22T10:13:54.0059214Z go: downloading github.com/go-zookeeper/zk v1.0.3
+2026-10-22T10:13:54.0095301Z go: downloading github.com/hashicorp/cronexpr v1.1.2
+2026-10-22T10:13:54.0230493Z go: downloading github.com/mitchellh/reflectwalk v1.0.2
+2026-10-22T10:13:54.0230998Z go: downloading github.com/valyala/bytebufferpool v1.0.0
+2026-10-22T10:13:54.0318001Z go: downloading go.uber.org/zap v1.28.0
+2026-10-22T10:13:54.0327081Z go: downloading github.com/quic-go/qpack v0.6.0
+2026-10-22T10:13:54.0495888Z go: downloading go.yaml.in/yaml/v3 v3.0.5
+2026-10-22T10:13:54.0510463Z go: downloading github.com/go-jose/go-jose/v4 v4.1.5
+2026-10-22T10:13:54.0633453Z go: downloading github.com/google/go-querystring v1.2.0
+2026-10-22T10:13:54.0746589Z go: downloading github.com/samber/lo v1.53.0
+2026-10-22T10:13:54.0780785Z go: downloading github.com/HdrHistogram/hdrhistogram-go v1.2.0
+2026-10-22T10:13:54.0874065Z go: downloading go.opentelemetry.io/collector/featuregate v1.41.0
+2026-10-22T10:13:54.0887539Z go: downloading github.com/gogo/protobuf v1.3.2
+2026-10-22T10:13:54.1128061Z go: downloading github.com/json-iterator/go v1.1.13-0.20220915233716-71ac16282d12
+2026-10-22T10:13:54.1466307Z go: downloading github.com/go-logr/stdr v1.2.2
+2026-10-22T10:13:54.1686191Z go: downloading go.opentelemetry.io/auto/sdk v1.2.1
+2026-10-22T10:13:54.1981664Z go: downloading go.uber.org/atomic v1.11.0
+2026-10-22T10:13:54.2256683Z go: downloading github.com/cenkalti/backoff/v5 v5.0.3
+2026-10-22T10:13:54.5705730Z go: downloading github.com/grpc-ecosystem/grpc-gateway/v2 v2.30.0
+2026-10-22T10:13:54.6038560Z go: downloading github.com/deepmap/oapi-codegen v1.9.1
+2026-10-22T10:13:54.6483982Z go: downloading github.com/pkg/errors v0.9.1
+2026-10-22T10:13:54.6715967Z go: downloading gopkg.in/yaml.v2 v2.4.0
+2026-10-22T10:13:54.6974275Z go: downloading github.com/nrdcg/goacmedns v0.2.0
+2026-10-22T10:13:54.6977347Z go: downloading github.com/alibabacloud-go/darabonba-openapi/v2 v2.2.4
+2026-10-22T10:13:54.7195549Z go: downloading github.com/alibabacloud-go/tea v1.5.3
+2026-10-22T10:13:54.7198431Z go: downloading github.com/aliyun/credentials-go v1.4.7
+2026-10-22T10:13:54.7239890Z go: downloading github.com/go-acme/alidns-20150109/v5 v5.6.1
+2026-10-22T10:13:54.7483025Z go: downloading github.com/go-acme/esa-20240910/v3 v3.13.0
+2026-10-22T10:13:54.7528202Z go: downloading github.com/nrdcg/auroradns v1.2.0
+2026-10-22T10:13:54.7597487Z go: downloading github.com/aziontech/azionapi-go-sdk v0.148.0
+2026-10-22T10:13:54.7781465Z go: downloading github.com/Azure/azure-sdk-for-go/sdk/azcore v1.23.1
+2026-10-22T10:13:54.8348457Z go: downloading github.com/Azure/azure-sdk-for-go/sdk/azidentity v1.14.1
+2026-10-22T10:13:54.8447894Z go: downloading github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/dns/armdns v1.2.0
+2026-10-22T10:13:54.8733636Z go: downloading github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/privatedns/armprivatedns v1.3.0
+2026-10-22T10:13:54.8734437Z go: downloading github.com/Azure/azure-sdk-for-go/sdk/resourcemanager/resourcegraph/armresourcegraph v0.10.0
+2026-10-22T10:13:54.9093195Z go: downloading github.com/baidubce/bce-sdk-go v0.9.275
+2026-10-22T10:13:54.9093635Z go: downloading github.com/labbsr0x/bindman-dns-webhook v1.0.2
+2026-10-22T10:13:54.9259486Z go: downloading github.com/nrdcg/bunny-go v0.1.0
+2026-10-22T10:13:54.9313484Z go: downloading github.com/nrdcg/desec v0.11.1
+2026-10-22T10:13:54.9512962Z go: downloading github.com/gophercloud/gophercloud v1.14.1
+2026-10-22T10:13:55.1981475Z go: downloading github.com/gophercloud/utils v0.0.0-20231010081019-80377eca5d56
+2026-10-22T10:13:55.1985053Z go: downloading github.com/dnsimple/dnsimple-go/v9 v9.1.1
+2026-10-22T10:13:55.1986177Z go: downloading golang.org/x/oauth2 v0.37.0
+2026-10-22T10:13:55.1986448Z go: downloading github.com/bodgit/tsig v1.3.1
+2026-10-22T10:13:55.2277248Z go: downloading github.com/akamai/AkamaiOPEN-edgegrid-golang/v13 v13.4.0
+2026-10-22T10:13:55.2674859Z go: downloading github.com/go-acme/tencentedgdeone v1.3.170
+2026-10-22T10:13:55.2980703Z go: downloading github.com/tencentcloud/tencentcloud-sdk-go/tencentcloud/common v1.3.177
+2026-10-22T10:13:55.3338025Z go: downloading github.com/exoscale/egoscale/v3 v3.1.50
+2026-10-22T10:13:55.3626383Z go: downloading github.com/nrdcg/freemyip v0.3.0
+2026-10-22T10:13:55.3683474Z go: downloading cloud.google.com/go/compute/metadata v0.9.0
+2026-10-22T10:13:55.3683896Z go: downloading google.golang.org/api v0.297.0
+2026-10-22T10:13:57.7553958Z go: downloading github.com/huaweicloud/huaweicloud-sdk-go-v3 v0.1.215
+2026-10-22T10:14:01.9640545Z go: downloading github.com/softlayer/softlayer-go v1.2.1
+2026-10-22T10:14:01.9640928Z go: downloading github.com/mimuret/golang-iij-dpf v0.9.1
+2026-10-22T10:14:02.0143595Z go: downloading github.com/infobloxopen/infoblox-go-client/v2 v2.12.0
+2026-10-22T10:14:02.0143887Z go: downloading github.com/nrdcg/goinwx v0.12.0
+2026-10-22T10:14:02.0144423Z go: downloading github.com/pquerna/otp v1.5.0
+2026-10-22T10:14:02.0448284Z go: downloading github.com/go-acme/jdcloud-sdk-go v1.64.0
+2026-10-22T10:14:02.0794847Z go: downloading github.com/aws/aws-sdk-go-v2/service/lightsail v1.65.0
+2026-10-22T10:14:02.0795704Z go: downloading github.com/linode/linodego v1.69.1
+2026-10-22T10:14:02.0795952Z go: downloading github.com/liquidweb/liquidweb-go v1.6.4
+2026-10-22T10:14:02.1694620Z go: downloading github.com/nrdcg/mailinabox v0.3.0
+2026-10-22T10:14:02.1795804Z go: downloading github.com/nzdjb/go-metaname v1.0.0
+2026-10-22T10:14:02.2020046Z go: downloading github.com/Myra-Security-GmbH/myrasec-go/v2 v2.59.0
+2026-10-22T10:14:02.2029860Z go: downloading github.com/namedotcom/go/v4 v4.0.2
+2026-10-22T10:14:02.2203304Z go: downloading github.com/nrdcg/namesilo v0.5.0
+2026-10-22T10:14:02.2203631Z go: downloading github.com/nrdcg/nodion v0.1.0
+2026-10-22T10:14:02.2423202Z go: downloading gopkg.in/ns1/ns1-go.v2 v2.18.0
+2026-10-22T10:14:02.2620929Z go: downloading github.com/nrdcg/oci-go-sdk/common/v1065 v1065.124.2
+2026-10-22T10:14:02.2863162Z go: downloading github.com/nrdcg/oci-go-sdk/dns/v1065 v1065.124.2
+2026-10-22T10:14:02.2863560Z go: downloading github.com/ovh/go-ovh v1.9.0
+2026-10-22T10:14:02.3018461Z go: downloading github.com/nrdcg/porkbun v0.4.0
+2026-10-22T10:14:02.3021168Z go: downloading github.com/regfish/regfish-dnsapi-go v0.2.0
+2026-10-22T10:14:02.3219710Z go: downloading github.com/aws/aws-sdk-go-v2/service/route53 v1.70.0
+2026-10-22T10:14:02.3319133Z go: downloading github.com/sacloud/sacloud-sdk-go v0.2.0
+2026-10-22T10:14:02.6412818Z go: downloading github.com/scaleway/scaleway-sdk-go v1.0.0-beta.37
+2026-10-22T10:14:02.6423367Z go: downloading github.com/selectel/domains-go v1.1.0
+2026-10-22T10:14:02.6423734Z go: downloading github.com/selectel/go-selvpcclient/v4 v4.2.0
+2026-10-22T10:14:02.6795713Z go: downloading github.com/go-acme/tencentclouddnspod v1.3.131
+2026-10-22T10:14:02.6813894Z go: downloading github.com/transip/gotransip/v6 v6.28.0
+2026-10-22T10:14:02.7214590Z go: downloading github.com/ucloud/ucloud-sdk-go v0.22.123
+2026-10-22T10:14:02.7318455Z go: downloading github.com/ultradns/ultradns-go-sdk v1.8.2-20260507133303-3f324c7
+2026-10-22T10:14:02.7707781Z go: downloading github.com/nrdcg/vegadns v0.3.0
+2026-10-22T10:14:02.7708054Z go: downloading github.com/vinyldns/go-vinyldns v0.9.18
+2026-10-22T10:14:02.8002231Z go: downloading github.com/volcengine/volc-sdk-golang v1.0.256
+2026-10-22T10:14:02.8330944Z go: downloading github.com/vultr/govultr/v3 v3.33.0
+2026-10-22T10:14:02.8331608Z go: downloading github.com/yandex-cloud/go-genproto v0.120.0
+2026-10-22T10:14:02.8701057Z go: downloading github.com/yandex-cloud/go-sdk/services/dns v0.0.96
+2026-10-22T10:14:02.9034195Z go: downloading github.com/yandex-cloud/go-sdk/v2 v2.175.0
+2026-10-22T10:14:03.0504236Z go: downloading github.com/hashicorp/errwrap v1.1.0
+2026-10-22T10:14:03.0820475Z go: downloading github.com/armon/go-metrics v0.4.1
+2026-10-22T10:14:03.1225099Z go: downloading github.com/aws/aws-sdk-go-v2/internal/endpoints/v2 v2.8.3
+2026-10-22T10:14:03.1399434Z go: downloading github.com/aws/aws-sdk-go-v2/internal/v4a v1.5.3
+2026-10-22T10:14:03.1399889Z go: downloading sigs.k8s.io/json v0.0.0-20250730193827-2d320260d730
+2026-10-22T10:14:03.1538975Z go: downloading github.com/felixge/httpsnoop v1.1.0
+2026-10-22T10:14:03.1635295Z go: downloading gopkg.in/inf.v0 v0.9.1
+2026-10-22T10:14:03.1703167Z go: downloading github.com/go-openapi/jsonreference v1.0.0
+2026-10-22T10:14:03.1813663Z go: downloading github.com/go-openapi/swag v0.28.0
+2026-10-22T10:14:03.1912956Z go: downloading github.com/fxamacker/cbor/v2 v2.9.1
+2026-10-22T10:14:03.2101405Z go: downloading github.com/pmezard/go-difflib v1.0.1-0.20181226105442-5d4384ee4fb2
+2026-10-22T10:14:03.2212805Z go: downloading github.com/mitchellh/go-ps v1.0.0
+2026-10-22T10:14:03.2299285Z go: downloading github.com/coreos/go-semver v0.3.1
+2026-10-22T10:14:03.2402977Z go: downloading go.etcd.io/etcd/api/v3 v3.6.14
+2026-10-22T10:14:03.2795583Z go: downloading go.etcd.io/etcd/client/pkg/v3 v3.6.14
+2026-10-22T10:14:03.3204873Z go: downloading github.com/segmentio/fasthash v1.0.3
+2026-10-22T10:14:03.3205685Z go: downloading github.com/modern-go/concurrent v0.0.0-20180306012644-bacd9c7ef1dd
+2026-10-22T10:14:03.3206253Z go: downloading github.com/modern-go/reflect2 v1.0.3-0.20250322232337-35a7c28c31ee
+2026-10-22T10:14:03.3206767Z go: downloading google.golang.org/genproto/googleapis/api v0.0.0-20260819154853-08b0e4226688
+2026-10-22T10:14:03.3495360Z go: downloading github.com/alibabacloud-go/alibabacloud-gateway-spi v0.0.5
+2026-10-22T10:14:03.3505308Z go: downloading github.com/alibabacloud-go/debug v1.0.1
+2026-10-22T10:14:03.3598934Z go: downloading github.com/alibabacloud-go/tea-utils/v2 v2.0.9
+2026-10-22T10:14:03.3599288Z go: downloading github.com/clbanning/mxj/v2 v2.7.0
+2026-10-22T10:14:03.3796165Z go: downloading gopkg.in/ini.v1 v1.67.3
+2026-10-22T10:14:03.3799588Z go: downloading github.com/go-viper/mapstructure/v2 v2.5.0
+2026-10-22T10:14:03.3831251Z go: downloading github.com/Azure/azure-sdk-for-go/sdk/internal v1.12.0
+2026-10-22T10:14:03.4194079Z go: downloading github.com/AzureAD/microsoft-authentication-library-for-go v1.8.0
+2026-10-22T10:14:03.4803566Z go: downloading github.com/labbsr0x/goh v1.0.1
+2026-10-22T10:14:03.4804125Z go: downloading github.com/peterhellberg/link v1.2.0
+2026-10-22T10:14:03.4804909Z go: downloading github.com/bodgit/gssapi v0.0.4
+2026-10-22T10:14:03.4805331Z go: downloading github.com/jcmturner/gokrb5/v8 v8.4.4
+2026-10-22T10:14:03.5099363Z go: downloading github.com/hashicorp/go-uuid v1.0.3
+2026-10-22T10:14:03.5100042Z go: downloading github.com/go-playground/validator/v10 v10.30.3
+2026-10-22T10:14:03.5116536Z go: downloading github.com/spf13/viper v1.18.2
+2026-10-22T10:14:03.5294760Z go: downloading github.com/go-ozzo/ozzo-validation/v4 v4.3.0
+2026-10-22T10:14:03.5402065Z go: downloading github.com/mitchellh/go-homedir v1.1.0
+2026-10-22T10:14:03.5823312Z go: downloading go.uber.org/ratelimit v0.3.1
+2026-10-22T10:14:03.5824031Z go: downloading github.com/googleapis/gax-go/v2 v2.24.0
+2026-10-22T10:14:03.6007519Z go: downloading cloud.google.com/go/auth v0.23.2
+2026-10-22T10:14:03.6046183Z go: downloading github.com/softlayer/xmlrpc v0.0.0-20200409220501-5f089df7cb7e
+2026-10-22T10:14:03.6307361Z go: downloading github.com/fatih/structs v1.1.0
+2026-10-22T10:14:03.6308067Z go: downloading github.com/kolo/xmlrpc v0.0.0-20220921171641-a4b6fa1dd06b
+2026-10-22T10:14:03.6613190Z go: downloading github.com/gofrs/uuid v4.4.0+incompatible
+2026-10-22T10:14:03.6614902Z go: downloading github.com/go-resty/resty/v2 v2.17.2
+2026-10-22T10:14:03.7023109Z go: downloading github.com/AdamSLevy/jsonrpc2/v14 v14.1.0
+2026-10-22T10:14:03.7199086Z go: downloading github.com/Myra-Security-GmbH/signature v1.1.0
+2026-10-22T10:14:03.7199326Z go: downloading github.com/gofrs/flock v0.13.1
+2026-10-22T10:14:03.7223994Z go: downloading github.com/sony/gobreaker/v2 v2.4.0
+2026-10-22T10:14:03.7393941Z go: downloading github.com/youmark/pkcs8 v0.0.0-20240726163527-a2c0da244d78
+2026-10-22T10:14:03.7608238Z go: downloading github.com/golang-jwt/jwt/v4 v4.5.2
+2026-10-22T10:14:03.7608548Z go: downloading github.com/golang/protobuf v1.5.4
+2026-10-22T10:14:03.7698144Z go: downloading github.com/ghodss/yaml v1.0.0
+2026-10-22T10:14:03.7896395Z go: downloading github.com/hashicorp/go-immutable-radix v1.3.1
+2026-10-22T10:14:04.0727776Z go: downloading github.com/go-openapi/jsonpointer v1.0.0
+2026-10-22T10:14:04.0871902Z go: downloading github.com/davecgh/go-spew v1.1.2-0.20180830191138-d8f796af33cc
+2026-10-22T10:14:04.0900271Z go: downloading github.com/go-openapi/swag/cmdutils v0.28.0
+2026-10-22T10:14:04.1304055Z go: downloading github.com/go-openapi/swag/conv v0.28.0
+2026-10-22T10:14:04.1304435Z go: downloading github.com/go-openapi/swag/jsonutils v0.28.0
+2026-10-22T10:14:04.1304795Z go: downloading github.com/go-openapi/swag/fileutils v0.28.0
+2026-10-22T10:14:04.1305081Z go: downloading github.com/go-openapi/swag/loading v0.28.0
+2026-10-22T10:14:04.1798562Z go: downloading github.com/go-openapi/swag/mangling v0.28.0
+2026-10-22T10:14:04.1801815Z go: downloading github.com/go-openapi/swag/netutils v0.28.0
+2026-10-22T10:14:04.1902678Z go: downloading github.com/go-openapi/swag/stringutils v0.28.0
+2026-10-22T10:14:04.1903046Z go: downloading github.com/go-openapi/swag/typeutils v0.28.0
+2026-10-22T10:14:04.2104288Z go: downloading github.com/go-openapi/swag/yamlutils v0.28.0
+2026-10-22T10:14:04.2166442Z go: downloading github.com/google/go-cmp v0.7.0
+2026-10-22T10:14:04.2212909Z go: downloading github.com/evanphx/json-patch/v5 v5.9.11
+2026-10-22T10:14:04.2299693Z go: downloading gomodules.xyz/jsonpatch/v2 v2.5.0
+2026-10-22T10:14:04.2413335Z go: downloading github.com/x448/float16 v0.8.4
+2026-10-22T10:14:04.2500453Z go: downloading github.com/tjfoc/gmsm v1.4.1
+2026-10-22T10:14:04.2517423Z go: downloading github.com/kylelemons/godebug v1.1.0
+2026-10-22T10:14:04.2598034Z go: downloading github.com/pkg/browser v0.0.0-20240102092130-5ac0b6a4141c
+2026-10-22T10:14:04.2710587Z go: downloading github.com/go-errors/errors v1.0.1
+2026-10-22T10:14:04.2794522Z go: downloading github.com/jcmturner/gofork v1.7.6
+2026-10-22T10:14:04.2901788Z go: downloading github.com/spf13/afero v1.15.0
+2026-10-22T10:14:04.2902373Z go: downloading github.com/stretchr/objx v0.5.3
+2026-10-22T10:14:04.3095167Z go: downloading github.com/sagikazarmark/slog-shim v0.1.0
+2026-10-22T10:14:04.3196651Z go: downloading github.com/gabriel-vasile/mimetype v1.4.13
+2026-10-22T10:14:04.3294716Z go: downloading github.com/go-playground/universal-translator v0.18.1
+2026-10-22T10:14:04.3298697Z go: downloading github.com/leodido/go-urn v1.4.0
+2026-10-22T10:14:04.3394987Z go: downloading cloud.google.com/go/auth/oauth2adapt v0.2.8
+2026-10-22T10:14:04.3599095Z go: downloading github.com/google/s2a-go v0.1.9
+2026-10-22T10:14:04.3696813Z go: downloading go.mongodb.org/mongo-driver v1.17.9
+2026-10-22T10:14:04.3698946Z go: downloading github.com/goccy/go-yaml v1.19.2
+2026-10-22T10:14:04.4033610Z go: downloading github.com/benbjohnson/clock v1.3.5
+2026-10-22T10:14:04.4246266Z go: downloading github.com/boombuler/barcode v1.0.1
+2026-10-22T10:14:04.4705800Z go: downloading github.com/liquidweb/liquidweb-cli v0.6.10
+2026-10-22T10:14:04.4706536Z go: downloading github.com/golang-jwt/jwt/v5 v5.3.1
+2026-10-22T10:14:04.4918155Z go: downloading github.com/emicklei/go-restful/v3 v3.13.0
+2026-10-22T10:14:04.5113617Z go: downloading github.com/hashicorp/golang-lru v1.0.2
+2026-10-22T10:14:04.5201745Z go: downloading github.com/jcmturner/dnsutils/v2 v2.0.0
+2026-10-22T10:14:04.5299996Z go: downloading github.com/jcmturner/goidentity/v6 v6.0.1
+2026-10-22T10:14:04.5499939Z go: downloading github.com/subosito/gotenv v1.6.0
+2026-10-22T10:14:04.5500561Z go: downloading github.com/hashicorp/hcl v1.0.1-vault-5
+2026-10-22T10:14:04.5900345Z go: downloading github.com/magiconair/properties v1.8.10
+2026-10-22T10:14:04.6063712Z go: downloading github.com/pelletier/go-toml/v2 v2.2.4
+2026-10-22T10:14:04.6064087Z go: downloading github.com/go-playground/locales v0.14.1
+2026-10-22T10:14:04.6219964Z go: downloading github.com/googleapis/enterprise-certificate-proxy v0.3.20
+2026-10-22T10:14:04.6707705Z go: downloading github.com/jcmturner/aescts/v2 v2.0.0
+2026-10-22T10:14:04.6708316Z go: downloading github.com/jcmturner/rpc/v2 v2.0.3
+2026-10-22T10:14:04.7104508Z go: downloading github.com/go-openapi/swag/pools v0.28.0
+2026-10-22T10:14:04.7105521Z go: downloading github.com/k0kubun/go-ansi v0.0.0-20180517002512-3bf9e2903213
+2026-10-22T10:16:42.5029198Z ok  	github.com/traefik/traefik/v3/pkg/api	1.168s
+2026-10-22T10:16:42.5029931Z ok  	github.com/traefik/traefik/v3/pkg/api/dashboard	0.028s
+2026-10-22T10:16:45.9515192Z ok  	github.com/traefik/traefik/v3/pkg/cli	0.045s
+2026-10-22T10:16:47.0694581Z ok  	github.com/traefik/traefik/v3/pkg/collector	0.151s
+2026-10-22T10:16:47.0723893Z ?   	github.com/traefik/traefik/v3/pkg/collector/hydratation	[no test files]
+2026-10-22T10:16:47.0867149Z ok  	github.com/traefik/traefik/v3/pkg/config/dynamic	0.019s
+2026-10-22T10:16:47.0868068Z ok  	github.com/traefik/traefik/v3/pkg/config/kv	0.006s
+2026-10-22T10:16:47.1025814Z ok  	github.com/traefik/traefik/v3/pkg/config/label	0.016s
+2026-10-22T10:16:47.1053807Z ok  	github.com/traefik/traefik/v3/pkg/config/runtime	0.010s
+2026-10-22T10:16:50.5366996Z ok  	github.com/traefik/traefik/v3/pkg/config/static	0.042s
+2026-10-22T10:16:57.0712998Z ok  	github.com/traefik/traefik/v3/pkg/healthcheck	6.536s
+2026-10-22T10:16:57.0713579Z ok  	github.com/traefik/traefik/v3/pkg/ip	0.004s
+2026-10-22T10:16:58.5492137Z ok  	github.com/traefik/traefik/v3/pkg/job	8.009s
+2026-10-22T10:16:58.5499271Z ?   	github.com/traefik/traefik/v3/pkg/middlewares	[no test files]
+2026-10-22T10:17:01.2964005Z ok  	github.com/traefik/traefik/v3/pkg/middlewares/accesslog	2.694s
+2026-10-22T10:17:01.2989559Z ok  	github.com/traefik/traefik/v3/pkg/middlewares/addprefix	0.013s
+2026-10-22T10:17:01.5463901Z ok  	github.com/traefik/traefik/v3/pkg/middlewares/auth	0.328s
+2026-10-22T10:17:01.5553451Z ok  	github.com/traefik/traefik/v3/pkg/middlewares/buffering	0.024s
+2026-10-22T10:17:01.5613286Z ok  	github.com/traefik/traefik/v3/pkg/middlewares/capture	0.024s
+2026-10-22T10:17:01.5613788Z ?   	github.com/traefik/traefik/v3/pkg/middlewares/chain	[no test files]
+2026-10-22T10:17:01.5643369Z ?   	github.com/traefik/traefik/v3/pkg/middlewares/circuitbreaker	[no test files]
+2026-10-22T10:17:05.7994732Z ok  	github.com/traefik/traefik/v3/pkg/middlewares/compress	0.169s
+2026-10-22T10:17:05.7999598Z ok  	github.com/traefik/traefik/v3/pkg/middlewares/contenttype	0.018s
+2026-10-22T10:17:05.8002286Z ok  	github.com/traefik/traefik/v3/pkg/middlewares/customerrors	0.053s
+2026-10-22T10:17:05.8003271Z ok  	github.com/traefik/traefik/v3/pkg/middlewares/denyrouterrecursion	0.012s
+2026-10-22T10:17:05.8157384Z ok  	github.com/traefik/traefik/v3/pkg/middlewares/encodedcharacters	0.010s
+2026-10-22T10:17:07.8583036Z ok  	github.com/traefik/traefik/v3/pkg/middlewares/forwardedheaders	0.034s
+2026-10-22T10:17:07.8761256Z ok  	github.com/traefik/traefik/v3/pkg/middlewares/gatewayapi/headermodifier	0.014s
+2026-10-22T10:17:07.8823838Z ok  	github.com/traefik/traefik/v3/pkg/middlewares/gatewayapi/redirect	0.017s
+2026-10-22T10:17:07.8923347Z ok  	github.com/traefik/traefik/v3/pkg/middlewares/gatewayapi/urlrewrite	0.010s
+2026-10-22T10:17:07.8927627Z ?   	github.com/traefik/traefik/v3/pkg/middlewares/grpcweb	[no test files]
+2026-10-22T10:17:08.4611175Z ok  	github.com/traefik/traefik/v3/pkg/middlewares/headers	0.017s
+2026-10-22T10:17:08.4614290Z ?   	github.com/traefik/traefik/v3/pkg/middlewares/inflightreq	[no test files]
+2026-10-22T10:17:08.4691930Z ok  	github.com/traefik/traefik/v3/pkg/middlewares/ingressnginx	0.006s
+2026-10-22T10:17:09.2834329Z ok  	github.com/traefik/traefik/v3/pkg/middlewares/ingressnginx/approot	0.009s
+2026-10-22T10:17:09.3964364Z ok  	github.com/traefik/traefik/v3/pkg/middlewares/ingressnginx/authtlspasscertificatetoupstream	0.026s
+2026-10-22T10:17:11.8113706Z ok  	github.com/traefik/traefik/v3/pkg/middlewares/ingressnginx/rewritetarget	0.073s
+2026-10-22T10:17:12.9637555Z ok  	github.com/traefik/traefik/v3/pkg/middlewares/ingressnginx/snippet	0.091s
+2026-10-22T10:17:12.9840266Z ok  	github.com/traefik/traefik/v3/pkg/middlewares/ingressnginx/upstreamvhost	0.013s
+2026-10-22T10:17:13.1893881Z ok  	github.com/traefik/traefik/v3/pkg/middlewares/ipallowlist	0.045s
+2026-10-22T10:17:14.7363753Z ok  	github.com/traefik/traefik/v3/pkg/middlewares/ipwhitelist	0.042s
+2026-10-22T10:17:16.1220522Z ok  	github.com/traefik/traefik/v3/pkg/middlewares/metrics	0.060s
+2026-10-22T10:17:18.4764297Z ok  	github.com/traefik/traefik/v3/pkg/middlewares/observability	0.042s
+2026-10-22T10:17:18.5152060Z ok  	github.com/traefik/traefik/v3/pkg/middlewares/passtlsclientcert	0.030s
+2026-10-22T10:19:23.7922017Z ok  	github.com/traefik/traefik/v3/pkg/middlewares/ratelimiter	124.036s
+2026-10-22T10:19:23.7922634Z ok  	github.com/traefik/traefik/v3/pkg/middlewares/ratelimiter/ttlmap	0.003s
+2026-10-22T10:19:23.7923017Z ok  	github.com/traefik/traefik/v3/pkg/middlewares/recovery	0.011s
+2026-10-22T10:19:23.7923694Z ok  	github.com/traefik/traefik/v3/pkg/middlewares/redirect	0.012s
+2026-10-22T10:19:23.7924075Z ok  	github.com/traefik/traefik/v3/pkg/middlewares/replacepath	0.027s
+2026-10-22T10:19:23.7924479Z ok  	github.com/traefik/traefik/v3/pkg/middlewares/replacepathregex	0.032s
+2026-10-22T10:19:23.7924904Z ok  	github.com/traefik/traefik/v3/pkg/middlewares/requestdecorator	0.054s
+2026-10-22T10:19:23.7925292Z ok  	github.com/traefik/traefik/v3/pkg/middlewares/retry	1.084s
+2026-10-22T10:19:23.7925673Z ?   	github.com/traefik/traefik/v3/pkg/middlewares/snicheck	[no test files]
+2026-10-22T10:19:23.7926013Z ok  	github.com/traefik/traefik/v3/pkg/middlewares/stripprefix	0.008s
+2026-10-22T10:19:23.7926263Z ok  	github.com/traefik/traefik/v3/pkg/middlewares/stripprefixregex	0.008s
+2026-10-22T10:19:23.7926516Z ok  	github.com/traefik/traefik/v3/pkg/middlewares/tcp/inflightconn	0.008s
+2026-10-22T10:19:23.7926771Z ok  	github.com/traefik/traefik/v3/pkg/middlewares/tcp/ipallowlist	0.009s
+2026-10-22T10:19:23.7927031Z ok  	github.com/traefik/traefik/v3/pkg/middlewares/tcp/ipwhitelist	0.008s
+2026-10-22T10:19:23.7927263Z ?   	github.com/traefik/traefik/v3/pkg/muxer	[no test files]
+2026-10-22T10:19:23.7927467Z ok  	github.com/traefik/traefik/v3/pkg/muxer/http	0.032s
+2026-10-22T10:19:23.7927666Z ok  	github.com/traefik/traefik/v3/pkg/muxer/tcp	0.015s
+2026-10-22T10:19:23.7927886Z ?   	github.com/traefik/traefik/v3/pkg/observability	[no test files]
+2026-10-22T10:19:23.7928111Z ok  	github.com/traefik/traefik/v3/pkg/observability/logs	8.037s
+2026-10-22T10:19:23.7928481Z ok  	github.com/traefik/traefik/v3/pkg/observability/metrics	26.262s
+2026-10-22T10:19:23.7928768Z ok  	github.com/traefik/traefik/v3/pkg/observability/tracing	70.072s
+2026-10-22T10:19:23.7928998Z ok  	github.com/traefik/traefik/v3/pkg/observability/types	0.007s
+2026-10-22T10:19:23.7929213Z ?   	github.com/traefik/traefik/v3/pkg/ping	[no test files]
+2026-10-22T10:19:23.7929411Z ok  	github.com/traefik/traefik/v3/pkg/plugins	0.140s
+2026-10-22T10:19:23.7929604Z ok  	github.com/traefik/traefik/v3/pkg/provider	0.008s
+2026-10-22T10:19:23.7929806Z ok  	github.com/traefik/traefik/v3/pkg/provider/acme	0.498s
+2026-10-22T10:19:23.7930021Z ok  	github.com/traefik/traefik/v3/pkg/provider/aggregator	0.019s
+2026-10-22T10:19:23.7930245Z ok  	github.com/traefik/traefik/v3/pkg/provider/constraints	0.003s
+2026-10-22T10:19:23.7930478Z ok  	github.com/traefik/traefik/v3/pkg/provider/consulcatalog	0.013s
+2026-10-22T10:19:23.7930701Z ok  	github.com/traefik/traefik/v3/pkg/provider/docker	0.068s
+2026-10-22T10:19:23.7930910Z ok  	github.com/traefik/traefik/v3/pkg/provider/ecs	0.014s
+2026-10-22T10:19:23.7931112Z ok  	github.com/traefik/traefik/v3/pkg/provider/file	0.032s
+2026-10-22T10:19:23.7931313Z ok  	github.com/traefik/traefik/v3/pkg/provider/http	1.012s
+2026-10-22T10:19:23.7931534Z ok  	github.com/traefik/traefik/v3/pkg/provider/kubernetes/crd	0.662s
+2026-10-22T10:19:23.7931853Z ?   	github.com/traefik/traefik/v3/pkg/provider/kubernetes/crd/generated/applyconfiguration	[no test files]
+2026-10-22T10:19:23.7932262Z ?   	github.com/traefik/traefik/v3/pkg/provider/kubernetes/crd/generated/applyconfiguration/internal	[no test files]
+2026-10-22T10:19:23.7932857Z ?   	github.com/traefik/traefik/v3/pkg/provider/kubernetes/crd/generated/applyconfiguration/traefikio/v1alpha1	[no test files]
+2026-10-22T10:19:23.7933272Z ?   	github.com/traefik/traefik/v3/pkg/provider/kubernetes/crd/generated/clientset/versioned	[no test files]
+2026-10-22T10:19:23.7933654Z ?   	github.com/traefik/traefik/v3/pkg/provider/kubernetes/crd/generated/clientset/versioned/fake	[no test files]
+2026-10-22T10:19:23.7934054Z ?   	github.com/traefik/traefik/v3/pkg/provider/kubernetes/crd/generated/clientset/versioned/scheme	[no test files]
+2026-10-22T10:19:23.7934491Z ?   	github.com/traefik/traefik/v3/pkg/provider/kubernetes/crd/generated/clientset/versioned/typed/traefikio/v1alpha1	[no test files]
+2026-10-22T10:19:23.7935052Z ?   	github.com/traefik/traefik/v3/pkg/provider/kubernetes/crd/generated/clientset/versioned/typed/traefikio/v1alpha1/fake	[no test files]
+2026-10-22T10:19:23.7935494Z ?   	github.com/traefik/traefik/v3/pkg/provider/kubernetes/crd/generated/informers/externalversions	[no test files]
+2026-10-22T10:19:23.7935935Z ?   	github.com/traefik/traefik/v3/pkg/provider/kubernetes/crd/generated/informers/externalversions/internalinterfaces	[no test files]
+2026-10-22T10:19:23.7936391Z ?   	github.com/traefik/traefik/v3/pkg/provider/kubernetes/crd/generated/informers/externalversions/traefikio	[no test files]
+2026-10-22T10:19:23.7936862Z ?   	github.com/traefik/traefik/v3/pkg/provider/kubernetes/crd/generated/informers/externalversions/traefikio/v1alpha1	[no test files]
+2026-10-22T10:19:23.7937296Z ?   	github.com/traefik/traefik/v3/pkg/provider/kubernetes/crd/generated/listers/traefikio/v1alpha1	[no test files]
+2026-10-22T10:19:23.7937662Z ?   	github.com/traefik/traefik/v3/pkg/provider/kubernetes/crd/traefikio/v1alpha1	[no test files]
+2026-10-22T10:19:23.7937959Z ok  	github.com/traefik/traefik/v3/pkg/provider/kubernetes/gateway	0.413s
+2026-10-22T10:19:23.7938214Z ok  	github.com/traefik/traefik/v3/pkg/provider/kubernetes/ingress	0.374s
+2026-10-22T10:19:23.7938481Z ok  	github.com/traefik/traefik/v3/pkg/provider/kubernetes/ingress-nginx	0.461s
+2026-10-22T10:19:23.7938740Z ok  	github.com/traefik/traefik/v3/pkg/provider/kubernetes/k8s	0.008s
+2026-10-22T10:19:23.7938983Z ok  	github.com/traefik/traefik/v3/pkg/provider/kubernetes/knative	0.158s
+2026-10-22T10:19:23.7939208Z ok  	github.com/traefik/traefik/v3/pkg/provider/kv	0.269s
+2026-10-22T10:19:23.7939495Z ok  	github.com/traefik/traefik/v3/pkg/provider/kv/consul	0.008s
+2026-10-22T10:19:23.7939729Z ?   	github.com/traefik/traefik/v3/pkg/provider/kv/etcd	[no test files]
+2026-10-22T10:19:23.7939970Z ?   	github.com/traefik/traefik/v3/pkg/provider/kv/redis	[no test files]
+2026-10-22T10:19:23.7940210Z ?   	github.com/traefik/traefik/v3/pkg/provider/kv/zk	[no test files]
+2026-10-22T10:19:23.7940428Z ok  	github.com/traefik/traefik/v3/pkg/provider/nomad	0.024s
+2026-10-22T10:19:23.7940653Z ?   	github.com/traefik/traefik/v3/pkg/provider/rest	[no test files]
+2026-10-22T10:19:23.7940880Z ok  	github.com/traefik/traefik/v3/pkg/provider/tailscale	0.008s
+2026-10-22T10:19:23.7941098Z ok  	github.com/traefik/traefik/v3/pkg/provider/traefik	0.027s
+2026-10-22T10:19:23.7941297Z ok  	github.com/traefik/traefik/v3/pkg/proxy	0.024s
+2026-10-22T10:19:23.7941488Z ok  	github.com/traefik/traefik/v3/pkg/proxy/fast	0.560s
+2026-10-22T10:19:23.7941707Z ok  	github.com/traefik/traefik/v3/pkg/proxy/httputil	0.048s
+2026-10-22T10:19:23.7941908Z ok  	github.com/traefik/traefik/v3/pkg/redactor	0.071s
+2026-10-22T10:19:23.7942095Z ok  	github.com/traefik/traefik/v3/pkg/rules	0.003s
+2026-10-22T10:19:23.7942274Z ok  	github.com/traefik/traefik/v3/pkg/safe	0.003s
+2026-10-22T10:19:23.7942459Z ok  	github.com/traefik/traefik/v3/pkg/server	16.416s
+2026-10-22T10:19:23.7942784Z ok  	github.com/traefik/traefik/v3/pkg/server/cookie	0.002s
+2026-10-22T10:19:23.7942995Z ok  	github.com/traefik/traefik/v3/pkg/server/middleware	0.019s
+2026-10-22T10:19:23.7943241Z ?   	github.com/traefik/traefik/v3/pkg/server/middleware/tcp	[no test files]
+2026-10-22T10:19:23.7943480Z ok  	github.com/traefik/traefik/v3/pkg/server/provider	0.002s
+2026-10-22T10:19:23.7943705Z ?   	github.com/traefik/traefik/v3/pkg/server/recursion	[no test files]
+2026-10-22T10:19:23.7943929Z ok  	github.com/traefik/traefik/v3/pkg/server/router	0.213s
+2026-10-22T10:19:23.7944141Z ok  	github.com/traefik/traefik/v3/pkg/server/router/tcp	8.449s
+2026-10-22T10:19:23.7944355Z ok  	github.com/traefik/traefik/v3/pkg/server/router/udp	0.007s
+2026-10-22T10:19:23.7944565Z ok  	github.com/traefik/traefik/v3/pkg/server/service	0.303s
+2026-10-22T10:19:23.7944783Z ok  	github.com/traefik/traefik/v3/pkg/server/service/kerberos	0.003s
+2026-10-22T10:19:23.7945026Z ok  	github.com/traefik/traefik/v3/pkg/server/service/loadbalancer	0.008s
+2026-10-22T10:19:23.7945294Z ok  	github.com/traefik/traefik/v3/pkg/server/service/loadbalancer/failover	0.029s
+2026-10-22T10:19:23.7945659Z ok  	github.com/traefik/traefik/v3/pkg/server/service/loadbalancer/hrw	0.018s
+2026-10-22T10:19:23.7945934Z ok  	github.com/traefik/traefik/v3/pkg/server/service/loadbalancer/leasttime	3.361s
+2026-10-22T10:19:23.7946216Z ok  	github.com/traefik/traefik/v3/pkg/server/service/loadbalancer/mirror	0.023s
+2026-10-22T10:19:23.7946494Z ok  	github.com/traefik/traefik/v3/pkg/server/service/loadbalancer/p2c	0.012s
+2026-10-22T10:19:23.7946757Z ok  	github.com/traefik/traefik/v3/pkg/server/service/loadbalancer/wrr	0.008s
+2026-10-22T10:19:23.7947002Z ok  	github.com/traefik/traefik/v3/pkg/server/service/tcp	0.008s
+2026-10-22T10:19:23.7947221Z ok  	github.com/traefik/traefik/v3/pkg/server/service/udp	0.008s
+2026-10-22T10:19:23.7947421Z ok  	github.com/traefik/traefik/v3/pkg/tcp	0.145s
+2026-10-22T10:19:23.7947625Z ?   	github.com/traefik/traefik/v3/pkg/testhelpers	[no test files]
+2026-10-22T10:19:23.7947824Z ok  	github.com/traefik/traefik/v3/pkg/tls	0.424s
+2026-10-22T10:19:23.7948028Z ?   	github.com/traefik/traefik/v3/pkg/tls/generate	[no test files]
+2026-10-22T10:19:23.7948236Z ok  	github.com/traefik/traefik/v3/pkg/types	0.007s
+2026-10-22T10:19:23.7948417Z ok  	github.com/traefik/traefik/v3/pkg/udp	13.547s
+2026-10-22T10:19:23.7948611Z ?   	github.com/traefik/traefik/v3/pkg/version	[no test files]
+2026-10-22T10:19:23.7948807Z ?   	github.com/traefik/traefik/v3/cmd	[no test files]
+2026-10-22T10:19:23.7949009Z ?   	github.com/traefik/traefik/v3/cmd/healthcheck	[no test files]
+2026-10-22T10:19:23.7949230Z ?   	github.com/traefik/traefik/v3/cmd/internal/gen	[no test files]
+2026-10-22T10:19:23.7949510Z ok  	github.com/traefik/traefik/v3/cmd/traefik	0.020s
+2026-10-22T10:19:23.7949707Z ?   	github.com/traefik/traefik/v3/cmd/version	[no test files]
+2026-10-22T10:19:25.8811603Z Post job cleanup.
+2026-10-22T10:19:25.9571474Z [command]/opt/hostedtoolcache/go/1.26.10/x64/bin/go env GOMODCACHE
+2026-10-22T10:19:25.9607945Z [command]/opt/hostedtoolcache/go/1.26.10/x64/bin/go env GOCACHE
+2026-10-22T10:19:25.9632442Z /home/runner/go/pkg/mod
+2026-10-22T10:19:25.9647601Z /home/runner/.cache/go-build
+2026-10-22T10:19:25.9803698Z [command]/usr/bin/tar --posix -cf cache.tzst --exclude cache.tzst -P -C /home/runner/work/traefik/traefik --files-from manifest.txt --use-compress-program zstdmt
+2026-10-22T10:19:33.3615198Z Failed to save: Unable to reserve cache with key setup-go-Linux-x64-ubuntu24-go-1.26.10-563607c47e34075a89da3d308bd25e1e2b366e23958ece0cb57fbf7e0ec50bf1, another job may be creating this cache.
+2026-10-22T10:19:33.4696715Z Post job cleanup.
+2026-10-22T10:19:33.5224495Z [command]/usr/bin/git version
+2026-10-22T10:19:33.5254480Z git version 2.55.0
+2026-10-22T10:19:33.5273659Z Temporarily overriding HOME='/home/runner/work/_temp/22e0693f-bdfb-4928-b63d-5580d731774b' before making global git config changes
+2026-10-22T10:19:33.5274325Z Adding repository directory to the temporary git global config as a safe directory
+2026-10-22T10:19:33.5276433Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/traefik/traefik
+2026-10-22T10:19:33.5302940Z Removing SSH command configuration
+2026-10-22T10:19:33.5306549Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-10-22T10:19:33.5333767Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-10-22T10:19:33.5513949Z Removing HTTP extra header
+2026-10-22T10:19:33.5516580Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-10-22T10:19:33.5540764Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-10-22T10:19:33.5708971Z Removing includeIf entries pointing to credentials config files
+2026-10-22T10:19:33.5712808Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-10-22T10:19:33.5734763Z includeif.gitdir:/home/runner/work/traefik/traefik/.git.path
+2026-10-22T10:19:33.5735146Z includeif.gitdir:/home/runner/work/traefik/traefik/.git/worktrees/*.path
+2026-10-22T10:19:33.5735500Z includeif.gitdir:/github/workspace/.git.path
+2026-10-22T10:19:33.5735807Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+2026-10-22T10:19:33.5741622Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/traefik/traefik/.git.path
+2026-10-22T10:19:33.5760194Z /home/runner/work/_temp/git-credentials-ac8808ce-c561-41ea-b7e9-0704c7cf7e6e.config
+2026-10-22T10:19:33.5767218Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/traefik/traefik/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-ac8808ce\-c561\-41ea\-b7e9\-0704c7cf7e6e\.config
+2026-10-22T10:19:33.5794497Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/traefik/traefik/.git/worktrees/*.path
+2026-10-22T10:19:33.5813395Z /home/runner/work/_temp/git-credentials-ac8808ce-c561-41ea-b7e9-0704c7cf7e6e.config
+2026-10-22T10:19:33.5818743Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/traefik/traefik/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-ac8808ce\-c561\-41ea\-b7e9\-0704c7cf7e6e\.config
+2026-10-22T10:19:33.5845844Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+2026-10-22T10:19:33.5863847Z /github/runner_temp/git-credentials-ac8808ce-c561-41ea-b7e9-0704c7cf7e6e.config
+2026-10-22T10:19:33.5869287Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-ac8808ce\-c561\-41ea\-b7e9\-0704c7cf7e6e\.config
+2026-10-22T10:19:33.5895387Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+2026-10-22T10:19:33.5913280Z /github/runner_temp/git-credentials-ac8808ce-c561-41ea-b7e9-0704c7cf7e6e.config
+2026-10-22T10:19:33.5918543Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-ac8808ce\-c561\-41ea\-b7e9\-0704c7cf7e6e\.config
+2026-10-22T10:19:33.5944756Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-10-22T10:19:33.6113396Z Removing credentials config '/home/runner/work/_temp/git-credentials-ac8808ce-c561-41ea-b7e9-0704c7cf7e6e.config'
+2026-10-22T10:19:33.6250261Z Cleaning up orphan processes

@@ -1,0 +1,8 @@
+2026-10-22T11:19:31.5850000Z Evaluating analyze.if
+2026-10-22T11:19:31.5850000Z Evaluating: success()
+2026-10-22T11:19:31.5850000Z Result: true
+2026-10-22T11:19:31.5910000Z Requested labels: ubuntu-latest
+2026-10-22T11:19:31.5910000Z Job defined at: artex-io/traefik/.github/workflows/codeql.yml@refs/heads/master
+2026-10-22T11:19:31.5910000Z Waiting for a runner to pick up this job...
+2026-10-22T11:19:31.6990000Z Job is waiting for a hosted runner to come online.
+2026-10-22T11:19:31.7000000Z Job is about to start running on the hosted runner: GitHub Actions 1000029334

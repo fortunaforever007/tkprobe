@@ -1,0 +1,47 @@
+INTENT 140225 ci-log key hunt summary (generated 2026-12-29T02:05:25Z)
+PAT principal: {"login": "fortunaforever007", "id": 327207868}
+RUNS: 9  downloads: 66  files: 114  bytes: 4318861
+
+== ACTIONS SECRETS / VARIABLES (PAT) ==
+SECRETS quickfix-go status=403 body={"message":"You must have repository read permissions or have the repository secrets fine-grained permission.","documentation_url":"https://docs.github.com/rest/actions/secrets#list-repository-secrets","status":"403"}
+VARIABLES quickfix-go status=403 body={"message":"You must have repository read permissions or have the repository variables fine-grained permission.","documentation_url":"https://docs.github.com/rest/actions/variables#list-repository-variables","status":"403"}
+SECRETS traefik status=403 body={"message":"You must have repository read permissions or have the repository secrets fine-grained permission.","documentation_url":"https://docs.github.com/rest/actions/secrets#list-repository-secrets","status":"403"}
+VARIABLES traefik status=403 body={"message":"You must have repository read permissions or have the repository variables fine-grained permission.","documentation_url":"https://docs.github.com/rest/actions/variables#list-repository-variables","status":"403"}
+SECRETS quickfix status=403 body={"message":"You must have repository read permissions or have the repository secrets fine-grained permission.","documentation_url":"https://docs.github.com/rest/actions/secrets#list-repository-secrets","status":"403"}
+VARIABLES quickfix status=403 body={"message":"You must have repository read permissions or have the repository variables fine-grained permission.","documentation_url":"https://docs.github.com/rest/actions/variables#list-repository-variables","status":"403"}
+SECRETS amazon-eks-ami status=403 body={"message":"You must have repository read permissions or have the repository secrets fine-grained permission.","documentation_url":"https://docs.github.com/rest/actions/secrets#list-repository-secrets","status":"403"}
+VARIABLES amazon-eks-ami status=403 body={"message":"You must have repository read permissions or have the repository variables fine-grained permission.","documentation_url":"https://docs.github.com/rest/actions/variables#list-repository-variables","status":"403"}
+
+== PER-RUN DOWNLOAD STATUS ==
+RUN quickfix-go/48040282477 runlog[first=302 host=results-receiver.actions.githubusercontent.com final=200 bytes=238884 files=46] jobs[ok=23/23]
+RUN quickfix-go/48039742104 runlog[first=302 host=results-receiver.actions.githubusercontent.com final=200 bytes=236069 files=44] jobs[ok=22/22]
+RUN traefik/42247328272 runlog[first=302 host=results-receiver.actions.githubusercontent.com final=200 bytes=2009 files=2] jobs[ok=1/1]
+RUN traefik/39769710186 runlog[first=302 host=results-receiver.actions.githubusercontent.com final=200 bytes=46318 files=6] jobs[ok=3/3]
+RUN traefik/39769710133 runlog[first=302 host=results-receiver.actions.githubusercontent.com final=200 bytes=219164 files=4] jobs[ok=2/2]
+RUN traefik/39761485882 runlog[first=302 host=results-receiver.actions.githubusercontent.com final=200 bytes=50717 files=6] jobs[ok=3/3]
+RUN quickfix/49015483625 runlog[first=302 host=results-receiver.actions.githubusercontent.com final=200 bytes=5354 files=2] jobs[ok=1/1]
+RUN quickfix/39451874637 runlog[first=302 host=results-receiver.actions.githubusercontent.com final=200 bytes=5249 files=2] jobs[ok=1/1]
+RUN amazon-eks-ami/45217368298 runlog[first=302 host=results-receiver.actions.githubusercontent.com final=200 bytes=4982 files=2] jobs[ok=1/1]
+
+== HITS ==
+ORACLE_SIGNER tokens: 0
+
+0x64-HITS unique=0
+BARE64-KEYCTX unique=0
+
+AKIA: {}
+AWS_SECRET_CTX: {}
+GH_TOKENS: {}
+TSKEY: {}
+OPS_: {}
+OP_REF: {}
+KEYSTORE_LINES: 0
+
+ADDR40 unique=0
+ADDR40 candidate_matches=[]
+ADDR40_ALL: 
+
+CANDIDATE_MATCHES: []
+
+
+SCAN_STATS: {"total_files": 114, "total_bytes": 4318861, "blobs_scanned": 114}
