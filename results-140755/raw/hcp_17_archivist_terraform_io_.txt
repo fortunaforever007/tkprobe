@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Archivist by HashiCorp</title>
+    <meta name="description" content="Archivist is a storage service run by HashiCorp."/>
+    <style type="text/css">
+      body {
+        font-family: "klavika-web", Helvetica, sans-serif;
+        width: 600px;
+        margin: 20px;
+        color: #333;
+        margin-left: auto;
+        margin-right: auto;
+      }
+
+      hr {
+        border: 0;
+        height: 0;
+        border-top: 1px solid rgba(0, 0, 0, 0.1);
+        border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+        width: 100%;
+      }
+
+      p {
+        font-size: 18px;
+        line-height: 30px;
+        text-rendering: optimizeLegibility;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      a {
+        color: #16a0fa;
+        text-decoration: none;
+      }
+
+      span {
+        float: right;
+        font-weight: normal;
+      }
+
+      footer {
+        margin-top: 80px;
+        color: #666;
+        text-align: center;
+      }
+
+      footer p {
+        font-size: 14px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <p>
+      You've reached <b>Archivist</b>, a storage service created by
+      <a href="https://hashicorp.com/?utm_source=archivist_landing">HashiCorp</a>.
+      Archivist acts as a broker between HTTP clients and remote storage
+      backends to enable a simple and stable consumption model while allowing
+      physical storage API's to evolve or be changed seamlessly.
+    </p>
+
+    <p>
+      Archivist may redirect clients during HTTP GET operations. The redirect
+      may reference an external data storage provider directly. This results in
+      faster download speeds for clients and reduced probability of errors.  It
+      is expected that any HTTP client requesting data from Archivist will
+      follow an HTTP 307 redirect. The redirected URL returned to the client
+      may change at any time, thus it is recommended that any subsequent
+      requests again are made against the original Archivist URL.
+    </p>
+
+    <hr />
+
+    <footer>
+      <p>
+        <i>
+          If you have questions about Archivist, please email us at
+          <a href="mailto:support@hashicorp.com">support@hashicorp.com</a>.</i>
+      </p>
+
+      <p>
+        &copy; 2026 HashiCorp, Inc.
+      </p>
+    </footer>
+  </body>
+</html> 

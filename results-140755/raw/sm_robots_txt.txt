@@ -1,0 +1,1 @@
+Sitemap: https://www.artexgm.com/api/sitemap/index.xml

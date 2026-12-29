@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>404 Not Found | HCP Terraform by HashiCorp</title>
+
+  <link rel="stylesheet" href="https://cdn.terraform.io/47448612386.001-39805dacb52/assets/v2-c82d130d06d5ed81213f594d41d82051aaa734bb716589702f5f1c4e6db75ed1.css" media="all" />
+  <script src="https://cdn.terraform.io/47448612386.001-39805dacb52/assets/application-3bbcf8e5f5b3eba40bad5a931f98de75a34ed2e9ed70fece19a61477edc507d2.js"></script>
+
+  
+
+  <meta name="csrf-param" content="authenticity_token" />
+<meta name="csrf-token" content="ZoYVvPXnPvcvc-YvXXfC9YeYzkuK9qVLzvJFTFdDHH7bSqCykhVuKwefxAiM1vpIOuSfwaA2LhfNQ4U263iHiw" />
+
+  <script>
+    (function() {
+      var STORAGE_KEY = 'theming-user-preference';
+      var VALID_THEMES = ['default', 'light', 'dark', 'system'];
+
+      try {
+        var storedTheme = window.localStorage.getItem(STORAGE_KEY);
+        if (!VALID_THEMES.includes(storedTheme)) {
+          return;
+        }
+
+        var root = document.documentElement;
+        VALID_THEMES.forEach(function(theme) {
+          root.classList.remove('hds-theme-' + theme);
+        });
+        root.classList.add('hds-theme-' + storedTheme);
+      } catch (_error) {
+      }
+    })();
+  </script>
+</head>
+<body class="">
+
+  <div class="v2-wrapper">
+
+    <div>
+      
+<div class="has-background-dark-purple">
+  <div class="container is-widescreen">
+    <nav role="navigation" aria-label="main navigation" class="navbar is-dark-purple">
+      <div class="navbar-brand">
+        <div class="brand-button">
+          <a href="/" id="ember1431" class="active ember-view">
+            <svg version="1.1" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" class="image is-24x24">
+              <title>terraform</title>
+              <g fill="none" fill-rule="evenodd">
+                <g fill="#fff">
+                  <polygon points="8.231 4.2 14.746 7.9614 14.746 15.486 8.231 11.723"></polygon>
+                  <polygon points="15.46 7.9614 15.46 15.486 21.977 11.723 21.977 4.2"></polygon>
+                  <polygon points="1 0 1 7.5228 7.5152 11.286 7.5152 3.7614"></polygon>
+                  <polygon points="8.231 20.071 14.746 23.834 14.746 16.361 14.746 16.31 8.231 12.548"></polygon>
+                </g>
+              </g>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </nav>
+  </div>
+</div>
+
+<section class="section">
+  <div class="container is-widescreen">
+    <div class="columns">
+      <div class="column is-8 is-offset-2">
+        <h1 class="title is-3 is-spaced">
+          Not Found
+        </h1>
+
+        <div class="content">
+          <p>Sorry, the page <code>/api/v2/workspaces</code> could not be found.</p>
+
+          <p>This error could mean one of two things:</p>
+
+          <ul>
+            <li>The resource doesn't exist</li>
+            <li>The resource exists, but you do not have permission to access it</li>
+          </ul>
+
+          <p>If someone has linked you to this resource, ensure that they have
+          given you proper permissions to access it.</p>
+
+              <p>You may want to <a href="/session">sign in</a> or go back to the <a href="/">homepage</a>.</p>
+
+            <p>If you wish to report further details please contact us at <a href="https://www.ibm.com/support/pages/node/7260345">www.ibm.com/support/pages/node/7260345</a>.</p>
+          <hr />
+          <p><a onclick="window.history.back()">&lsaquo; Go back</a></p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+    </div>
+    <footer class="footer has-text-centered" id="footer">
+
+      <nav class="footer-content is-inline-flex-tablet">
+        <div class="icon is-inline-block">
+          <svg role="img" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" class="is-svg has-fill-black">
+  <path d="M10 .5L1 5.794v12.715L4.381 20.5V7.784L10 4.477z"></path>
+  <path d="M13.735.5v9.993h-3.47v-3.73L7 8.728V21.53l3.265 1.969v-9.965h3.47v3.705L17 15.276V2.464z"></path>
+  <path d="M14 23.5l9-5.294V5.491L19.619 3.5v12.716L14 19.523z"></path>
+</svg>
+        </div>
+        <p>&copy; 2026 HashiCorp, Inc.</p>
+          <p>
+            <a href="mailto:tf-cloud@hashicorp.support">Support</a>
+          </p>
+          <p>
+            <a href="https://www.hashicorp.com/en/hcp-terraform">Terms</a>
+          </p>
+          <p>
+            <a href="https://hashicorp.com/privacy">Privacy</a>
+          </p>
+          <p>
+            <a href="https://hashicorp.com/security">Security</a>
+          </p>
+      </nav>
+    </footer>
+
+  
+  </div>
+</body>
+</html>

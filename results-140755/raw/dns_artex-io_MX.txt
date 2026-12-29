@@ -1,0 +1,1 @@
+{"Status":0,"TC":false,"RD":true,"RA":true,"AD":false,"CD":false,"Question":[{"name":"artex.io.","type":15}],"Answer":[{"name":"artex.io.","type":15,"TTL":1088,"data":"0 artex-io.mail.protection.outlook.com."}]}

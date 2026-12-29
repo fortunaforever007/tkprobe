@@ -1,0 +1,922 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"/><meta name="viewport" content="initial-scale=1, maximum-scale=1, user-scalable=no, width=device-width"/><title>Error ・ Cloudflare Access</title><meta name="robots" content="noindex"/><link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%2062%2050%22%3E%0A%20%20%3Cstyle%3E%0A%20%20%20%20path%20%7B%20fill%3A%20url(%23gradient-light)%3B%20%7D%0A%20%20%20%20%40media%20(prefers-color-scheme%3A%20dark)%20%7B%0A%20%20%20%20%20%20path%20%7B%20fill%3A%20url(%23gradient-dark)%3B%20%7D%0A%20%20%20%20%7D%0A%20%20%3C%2Fstyle%3E%0A%20%20%3Cdefs%3E%0A%20%20%20%20%3ClinearGradient%20id%3D%22gradient-light%22%20x1%3D%2230.7%22%20y1%3D%220%22%20x2%3D%2230.7%22%20y2%3D%2249.8%22%20gradientUnits%3D%22userSpaceOnUse%22%3E%0A%20%20%20%20%20%20%3Cstop%20stop-color%3D%22%23332CB3%22%2F%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23456FDD%22%2F%3E%0A%20%20%20%20%3C%2FlinearGradient%3E%0A%20%20%20%20%3ClinearGradient%20id%3D%22gradient-dark%22%20x1%3D%2230.7%22%20y1%3D%220%22%20x2%3D%2230.7%22%20y2%3D%2249.8%22%20gradientUnits%3D%22userSpaceOnUse%22%3E%0A%20%20%20%20%20%20%3Cstop%20stop-color%3D%22%23FFFFFF%22%2F%3E%0A%20%20%20%20%20%20%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23E0E0E0%22%2F%3E%0A%20%20%20%20%3C%2FlinearGradient%3E%0A%20%20%3C%2Fdefs%3E%0A%20%20%3Cpath%20d%3D%22M21.3%2015.6h-7.8C17.2%206.4%2026.1%200%2036.6%200c13.7%200%2024.9%2011.1%2024.9%2024.9%200%2013.7-11.1%2024.9-24.9%2024.9-10.4%200-19.4-6.4-23.1-15.6h7.8c3.1%205.1%208.8%208.6%2015.3%208.6%209.9%200%2017.9-8%2017.9-17.9%200-9.9-8-17.9-17.9-17.9-6.5%200-12.1%203.4-15.3%208.6zm-12%2014l-3.1-3.1h36.7c1.4%200%202.1%201.7%201.1%202.7l-6.2%206.2-2.2-2.2%203.6-3.6H9.3zm23-12.9l2.2-2.2%206.2%206.2c1%201%20.3%202.7-1.1%202.7H3.1L0%2020.2h35.9l-3.6-3.5z%22%2F%3E%0A%3C%2Fsvg%3E%0A"/><style>:root {
+  color-scheme: light;
+
+  --color-kumo-canvas: oklch(98.75% 0 0);
+  --color-kumo-elevated: oklch(98% 0 0);
+  --color-kumo-recessed: oklch(96% 0 0);
+  --color-kumo-base: #fff;
+  --color-kumo-tint: oklch(97% 0 0);
+  --color-kumo-control: #fff;
+
+  --color-kumo-line: oklch(14.5% 0 0 / 0.1);
+  --color-kumo-hairline: oklch(93.5% 0 0);
+  --color-kumo-fill: oklch(92.2% 0 0);
+
+  --color-kumo-brand: oklch(57.72% 0.2324 260);
+  --color-kumo-focus: oklch(15% 0 0);
+
+  /* Kumo's tints are translucent. These are solid: each tint composited on
+     --color-kumo-base. A banner can sit on an org's page background, and a
+     translucent tint there gives unreadable text. */
+  --color-kumo-info: oklch(68.5% 0.169 237.323);
+  --color-kumo-info-tint: oklch(96.9% 0.014 255.5);
+  --color-kumo-warning: oklch(73.9% 0.177 58.2);
+  --color-kumo-warning-tint: oklch(98.5% 0.023 94.2);
+  --color-kumo-danger: oklch(63.7% 0.237 25.331);
+  --color-kumo-danger-tint: oklch(97.3% 0.013 17.3);
+  --color-kumo-success: oklch(59.6% 0.145 163.225);
+  --color-kumo-success-tint: oklch(97.8% 0.025 157.1);
+
+  --color-interstitial-deny: oklch(62% 0.19 25.331);
+  --color-interstitial-approve: oklch(62.7% 0.19 149.214);
+
+  --text-color-kumo-default: oklch(21% 0.006 285.885);
+  --text-color-kumo-subtle: oklch(55.6% 0 0);
+  --text-color-kumo-inactive: oklch(87% 0 0);
+  --text-color-kumo-placeholder: oklch(70.8% 0 0);
+  --text-color-kumo-link: oklch(42.4% 0.199 265.638);
+  --text-color-kumo-info: oklch(42.4% 0.199 265.638);
+  /* Kumo's hue and chroma, darker than Kumo's 59.7% lightness, which gives
+     only 4:1 on the warning tint. 53% gives 5.3:1 (WCAG AA is 4.5:1). */
+  --text-color-kumo-warning: oklch(53% 0.144 57.5);
+  --text-color-kumo-danger: oklch(50.5% 0.213 27.518);
+  --text-color-kumo-success: oklch(43.2% 0.095 166.913);
+
+  /* Kumo `shadow-xs`, under cards and buttons. */
+  --shadow-kumo-xs: 0 1px 2px 0 rgb(0 0 0 / 0.05);
+
+  /* Kumo `text-base`: 14px / 1.5. */
+  --text-base-line-height: 21px;
+
+  /* Kumo `Link` decoration; the color is stronger in dark mode. */
+  --link-decoration-mix: 35%;
+
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+
+  --spacing: 4px;
+
+  --content-width: 460px;
+  --content-width-wide: 540px;
+  --content-width-xl: 680px;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  min-height: 100vh;
+  min-height: 100dvh;
+}
+
+/* Pages with org colors set `--org-bg-color` on <html> (see `themeStyle` in
+   `core/theme.ts`). Other pages use the Kumo canvas. */
+html {
+  text-rendering: optimizeLegibility;
+  word-wrap: break-word;
+  background: var(--org-bg-color, var(--color-kumo-canvas));
+}
+
+body {
+  font-family:
+    ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol',
+    'Noto Color Emoji';
+  font-size: 14px;
+  line-height: var(--text-base-line-height);
+  color: var(--text-color-kumo-default);
+  background: var(--org-bg-color, var(--color-kumo-canvas));
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: calc(var(--spacing) * 8) calc(var(--spacing) * 2);
+  text-align: center;
+}
+
+button {
+  font-family: inherit;
+}
+
+.Content {
+  width: 100%;
+  max-width: var(--content-width);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--spacing) * 5);
+}
+
+.Content-is-wide {
+  max-width: var(--content-width-wide);
+}
+
+.Content-is-xl {
+  max-width: var(--content-width-xl);
+}
+
+.base_AccessLogo {
+  display: flex;
+  justify-content: center;
+}
+
+.Content::after {
+  content: '';
+  display: block;
+  height: 41px;
+  flex-shrink: 0;
+}
+
+.base_AccessLogo svg {
+  width: 280px;
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.AuthBox {
+  width: 100%;
+  background: var(--color-kumo-base);
+  border: 1px solid var(--color-kumo-line);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-kumo-xs);
+  overflow: hidden;
+  text-align: left;
+}
+
+.AuthBox-body {
+  padding: calc(var(--spacing) * 8);
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--spacing) * 4);
+}
+
+.AuthBox-body-is-centered {
+  align-items: center;
+  text-align: center;
+}
+
+.OrgAvatarLink {
+  display: flex;
+  align-items: center;
+  gap: calc(var(--spacing) * 3);
+  text-decoration: none;
+  color: inherit;
+}
+
+.OrgAvatarLink-logo {
+  flex-shrink: 0;
+  height: 36px;
+}
+
+.OrgAvatarLink-logo img {
+  display: block;
+  height: 36px;
+  width: auto;
+  border-radius: var(--radius-sm);
+}
+
+.OrgAvatarLink-title {
+  font-size: 14px;
+  line-height: var(--text-base-line-height);
+  font-weight: 500;
+  color: var(--text-color-kumo-subtle);
+}
+
+.AuthBox-App {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing);
+}
+
+.Card-title {
+  margin: 0;
+  font-size: 20px;
+  line-height: 28px;
+  font-weight: 600;
+  color: var(--text-color-kumo-default);
+}
+
+.Card-subtitle {
+  margin: 0;
+  font-size: 14px;
+  line-height: var(--text-base-line-height);
+  color: var(--text-color-kumo-default);
+}
+
+.Header-text {
+  background: var(--color-kumo-tint);
+  border: 1px solid var(--color-kumo-hairline);
+  border-radius: var(--radius-md);
+  padding: calc(var(--spacing) * 3) calc(var(--spacing) * 4);
+  font-size: 13px;
+  line-height: 18px;
+  color: var(--text-color-kumo-default);
+}
+
+.AuthBox-App > .Header-text {
+  margin-top: calc(var(--spacing) * 3);
+}
+
+.AuthBox-text {
+  font-size: 14px;
+  line-height: var(--text-base-line-height);
+  font-weight: 500;
+  color: var(--text-color-kumo-default);
+  margin: 0;
+  margin-bottom: 2px;
+}
+
+.AuthBox-body p {
+  margin: 0;
+  font-size: 14px;
+  line-height: var(--text-base-line-height);
+  color: var(--text-color-kumo-default);
+}
+
+.Result {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing);
+}
+
+.Result p {
+  margin: 0;
+  font-size: 14px;
+  line-height: var(--text-base-line-height);
+  color: var(--text-color-kumo-subtle);
+}
+
+.InfoList {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--spacing) * 5);
+}
+
+.InfoRow {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing);
+}
+
+.InfoRow h3 {
+  margin: 0;
+  font-size: 13px;
+  line-height: 18px;
+  font-weight: 600;
+  color: var(--text-color-kumo-default);
+}
+
+.InfoRow p {
+  margin: 0;
+  font-size: 14px;
+  line-height: var(--text-base-line-height);
+  color: var(--text-color-kumo-default);
+}
+
+.StandardInput {
+  appearance: none;
+  -webkit-appearance: none;
+  display: block;
+  width: 100%;
+  height: 40px;
+  padding: 0 calc(var(--spacing) * 4);
+  font: inherit;
+  font-size: 14px;
+  color: var(--text-color-kumo-default);
+  background: var(--color-kumo-control);
+  border: 1px solid var(--color-kumo-line);
+  border-radius: var(--radius-lg);
+  transition: background-color 120ms ease;
+}
+
+.StandardInput::placeholder {
+  color: var(--text-color-kumo-placeholder);
+}
+
+/* Kumo `Input` focus: a 1.5px ring at half the focus color. The 1px border
+   plus a 0.5px shadow gives the same width. The transparent outline stays
+   visible in forced-colors mode. */
+.StandardInput:focus,
+.StandardTextarea:focus {
+  --input-focus-ring: color-mix(in oklch, var(--color-kumo-focus) 50%, transparent);
+  outline: 2px solid transparent;
+  outline-offset: 2px;
+  border-color: var(--input-focus-ring);
+  box-shadow: 0 0 0 0.5px var(--input-focus-ring);
+}
+
+.StandardInput:disabled,
+.StandardTextarea:disabled {
+  color: var(--text-color-kumo-inactive);
+}
+
+.AuthFormLogin {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--spacing) * 3);
+  margin: 0;
+}
+
+.AuthFormLogin-row {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing);
+}
+
+.AuthFormLogin-row label {
+  font-size: 14px;
+  line-height: var(--text-base-line-height);
+  font-weight: 500;
+  color: var(--text-color-kumo-default);
+  margin-bottom: 2px;
+}
+
+.AuthFormLogin input[hidden] {
+  display: none;
+}
+
+.Button {
+  appearance: none;
+  -webkit-appearance: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: calc(var(--spacing) * 2);
+  height: 40px;
+  padding: 0 calc(var(--spacing) * 4);
+  font-family: inherit;
+  font-size: 14px;
+  /* Kumo buttons use a 20px line box, so the label stays on whole pixels. */
+  line-height: 20px;
+  font-weight: 500;
+  border-radius: var(--radius-lg);
+  border: 1px solid transparent;
+  box-shadow: var(--shadow-kumo-xs);
+  cursor: pointer;
+  text-decoration: none;
+  white-space: nowrap;
+  user-select: none;
+  transition:
+    background-color 120ms ease,
+    border-color 120ms ease,
+    color 120ms ease,
+    box-shadow 120ms ease;
+}
+
+/* Kumo `focus-visible:ring-2`: the 1px border plus a 1px shadow, in the ring
+   color of the variant. The transparent outline stays visible in
+   forced-colors mode. */
+.Button:focus-visible {
+  outline: 2px solid transparent;
+  outline-offset: 2px;
+  border-color: var(--button-focus-ring);
+  box-shadow:
+    0 0 0 1px var(--button-focus-ring),
+    var(--shadow-kumo-xs);
+}
+
+.Button:disabled {
+  color: var(--text-color-kumo-subtle);
+  cursor: not-allowed;
+}
+
+.Button-is-block {
+  width: 100%;
+}
+
+.Button-is-primary,
+.Button-is-destructive,
+.Button-is-interstitial-deny,
+.Button-is-interstitial-approve {
+  --button-emphasis-ring: color-mix(in oklch, var(--button-emphasis-color), black 10%);
+  --button-emphasis-highlight: color-mix(in oklch, var(--button-emphasis-color), white 30%);
+  --button-focus-ring: var(--button-emphasis-ring);
+  background: -webkit-gradient(
+    linear,
+    left top,
+    left bottom,
+    from(color-mix(in oklch, var(--button-emphasis-color), white 15%)),
+    to(var(--button-emphasis-color))
+  );
+  background: linear-gradient(
+    to bottom,
+    color-mix(in oklch, var(--button-emphasis-color), white 15%),
+    var(--button-emphasis-color)
+  );
+  color: #fff;
+  border-color: var(--button-emphasis-ring);
+  box-shadow:
+    inset 0 1px 0 0 var(--button-emphasis-highlight),
+    var(--shadow-kumo-xs);
+}
+
+.Button-is-primary:hover:not(:disabled),
+.Button-is-destructive:hover:not(:disabled),
+.Button-is-interstitial-deny:hover:not(:disabled),
+.Button-is-interstitial-approve:hover:not(:disabled) {
+  background: -webkit-gradient(
+    linear,
+    left top,
+    left bottom,
+    from(var(--button-emphasis-highlight)),
+    to(var(--button-emphasis-color))
+  );
+  background: linear-gradient(
+    to bottom,
+    var(--button-emphasis-highlight),
+    var(--button-emphasis-color)
+  );
+}
+
+.Button-is-primary:focus-visible,
+.Button-is-destructive:focus-visible,
+.Button-is-interstitial-deny:focus-visible,
+.Button-is-interstitial-approve:focus-visible {
+  box-shadow:
+    inset 0 1px 0 0 var(--button-emphasis-highlight),
+    0 0 0 1px var(--button-focus-ring),
+    var(--shadow-kumo-xs);
+}
+
+.Button-is-primary:disabled,
+.Button-is-destructive:disabled,
+.Button-is-interstitial-deny:disabled,
+.Button-is-interstitial-approve:disabled {
+  color: #fff;
+  opacity: 0.5;
+}
+
+.Button-is-primary {
+  --button-emphasis-color: var(--color-kumo-brand);
+}
+
+.Button-is-destructive {
+  --button-emphasis-color: var(--color-kumo-danger);
+}
+
+.Button-is-interstitial-deny {
+  --button-emphasis-color: var(--color-interstitial-deny);
+}
+
+.Button-is-interstitial-approve {
+  --button-emphasis-color: var(--color-interstitial-approve);
+}
+
+.Button-is-secondary,
+.Button-is-auth {
+  --button-focus-ring: var(--color-kumo-brand);
+  background: var(--color-kumo-base);
+  color: var(--text-color-kumo-default);
+}
+
+.Button-is-secondary {
+  border-color: var(--color-kumo-line);
+}
+
+.Button-is-secondary:hover:not(:disabled),
+.Button-is-auth:hover:not(:disabled) {
+  background: var(--color-kumo-tint);
+}
+
+.Button-is-secondary:disabled,
+.Button-is-auth:disabled {
+  background: color-mix(in oklch, var(--color-kumo-base) 50%, transparent);
+  color: color-mix(in oklch, var(--text-color-kumo-default) 70%, transparent);
+}
+
+.Button-is-auth {
+  border-color: var(--color-kumo-hairline);
+  justify-content: flex-start;
+  padding: 0 calc(var(--spacing) * 4);
+  gap: calc(var(--spacing) * 3);
+}
+
+.Button-is-small {
+  height: 26px;
+  padding: 0 calc(var(--spacing) * 2);
+  gap: calc(var(--spacing) * 1);
+  font-size: 12px;
+  line-height: 16px;
+  border-radius: var(--radius-md);
+}
+
+.Button-auth-service-icon {
+  flex-shrink: 0;
+  width: 20px;
+  height: 20px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.Button-auth-service-icon svg,
+.Button-auth-service-icon img {
+  width: 20px;
+  height: 20px;
+  display: block;
+}
+
+.AuthBoxRow--name {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.CardActions {
+  display: flex;
+  gap: calc(var(--spacing) * 3);
+  margin: 0;
+}
+
+.CardActions .Button {
+  flex: 1;
+}
+
+.Footer-text {
+  margin: calc(var(--spacing) * 4) calc(var(--spacing) * -8) calc(var(--spacing) * -8);
+  padding: calc(var(--spacing) * 4) calc(var(--spacing) * 8);
+  background: var(--color-kumo-elevated);
+  border-top: 1px solid var(--color-kumo-hairline);
+  font-size: 12px;
+  line-height: 18px;
+  color: var(--text-color-kumo-subtle);
+  text-align: left;
+}
+
+.Footer-text span {
+  white-space: pre-line;
+}
+
+/* Kumo `Banner`: a solid tinted fill (see the tint tokens) with no border. The text uses the text token
+   of the tone and the icon uses the solid tone color. Kumo has no success
+   banner, so success follows the same pattern with the success tokens. */
+.Message,
+.resend-confirmation {
+  align-items: flex-start;
+  gap: calc(var(--spacing) * 3);
+  padding: calc(var(--spacing) * 3) calc(var(--spacing) * 4);
+  border-radius: var(--radius-lg);
+  font-size: 14px;
+  line-height: var(--text-base-line-height);
+  text-align: left;
+}
+
+.Message {
+  display: flex;
+}
+
+.Message svg {
+  flex-shrink: 0;
+  width: 16px;
+  height: 16px;
+  margin-top: calc((var(--text-base-line-height) - 16px) / 2);
+  color: var(--message-icon-color);
+}
+
+.Message svg path {
+  fill: currentColor;
+}
+
+.Message-is-info {
+  --message-icon-color: var(--color-kumo-info);
+  background: var(--color-kumo-info-tint);
+  color: var(--text-color-kumo-info);
+}
+
+.Message-is-warning {
+  --message-icon-color: var(--color-kumo-warning);
+  background: var(--color-kumo-warning-tint);
+  color: var(--text-color-kumo-warning);
+}
+
+.Message-is-error {
+  --message-icon-color: var(--color-kumo-danger);
+  background: var(--color-kumo-danger-tint);
+  color: var(--text-color-kumo-danger);
+}
+
+.Message-is-success,
+.resend-confirmation {
+  --message-icon-color: var(--color-kumo-success);
+  background: var(--color-kumo-success-tint);
+  color: var(--text-color-kumo-success);
+}
+
+/* Kumo `Link` (inline variant) for links in running text. Links with a class
+   are buttons or have their own style. */
+.AuthBox a:not([class]),
+.AuthBox a:not([class]):visited,
+.LogoutLink,
+.LogoutLink:visited {
+  color: var(--text-color-kumo-link);
+  text-decoration: underline;
+  text-decoration-thickness: 0.0625em;
+  text-underline-offset: 0.15em;
+  text-decoration-color: color-mix(in oklch, currentColor var(--link-decoration-mix), transparent);
+  transition:
+    color 100ms ease,
+    text-decoration-color 100ms ease;
+}
+
+.AuthBox a:not([class]):hover,
+.LogoutLink:hover {
+  text-decoration-color: currentColor;
+}
+
+@media (max-width: 480px) {
+  body {
+    justify-content: flex-start;
+    padding: calc(var(--spacing) * 4);
+    padding-top: calc(var(--spacing) * 8);
+  }
+
+  .base_AccessLogo svg {
+    width: 220px;
+  }
+
+  .Content::after {
+    display: none;
+  }
+
+  .AuthBox-body {
+    padding: calc(var(--spacing) * 5);
+  }
+
+  .Footer-text {
+    margin: calc(var(--spacing) * 4) calc(var(--spacing) * -5) calc(var(--spacing) * -5);
+    padding: calc(var(--spacing) * 3) calc(var(--spacing) * 5);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+  }
+}
+
+/* Kumo dark-mode token overrides. Added after `base.css` on every page that
+   follows the system appearance, i.e. every page without org colors (see
+   `baseStylesheet` in `core/theme.ts`). */
+
+/* Light mode: show the dark-ink logo, hide the light-ink one. */
+.base_AccessLogo .logo-dark {
+  display: none;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+
+    /* Surfaces */
+    --color-kumo-canvas: oklch(10% 0 0); /* neutral-1000 */
+    --color-kumo-elevated: oklch(12% 0 0); /* neutral-975 */
+    --color-kumo-recessed: oklch(15% 0 0); /* neutral-950 */
+    --color-kumo-base: oklch(17% 0 0); /* neutral-925, card surface */
+    --color-kumo-tint: oklch(26.9% 0 0); /* neutral-800 */
+    --color-kumo-control: oklch(21% 0.006 285.885); /* neutral-900 */
+
+    /* Lines & fills */
+    --color-kumo-line: oklch(32% 0 0); /* neutral-750 */
+    --color-kumo-hairline: oklch(26.9% 0 0); /* neutral-800 */
+    --color-kumo-fill: oklch(26.9% 0 0); /* neutral-800 */
+    --color-kumo-focus: oklch(93.5% 0 0); /* neutral-150 */
+    --color-kumo-brand: color-mix(in oklch, oklch(57.72% 0.2324 260), black 10%);
+
+    /* Tones: solid fills, and banner tints composited on --color-kumo-base */
+    --color-kumo-info: oklch(68.5% 0.169 237.323); /* blue-500 */
+    --color-kumo-info-tint: oklch(21.5% 0.038 268.8);
+    --color-kumo-warning: oklch(64.5% 0.168 50);
+    --color-kumo-warning-tint: oklch(23.9% 0.037 71.4);
+    --color-kumo-danger: oklch(57.7% 0.245 27.325); /* red-600 */
+    --color-kumo-danger-tint: oklch(20% 0.044 20.7);
+    --color-kumo-success: oklch(76.5% 0.177 163.223); /* emerald-400 */
+    --color-kumo-success-tint: oklch(21.5% 0.026 158.2);
+
+    /* Text */
+    --text-color-kumo-default: oklch(97% 0 0); /* neutral-100 */
+    --text-color-kumo-subtle: oklch(70.8% 0 0); /* neutral-400 */
+    --text-color-kumo-inactive: oklch(43.9% 0 0); /* neutral-600 */
+    --text-color-kumo-placeholder: oklch(55.6% 0 0); /* neutral-500 */
+    --text-color-kumo-link: oklch(70.7% 0.165 254.624); /* blue-400 */
+    --text-color-kumo-info: oklch(70.7% 0.165 254.624); /* blue-400 */
+    --text-color-kumo-warning: oklch(75% 0.183 55.934); /* orange-400 */
+    --text-color-kumo-danger: oklch(70.4% 0.191 22.216); /* red-400 */
+    --text-color-kumo-success: oklch(90.5% 0.093 164.15); /* emerald-200 */
+
+    --link-decoration-mix: 65%;
+  }
+
+  /* Icons with fixed light-mode fills. */
+  .BiometricIcon-glyph path {
+    fill: var(--text-color-kumo-default);
+  }
+
+  /* Swap the Access logo to the light-ink variant. */
+  .base_AccessLogo .logo-light {
+    display: none;
+  }
+
+  .base_AccessLogo .logo-dark {
+    display: inline;
+  }
+}
+
+/* The illustration keeps its intrinsic 184px width, as on the legacy page,
+   whose `.svg-wrapper img` rule never matched the inlined <svg>. */
+.svg-wrapper {
+  width: 160px;
+}
+
+/* Retry form sits full-width below the message. */
+.AuthBox-body form {
+  width: 100%;
+  margin-top: calc(var(--spacing) * 2);
+}
+
+/* Debug details: recessed panel inside the card. */
+.DebugDetails {
+  width: 100%;
+  margin-top: calc(var(--spacing) * 2);
+  padding: calc(var(--spacing) * 4);
+  background: var(--color-kumo-tint);
+  border: 1px solid var(--color-kumo-hairline);
+  border-radius: var(--radius-md);
+  text-align: left;
+  font-size: 13px;
+  line-height: 18px;
+}
+
+/* Content-driven, center-weighted rows. */
+.responsive-info {
+  display: grid;
+  grid-template-columns: max-content minmax(0, max-content);
+  justify-content: center;
+  column-gap: calc(var(--spacing) * 2);
+  row-gap: calc(var(--spacing) * 2);
+}
+
+.responsive-info .info-group {
+  display: contents;
+}
+
+.responsive-info .info-label {
+  text-align: right;
+  font-weight: 500;
+  color: var(--text-color-kumo-subtle);
+}
+
+.responsive-info .info-value {
+  text-align: left;
+  color: var(--text-color-kumo-default);
+  line-break: anywhere;
+}
+
+/* Click-to-reveal control for sensitive debug values, styled as a link. */
+.RevealButton {
+  appearance: none;
+  -webkit-appearance: none;
+  padding: 0;
+  border: 0;
+  background: none;
+  font: inherit;
+  color: var(--text-color-kumo-link);
+  text-decoration: underline;
+  text-decoration-thickness: 0.0625em;
+  text-underline-offset: 0.15em;
+  text-decoration-color: color-mix(in oklch, currentColor var(--link-decoration-mix), transparent);
+  cursor: pointer;
+  transition: text-decoration-color 100ms ease;
+}
+
+.RevealButton:hover {
+  text-decoration-color: currentColor;
+}
+
+.RevealButton:focus-visible {
+  outline: 2px solid var(--color-kumo-brand);
+  outline-offset: 2px;
+  border-radius: var(--radius-sm);
+}
+
+.DebugActions {
+  display: flex;
+  justify-content: center;
+}
+
+@media (max-width: 480px) {
+  .svg-wrapper {
+    width: 128px;
+  }
+
+  /* Stack rows (label above value, left-aligned) on narrow screens. */
+  .responsive-info {
+    display: block;
+  }
+
+  .responsive-info .info-group {
+    display: block;
+  }
+
+  .responsive-info .info-group + .info-group {
+    margin-top: calc(var(--spacing) * 2);
+  }
+
+  .responsive-info .info-label,
+  .responsive-info .info-value {
+    text-align: left;
+  }
+}
+</style></head><body><div class="Content Content-is-wide"><div class="base_AccessLogo"><svg class="logo-light" width="339" height="50" viewBox="0 0 339 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M42.8 2.84717C38.3254 2.8448 33.9649 4.28789 30.3434 6.96963C26.7219 9.65138 24.0253 13.4341 22.64 17.7757L22.5 18.2247H26.4L26.49 18.0104C27.9315 14.2779 30.5628 11.1494 33.9597 9.12931C37.3566 7.1092 41.3212 6.31518 45.2143 6.87524C49.1075 7.4353 52.7025 9.3168 55.4197 12.2165C58.1368 15.1161 59.8179 18.8649 60.192 22.8587C60.566 26.8524 59.6112 30.8583 57.4815 34.2306C55.3517 37.6029 52.1711 40.1452 48.4523 41.4476C44.7336 42.7499 40.6934 42.7365 36.983 41.4095C33.2726 40.0825 30.1082 37.5193 28 34.1329C27.9 33.9798 27.81 33.8268 27.72 33.6635L27.52 33.3064H23.43L23.67 33.8064C24.0398 34.6176 24.4641 35.4018 24.94 36.1533C26.9245 39.3186 29.6824 41.9022 32.9424 43.6498C36.2024 45.3974 39.8521 46.2488 43.5325 46.1202C47.2128 45.9916 50.7969 44.8875 53.9322 42.9165C57.0674 40.9454 59.6457 38.1754 61.4133 34.879C63.181 31.5826 64.0771 27.8733 64.0135 24.1163C63.9499 20.3592 62.9288 16.6837 61.0506 13.4516C59.1725 10.2194 56.502 7.54189 53.3019 5.68252C50.1018 3.82315 46.4825 2.84598 42.8 2.84717Z" fill="black"/>
+<path d="M43.79 21.5205L36.36 13.9389L33.89 16.4593L38.21 20.8776H6L8.08 24.4389H42.6L43.79 21.5205Z" fill="black"/>
+<path d="M43.7399 37.6023L41.2699 35.0819L45.5899 30.6635H11.6999L9.62988 27.0921H49.9799L51.1699 30.0206L43.7399 37.6023Z" fill="black"/>
+<path d="M327.359 19.1577C328.659 19.9904 329.405 21.4223 329.598 23.4534H325.257C325.196 22.8949 325.039 22.4531 324.785 22.1281C324.307 21.5391 323.495 21.2446 322.347 21.2446C321.403 21.2446 320.728 21.3919 320.321 21.6864C319.925 21.9809 319.727 22.3262 319.727 22.7222C319.727 23.2198 319.941 23.5803 320.367 23.8038C320.794 24.0373 322.302 24.4385 324.891 25.0072C326.618 25.4134 327.912 26.0278 328.776 26.8503C329.629 27.6831 330.055 28.724 330.055 29.9731C330.055 31.6183 329.441 32.9638 328.212 34.0098C326.993 35.0457 325.105 35.5636 322.545 35.5636C319.935 35.5636 318.006 35.0152 316.757 33.9184C315.518 32.8115 314.898 31.405 314.898 29.6989H319.301C319.392 30.4707 319.59 31.0191 319.895 31.3441C320.433 31.9229 321.428 32.2123 322.881 32.2123C323.734 32.2123 324.409 32.0854 324.906 31.8315C325.414 31.5776 325.668 31.1968 325.668 30.689C325.668 30.2016 325.465 29.8309 325.059 29.577C324.653 29.3232 323.145 28.8865 320.535 28.267C318.656 27.7999 317.331 27.2159 316.559 26.5152C315.787 25.8247 315.401 24.8294 315.401 23.5296C315.401 21.9961 316 20.681 317.199 19.5842C318.407 18.4773 320.103 17.9238 322.286 17.9238C324.358 17.9238 326.049 18.3351 327.359 19.1577Z" fill="black"/>
+<path d="M310.929 19.1577C312.229 19.9904 312.976 21.4223 313.169 23.4534H308.827C308.766 22.8949 308.609 22.4531 308.355 22.1281C307.878 21.5391 307.065 21.2446 305.918 21.2446C304.973 21.2446 304.298 21.3919 303.892 21.6864C303.496 21.9809 303.298 22.3262 303.298 22.7222C303.298 23.2198 303.511 23.5803 303.937 23.8038C304.364 24.0373 305.872 24.4385 308.462 25.0072C310.188 25.4134 311.483 26.0278 312.346 26.8503C313.199 27.6831 313.626 28.724 313.626 29.9731C313.626 31.6183 313.011 32.9638 311.782 34.0098C310.564 35.0457 308.675 35.5636 306.116 35.5636C303.506 35.5636 301.576 35.0152 300.327 33.9184C299.088 32.8115 298.469 31.405 298.469 29.6989H302.871C302.962 30.4707 303.161 31.0191 303.465 31.3441C304.003 31.9229 304.999 32.2123 306.451 32.2123C307.304 32.2123 307.979 32.0854 308.477 31.8315C308.985 31.5776 309.238 31.1968 309.238 30.689C309.238 30.2016 309.035 29.8309 308.629 29.577C308.223 29.3232 306.715 28.8865 304.105 28.267C302.226 27.7999 300.901 27.2159 300.129 26.5152C299.357 25.8247 298.971 24.8294 298.971 23.5296C298.971 21.9961 299.571 20.681 300.769 19.5842C301.977 18.4773 303.673 17.9238 305.857 17.9238C307.928 17.9238 309.619 18.3351 310.929 19.1577Z" fill="black"/>
+<path d="M297.272 30.1252C297.161 31.1103 296.648 32.1106 295.734 33.1261C294.312 34.7408 292.322 35.5482 289.763 35.5482C287.65 35.5482 285.787 34.8678 284.172 33.507C282.557 32.1461 281.75 29.9323 281.75 26.8654C281.75 23.9914 282.476 21.7877 283.928 20.2543C285.391 18.7208 287.285 17.9541 289.61 17.9541C290.991 17.9541 292.235 18.2131 293.342 18.731C294.449 19.2489 295.363 20.0664 296.084 21.1835C296.734 22.1686 297.156 23.311 297.349 24.6109C297.46 25.3726 297.506 26.4693 297.486 27.9012H286.122C286.183 29.5667 286.706 30.7346 287.691 31.4048C288.29 31.8212 289.011 32.0294 289.854 32.0294C290.748 32.0294 291.474 31.7755 292.032 31.2677C292.337 30.9935 292.606 30.6127 292.84 30.1252H297.272ZM292.977 25.0374C292.906 23.8899 292.555 23.0216 291.926 22.4326C291.306 21.8334 290.534 21.5338 289.61 21.5338C288.605 21.5338 287.823 21.8487 287.264 22.4783C286.716 23.1079 286.371 23.961 286.229 25.0374H292.977Z" fill="black"/>
+<path d="M280.997 24.3521H276.549C276.467 23.7327 276.259 23.1741 275.924 22.6765C275.437 22.0063 274.68 21.6711 273.654 21.6711C272.192 21.6711 271.192 22.3972 270.653 23.8495C270.369 24.6213 270.227 25.6469 270.227 26.9265C270.227 28.1452 270.369 29.1251 270.653 29.8665C271.171 31.2476 272.146 31.9382 273.578 31.9382C274.594 31.9382 275.315 31.664 275.741 31.1156C276.168 30.5672 276.427 29.8563 276.518 28.983H280.951C280.849 30.3032 280.372 31.5523 279.519 32.7303C278.158 34.6293 276.142 35.5788 273.472 35.5788C270.801 35.5788 268.836 34.7867 267.576 33.2025C266.317 31.6183 265.688 29.5618 265.688 27.0331C265.688 24.1795 266.383 21.9606 267.774 20.3763C269.166 18.7921 271.085 18 273.532 18C275.614 18 277.315 18.4671 278.636 19.4014C279.966 20.3357 280.753 21.986 280.997 24.3521Z" fill="black"/>
+<path d="M264.567 24.3521H260.119C260.038 23.7327 259.829 23.1741 259.494 22.6765C259.007 22.0063 258.25 21.6711 257.225 21.6711C255.762 21.6711 254.762 22.3972 254.224 23.8495C253.939 24.6213 253.797 25.6469 253.797 26.9265C253.797 28.1452 253.939 29.1251 254.224 29.8665C254.742 31.2476 255.717 31.9382 257.148 31.9382C258.164 31.9382 258.885 31.664 259.312 31.1156C259.738 30.5672 259.997 29.8563 260.088 28.983H264.521C264.42 30.3032 263.942 31.5523 263.089 32.7303C261.729 34.6293 259.713 35.5788 257.042 35.5788C254.371 35.5788 252.406 34.7867 251.147 33.2025C249.887 31.6183 249.258 29.5618 249.258 27.0331C249.258 24.1795 249.953 21.9606 251.345 20.3763C252.736 18.7921 254.655 18 257.103 18C259.185 18 260.886 18.4671 262.206 19.4014C263.536 20.3357 264.323 21.986 264.567 24.3521Z" fill="black"/>
+<path d="M242.09 30.3842H233.818L232.264 34.9998H227.359L235.372 12.5464H240.673L248.625 34.9998H243.537L242.09 30.3842ZM240.78 26.515L237.977 17.6799L235.082 26.515H240.78Z" fill="black"/>
+<path d="M219.788 30.1252C219.676 31.1103 219.163 32.1106 218.249 33.1261C216.828 34.7408 214.837 35.5482 212.278 35.5482C210.166 35.5482 208.302 34.8678 206.688 33.507C205.073 32.1461 204.266 29.9323 204.266 26.8654C204.266 23.9914 204.992 21.7877 206.444 20.2543C207.906 18.7208 209.8 17.9541 212.126 17.9541C213.507 17.9541 214.751 18.2131 215.858 18.731C216.965 19.2489 217.879 20.0664 218.6 21.1835C219.25 22.1686 219.671 23.311 219.864 24.6109C219.976 25.3726 220.022 26.4693 220.001 27.9012H208.637C208.698 29.5667 209.221 30.7346 210.206 31.4048C210.806 31.8212 211.527 32.0294 212.37 32.0294C213.263 32.0294 213.989 31.7755 214.548 31.2677C214.853 30.9935 215.122 30.6127 215.355 30.1252H219.788ZM215.492 25.0374C215.421 23.8899 215.071 23.0216 214.441 22.4326C213.822 21.8334 213.05 21.5338 212.126 21.5338C211.12 21.5338 210.339 21.8487 209.78 22.4783C209.232 23.1079 208.886 23.961 208.744 25.0374H215.492Z" fill="black"/>
+<path d="M202.702 22.4023C200.955 22.4023 199.782 22.971 199.183 24.1084C198.848 24.7482 198.68 25.7333 198.68 27.0636V35H194.309V18.3961H198.452V21.2903C199.122 20.1834 199.706 19.4268 200.204 19.0206C201.016 18.3402 202.072 18 203.372 18C203.453 18 203.519 18.0051 203.57 18.0152C203.631 18.0152 203.758 18.0203 203.951 18.0305V22.4785C203.677 22.448 203.433 22.4277 203.22 22.4176C203.007 22.4074 202.834 22.4023 202.702 22.4023Z" fill="black"/>
+<path d="M178.549 20.1935C179.696 18.7312 181.666 18 184.459 18C186.277 18 187.892 18.3605 189.303 19.0815C190.715 19.8026 191.421 21.1634 191.421 23.164V30.7805C191.421 31.3085 191.431 31.9483 191.451 32.6998C191.481 33.2685 191.568 33.6544 191.71 33.8575C191.852 34.0606 192.065 34.2282 192.35 34.3602V35H187.628C187.495 34.6649 187.404 34.35 187.353 34.0555C187.303 33.761 187.262 33.4259 187.231 33.0502C186.632 33.7001 185.942 34.2536 185.16 34.7106C184.225 35.2488 183.169 35.5179 181.991 35.5179C180.488 35.5179 179.244 35.0914 178.259 34.2383C177.284 33.3751 176.797 32.1565 176.797 30.5824C176.797 28.5412 177.584 27.0636 179.158 26.1496C180.021 25.652 181.291 25.2966 182.966 25.0833L184.444 24.9005C185.246 24.799 185.82 24.672 186.165 24.5197C186.785 24.2557 187.094 23.8444 187.094 23.2858C187.094 22.6054 186.856 22.1383 186.378 21.8844C185.911 21.6204 185.221 21.4883 184.307 21.4883C183.281 21.4883 182.555 21.7422 182.128 22.25C181.824 22.6257 181.621 23.1335 181.519 23.7733H177.33C177.421 22.3211 177.828 21.1278 178.549 20.1935ZM181.778 31.862C182.184 32.1971 182.682 32.3647 183.271 32.3647C184.205 32.3647 185.063 32.0905 185.845 31.5421C186.637 30.9937 187.049 29.9934 187.079 28.5412V26.9265C186.805 27.0992 186.526 27.2413 186.241 27.353C185.967 27.4546 185.586 27.5511 185.099 27.6425L184.124 27.8253C183.21 27.9877 182.555 28.1858 182.159 28.4193C181.489 28.8154 181.154 29.4298 181.154 30.2625C181.154 31.0039 181.362 31.537 181.778 31.862Z" fill="black"/>
+<path d="M167.682 12.4098V15.9438C167.478 15.9336 167.28 15.9286 167.087 15.9286C166.895 15.9184 166.661 15.9133 166.387 15.9133C165.706 15.9133 165.29 16.1012 165.138 16.477C164.985 16.8527 164.919 17.4417 164.94 18.244V18.5486H167.788V21.6105H164.94V35.0002H160.613V21.6105H158.191V18.5486H160.568V17.4823C160.568 15.7153 160.959 14.4002 161.741 13.537C162.441 12.7246 163.868 12.3184 166.021 12.3184C166.285 12.3184 166.554 12.3285 166.828 12.3488C167.103 12.3691 167.387 12.3894 167.682 12.4098ZM174.689 12.5469V35.0002H170.363V12.5469H174.689Z" fill="black"/>
+<path d="M156.763 12.5771V35.0001H152.544V32.6999C151.924 33.685 151.219 34.4009 150.426 34.8477C149.634 35.2946 148.649 35.518 147.471 35.518C145.532 35.518 143.897 34.736 142.566 33.1721C141.246 31.598 140.586 29.5822 140.586 27.1246C140.586 24.2913 141.236 22.0622 142.536 20.4374C143.846 18.8125 145.593 18.0001 147.776 18.0001C148.781 18.0001 149.675 18.2235 150.457 18.6703C151.239 19.107 151.874 19.7163 152.361 20.4983V12.5771H156.763ZM145.064 26.8047C145.064 28.3382 145.369 29.5619 145.978 30.4759C146.578 31.4 147.492 31.8621 148.72 31.8621C149.949 31.8621 150.883 31.4051 151.523 30.4911C152.163 29.5771 152.483 28.394 152.483 26.9418C152.483 24.9108 151.97 23.4586 150.944 22.5852C150.315 22.0571 149.584 21.7931 148.751 21.7931C147.481 21.7931 146.547 22.2755 145.948 23.2402C145.359 24.1948 145.064 25.383 145.064 26.8047Z" fill="black"/>
+<path d="M134.164 32.654C134.124 32.7048 134.022 32.8572 133.86 33.111C133.697 33.3649 133.504 33.5883 133.281 33.7813C132.6 34.3906 131.94 34.807 131.3 35.0304C130.671 35.2538 129.929 35.3655 129.076 35.3655C126.619 35.3655 124.964 34.482 124.11 32.715C123.633 31.7401 123.395 30.3031 123.395 28.4041V18.396H127.843V28.4041C127.843 29.3485 127.954 30.0594 128.178 30.5367C128.574 31.3796 129.351 31.801 130.508 31.801C131.991 31.801 133.007 31.2018 133.555 30.0035C133.839 29.3536 133.981 28.4954 133.981 27.4291V18.396H138.384V34.9999H134.164V32.654Z" fill="black"/>
+<path d="M119.227 20.4981C120.628 22.255 121.329 24.3317 121.329 26.7284C121.329 29.1657 120.628 31.2526 119.227 32.9891C117.825 34.7155 115.698 35.5787 112.844 35.5787C109.99 35.5787 107.863 34.7155 106.462 32.9891C105.06 31.2526 104.359 29.1657 104.359 26.7284C104.359 24.3317 105.06 22.255 106.462 20.4981C107.863 18.7412 109.99 17.8628 112.844 17.8628C115.698 17.8628 117.825 18.7412 119.227 20.4981ZM112.829 21.5339C111.559 21.5339 110.579 21.9858 109.889 22.8897C109.209 23.7833 108.868 25.0629 108.868 26.7284C108.868 28.3938 109.209 29.6785 109.889 30.5823C110.579 31.4861 111.559 31.938 112.829 31.938C114.098 31.938 115.073 31.4861 115.754 30.5823C116.434 29.6785 116.774 28.3938 116.774 26.7284C116.774 25.0629 116.434 23.7833 115.754 22.8897C115.073 21.9858 114.098 21.5339 112.829 21.5339Z" fill="black"/>
+<path d="M97.7266 12.5464H102.068V34.9998H97.7266V12.5464Z" fill="black"/>
+<path d="M92.2195 33.3244C90.5439 34.8578 88.4011 35.6246 85.7912 35.6246C82.5618 35.6246 80.023 34.5887 78.1747 32.5171C76.3265 30.4352 75.4023 27.5816 75.4023 23.9561C75.4023 20.0362 76.4534 17.015 78.5556 14.8925C80.3835 13.0443 82.7091 12.1201 85.5323 12.1201C89.31 12.1201 92.0723 13.3591 93.819 15.837C94.7837 17.2282 95.3017 18.6246 95.3728 20.026H90.681C90.3763 18.9496 89.9854 18.1371 89.5081 17.5887C88.655 16.6138 87.3907 16.1264 85.7151 16.1264C84.009 16.1264 82.6634 16.8169 81.6783 18.1981C80.6933 19.569 80.2007 21.5138 80.2007 24.0323C80.2007 26.5508 80.7186 28.4397 81.7545 29.699C82.8005 30.9481 84.1258 31.5726 85.7303 31.5726C87.3755 31.5726 88.6296 31.0344 89.4928 29.9579C89.9701 29.3791 90.3662 28.5108 90.681 27.3531H95.3271C94.9208 29.8005 93.885 31.7909 92.2195 33.3244Z" fill="black"/>
+</svg>
+<svg class="logo-dark" width="339" height="50" viewBox="0 0 339 50" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M42.8 2.84717C38.3254 2.8448 33.9649 4.28789 30.3434 6.96963C26.7219 9.65138 24.0253 13.4341 22.64 17.7757L22.5 18.2247H26.4L26.49 18.0104C27.9315 14.2779 30.5628 11.1494 33.9597 9.12931C37.3566 7.1092 41.3212 6.31518 45.2143 6.87524C49.1075 7.4353 52.7025 9.3168 55.4197 12.2165C58.1368 15.1161 59.8179 18.8649 60.192 22.8587C60.566 26.8524 59.6112 30.8583 57.4815 34.2306C55.3517 37.6029 52.1711 40.1452 48.4523 41.4476C44.7336 42.7499 40.6934 42.7365 36.983 41.4095C33.2726 40.0825 30.1082 37.5193 28 34.1329C27.9 33.9798 27.81 33.8268 27.72 33.6635L27.52 33.3064H23.43L23.67 33.8064C24.0398 34.6176 24.4641 35.4018 24.94 36.1533C26.9245 39.3186 29.6824 41.9022 32.9424 43.6498C36.2024 45.3974 39.8521 46.2488 43.5325 46.1202C47.2128 45.9916 50.7969 44.8875 53.9322 42.9165C57.0674 40.9454 59.6457 38.1754 61.4133 34.879C63.181 31.5826 64.0771 27.8733 64.0135 24.1163C63.9499 20.3592 62.9288 16.6837 61.0506 13.4516C59.1725 10.2194 56.502 7.54189 53.3019 5.68252C50.1018 3.82315 46.4825 2.84598 42.8 2.84717Z" fill="white"/>
+<path d="M43.79 21.5205L36.36 13.9389L33.89 16.4593L38.21 20.8776H6L8.08 24.4389H42.6L43.79 21.5205Z" fill="white"/>
+<path d="M43.7399 37.6023L41.2699 35.0819L45.5899 30.6635H11.6999L9.62988 27.0921H49.9799L51.1699 30.0206L43.7399 37.6023Z" fill="white"/>
+<path d="M327.359 19.1577C328.659 19.9904 329.405 21.4223 329.598 23.4534H325.257C325.196 22.8949 325.039 22.4531 324.785 22.1281C324.307 21.5391 323.495 21.2446 322.347 21.2446C321.403 21.2446 320.728 21.3919 320.321 21.6864C319.925 21.9809 319.727 22.3262 319.727 22.7222C319.727 23.2198 319.941 23.5803 320.367 23.8038C320.794 24.0373 322.302 24.4385 324.891 25.0072C326.618 25.4134 327.912 26.0278 328.776 26.8503C329.629 27.6831 330.055 28.724 330.055 29.9731C330.055 31.6183 329.441 32.9638 328.212 34.0098C326.993 35.0457 325.105 35.5636 322.545 35.5636C319.935 35.5636 318.006 35.0152 316.757 33.9184C315.518 32.8115 314.898 31.405 314.898 29.6989H319.301C319.392 30.4707 319.59 31.0191 319.895 31.3441C320.433 31.9229 321.428 32.2123 322.881 32.2123C323.734 32.2123 324.409 32.0854 324.906 31.8315C325.414 31.5776 325.668 31.1968 325.668 30.689C325.668 30.2016 325.465 29.8309 325.059 29.577C324.653 29.3232 323.145 28.8865 320.535 28.267C318.656 27.7999 317.331 27.2159 316.559 26.5152C315.787 25.8247 315.401 24.8294 315.401 23.5296C315.401 21.9961 316 20.681 317.199 19.5842C318.407 18.4773 320.103 17.9238 322.286 17.9238C324.358 17.9238 326.049 18.3351 327.359 19.1577Z" fill="white"/>
+<path d="M310.929 19.1577C312.229 19.9904 312.976 21.4223 313.169 23.4534H308.827C308.766 22.8949 308.609 22.4531 308.355 22.1281C307.878 21.5391 307.065 21.2446 305.918 21.2446C304.973 21.2446 304.298 21.3919 303.892 21.6864C303.496 21.9809 303.298 22.3262 303.298 22.7222C303.298 23.2198 303.511 23.5803 303.937 23.8038C304.364 24.0373 305.872 24.4385 308.462 25.0072C310.188 25.4134 311.483 26.0278 312.346 26.8503C313.199 27.6831 313.626 28.724 313.626 29.9731C313.626 31.6183 313.011 32.9638 311.782 34.0098C310.564 35.0457 308.675 35.5636 306.116 35.5636C303.506 35.5636 301.576 35.0152 300.327 33.9184C299.088 32.8115 298.469 31.405 298.469 29.6989H302.871C302.962 30.4707 303.161 31.0191 303.465 31.3441C304.003 31.9229 304.999 32.2123 306.451 32.2123C307.304 32.2123 307.979 32.0854 308.477 31.8315C308.985 31.5776 309.238 31.1968 309.238 30.689C309.238 30.2016 309.035 29.8309 308.629 29.577C308.223 29.3232 306.715 28.8865 304.105 28.267C302.226 27.7999 300.901 27.2159 300.129 26.5152C299.357 25.8247 298.971 24.8294 298.971 23.5296C298.971 21.9961 299.571 20.681 300.769 19.5842C301.977 18.4773 303.673 17.9238 305.857 17.9238C307.928 17.9238 309.619 18.3351 310.929 19.1577Z" fill="white"/>
+<path d="M297.272 30.1252C297.161 31.1103 296.648 32.1106 295.734 33.1261C294.312 34.7408 292.322 35.5482 289.763 35.5482C287.65 35.5482 285.787 34.8678 284.172 33.507C282.557 32.1461 281.75 29.9323 281.75 26.8654C281.75 23.9914 282.476 21.7877 283.928 20.2543C285.391 18.7208 287.285 17.9541 289.61 17.9541C290.991 17.9541 292.235 18.2131 293.342 18.731C294.449 19.2489 295.363 20.0664 296.084 21.1835C296.734 22.1686 297.156 23.311 297.349 24.6109C297.46 25.3726 297.506 26.4693 297.486 27.9012H286.122C286.183 29.5667 286.706 30.7346 287.691 31.4048C288.29 31.8212 289.011 32.0294 289.854 32.0294C290.748 32.0294 291.474 31.7755 292.032 31.2677C292.337 30.9935 292.606 30.6127 292.84 30.1252H297.272ZM292.977 25.0374C292.906 23.8899 292.555 23.0216 291.926 22.4326C291.306 21.8334 290.534 21.5338 289.61 21.5338C288.605 21.5338 287.823 21.8487 287.264 22.4783C286.716 23.1079 286.371 23.961 286.229 25.0374H292.977Z" fill="white"/>
+<path d="M280.997 24.3521H276.549C276.467 23.7327 276.259 23.1741 275.924 22.6765C275.437 22.0063 274.68 21.6711 273.654 21.6711C272.192 21.6711 271.192 22.3972 270.653 23.8495C270.369 24.6213 270.227 25.6469 270.227 26.9265C270.227 28.1452 270.369 29.1251 270.653 29.8665C271.171 31.2476 272.146 31.9382 273.578 31.9382C274.594 31.9382 275.315 31.664 275.741 31.1156C276.168 30.5672 276.427 29.8563 276.518 28.983H280.951C280.849 30.3032 280.372 31.5523 279.519 32.7303C278.158 34.6293 276.142 35.5788 273.472 35.5788C270.801 35.5788 268.836 34.7867 267.576 33.2025C266.317 31.6183 265.688 29.5618 265.688 27.0331C265.688 24.1795 266.383 21.9606 267.774 20.3763C269.166 18.7921 271.085 18 273.532 18C275.614 18 277.315 18.4671 278.636 19.4014C279.966 20.3357 280.753 21.986 280.997 24.3521Z" fill="white"/>
+<path d="M264.567 24.3521H260.119C260.038 23.7327 259.829 23.1741 259.494 22.6765C259.007 22.0063 258.25 21.6711 257.225 21.6711C255.762 21.6711 254.762 22.3972 254.224 23.8495C253.939 24.6213 253.797 25.6469 253.797 26.9265C253.797 28.1452 253.939 29.1251 254.224 29.8665C254.742 31.2476 255.717 31.9382 257.148 31.9382C258.164 31.9382 258.885 31.664 259.312 31.1156C259.738 30.5672 259.997 29.8563 260.088 28.983H264.521C264.42 30.3032 263.942 31.5523 263.089 32.7303C261.729 34.6293 259.713 35.5788 257.042 35.5788C254.371 35.5788 252.406 34.7867 251.147 33.2025C249.887 31.6183 249.258 29.5618 249.258 27.0331C249.258 24.1795 249.953 21.9606 251.345 20.3763C252.736 18.7921 254.655 18 257.103 18C259.185 18 260.886 18.4671 262.206 19.4014C263.536 20.3357 264.323 21.986 264.567 24.3521Z" fill="white"/>
+<path d="M242.09 30.3842H233.818L232.264 34.9998H227.359L235.372 12.5464H240.673L248.625 34.9998H243.537L242.09 30.3842ZM240.78 26.515L237.977 17.6799L235.082 26.515H240.78Z" fill="white"/>
+<path d="M219.788 30.1252C219.676 31.1103 219.163 32.1106 218.249 33.1261C216.828 34.7408 214.837 35.5482 212.278 35.5482C210.166 35.5482 208.302 34.8678 206.688 33.507C205.073 32.1461 204.266 29.9323 204.266 26.8654C204.266 23.9914 204.992 21.7877 206.444 20.2543C207.906 18.7208 209.8 17.9541 212.126 17.9541C213.507 17.9541 214.751 18.2131 215.858 18.731C216.965 19.2489 217.879 20.0664 218.6 21.1835C219.25 22.1686 219.671 23.311 219.864 24.6109C219.976 25.3726 220.022 26.4693 220.001 27.9012H208.637C208.698 29.5667 209.221 30.7346 210.206 31.4048C210.806 31.8212 211.527 32.0294 212.37 32.0294C213.263 32.0294 213.989 31.7755 214.548 31.2677C214.853 30.9935 215.122 30.6127 215.355 30.1252H219.788ZM215.492 25.0374C215.421 23.8899 215.071 23.0216 214.441 22.4326C213.822 21.8334 213.05 21.5338 212.126 21.5338C211.12 21.5338 210.339 21.8487 209.78 22.4783C209.232 23.1079 208.886 23.961 208.744 25.0374H215.492Z" fill="white"/>
+<path d="M202.702 22.4023C200.955 22.4023 199.782 22.971 199.183 24.1084C198.848 24.7482 198.68 25.7333 198.68 27.0636V35H194.309V18.3961H198.452V21.2903C199.122 20.1834 199.706 19.4268 200.204 19.0206C201.016 18.3402 202.072 18 203.372 18C203.453 18 203.519 18.0051 203.57 18.0152C203.631 18.0152 203.758 18.0203 203.951 18.0305V22.4785C203.677 22.448 203.433 22.4277 203.22 22.4176C203.007 22.4074 202.834 22.4023 202.702 22.4023Z" fill="white"/>
+<path d="M178.549 20.1935C179.696 18.7312 181.666 18 184.459 18C186.277 18 187.892 18.3605 189.303 19.0815C190.715 19.8026 191.421 21.1634 191.421 23.164V30.7805C191.421 31.3085 191.431 31.9483 191.451 32.6998C191.481 33.2685 191.568 33.6544 191.71 33.8575C191.852 34.0606 192.065 34.2282 192.35 34.3602V35H187.628C187.495 34.6649 187.404 34.35 187.353 34.0555C187.303 33.761 187.262 33.4259 187.231 33.0502C186.632 33.7001 185.942 34.2536 185.16 34.7106C184.225 35.2488 183.169 35.5179 181.991 35.5179C180.488 35.5179 179.244 35.0914 178.259 34.2383C177.284 33.3751 176.797 32.1565 176.797 30.5824C176.797 28.5412 177.584 27.0636 179.158 26.1496C180.021 25.652 181.291 25.2966 182.966 25.0833L184.444 24.9005C185.246 24.799 185.82 24.672 186.165 24.5197C186.785 24.2557 187.094 23.8444 187.094 23.2858C187.094 22.6054 186.856 22.1383 186.378 21.8844C185.911 21.6204 185.221 21.4883 184.307 21.4883C183.281 21.4883 182.555 21.7422 182.128 22.25C181.824 22.6257 181.621 23.1335 181.519 23.7733H177.33C177.421 22.3211 177.828 21.1278 178.549 20.1935ZM181.778 31.862C182.184 32.1971 182.682 32.3647 183.271 32.3647C184.205 32.3647 185.063 32.0905 185.845 31.5421C186.637 30.9937 187.049 29.9934 187.079 28.5412V26.9265C186.805 27.0992 186.526 27.2413 186.241 27.353C185.967 27.4546 185.586 27.5511 185.099 27.6425L184.124 27.8253C183.21 27.9877 182.555 28.1858 182.159 28.4193C181.489 28.8154 181.154 29.4298 181.154 30.2625C181.154 31.0039 181.362 31.537 181.778 31.862Z" fill="white"/>
+<path d="M167.682 12.4098V15.9438C167.478 15.9336 167.28 15.9286 167.087 15.9286C166.895 15.9184 166.661 15.9133 166.387 15.9133C165.706 15.9133 165.29 16.1012 165.138 16.477C164.985 16.8527 164.919 17.4417 164.94 18.244V18.5486H167.788V21.6105H164.94V35.0002H160.613V21.6105H158.191V18.5486H160.568V17.4823C160.568 15.7153 160.959 14.4002 161.741 13.537C162.441 12.7246 163.868 12.3184 166.021 12.3184C166.285 12.3184 166.554 12.3285 166.828 12.3488C167.103 12.3691 167.387 12.3894 167.682 12.4098ZM174.689 12.5469V35.0002H170.363V12.5469H174.689Z" fill="white"/>
+<path d="M156.763 12.5771V35.0001H152.544V32.6999C151.924 33.685 151.219 34.4009 150.426 34.8477C149.634 35.2946 148.649 35.518 147.471 35.518C145.532 35.518 143.897 34.736 142.566 33.1721C141.246 31.598 140.586 29.5822 140.586 27.1246C140.586 24.2913 141.236 22.0622 142.536 20.4374C143.846 18.8125 145.593 18.0001 147.776 18.0001C148.781 18.0001 149.675 18.2235 150.457 18.6703C151.239 19.107 151.874 19.7163 152.361 20.4983V12.5771H156.763ZM145.064 26.8047C145.064 28.3382 145.369 29.5619 145.978 30.4759C146.578 31.4 147.492 31.8621 148.72 31.8621C149.949 31.8621 150.883 31.4051 151.523 30.4911C152.163 29.5771 152.483 28.394 152.483 26.9418C152.483 24.9108 151.97 23.4586 150.944 22.5852C150.315 22.0571 149.584 21.7931 148.751 21.7931C147.481 21.7931 146.547 22.2755 145.948 23.2402C145.359 24.1948 145.064 25.383 145.064 26.8047Z" fill="white"/>
+<path d="M134.164 32.654C134.124 32.7048 134.022 32.8572 133.86 33.111C133.697 33.3649 133.504 33.5883 133.281 33.7813C132.6 34.3906 131.94 34.807 131.3 35.0304C130.671 35.2538 129.929 35.3655 129.076 35.3655C126.619 35.3655 124.964 34.482 124.11 32.715C123.633 31.7401 123.395 30.3031 123.395 28.4041V18.396H127.843V28.4041C127.843 29.3485 127.954 30.0594 128.178 30.5367C128.574 31.3796 129.351 31.801 130.508 31.801C131.991 31.801 133.007 31.2018 133.555 30.0035C133.839 29.3536 133.981 28.4954 133.981 27.4291V18.396H138.384V34.9999H134.164V32.654Z" fill="white"/>
+<path d="M119.227 20.4981C120.628 22.255 121.329 24.3317 121.329 26.7284C121.329 29.1657 120.628 31.2526 119.227 32.9891C117.825 34.7155 115.698 35.5787 112.844 35.5787C109.99 35.5787 107.863 34.7155 106.462 32.9891C105.06 31.2526 104.359 29.1657 104.359 26.7284C104.359 24.3317 105.06 22.255 106.462 20.4981C107.863 18.7412 109.99 17.8628 112.844 17.8628C115.698 17.8628 117.825 18.7412 119.227 20.4981ZM112.829 21.5339C111.559 21.5339 110.579 21.9858 109.889 22.8897C109.209 23.7833 108.868 25.0629 108.868 26.7284C108.868 28.3938 109.209 29.6785 109.889 30.5823C110.579 31.4861 111.559 31.938 112.829 31.938C114.098 31.938 115.073 31.4861 115.754 30.5823C116.434 29.6785 116.774 28.3938 116.774 26.7284C116.774 25.0629 116.434 23.7833 115.754 22.8897C115.073 21.9858 114.098 21.5339 112.829 21.5339Z" fill="white"/>
+<path d="M97.7266 12.5464H102.068V34.9998H97.7266V12.5464Z" fill="white"/>
+<path d="M92.2195 33.3244C90.5439 34.8578 88.4011 35.6246 85.7912 35.6246C82.5618 35.6246 80.023 34.5887 78.1747 32.5171C76.3265 30.4352 75.4023 27.5816 75.4023 23.9561C75.4023 20.0362 76.4534 17.015 78.5556 14.8925C80.3835 13.0443 82.7091 12.1201 85.5323 12.1201C89.31 12.1201 92.0723 13.3591 93.819 15.837C94.7837 17.2282 95.3017 18.6246 95.3728 20.026H90.681C90.3763 18.9496 89.9854 18.1371 89.5081 17.5887C88.655 16.6138 87.3907 16.1264 85.7151 16.1264C84.009 16.1264 82.6634 16.8169 81.6783 18.1981C80.6933 19.569 80.2007 21.5138 80.2007 24.0323C80.2007 26.5508 80.7186 28.4397 81.7545 29.699C82.8005 30.9481 84.1258 31.5726 85.7303 31.5726C87.3755 31.5726 88.6296 31.0344 89.4928 29.9579C89.9701 29.3791 90.3662 28.5108 90.681 27.3531H95.3271C94.9208 29.8005 93.885 31.7909 92.2195 33.3244Z" fill="white"/>
+</svg>
+</div><div class="AuthBox"><div class="AuthBox-body AuthBox-body-is-centered"><div class="svg-wrapper"><svg width="184" height="120" viewBox="0 0 184 120" fill="none"
+  xmlns="http://www.w3.org/2000/svg"
+  xmlns:xlink="http://www.w3.org/1999/xlink">
+  <path opacity="0.1" d="M157.063 112.901C156.917 113.007 156.783 113.11 156.641 113.21C156.114 113.581 155.563 113.917 154.991 114.214C151.994 115.789 148.3 116.559 144.702 117.082C136.632 118.256 128.394 118.484 120.19 118.707C98.0235 119.314 75.8033 119.92 53.6908 118.521C44.9542 117.969 36.0253 117.046 28.1085 114.214C26.9737 113.809 25.8612 113.362 24.7711 112.874C22.5651 111.885 20.4464 110.681 18.6845 109.244C17.0289 107.896 15.6864 106.348 14.8841 104.587C13.211 100.921 14.0963 96.804 16.0067 93.2108C16.8002 91.7572 17.695 90.3609 18.6845 89.0323C20.1596 87.0092 21.786 85.0441 23.2698 83.0224C28.5497 75.8361 31.9948 66.7442 27.1212 59.3734C25.7204 57.2558 23.6964 55.3968 22.5549 53.1863C21.0988 50.3585 21.2109 47.2185 21.6739 44.1685C21.7341 43.7812 21.7977 43.3978 21.8647 43.0182C22.6553 38.4955 24.1435 33.6228 28.7317 30.7994C33.4975 27.8656 40.2655 28.0137 46.1802 29.0566C55.3784 30.6948 63.8632 34.105 72.4382 37.184C81.0132 40.2631 89.9843 43.0763 99.4082 43.3784C107.73 43.6456 117.436 41.6457 122.959 36.4477C128.324 31.3992 138.407 31.0144 145.675 34.0643C150.663 36.1572 154.385 39.9276 155.955 44.1685C156.273 45.0199 156.501 45.9018 156.638 46.8002C156.763 47.6212 156.804 48.4529 156.76 49.2823C156.738 49.6919 156.696 50.0971 156.638 50.4979C155.423 58.8665 146.682 65.4676 141.369 72.9429C138.773 76.5942 136.939 80.9804 138.725 84.9177C141.448 90.9175 150.917 93.051 156.635 97.5156C157.711 98.3282 158.658 99.2976 159.445 100.391C162.219 104.365 161.195 109.732 157.063 112.901Z" fill="#276D9B"></path>
+  <path d="M54.917 26.9479C54.917 23.6342 57.6033 20.9479 60.917 20.9479H112.948L124.554 33.1202V82.6586L118.468 79.2617L112.382 82.6586L106.437 79.2617L101.059 82.6586L95.397 79.2617L90.5847 82.6586L84.9231 79.2617L79.2616 82.6586L73.8831 79.2617L68.5047 82.6586L62.8431 79.2617L54.917 82.6586V26.9479Z" fill="white"></path>
+  <mask id="access-resolver-no-location-svg" mask-type="alpha" maskUnits="userSpaceOnUse" x="53" y="20" width="72" height="63">
+    <path d="M123.054 33.801V80.3315L119.093 78.1485L118.369 77.7495L117.645 78.1485L112.192 81.1534L106.879 78.1558L106.104 77.7183L105.349 78.1894L100.656 81.1155L95.6874 78.1717L94.857 77.6797L94.0652 78.2316L89.9665 81.0883L85.0433 78.1717L84.2787 77.7187L83.5142 78.1717L78.5451 81.1155L73.8529 78.1894L73.0592 77.6944L72.2655 78.1894L67.5733 81.1155L62.6043 78.1717L61.9526 77.7856L61.2551 78.0808L55.2847 80.6073V26.8889C55.2847 24.4209 57.2725 22.4135 59.7403 22.3891L110.652 21.8876L123.054 33.801Z" fill="white" stroke="#4E5255" stroke-width="3"></path>
+  </mask>
+  <g mask="url(#access-resolver-no-location-svg)">
+    <rect x="53.1475" y="16.2297" width="71.359" height="71.359" fill="url(#pattern0)" fill-opacity="0.25">
+    </rect>
+  </g>
+  <path fill-rule="evenodd" clip-rule="evenodd" d="M118.369 79.7654L124.554 83.2247V32.7772L112.759 20.3816H59.0127C56.1254 20.3816 53.7847 22.7223 53.7847 25.6097V83.2247L61.8397 79.7654L67.5933 83.2247L73.0592 79.7654L78.5251 83.2247L84.2787 79.7654L90.0323 83.2247L94.9229 79.7654L100.676 83.2247L106.142 79.7654L112.184 83.2247L118.369 79.7654ZM112.199 80.2211L118.369 76.7703L121.94 78.7676V33.8222L111.638 22.9956H59.0127C57.5691 22.9956 56.3987 24.166 56.3987 25.6097V79.2572L62.0388 76.835L67.5581 80.1534L73.0592 76.6719L78.5603 80.1534L84.2787 76.7153L89.9164 80.1048L94.8069 76.6456L100.641 80.1534L106.075 76.7145L112.199 80.2211Z" fill="#4E5255"></path>
+  <path fill-rule="evenodd" clip-rule="evenodd" d="M111.525 33.9692L111.525 21.5138L114.139 21.5138L114.139 33.9692L111.525 33.9692Z" fill="#4E5255">
+  </path>
+  <path fill-rule="evenodd" clip-rule="evenodd" d="M111.525 33.4031H122.848V36.0171H111.525V33.4031Z" fill="#4E5255"></path>
+  <path d="M33.2687 17.5472C33.507 16.9064 34.2196 16.5801 34.8604 16.8185L48.1308 21.7538C48.7716 21.9922 49.0979 22.7048 48.8596 23.3456C48.6213 23.9863 47.9086 24.3126 47.2678 24.0743L33.9974 19.1389C33.3567 18.9006 33.0304 18.1879 33.2687 17.5472Z" fill="#4E5255"></path>
+  <path d="M41.057 7.67704C41.536 7.18925 42.3197 7.18213 42.8075 7.66112L52.9097 17.5812C53.3975 18.0602 53.4046 18.8439 52.9256 19.3317C52.4466 19.8195 51.6629 19.8266 51.1751 19.3477L41.0729 9.42756C40.5851 8.94857 40.578 8.16483 41.057 7.67704Z" fill="#4E5255"></path>
+  <path d="M50.403 0.444967C51.0409 0.199219 51.7573 0.517163 52.0031 1.15512L57.0926 14.3672C57.3383 15.0052 57.0204 15.7215 56.3824 15.9673C55.7445 16.213 55.0281 15.8951 54.7823 15.2571L49.6928 2.04505C49.4471 1.4071 49.765 0.690715 50.403 0.444967Z" fill="#4E5255"></path>
+  <path d="M0 110.4C0 109.775 0.506951 109.268 1.13231 109.268H26.6092C27.2346 109.268 27.7415 109.775 27.7415 110.4C27.7415 111.025 27.2346 111.532 26.6092 111.532H1.13231C0.506951 111.532 0 111.025 0 110.4Z" fill="#4E5255"></path>
+  <path d="M20.9478 104.738C20.9478 104.113 21.4547 103.606 22.0801 103.606H48.6893C49.3146 103.606 49.8216 104.113 49.8216 104.738C49.8216 105.364 49.3146 105.871 48.6893 105.871H22.0801C21.4547 105.871 20.9478 105.364 20.9478 104.738Z" fill="#4E5255"></path>
+  <path d="M31.7046 110.4C31.7046 109.775 32.2115 109.268 32.8369 109.268H123.422C124.047 109.268 124.554 109.775 124.554 110.4C124.554 111.025 124.047 111.532 123.422 111.532H32.8369C32.2115 111.532 31.7046 111.025 31.7046 110.4Z" fill="#4E5255"></path>
+  <path d="M139.84 110.4C139.84 109.775 140.347 109.268 140.972 109.268H182.868C183.493 109.268 184 109.775 184 110.4C184 111.025 183.493 111.532 182.868 111.532H140.972C140.347 111.532 139.84 111.025 139.84 110.4Z" fill="#4E5255"></path>
+  <path d="M133.612 104.738C133.612 104.113 134.119 103.606 134.745 103.606H167.015C167.641 103.606 168.148 104.113 168.148 104.738C168.148 105.364 167.641 105.871 167.015 105.871H134.745C134.119 105.871 133.612 105.364 133.612 104.738Z" fill="#4E5255"></path>
+  <path d="M129.083 110.4C129.083 109.775 129.59 109.268 130.215 109.268H134.745C135.37 109.268 135.877 109.775 135.877 110.4C135.877 111.025 135.37 111.532 134.745 111.532H130.215C129.59 111.532 129.083 111.025 129.083 110.4Z" fill="#4E5255"></path>
+  <path d="M123.988 105.249C123.988 108.563 121.302 111.249 117.988 111.249L72.7509 111.249L60.3509 111.249C57.0372 111.249 54.3509 108.563 54.3509 105.249L54.3509 99.9262L54.3509 86.6216L61.4278 83.2246L67.3724 86.6216L72.7509 83.2246L78.4124 86.6216L83.2247 83.2246L88.8862 86.6216L94.5478 83.2246L99.9262 86.6216L105.305 83.2246L110.966 86.6216L116.628 83.2246L123.988 86.6216L123.988 105.249Z" fill="white"></path>
+  <mask id="mask1" mask-type="alpha" maskUnits="userSpaceOnUse" x="54" y="83" width="70" height="29">
+    <path d="M66.6282 87.9239L67.411 88.3713L68.1734 87.8898L72.771 84.986L77.6406 87.9078L78.4788 88.4107L79.2774 87.847L83.2912 85.0138L88.1145 87.9078L88.8862 88.3709L89.658 87.9078L94.5276 84.986L99.1253 87.8898L99.9262 88.3957L100.727 87.8898L105.325 84.986L110.195 87.9078L110.966 88.3709L111.738 87.9078L116.719 84.919L122.488 87.5813L122.488 105.249C122.488 107.735 120.473 109.749 117.988 109.749L72.7509 109.749L60.3509 109.749C57.8656 109.749 55.8509 107.735 55.8509 105.249L55.8509 99.9262L55.8509 87.5654L61.3671 84.9176L66.6282 87.9239Z" fill="white" stroke="#4E5255" stroke-width="3"></path>
+  </mask>
+  <g mask="url(#mask1)">
+    <rect x="53.7144" y="61.5221" width="71.359" height="71.359" fill="url(#pattern1)" fill-opacity="0.25">
+    </rect>
+  </g>
+  <path d="M66.6282 87.9239L67.411 88.3713L68.1734 87.8898L72.771 84.986L77.6406 87.9078L78.4788 88.4107L79.2774 87.847L83.2912 85.0138L88.1145 87.9078L88.8862 88.3709L89.658 87.9078L94.5276 84.986L99.1253 87.8898L99.9262 88.3957L100.727 87.8898L105.325 84.986L110.195 87.9078L110.966 88.3709L111.738 87.9078L116.719 84.919L122.488 87.5813L122.488 105.249C122.488 107.735 120.473 109.749 117.988 109.749L72.7509 109.749L60.3509 109.749C57.8656 109.749 55.8509 107.735 55.8509 105.249L55.8509 99.9262L55.8509 87.5654L61.3671 84.9176L66.6282 87.9239Z" stroke="#4E5255" stroke-width="3"></path>
+  <path d="M103.228 43.5754C103.228 45.2951 101.834 46.6892 100.114 46.6892C98.3941 46.6892 97 45.2951 97 43.5754C97 41.8557 98.3941 40.4615 100.114 40.4615C101.834 40.4615 103.228 41.8557 103.228 43.5754Z" fill="#4E5255"></path>
+  <path fill-rule="evenodd" clip-rule="evenodd" d="M88.3243 60.1651C85.6458 60.751 83.339 62.8177 82.0484 64.6245C81.5668 65.2987 80.63 65.4548 79.9559 64.9733C79.2818 64.4918 79.1256 63.555 79.6072 62.8808C81.1473 60.7246 84.0208 58.0356 87.6832 57.2344C91.5314 56.3926 95.8287 57.7193 99.8411 62.826C100.353 63.4774 100.24 64.4203 99.5883 64.9322C98.9369 65.444 97.9939 65.3308 97.4821 64.6794C94.0213 60.2747 90.817 59.6198 88.3243 60.1651Z" fill="#4E5255"></path>
+  <path d="M75.8999 39.6343C76.2618 39.284 76.8045 39.2576 77.1121 39.5753L83.4816 46.1561C83.7891 46.4739 83.745 47.0154 83.3831 47.3657C83.0212 47.716 82.4785 47.7424 82.1709 47.4247L75.8014 40.8439C75.4939 40.5261 75.538 39.9846 75.8999 39.6343Z" fill="#4E5255"></path>
+  <path d="M75.6449 47.3043C75.2887 46.9481 75.2535 46.4059 75.5662 46.0932L82.0422 39.6172C82.3549 39.3045 82.8971 39.3398 83.2532 39.6959C83.6094 40.0521 83.6446 40.5943 83.3319 40.907L76.8559 47.383C76.5432 47.6957 76.001 47.6604 75.6449 47.3043Z" fill="#4E5255"></path>
+</svg></div><div class="Result"><h1 class="Card-title">No Access cookie found. Please login first.</h1></div></div></div></div></body></html>

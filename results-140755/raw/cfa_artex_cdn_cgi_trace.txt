@@ -1,0 +1,17 @@
+fl=354f618
+h=artex.cloudflareaccess.com
+ip=20.49.61.51
+ts=1798521448.000
+visit_scheme=https
+uag=Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/125.0.0.0 Safari/537.36
+colo=IAD
+sliver=none
+http=http/1.1
+loc=US
+tls=TLSv1.3
+sni=plaintext
+warp=off
+gateway=off
+rbi=off
+bext=off
+kex=X25519MLKEM768
