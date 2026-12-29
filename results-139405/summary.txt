@@ -1,0 +1,90 @@
+intent=139405 pythlazer=0xACeA761c27A909d4D3895128EBe6370FDE2dF481
+blockscout_records=74
+CONTRACT polygon | eth_call owner() | http=400 | {"message":"Unknown module","result":null,"status":"0"}
+CONTRACT polygon | eth_call getTrustedSigners() | http=400 | {"message":"Unknown module","result":null,"status":"0"}
+CONTRACT polygon | eth_call getTrustedSignerExpiry(0xb8d5...) | http=400 | {"message":"Unknown module","result":null,"status":"0"}
+CONTRACT polygon | eth_call isValidSigner(0xb8d5...) | http=400 | {"message":"Unknown module","result":null,"status":"0"}
+CONTRACT polygon | eth_getCode PythLazer 0xACeA761c27A909d4D3895128EBe6370FDE2dF481 | http=400 | {"message":"Unknown module","result":null,"status":"0"}
+CONTRACT ethereum | eth_call owner() | http=400 | {"message":"Unknown module","result":null,"status":"0"}
+CONTRACT ethereum | eth_call getTrustedSigners() | http=400 | {"message":"Unknown module","result":null,"status":"0"}
+CONTRACT ethereum | eth_call getTrustedSignerExpiry(0xb8d5...) | http=400 | {"message":"Unknown module","result":null,"status":"0"}
+CONTRACT ethereum | eth_call isValidSigner(0xb8d5...) | http=400 | {"message":"Unknown module","result":null,"status":"0"}
+CONTRACT ethereum | eth_getCode PythLazer 0xACeA761c27A909d4D3895128EBe6370FDE2dF481 | http=400 | {"message":"Unknown module","result":null,"status":"0"}
+polygon | balance oracle-signer(DEV_SEED) 0xd6fcfbcfcbec85f137aa505f283d9a0e80c8b135 | http=200 | 0
+polygon | txlist oracle-signer(DEV_SEED) 0xd6fcfbcfcbec85f137aa505f283d9a0e80c8b135 | http=200 | count=0
+polygon | nonce oracle-signer(DEV_SEED) 0xd6fcfbcfcbec85f137aa505f283d9a0e80c8b135 | http=400 | None
+polygon | balance revoker-signer(DEV_SEED) 0xf0d8d5a7df628b065eaaa5a9680b9847d5925d72 | http=200 | 0
+polygon | txlist revoker-signer(DEV_SEED) 0xf0d8d5a7df628b065eaaa5a9680b9847d5925d72 | http=429 | count=None
+polygon | nonce revoker-signer(DEV_SEED) 0xf0d8d5a7df628b065eaaa5a9680b9847d5925d72 | http=429 | None
+polygon | balance admin-signer(DEV_SEED) 0xb50c45bf47829cf0ee5cce2f3a62ce3ddbcd3d6c | http=429 | None
+polygon | txlist admin-signer(DEV_SEED) 0xb50c45bf47829cf0ee5cce2f3a62ce3ddbcd3d6c | http=429 | count=None
+polygon | nonce admin-signer(DEV_SEED) 0xb50c45bf47829cf0ee5cce2f3a62ce3ddbcd3d6c | http=429 | None
+polygon | balance zk-notary-signer(DEV_SEED) 0xc3785068861f7188a5ae74877223e8df8fa4b37a | http=429 | None
+polygon | txlist zk-notary-signer(DEV_SEED) 0xc3785068861f7188a5ae74877223e8df8fa4b37a | http=429 | count=None
+polygon | nonce zk-notary-signer(DEV_SEED) 0xc3785068861f7188a5ae74877223e8df8fa4b37a | http=429 | None
+polygon | balance signer-7530 0x7530bd7Cb142C50d5cC742EdF02263f368e89E2f | http=429 | None
+polygon | txlist signer-7530 0x7530bd7Cb142C50d5cC742EdF02263f368e89E2f | http=429 | count=None
+polygon | nonce signer-7530 0x7530bd7Cb142C50d5cC742EdF02263f368e89E2f | http=429 | None
+polygon | balance signer-218c 0x218cd6e4e6e1f2fe1e90a08bb2691b2ca14f10c0 | http=429 | None
+polygon | txlist signer-218c 0x218cd6e4e6e1f2fe1e90a08bb2691b2ca14f10c0 | http=429 | count=None
+polygon | nonce signer-218c 0x218cd6e4e6e1f2fe1e90a08bb2691b2ca14f10c0 | http=429 | None
+polygon | balance signer-26fb 0x26fb61a864c758ae9fba027a96010480658385b9 | http=429 | None
+polygon | txlist signer-26fb 0x26fb61a864c758ae9fba027a96010480658385b9 | http=429 | count=None
+polygon | nonce signer-26fb 0x26fb61a864c758ae9fba027a96010480658385b9 | http=429 | None
+polygon | balance signer-b8d5 0xb8d50f0bae75bf6e03c104903d7c3afc4a6596da | http=429 | None
+polygon | txlist signer-b8d5 0xb8d50f0bae75bf6e03c104903d7c3afc4a6596da | http=429 | count=None
+polygon | nonce signer-b8d5 0xb8d50f0bae75bf6e03c104903d7c3afc4a6596da | http=429 | None
+ethereum | balance oracle-signer(DEV_SEED) 0xd6fcfbcfcbec85f137aa505f283d9a0e80c8b135 | http=200 | 0
+ethereum | txlist oracle-signer(DEV_SEED) 0xd6fcfbcfcbec85f137aa505f283d9a0e80c8b135 | http=200 | count=0
+ethereum | nonce oracle-signer(DEV_SEED) 0xd6fcfbcfcbec85f137aa505f283d9a0e80c8b135 | http=400 | None
+ethereum | balance revoker-signer(DEV_SEED) 0xf0d8d5a7df628b065eaaa5a9680b9847d5925d72 | http=200 | 0
+ethereum | txlist revoker-signer(DEV_SEED) 0xf0d8d5a7df628b065eaaa5a9680b9847d5925d72 | http=429 | count=None
+ethereum | nonce revoker-signer(DEV_SEED) 0xf0d8d5a7df628b065eaaa5a9680b9847d5925d72 | http=429 | None
+ethereum | balance admin-signer(DEV_SEED) 0xb50c45bf47829cf0ee5cce2f3a62ce3ddbcd3d6c | http=429 | None
+ethereum | txlist admin-signer(DEV_SEED) 0xb50c45bf47829cf0ee5cce2f3a62ce3ddbcd3d6c | http=429 | count=None
+ethereum | nonce admin-signer(DEV_SEED) 0xb50c45bf47829cf0ee5cce2f3a62ce3ddbcd3d6c | http=429 | None
+ethereum | balance zk-notary-signer(DEV_SEED) 0xc3785068861f7188a5ae74877223e8df8fa4b37a | http=429 | None
+ethereum | txlist zk-notary-signer(DEV_SEED) 0xc3785068861f7188a5ae74877223e8df8fa4b37a | http=429 | count=None
+ethereum | nonce zk-notary-signer(DEV_SEED) 0xc3785068861f7188a5ae74877223e8df8fa4b37a | http=429 | None
+ethereum | balance signer-7530 0x7530bd7Cb142C50d5cC742EdF02263f368e89E2f | http=429 | None
+ethereum | txlist signer-7530 0x7530bd7Cb142C50d5cC742EdF02263f368e89E2f | http=429 | count=None
+ethereum | nonce signer-7530 0x7530bd7Cb142C50d5cC742EdF02263f368e89E2f | http=429 | None
+ethereum | balance signer-218c 0x218cd6e4e6e1f2fe1e90a08bb2691b2ca14f10c0 | http=429 | None
+ethereum | txlist signer-218c 0x218cd6e4e6e1f2fe1e90a08bb2691b2ca14f10c0 | http=429 | count=None
+ethereum | nonce signer-218c 0x218cd6e4e6e1f2fe1e90a08bb2691b2ca14f10c0 | http=429 | None
+ethereum | balance signer-26fb 0x26fb61a864c758ae9fba027a96010480658385b9 | http=429 | None
+ethereum | txlist signer-26fb 0x26fb61a864c758ae9fba027a96010480658385b9 | http=429 | count=None
+ethereum | nonce signer-26fb 0x26fb61a864c758ae9fba027a96010480658385b9 | http=429 | None
+ethereum | balance signer-b8d5 0xb8d50f0bae75bf6e03c104903d7c3afc4a6596da | http=429 | None
+ethereum | txlist signer-b8d5 0xb8d50f0bae75bf6e03c104903d7c3afc4a6596da | http=429 | count=None
+ethereum | nonce signer-b8d5 0xb8d50f0bae75bf6e03c104903d7c3afc4a6596da | http=429 | None
+RPC | eth_chainId | "0x1"
+RPC | eth_call owner() | "0x000000000000000000000000ccd7e24e71ba746cbc758c39cbab11f4e0dfc46f"
+RPC | eth_call getTrustedSigners() | "0x0000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000000100000000000000000000000026fb61a864c758ae9fba027a96010480658385b9000000000000000000000000000000000000000000000000000000007bd1f562"
+RPC | eth_call getTrustedSignerExpiry(0xb8d5...) | "0x0000000000000000000000000000000000000000000000000000000000000000"
+RPC | eth_call isValidSigner(0xb8d5...) | "0x0000000000000000000000000000000000000000000000000000000000000000"
+RPC | eth_getCode PythLazer | "0x6080604052600a600c565b005b60186014601a565b605e565b565b600060597f360894a13ba1a3210667c828492db98dca3e2076cc3735a920a3ca505d382bbc5473ffffffffffffffffffffffffffffffffffffffff1690565b905090565b3660008037600080366000845af43d6000803e808015607c573d6000f35b3d6000fdfea2646970667358221220874b4b05d9930740e
+RPC | eth_getBalance oracle-signer(DEV_SEED) 0xd6fcfbcfcbec85f137aa505f283d9a0e80c8b135 | "0x0"
+RPC | eth_getTransactionCount oracle-signer(DEV_SEED) 0xd6fcfbcfcbec85f137aa505f283d9a0e80c8b135 | "0x0"
+RPC | eth_getCode oracle-signer(DEV_SEED) 0xd6fcfbcfcbec85f137aa505f283d9a0e80c8b135 | "0x"
+RPC | eth_getBalance revoker-signer(DEV_SEED) 0xf0d8d5a7df628b065eaaa5a9680b9847d5925d72 | "0x0"
+RPC | eth_getTransactionCount revoker-signer(DEV_SEED) 0xf0d8d5a7df628b065eaaa5a9680b9847d5925d72 | "0x0"
+RPC | eth_getCode revoker-signer(DEV_SEED) 0xf0d8d5a7df628b065eaaa5a9680b9847d5925d72 | "0x"
+RPC | eth_getBalance admin-signer(DEV_SEED) 0xb50c45bf47829cf0ee5cce2f3a62ce3ddbcd3d6c | "0x0"
+RPC | eth_getTransactionCount admin-signer(DEV_SEED) 0xb50c45bf47829cf0ee5cce2f3a62ce3ddbcd3d6c | "0x0"
+RPC | eth_getCode admin-signer(DEV_SEED) 0xb50c45bf47829cf0ee5cce2f3a62ce3ddbcd3d6c | "0x"
+RPC | eth_getBalance zk-notary-signer(DEV_SEED) 0xc3785068861f7188a5ae74877223e8df8fa4b37a | "0x0"
+RPC | eth_getTransactionCount zk-notary-signer(DEV_SEED) 0xc3785068861f7188a5ae74877223e8df8fa4b37a | "0x0"
+RPC | eth_getCode zk-notary-signer(DEV_SEED) 0xc3785068861f7188a5ae74877223e8df8fa4b37a | "0x"
+RPC | eth_getBalance signer-7530 0x7530bd7Cb142C50d5cC742EdF02263f368e89E2f | "0x0"
+RPC | eth_getTransactionCount signer-7530 0x7530bd7Cb142C50d5cC742EdF02263f368e89E2f | "0x0"
+RPC | eth_getCode signer-7530 0x7530bd7Cb142C50d5cC742EdF02263f368e89E2f | "0x"
+RPC | eth_getBalance signer-218c 0x218cd6e4e6e1f2fe1e90a08bb2691b2ca14f10c0 | "0x0"
+RPC | eth_getTransactionCount signer-218c 0x218cd6e4e6e1f2fe1e90a08bb2691b2ca14f10c0 | "0x0"
+RPC | eth_getCode signer-218c 0x218cd6e4e6e1f2fe1e90a08bb2691b2ca14f10c0 | "0x"
+RPC | eth_getBalance signer-26fb 0x26fb61a864c758ae9fba027a96010480658385b9 | "0x0"
+RPC | eth_getTransactionCount signer-26fb 0x26fb61a864c758ae9fba027a96010480658385b9 | "0x0"
+RPC | eth_getCode signer-26fb 0x26fb61a864c758ae9fba027a96010480658385b9 | "0x"
+RPC | eth_getBalance signer-b8d5 0xb8d50f0bae75bf6e03c104903d7c3afc4a6596da | "0x0"
+RPC | eth_getTransactionCount signer-b8d5 0xb8d50f0bae75bf6e03c104903d7c3afc4a6596da | "0x0"
+RPC | eth_getCode signer-b8d5 0xb8d50f0bae75bf6e03c104903d7c3afc4a6596da | "0x"
