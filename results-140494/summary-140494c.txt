@@ -1,0 +1,12 @@
+SIM redeemDelegations_delegator_A -> result= err={"code": 3, "message": "execution reverted", "data": "0x9f03a026"}
+SIM redeemDelegations_delegator_B -> result= err={"code": 3, "message": "execution reverted", "data": "0xf645eedf"}
+SIM redeemDelegations_empty_selfauth -> result= err={"code": 3, "message": "execution reverted", "data": "0x"}
+SIM redeemDelegations_empty_from_A -> result=0x err=null
+SIM redeemDelegations_delegator_A_from_A -> result= err={"code": 3, "message": "execution reverted", "data": "0xb5863604"}
+SIM redeemDelegations_delegator_B_from_A -> result= err={"code": 3, "message": "execution reverted", "data": "0xb5863604"}
+SIM redeemDelegations_delegator_A_delegate_A_from_A -> result= err={"code": 3, "message": "execution reverted", "data": "0x9f03a026"}
+BALANCE_SEARCH hi=26733485 bal_hi=3123000000 lo-1 bal_lo=0
+FIRST_NONZERO_BLOCK 23220340
+LOGS_IN [{"address": "0xdac17f958d2ee523a2206206994597c13d831ec7", "topics": ["0xddf252ad1be2c89b69c2b068fc378daa952ba7f163c4a11628f55a4df523b3ef", "0x000000000000000000000000b6ecb531a4f500c1714e92c9bac831dfe0a14a5b", "0x00000000000000000000000063c0c19a282a1b52b07dd5a65b58948a07dae32b"], "data": "0x0000000000000000000000000000000000000000000000000000000003b20b80", "blockNumber": "0x1625074", "transactionHash": "0xcd5d08046e920c20e133e183ebbc61030092f47f7a5279efad377d98d33c994a", "transactionIndex": "0x25", "blockHash": "0x1ec4e84f8e09a3e33ec3b8e3c1532bdff45bb5bfdb6b5a4fe6f18525842755d6", "logIndex": "0xf", "removed": false, "blockTimestamp": "0x68acbf4b"}]
+LOGS_OUT null
+INCOMING_TXS [{"tx": "0xcd5d08046e920c20e133e183ebbc61030092f47f7a5279efad377d98d33c994a", "from": "0xb6ecb531a4f500c1714e92c9bac831dfe0a14a5b", "to": "0xdac17f958d2ee523a2206206994597c13d831ec7", "input_prefix": "0xa9059cbb00000000000000000000000063c0c19a282a1b52b07dd5a65b58948a07dae32b", "err": null}]
