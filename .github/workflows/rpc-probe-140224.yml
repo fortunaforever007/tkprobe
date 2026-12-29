@@ -1,0 +1,25 @@
+name: rpc-probe-140224
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: run rpc probe 140224
+        run: python3 scripts/rpc_probe_140224.py
+      - name: commit results
+        if: always()
+        run: |
+          git config user.email "actions@users.noreply.github.com"
+          git config user.name "github-actions"
+          git add -A results-140224 || true
+          if git diff --cached --quiet; then echo "no results to commit"; else git commit -m "rpc-probe-140224 results $(date -u +%FT%TZ)"; fi
+          for i in 1 2 3 4 5 6; do
+            git pull --rebase --autostash origin main || true
+            if git push origin HEAD:main; then break; fi
+            sleep 5
+          done
