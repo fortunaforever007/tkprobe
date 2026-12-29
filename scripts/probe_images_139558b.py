@@ -625,7 +625,7 @@ def main():
             for fut in done_set:
                 if fut.cancelled():
                     continue
-                b = futs[fut]
+                b = futs[fut][0]
                 try:
                     res = fut.result()
                 except Exception as e:
