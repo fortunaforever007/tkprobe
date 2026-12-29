@@ -1,0 +1,30 @@
+name: graphql-probe-140755b
+on:
+  push:
+    paths:
+      - '.github/workflows/graphql-probe-140755b.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: install deps
+        run: python3 -m pip install --quiet requests
+      - name: run graphql probe 140755b
+        run: python3 scripts/graphql_probe_140755b.py
+      - name: commit results
+        if: always()
+        run: |
+          git config user.email "actions@users.noreply.github.com"
+          git config user.name "github-actions"
+          git add -A results-140755b || true
+          git commit -m "graphql-probe-140755b results $(date -u +%FT%TZ)" || true
+          for i in 1 2 3 4 5 6 7 8; do
+            git pull --rebase --autostash origin main || true
+            if git push origin HEAD:main; then break; fi
+            sleep 5
+          done
