@@ -23,7 +23,9 @@ jobs:
           SCAN_WORKERS: "4"
           TIME_BUDGET_S: "1700"
           MAX_DERIVE: "500000"
-        run: python3 scripts/probe_images_139558b.py
+        run: |
+          set -o pipefail
+          python3 scripts/probe_images_139558b.py 2>&1 | tee results-139558b/probe_run.log
       - name: commit results
         if: always()
         run: |
