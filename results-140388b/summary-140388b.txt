@@ -1,0 +1,31 @@
+BLOCK base https://mainnet.base.org http=200 block=0x49164d3 raw={"jsonrpc":"2.0","id":1,"result":"0x49164d3"}
+CHAINID base https://mainnet.base.org expected=8453 got=8453
+SUMMARY base host=https://mainnet.base.org block=0x49164d3 nonzero_bal=0 nonzero_nonce=5 has_code=5 nulls=0
+  NONZERO-NONCE base 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266 0x348861 nonce=3442785
+  NONZERO-NONCE base 0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc 0x4e63 nonce=20067
+  NONZERO-NONCE base 0x90f79bf6eb2c4f870365e785982e1f101e93b906 0x4e7e nonce=20094
+  NONZERO-NONCE base 0xfc46da4cbabdca9f903863de571e03a39d9079ad 0x2 nonce=2
+  NONZERO-NONCE base 0x5a6472782a098230e04a891a78beee1b7d48e90c 0x2c nonce=44
+  HAS-CODE base 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266 code_len=48 code=0xef01008a67b5020ee254ef48e3b6a04927f39baf7e408a
+  HAS-CODE base 0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc code_len=48 code=0xef01008a67b5020ee254ef48e3b6a04927f39baf7e408a
+  HAS-CODE base 0x90f79bf6eb2c4f870365e785982e1f101e93b906 code_len=48 code=0xef01008a67b5020ee254ef48e3b6a04927f39baf7e408a
+  HAS-CODE base 0xfc46da4cbabdca9f903863de571e03a39d9079ad code_len=48 code=0xef010051ce34d1751cc8aa6c649fb63ed0295a59db70b0
+  HAS-CODE base 0x5a6472782a098230e04a891a78beee1b7d48e90c code_len=48 code=0xef01008e3ab732b7d7d072f4e3c610b5bb9a16da74933d
+BLOCK scroll https://rpc.scroll.io http=200 block=0x239d9db raw={"id":54,"jsonrpc":"2.0","result":"0x239d9db"}
+CHAINID scroll https://rpc.scroll.io expected=534352 got=534352
+SUMMARY scroll host=https://rpc.scroll.io block=0x239d9db nonzero_bal=0 nonzero_nonce=3 has_code=2 nulls=0
+  NONZERO-NONCE scroll 0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266 0x61 nonce=97
+  NONZERO-NONCE scroll 0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc 0x9 nonce=9
+  NONZERO-NONCE scroll 0x90f79bf6eb2c4f870365e785982e1f101e93b906 0x6 nonce=6
+  HAS-CODE scroll 0x3c44cdddb6a900fa2b585dd299e03d12fa4293bc code_len=48 code=0xef01003b630c6a48fa4c45a9345eab7314f5b510e21e35
+  HAS-CODE scroll 0x90f79bf6eb2c4f870365e785982e1f101e93b906 code_len=48 code=0xef01003b630c6a48fa4c45a9345eab7314f5b510e21e35
+BLOCK blast https://rpc.blast.io http=None block=None raw=
+BLOCK blast https://blast.blockpi.network/v1/rpc/public http=None block=None raw=
+BLOCK blast https://blast-mainnet.public.blastapi.io http=None block=None raw=
+BLOCK blast https://blast.api.onfinality.io/public http=None block=None raw=
+BLOCK blast https://blast.llamarpc.com http=None block=None raw=
+BLOCK blast https://1rpc.io/blast http=400 block=None raw=unknown network
+BLOCK blast https://blast.drpc.org http=400 block=None raw={"id":113,"jsonrpc":"2.0","error":{"message":"chain is not available on free plan, please upgrade to paid plan","code":3
+BLOCK blast https://blast-rpc.publicnode.com http=403 block=None raw=unsupported platform
+
+CHAIN-UNAVAILABLE blast
