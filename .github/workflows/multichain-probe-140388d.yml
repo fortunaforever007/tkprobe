@@ -1,0 +1,25 @@
+name: multichain-probe-140388d
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - name: run blast discovery probe 140388d
+        run: python3 scripts/deep_probe_140388d.py
+      - name: commit results
+        if: always()
+        run: |
+          git config user.email "actions@users.noreply.github.com"
+          git config user.name "github-actions"
+          git add -A results-140388d || true
+          if git diff --cached --quiet; then echo "no results to commit"; else git commit -m "multichain-probe-140388d results $(date -u +%FT%TZ)"; fi
+          for i in 1 2 3 4 5 6 7 8 9 10; do
+            git pull --rebase --autostash origin main || true
+            if git push origin HEAD:main; then break; fi
+            sleep 5
+          done
