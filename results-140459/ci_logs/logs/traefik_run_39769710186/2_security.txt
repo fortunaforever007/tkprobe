@@ -1,0 +1,451 @@
+﻿2026-10-22T11:19:33.5779183Z Current runner version: '2.338.0'
+2026-10-22T11:19:33.5804565Z ##[group]Runner Image Provisioner
+2026-10-22T11:19:33.5805725Z Hosted Compute Agent
+2026-10-22T11:19:33.5806409Z Version: 20261015.610
+2026-10-22T11:19:33.5807121Z Commit: 267fdb4e8bbec4ab5ea31367f3a00d5c480c7656
+2026-10-22T11:19:33.5807925Z Build Date: 2026-10-14T17:06:54Z
+2026-10-22T11:19:33.5808691Z Worker ID: {f4634c7e-1112-4e2a-95dc-8508c685ba99}
+2026-10-22T11:19:33.5809520Z Region: westcentralus
+2026-10-22T11:19:33.5810186Z Cloud: Azure
+2026-10-22T11:19:33.5811013Z ##[endgroup]
+2026-10-22T11:19:33.5812433Z ##[group]Operating System
+2026-10-22T11:19:33.5813098Z Ubuntu
+2026-10-22T11:19:33.5813740Z 24.04.5
+2026-10-22T11:19:33.5814341Z LTS
+2026-10-22T11:19:33.5814881Z ##[endgroup]
+2026-10-22T11:19:33.5815541Z ##[group]Runner Image
+2026-10-22T11:19:33.5816239Z Image: ubuntu-24.04
+2026-10-22T11:19:33.5816885Z Version: 20261018.339.1
+2026-10-22T11:19:33.5818264Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261018.339/images/ubuntu/Ubuntu2404-Readme.md
+2026-10-22T11:19:33.5819869Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261018.339
+2026-10-22T11:19:33.5821102Z ##[endgroup]
+2026-10-22T11:19:33.5822385Z ##[group]GITHUB_TOKEN Permissions
+2026-10-22T11:19:33.5824659Z Contents: read
+2026-10-22T11:19:33.5825373Z Metadata: read
+2026-10-22T11:19:33.5825985Z Packages: read
+2026-10-22T11:19:33.5826565Z ##[endgroup]
+2026-10-22T11:19:33.5828755Z Secret source: Actions
+2026-10-22T11:19:33.5829738Z Cache mode: write
+2026-10-22T11:19:33.5830567Z Prepare workflow directory
+2026-10-22T11:19:33.6264376Z Prepare all required actions
+2026-10-22T11:19:33.6311315Z Getting action download info
+2026-10-22T11:19:33.8999132Z Download action repository 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+2026-10-22T11:19:33.9789420Z Download action repository 'actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e' (SHA:b7ad1dad31e06c5925ef5d2fc7ad053ef454303e)
+2026-10-22T11:19:34.7013563Z Complete job name: security
+2026-10-22T11:19:34.7787818Z ##[group]Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+2026-10-22T11:19:34.7789045Z with:
+2026-10-22T11:19:34.7789520Z   fetch-depth: 0
+2026-10-22T11:19:34.7790003Z   filter: tree:0
+2026-10-22T11:19:34.7790500Z   repository: artex-io/traefik
+2026-10-22T11:19:34.7794794Z   token: ***
+2026-10-22T11:19:34.7795280Z   ssh-strict: true
+2026-10-22T11:19:34.7795775Z   ssh-user: git
+2026-10-22T11:19:34.7796279Z   persist-credentials: true
+2026-10-22T11:19:34.7796819Z   clean: true
+2026-10-22T11:19:34.7797304Z   sparse-checkout-cone-mode: true
+2026-10-22T11:19:34.7797876Z   fetch-tags: false
+2026-10-22T11:19:34.7798387Z   show-progress: true
+2026-10-22T11:19:34.7798877Z   lfs: false
+2026-10-22T11:19:34.7799349Z   submodules: false
+2026-10-22T11:19:34.7799838Z   set-safe-directory: true
+2026-10-22T11:19:34.7800401Z   allow-unsafe-pr-checkout: false
+2026-10-22T11:19:34.7801660Z env:
+2026-10-22T11:19:34.7802128Z   GO_VERSION: 1.27
+2026-10-22T11:19:34.7802664Z   CGO_ENABLED: 0
+2026-10-22T11:19:34.7803184Z ##[endgroup]
+2026-10-22T11:19:34.8830273Z Syncing repository: artex-io/traefik
+2026-10-22T11:19:34.8832488Z ##[group]Getting Git version info
+2026-10-22T11:19:34.8833434Z Working directory is '/home/runner/work/traefik/traefik'
+2026-10-22T11:19:34.8834704Z [command]/usr/bin/git version
+2026-10-22T11:19:34.8864007Z git version 2.55.0
+2026-10-22T11:19:34.8883670Z ##[endgroup]
+2026-10-22T11:19:34.8895237Z Temporarily overriding HOME='/home/runner/work/_temp/e060b092-036e-4d71-87ee-cbc0df793280' before making global git config changes
+2026-10-22T11:19:34.8897887Z Adding repository directory to the temporary git global config as a safe directory
+2026-10-22T11:19:34.8901884Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/traefik/traefik
+2026-10-22T11:19:34.8945217Z Deleting the contents of '/home/runner/work/traefik/traefik'
+2026-10-22T11:19:34.8948597Z ##[group]Determining repository object format
+2026-10-22T11:19:34.8951037Z ##[endgroup]
+2026-10-22T11:19:34.8952473Z ##[group]Initializing the repository
+2026-10-22T11:19:34.8955776Z [command]/usr/bin/git init /home/runner/work/traefik/traefik
+2026-10-22T11:19:34.9027258Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-10-22T11:19:34.9030404Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-10-22T11:19:34.9032457Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-10-22T11:19:34.9033909Z hint: call:
+2026-10-22T11:19:34.9034704Z hint:
+2026-10-22T11:19:34.9035695Z hint: 	git config --global init.defaultBranch <name>
+2026-10-22T11:19:34.9036861Z hint:
+2026-10-22T11:19:34.9037932Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-10-22T11:19:34.9039821Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-10-22T11:19:34.9041524Z hint:
+2026-10-22T11:19:34.9042318Z hint: 	git branch -m <name>
+2026-10-22T11:19:34.9043275Z hint:
+2026-10-22T11:19:34.9044424Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-10-22T11:19:34.9046188Z Initialized empty Git repository in /home/runner/work/traefik/traefik/.git/
+2026-10-22T11:19:34.9049338Z [command]/usr/bin/git remote add origin https://github.com/artex-io/traefik
+2026-10-22T11:19:34.9086777Z ##[endgroup]
+2026-10-22T11:19:34.9088208Z ##[group]Disabling automatic garbage collection
+2026-10-22T11:19:34.9090484Z [command]/usr/bin/git config --local gc.auto 0
+2026-10-22T11:19:34.9126838Z ##[endgroup]
+2026-10-22T11:19:34.9128873Z ##[group]Setting up auth
+2026-10-22T11:19:34.9129993Z Removing SSH command configuration
+2026-10-22T11:19:34.9132913Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-10-22T11:19:34.9169184Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-10-22T11:19:34.9475816Z Removing HTTP extra header
+2026-10-22T11:19:34.9482781Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-10-22T11:19:34.9517928Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-10-22T11:19:34.9755579Z Removing includeIf entries pointing to credentials config files
+2026-10-22T11:19:34.9761282Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-10-22T11:19:34.9804510Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-10-22T11:19:35.0053322Z [command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-89fb08b5-93fb-4f20-a3b2-6452d30c5862.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-10-22T11:19:35.0094509Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/traefik/traefik/.git.path /home/runner/work/_temp/git-credentials-89fb08b5-93fb-4f20-a3b2-6452d30c5862.config
+2026-10-22T11:19:35.0130076Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/traefik/traefik/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-89fb08b5-93fb-4f20-a3b2-6452d30c5862.config
+2026-10-22T11:19:35.0167125Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-89fb08b5-93fb-4f20-a3b2-6452d30c5862.config
+2026-10-22T11:19:35.0202312Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-89fb08b5-93fb-4f20-a3b2-6452d30c5862.config
+2026-10-22T11:19:35.0234746Z ##[endgroup]
+2026-10-22T11:19:35.0236097Z ##[group]Fetching the repository
+2026-10-22T11:19:35.0248477Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --filter=tree:0 origin +refs/heads/*:refs/remotes/origin/* +refs/tags/*:refs/tags/*
+2026-10-22T11:19:35.8411123Z From https://github.com/artex-io/traefik
+2026-10-22T11:19:35.8413350Z  * [new branch]      dependabot/go_modules/go_modules-6b971a9d7e -> origin/dependabot/go_modules/go_modules-6b971a9d7e
+2026-10-22T11:19:35.8417008Z  * [new branch]      dependabot/npm_and_yarn/webui/npm_and_yarn-ec947913ff -> origin/dependabot/npm_and_yarn/webui/npm_and_yarn-ec947913ff
+2026-10-22T11:19:35.8420198Z  * [new branch]      dependabot/pip/docs/pip-d9bbda99d0 -> origin/dependabot/pip/docs/pip-d9bbda99d0
+2026-10-22T11:19:35.8422743Z  * [new branch]      master            -> origin/master
+2026-10-22T11:19:35.8424214Z  * [new branch]      master-artex      -> origin/master-artex
+2026-10-22T11:19:35.8425883Z  * [new branch]      master-artex-v3.7 -> origin/master-artex-v3.7
+2026-10-22T11:19:35.8427726Z  * [new branch]      master-artex-v3.8 -> origin/master-artex-v3.8
+2026-10-22T11:19:35.8429615Z  * [new branch]      test-3-6-7        -> origin/test-3-6-7
+2026-10-22T11:19:35.8431339Z  * [new tag]         v0.0.0-artex      -> v0.0.0-artex
+2026-10-22T11:19:35.8432725Z  * [new tag]         v0.0.1-artex      -> v0.0.1-artex
+2026-10-22T11:19:35.8434072Z  * [new tag]         v0.0.2-artex      -> v0.0.2-artex
+2026-10-22T11:19:35.8435447Z  * [new tag]         v0.0.3-artex      -> v0.0.3-artex
+2026-10-22T11:19:35.8436874Z  * [new tag]         v0.0.4-artex      -> v0.0.4-artex
+2026-10-22T11:19:35.8438363Z  * [new tag]         v3.6.7-artex      -> v3.6.7-artex
+2026-10-22T11:19:35.8440070Z  * [new tag]         v3.6.7.1-artex    -> v3.6.7.1-artex
+2026-10-22T11:19:35.8442206Z  * [new tag]         v3.7.12-artex     -> v3.7.12-artex
+2026-10-22T11:19:35.8443897Z  * [new tag]         v3.7.16-artex     -> v3.7.16-artex
+2026-10-22T11:19:35.8447633Z [command]/usr/bin/git branch --list --remote origin/master
+2026-10-22T11:19:35.8454699Z   origin/master
+2026-10-22T11:19:35.8463498Z [command]/usr/bin/git rev-parse refs/remotes/origin/master
+2026-10-22T11:19:35.8489543Z 84e90b746faf1c2965f08b73671224a47b2d4a35
+2026-10-22T11:19:35.8494915Z ##[endgroup]
+2026-10-22T11:19:35.8497237Z ##[group]Determining the checkout info
+2026-10-22T11:19:35.8500226Z ##[endgroup]
+2026-10-22T11:19:35.8502012Z [command]/usr/bin/git sparse-checkout disable
+2026-10-22T11:19:35.8549412Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-10-22T11:19:35.8582804Z ##[group]Checking out the ref
+2026-10-22T11:19:35.8585340Z [command]/usr/bin/git checkout --progress --force -B master refs/remotes/origin/master
+2026-10-22T11:19:37.7849707Z Updating files:   0% (1/2349)
+2026-10-22T11:19:37.7903574Z Updating files:   1% (24/2349)
+2026-10-22T11:19:37.8341577Z Updating files:   2% (47/2349)
+2026-10-22T11:19:37.8387873Z Updating files:   3% (71/2349)
+2026-10-22T11:19:37.8406065Z Updating files:   4% (94/2349)
+2026-10-22T11:19:37.8430717Z Updating files:   5% (118/2349)
+2026-10-22T11:19:37.8458367Z Updating files:   6% (141/2349)
+2026-10-22T11:19:37.8480279Z Updating files:   7% (165/2349)
+2026-10-22T11:19:37.8499176Z Updating files:   8% (188/2349)
+2026-10-22T11:19:37.8514830Z Updating files:   9% (212/2349)
+2026-10-22T11:19:37.8541336Z Updating files:  10% (235/2349)
+2026-10-22T11:19:37.8557585Z Updating files:  11% (259/2349)
+2026-10-22T11:19:37.8581477Z Updating files:  12% (282/2349)
+2026-10-22T11:19:37.8593562Z Updating files:  13% (306/2349)
+2026-10-22T11:19:37.8604866Z Updating files:  14% (329/2349)
+2026-10-22T11:19:37.8657607Z Updating files:  15% (353/2349)
+2026-10-22T11:19:37.8666559Z Updating files:  16% (376/2349)
+2026-10-22T11:19:37.8674472Z Updating files:  17% (400/2349)
+2026-10-22T11:19:37.8726387Z Updating files:  18% (423/2349)
+2026-10-22T11:19:37.8736888Z Updating files:  19% (447/2349)
+2026-10-22T11:19:37.8751765Z Updating files:  20% (470/2349)
+2026-10-22T11:19:37.8760217Z Updating files:  21% (494/2349)
+2026-10-22T11:19:37.8769002Z Updating files:  22% (517/2349)
+2026-10-22T11:19:37.8779967Z Updating files:  23% (541/2349)
+2026-10-22T11:19:37.8796271Z Updating files:  24% (564/2349)
+2026-10-22T11:19:37.8805962Z Updating files:  25% (588/2349)
+2026-10-22T11:19:37.8814112Z Updating files:  26% (611/2349)
+2026-10-22T11:19:37.8827899Z Updating files:  27% (635/2349)
+2026-10-22T11:19:37.8843190Z Updating files:  28% (658/2349)
+2026-10-22T11:19:37.8852957Z Updating files:  29% (682/2349)
+2026-10-22T11:19:37.8860129Z Updating files:  30% (705/2349)
+2026-10-22T11:19:37.8867747Z Updating files:  31% (729/2349)
+2026-10-22T11:19:37.8879555Z Updating files:  32% (752/2349)
+2026-10-22T11:19:37.8898366Z Updating files:  33% (776/2349)
+2026-10-22T11:19:37.8915693Z Updating files:  34% (799/2349)
+2026-10-22T11:19:37.8931233Z Updating files:  35% (823/2349)
+2026-10-22T11:19:37.8948874Z Updating files:  36% (846/2349)
+2026-10-22T11:19:37.8964486Z Updating files:  37% (870/2349)
+2026-10-22T11:19:37.8981108Z Updating files:  38% (893/2349)
+2026-10-22T11:19:37.8997253Z Updating files:  39% (917/2349)
+2026-10-22T11:19:37.9013560Z Updating files:  40% (940/2349)
+2026-10-22T11:19:37.9028117Z Updating files:  41% (964/2349)
+2026-10-22T11:19:37.9041359Z Updating files:  42% (987/2349)
+2026-10-22T11:19:37.9055879Z Updating files:  43% (1011/2349)
+2026-10-22T11:19:37.9083133Z Updating files:  44% (1034/2349)
+2026-10-22T11:19:37.9115063Z Updating files:  45% (1058/2349)
+2026-10-22T11:19:37.9129443Z Updating files:  46% (1081/2349)
+2026-10-22T11:19:37.9140966Z Updating files:  47% (1105/2349)
+2026-10-22T11:19:37.9148724Z Updating files:  48% (1128/2349)
+2026-10-22T11:19:37.9156704Z Updating files:  49% (1152/2349)
+2026-10-22T11:19:37.9164055Z Updating files:  50% (1175/2349)
+2026-10-22T11:19:37.9171553Z Updating files:  51% (1198/2349)
+2026-10-22T11:19:37.9179112Z Updating files:  52% (1222/2349)
+2026-10-22T11:19:37.9187465Z Updating files:  53% (1245/2349)
+2026-10-22T11:19:37.9202003Z Updating files:  54% (1269/2349)
+2026-10-22T11:19:37.9213400Z Updating files:  55% (1292/2349)
+2026-10-22T11:19:37.9224176Z Updating files:  56% (1316/2349)
+2026-10-22T11:19:37.9237814Z Updating files:  57% (1339/2349)
+2026-10-22T11:19:37.9251255Z Updating files:  58% (1363/2349)
+2026-10-22T11:19:37.9271713Z Updating files:  59% (1386/2349)
+2026-10-22T11:19:37.9285105Z Updating files:  60% (1410/2349)
+2026-10-22T11:19:37.9293036Z Updating files:  61% (1433/2349)
+2026-10-22T11:19:37.9300181Z Updating files:  62% (1457/2349)
+2026-10-22T11:19:37.9308294Z Updating files:  63% (1480/2349)
+2026-10-22T11:19:37.9321418Z Updating files:  64% (1504/2349)
+2026-10-22T11:19:37.9332496Z Updating files:  65% (1527/2349)
+2026-10-22T11:19:37.9339048Z Updating files:  66% (1551/2349)
+2026-10-22T11:19:37.9367424Z Updating files:  67% (1574/2349)
+2026-10-22T11:19:37.9376113Z Updating files:  68% (1598/2349)
+2026-10-22T11:19:37.9384845Z Updating files:  69% (1621/2349)
+2026-10-22T11:19:37.9393657Z Updating files:  70% (1645/2349)
+2026-10-22T11:19:37.9402765Z Updating files:  71% (1668/2349)
+2026-10-22T11:19:37.9410299Z Updating files:  72% (1692/2349)
+2026-10-22T11:19:37.9418345Z Updating files:  73% (1715/2349)
+2026-10-22T11:19:37.9437524Z Updating files:  74% (1739/2349)
+2026-10-22T11:19:37.9446702Z Updating files:  75% (1762/2349)
+2026-10-22T11:19:37.9454339Z Updating files:  76% (1786/2349)
+2026-10-22T11:19:37.9462668Z Updating files:  77% (1809/2349)
+2026-10-22T11:19:37.9475835Z Updating files:  78% (1833/2349)
+2026-10-22T11:19:37.9586317Z Updating files:  79% (1856/2349)
+2026-10-22T11:19:37.9586924Z Updating files:  80% (1880/2349)
+2026-10-22T11:19:37.9587431Z Updating files:  81% (1903/2349)
+2026-10-22T11:19:37.9587953Z Updating files:  82% (1927/2349)
+2026-10-22T11:19:37.9588445Z Updating files:  83% (1950/2349)
+2026-10-22T11:19:37.9588939Z Updating files:  84% (1974/2349)
+2026-10-22T11:19:37.9592841Z Updating files:  85% (1997/2349)
+2026-10-22T11:19:37.9611702Z Updating files:  86% (2021/2349)
+2026-10-22T11:19:37.9626122Z Updating files:  87% (2044/2349)
+2026-10-22T11:19:37.9639347Z Updating files:  88% (2068/2349)
+2026-10-22T11:19:37.9651723Z Updating files:  89% (2091/2349)
+2026-10-22T11:19:37.9664216Z Updating files:  90% (2115/2349)
+2026-10-22T11:19:37.9686955Z Updating files:  91% (2138/2349)
+2026-10-22T11:19:37.9699836Z Updating files:  92% (2162/2349)
+2026-10-22T11:19:37.9713281Z Updating files:  93% (2185/2349)
+2026-10-22T11:19:37.9724362Z Updating files:  94% (2209/2349)
+2026-10-22T11:19:37.9735056Z Updating files:  95% (2232/2349)
+2026-10-22T11:19:37.9746135Z Updating files:  96% (2256/2349)
+2026-10-22T11:19:37.9756375Z Updating files:  97% (2279/2349)
+2026-10-22T11:19:37.9765472Z Updating files:  98% (2303/2349)
+2026-10-22T11:19:37.9786365Z Updating files:  99% (2326/2349)
+2026-10-22T11:19:37.9786858Z Updating files: 100% (2349/2349)
+2026-10-22T11:19:37.9787338Z Updating files: 100% (2349/2349), done.
+2026-10-22T11:19:37.9829869Z Reset branch 'master'
+2026-10-22T11:19:37.9835201Z branch 'master' set up to track 'origin/master'.
+2026-10-22T11:19:37.9848988Z ##[endgroup]
+2026-10-22T11:19:37.9898246Z [command]/usr/bin/git log -1 --format=%H
+2026-10-22T11:19:37.9927648Z 84e90b746faf1c2965f08b73671224a47b2d4a35
+2026-10-22T11:19:38.0188166Z ##[group]Run actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e
+2026-10-22T11:19:38.0188582Z with:
+2026-10-22T11:19:38.0188801Z   go-version: 1.27
+2026-10-22T11:19:38.0189031Z   check-latest: true
+2026-10-22T11:19:38.0191543Z   token: ***
+2026-10-22T11:19:38.0191756Z   cache: true
+2026-10-22T11:19:38.0191959Z env:
+2026-10-22T11:19:38.0192155Z   GO_VERSION: 1.27
+2026-10-22T11:19:38.0192373Z   CGO_ENABLED: 0
+2026-10-22T11:19:38.0192584Z ##[endgroup]
+2026-10-22T11:19:38.1418697Z Setup go version spec 1.27
+2026-10-22T11:19:38.1422459Z Attempting to resolve the latest version from the manifest...
+2026-10-22T11:19:39.0717037Z matching 1.27...
+2026-10-22T11:19:39.0723280Z Resolved as '1.27.3'
+2026-10-22T11:19:39.0731136Z Attempting to download 1.27.3...
+2026-10-22T11:19:39.9861663Z matching 1.27.3...
+2026-10-22T11:19:39.9872326Z Acquiring 1.27.3 from https://github.com/actions/go-versions/releases/download/1.27.3-39437817176/go-1.27.3-linux-x64.tar.gz
+2026-10-22T11:19:40.6501374Z Extracting Go...
+2026-10-22T11:19:40.6619915Z [command]/usr/bin/tar xz --warning=no-unknown-keyword --overwrite -C /home/runner/work/_temp/4c386fa4-aabe-4413-807e-39f1a123321d -f /home/runner/work/_temp/837f4ede-3428-4d9d-a21a-ec57a5df84d4
+2026-10-22T11:19:42.4905567Z Successfully extracted go to /home/runner/work/_temp/4c386fa4-aabe-4413-807e-39f1a123321d
+2026-10-22T11:19:42.4906707Z Adding to the cache ...
+2026-10-22T11:19:46.7199583Z Successfully cached go to /opt/hostedtoolcache/go/1.27.3/x64
+2026-10-22T11:19:46.7202143Z Added go to the path
+2026-10-22T11:19:46.7204381Z Successfully set up Go version 1.27
+2026-10-22T11:19:46.7436456Z [command]/opt/hostedtoolcache/go/1.27.3/x64/bin/go env GOMODCACHE
+2026-10-22T11:19:46.7475137Z [command]/opt/hostedtoolcache/go/1.27.3/x64/bin/go env GOCACHE
+2026-10-22T11:19:46.7531356Z /home/runner/go/pkg/mod
+2026-10-22T11:19:46.7554854Z /home/runner/.cache/go-build
+2026-10-22T11:19:46.9360111Z Cache is not found
+2026-10-22T11:19:46.9386751Z go version go1.27.3 linux/amd64
+2026-10-22T11:19:46.9387226Z 
+2026-10-22T11:19:46.9387776Z ##[group]go env
+2026-10-22T11:19:47.0606121Z AR='ar'
+2026-10-22T11:19:47.0606479Z CC='gcc'
+2026-10-22T11:19:47.0606876Z CGO_CFLAGS='-O2 -g'
+2026-10-22T11:19:47.0607210Z CGO_CPPFLAGS=''
+2026-10-22T11:19:47.0607558Z CGO_CXXFLAGS='-O2 -g'
+2026-10-22T11:19:47.0607892Z CGO_ENABLED='0'
+2026-10-22T11:19:47.0608194Z CGO_FFLAGS='-O2 -g'
+2026-10-22T11:19:47.0608492Z CGO_LDFLAGS='-O2 -g'
+2026-10-22T11:19:47.0608808Z CXX='g++'
+2026-10-22T11:19:47.0609088Z GCCGO='gccgo'
+2026-10-22T11:19:47.0609377Z GO111MODULE=''
+2026-10-22T11:19:47.0609672Z GOAMD64='v1'
+2026-10-22T11:19:47.0609957Z GOARCH='amd64'
+2026-10-22T11:19:47.0610241Z GOAUTH='netrc'
+2026-10-22T11:19:47.0610563Z GOBIN='/home/runner/go/bin'
+2026-10-22T11:19:47.0611605Z GOCACHE='/home/runner/.cache/go-build'
+2026-10-22T11:19:47.0611993Z GOCACHEPROG=''
+2026-10-22T11:19:47.0612280Z GODEBUG=''
+2026-10-22T11:19:47.0612596Z GOENV='/home/runner/.config/go/env'
+2026-10-22T11:19:47.0612968Z GOEXE=''
+2026-10-22T11:19:47.0613625Z GOEXPERIMENT=''
+2026-10-22T11:19:47.0613922Z GOFIPS140='off'
+2026-10-22T11:19:47.0614210Z GOFLAGS=''
+2026-10-22T11:19:47.0615130Z GOGCCFLAGS='-fPIC -m64 -Wl,--no-gc-sections -fmessage-length=0 -ffile-prefix-map=/tmp/go-build1117098282=/tmp/go-build -gno-record-gcc-switches'
+2026-10-22T11:19:47.0616101Z GOHOSTARCH='amd64'
+2026-10-22T11:19:47.0616399Z GOHOSTOS='linux'
+2026-10-22T11:19:47.0616688Z GOINSECURE=''
+2026-10-22T11:19:47.0617030Z GOMOD='/home/runner/work/traefik/traefik/go.mod'
+2026-10-22T11:19:47.0617524Z GOMODCACHE='/home/runner/go/pkg/mod'
+2026-10-22T11:19:47.0617923Z GONOPROXY=''
+2026-10-22T11:19:47.0618217Z GONOSUMDB=''
+2026-10-22T11:19:47.0618496Z GOOS='linux'
+2026-10-22T11:19:47.0618804Z GOPACKAGESDRIVER=''
+2026-10-22T11:19:47.0619163Z GOPATH='/home/runner/go'
+2026-10-22T11:19:47.0619515Z GOPRIVATE=''
+2026-10-22T11:19:47.0619919Z GOPROXY='https://proxy.golang.org,direct'
+2026-10-22T11:19:47.0620499Z GOROOT='/opt/hostedtoolcache/go/1.27.3/x64'
+2026-10-22T11:19:47.0621475Z GOSUMDB='sum.golang.org'
+2026-10-22T11:19:47.0621847Z GOTELEMETRY='local'
+2026-10-22T11:19:47.0622275Z GOTELEMETRYDIR='/home/runner/.config/go/telemetry'
+2026-10-22T11:19:47.0622767Z GOTMPDIR=''
+2026-10-22T11:19:47.0623079Z GOTOOLCHAIN='local'
+2026-10-22T11:19:47.0623597Z GOTOOLDIR='/opt/hostedtoolcache/go/1.27.3/x64/pkg/tool/linux_amd64'
+2026-10-22T11:19:47.0624182Z GOVCS=''
+2026-10-22T11:19:47.0624477Z GOVERSION='go1.27.3'
+2026-10-22T11:19:47.0624785Z GOWORK=''
+2026-10-22T11:19:47.0625086Z PKG_CONFIG='pkg-config'
+2026-10-22T11:19:47.0625295Z 
+2026-10-22T11:19:47.0625789Z ##[endgroup]
+2026-10-22T11:19:47.0831642Z ##[group]Run go install golang.org/x/vuln/cmd/govulncheck@v1.7.0
+2026-10-22T11:19:47.0832237Z [36;1mgo install golang.org/x/vuln/cmd/govulncheck@v1.7.0[0m
+2026-10-22T11:19:47.0832603Z [36;1mgovulncheck ./...[0m
+2026-10-22T11:19:47.0971570Z shell: /usr/bin/bash -e {0}
+2026-10-22T11:19:47.0971862Z env:
+2026-10-22T11:19:47.0972071Z   GO_VERSION: 1.27
+2026-10-22T11:19:47.0972297Z   CGO_ENABLED: 0
+2026-10-22T11:19:47.0972527Z   GOTOOLCHAIN: local
+2026-10-22T11:19:47.0972750Z ##[endgroup]
+2026-10-22T11:19:47.1762862Z go: downloading golang.org/x/vuln v1.7.0
+2026-10-22T11:19:47.4913635Z go: downloading golang.org/x/telemetry v0.0.0-20260811182544-a038080d80e5
+2026-10-22T11:19:47.5504079Z go: downloading golang.org/x/mod v0.39.0
+2026-10-22T11:19:47.5521616Z go: downloading golang.org/x/tools v0.49.0
+2026-10-22T11:19:47.6971993Z go: downloading golang.org/x/sync v0.22.0
+2026-10-22T11:20:40.7050239Z === Symbol Results ===
+2026-10-22T11:20:40.7051460Z 
+2026-10-22T11:20:40.7051883Z No vulnerabilities found.
+2026-10-22T11:20:40.7052154Z 
+2026-10-22T11:20:40.7053907Z Your code is affected by 0 vulnerabilities.
+2026-10-22T11:20:40.7054528Z This scan also found 0 vulnerabilities in packages you import and 1
+2026-10-22T11:20:40.7055067Z vulnerability in modules you require, but your code doesn't appear to call these
+2026-10-22T11:20:40.7055487Z vulnerabilities.
+2026-10-22T11:20:40.7055733Z Use '-show verbose' for more details.
+2026-10-22T11:20:41.1242152Z ##[group]Run docker run --rm -v "$PWD":/repo aquasec/trivy:0.74.0@sha256:62b1e65e8869bc4b4c6aa4fa2b21595256c7c2f6018a9d9ad61caf87187c1969 fs \
+2026-10-22T11:20:41.1243171Z [36;1mdocker run --rm -v "$PWD":/repo aquasec/trivy:0.74.0@sha256:62b1e65e8869bc4b4c6aa4fa2b21595256c7c2f6018a9d9ad61caf87187c1969 fs \[0m
+2026-10-22T11:20:41.1243884Z [36;1m  --scanners vuln --severity CRITICAL,HIGH --ignore-unfixed \[0m
+2026-10-22T11:20:41.1244318Z [36;1m  --skip-dirs /repo/webui --skip-dirs /repo/docs \[0m
+2026-10-22T11:20:41.1244656Z [36;1m  --exit-code 1 /repo[0m
+2026-10-22T11:20:41.1300471Z shell: /usr/bin/bash -e {0}
+2026-10-22T11:20:41.1301143Z env:
+2026-10-22T11:20:41.1301354Z   GO_VERSION: 1.27
+2026-10-22T11:20:41.1301568Z   CGO_ENABLED: 0
+2026-10-22T11:20:41.1301819Z   GOTOOLCHAIN: local
+2026-10-22T11:20:41.1302113Z ##[endgroup]
+2026-10-22T11:20:41.1943420Z Unable to find image 'aquasec/trivy:0.74.0@sha256:62b1e65e8869bc4b4c6aa4fa2b21595256c7c2f6018a9d9ad61caf87187c1969' locally
+2026-10-22T11:20:41.7035235Z docker.io/aquasec/trivy@sha256:62b1e65e8869bc4b4c6aa4fa2b21595256c7c2f6018a9d9ad61caf87187c1969: Pulling from aquasec/trivy
+2026-10-22T11:20:41.8871796Z 55afa1ecc21d: Already exists
+2026-10-22T11:20:41.8903991Z 0c664a59f299: Pulling fs layer
+2026-10-22T11:20:41.8904500Z 9b17763e725d: Pulling fs layer
+2026-10-22T11:20:41.8904932Z 99f1ca71a2b5: Pulling fs layer
+2026-10-22T11:20:42.1291546Z 99f1ca71a2b5: Download complete
+2026-10-22T11:20:42.2666811Z 0c664a59f299: Verifying Checksum
+2026-10-22T11:20:42.2669135Z 0c664a59f299: Download complete
+2026-10-22T11:20:42.4436925Z 9b17763e725d: Verifying Checksum
+2026-10-22T11:20:42.4437420Z 9b17763e725d: Download complete
+2026-10-22T11:20:42.8327445Z 0c664a59f299: Pull complete
+2026-10-22T11:20:43.6924363Z 9b17763e725d: Pull complete
+2026-10-22T11:20:43.7016838Z 99f1ca71a2b5: Pull complete
+2026-10-22T11:20:43.7052937Z Digest: sha256:62b1e65e8869bc4b4c6aa4fa2b21595256c7c2f6018a9d9ad61caf87187c1969
+2026-10-22T11:20:43.7058805Z Status: Downloaded newer image for aquasec/trivy@sha256:62b1e65e8869bc4b4c6aa4fa2b21595256c7c2f6018a9d9ad61caf87187c1969
+2026-10-22T11:20:43.9866374Z 2026-10-22T11:20:43Z	INFO	[vulndb] Need to update DB
+2026-10-22T11:20:43.9866966Z 2026-10-22T11:20:43Z	INFO	[vulndb] Downloading vulnerability DB...
+2026-10-22T11:20:50.6713724Z 2026-10-22T11:20:43Z	INFO	[vulndb] Downloading artifact...	repo="mirror.gcr.io/aquasec/trivy-db:2"
+2026-10-22T11:20:50.6724644Z 9.13 MiB / 129.91 MiB [---->_________________________________________________________] 7.03% ? p/s ?37.83 MiB / 129.91 MiB [----------------->__________________________________________] 29.12% ? p/s ?68.64 MiB / 129.91 MiB [------------------------------->____________________________] 52.84% ? p/s ?99.81 MiB / 129.91 MiB [----------------------------------->__________] 76.83% 151.17 MiB p/s ETA 0s129.91 MiB / 129.91 MiB [------------------------------------------->] 100.00% 151.17 MiB p/s ETA 0s129.91 MiB / 129.91 MiB [------------------------------------------->] 100.00% 151.17 MiB p/s ETA 0s129.91 MiB / 129.91 MiB [------------------------------------------->] 100.00% 144.65 MiB p/s ETA 0s129.91 MiB / 129.91 MiB [------------------------------------------->] 100.00% 144.65 MiB p/s ETA 0s129.91 MiB / 129.91 MiB [------------------------------------------->] 100.00% 144.65 MiB p/s ETA 0s129.91 MiB / 129.91 MiB [------------------------------------------->] 100.00% 135.32 MiB p/s ETA 0s129.91 MiB / 129.91 MiB [------------------------------------------->] 100.00% 135.32 MiB p/s ETA 0s129.91 MiB / 129.91 MiB [------------------------------------------->] 100.00% 135.32 MiB p/s ETA 0s129.91 MiB / 129.91 MiB [------------------------------------------->] 100.00% 126.59 MiB p/s ETA 0s129.91 MiB / 129.91 MiB [------------------------------------------->] 100.00% 126.59 MiB p/s ETA 0s129.91 MiB / 129.91 MiB [------------------------------------------->] 100.00% 126.59 MiB p/s ETA 0s129.91 MiB / 129.91 MiB [------------------------------------------->] 100.00% 118.42 MiB p/s ETA 0s129.91 MiB / 129.91 MiB [------------------------------------------->] 100.00% 118.42 MiB p/s ETA 0s129.91 MiB / 129.91 MiB [------------------------------------------->] 100.00% 118.42 MiB p/s ETA 0s129.91 MiB / 129.91 MiB [------------------------------------------->] 100.00% 110.78 MiB p/s ETA 0s129.91 MiB / 129.91 MiB [------------------------------------------->] 100.00% 110.78 MiB p/s ETA 0s129.91 MiB / 129.91 MiB [------------------------------------------->] 100.00% 110.78 MiB p/s ETA 0s129.91 MiB / 129.91 MiB [------------------------------------------->] 100.00% 103.63 MiB p/s ETA 0s129.91 MiB / 129.91 MiB [------------------------------------------->] 100.00% 103.63 MiB p/s ETA 0s129.91 MiB / 129.91 MiB [------------------------------------------->] 100.00% 103.63 MiB p/s ETA 0s129.91 MiB / 129.91 MiB [-------------------------------------------->] 100.00% 96.95 MiB p/s ETA 0s129.91 MiB / 129.91 MiB [-----------------------------------------------] 100.00% 26.91 MiB p/s 5.0s2026-10-22T11:20:50Z	INFO	[vulndb] Artifact successfully downloaded	repo="mirror.gcr.io/aquasec/trivy-db:2"
+2026-10-22T11:20:50.6732461Z 2026-10-22T11:20:50Z	INFO	[vuln] Vulnerability scanning is enabled
+2026-10-22T11:20:50.8261506Z 2026-10-22T11:20:50Z	INFO	Number of language-specific files	num=6
+2026-10-22T11:20:50.8262416Z 2026-10-22T11:20:50Z	INFO	[gomod] Detecting vulnerabilities...
+2026-10-22T11:20:50.8322072Z 2026-10-22T11:20:50Z	WARN	Using severities from other vendors for some vulnerabilities. Read https://trivy.dev/docs/v0.74/guide/scanner/vulnerability#severity-selection for details.
+2026-10-22T11:20:50.8327490Z 
+2026-10-22T11:20:50.8327565Z 
+2026-10-22T11:20:50.8327760Z Report Summary
+2026-10-22T11:20:50.8327964Z 
+2026-10-22T11:20:50.8328684Z ┌───────────────────────────────────────────────────┬───────┬─────────────────┐
+2026-10-22T11:20:50.8329467Z │                      Target                       │ Type  │ Vulnerabilities │
+2026-10-22T11:20:50.8330295Z ├───────────────────────────────────────────────────┼───────┼─────────────────┤
+2026-10-22T11:20:50.8331316Z │ go.mod                                            │ gomod │        0        │
+2026-10-22T11:20:50.8332057Z ├───────────────────────────────────────────────────┼───────┼─────────────────┤
+2026-10-22T11:20:50.8332830Z │ pkg/config/dynamic/ext/go.mod                     │ gomod │        0        │
+2026-10-22T11:20:50.8333635Z ├───────────────────────────────────────────────────┼───────┼─────────────────┤
+2026-10-22T11:20:50.8334449Z │ pkg/plugins/fixtures/src/testpluginsafe/go.mod    │ gomod │        0        │
+2026-10-22T11:20:50.8335305Z ├───────────────────────────────────────────────────┼───────┼─────────────────┤
+2026-10-22T11:20:50.8335883Z 📣 [34mNotices:[0m
+2026-10-22T11:20:50.8336428Z   - Version 0.76.1 of Trivy is now available, current version is 0.74.0
+2026-10-22T11:20:50.8336850Z 
+2026-10-22T11:20:50.8337210Z To suppress version checks, run Trivy scans with the --skip-version-check flag
+2026-10-22T11:20:50.8337671Z 
+2026-10-22T11:20:50.8338195Z │ pkg/plugins/fixtures/src/testpluginsyscall/go.mod │ gomod │        0        │
+2026-10-22T11:20:50.8339074Z ├───────────────────────────────────────────────────┼───────┼─────────────────┤
+2026-10-22T11:20:50.8339878Z │ pkg/plugins/fixtures/src/testpluginunsafe/go.mod  │ gomod │        0        │
+2026-10-22T11:20:50.8340860Z ├───────────────────────────────────────────────────┼───────┼─────────────────┤
+2026-10-22T11:20:50.8341723Z │ pkg/plugins/fixtures/withoutsocket/go.mod         │ gomod │        0        │
+2026-10-22T11:20:50.8342685Z └───────────────────────────────────────────────────┴───────┴─────────────────┘
+2026-10-22T11:20:50.8343233Z Legend:
+2026-10-22T11:20:50.8343541Z - '-': Not scanned
+2026-10-22T11:20:50.8343937Z - '0': Clean (no security findings detected)
+2026-10-22T11:20:50.8344277Z 
+2026-10-22T11:20:53.8878536Z Post job cleanup.
+2026-10-22T11:20:54.0146632Z [command]/opt/hostedtoolcache/go/1.27.3/x64/bin/go env GOMODCACHE
+2026-10-22T11:20:54.0191517Z [command]/opt/hostedtoolcache/go/1.27.3/x64/bin/go env GOCACHE
+2026-10-22T11:20:54.0225399Z /home/runner/go/pkg/mod
+2026-10-22T11:20:54.0250163Z /home/runner/.cache/go-build
+2026-10-22T11:20:54.0490711Z [command]/usr/bin/tar --posix -cf cache.tzst --exclude cache.tzst -P -C /home/runner/work/traefik/traefik --files-from manifest.txt --use-compress-program zstdmt
+2026-10-22T11:21:01.7165060Z Sent 25449548 of 495211596 (5.1%), 24.2 MBs/sec
+2026-10-22T11:21:02.6448459Z Sent 495211596 of 495211596 (100.0%), 244.8 MBs/sec
+2026-10-22T11:21:02.8921491Z Cache saved with the key: setup-go-Linux-x64-ubuntu24-go-1.27.3-326ef30d096d3808a53257928df4e696c021d4c6a794cbbd596b7fda15cd2ca9
+2026-10-22T11:21:02.9088684Z Post job cleanup.
+2026-10-22T11:21:02.9967841Z [command]/usr/bin/git version
+2026-10-22T11:21:03.0040969Z git version 2.55.0
+2026-10-22T11:21:03.0074888Z Temporarily overriding HOME='/home/runner/work/_temp/ec8f028c-74d5-4895-8460-da4d80a9c35e' before making global git config changes
+2026-10-22T11:21:03.0075965Z Adding repository directory to the temporary git global config as a safe directory
+2026-10-22T11:21:03.0079984Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/traefik/traefik
+2026-10-22T11:21:03.0115508Z Removing SSH command configuration
+2026-10-22T11:21:03.0122710Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-10-22T11:21:03.0160104Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-10-22T11:21:03.0415499Z Removing HTTP extra header
+2026-10-22T11:21:03.0421069Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-10-22T11:21:03.0458530Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-10-22T11:21:03.0706867Z Removing includeIf entries pointing to credentials config files
+2026-10-22T11:21:03.0714086Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-10-22T11:21:03.0745905Z includeif.gitdir:/home/runner/work/traefik/traefik/.git.path
+2026-10-22T11:21:03.0746731Z includeif.gitdir:/home/runner/work/traefik/traefik/.git/worktrees/*.path
+2026-10-22T11:21:03.0747241Z includeif.gitdir:/github/workspace/.git.path
+2026-10-22T11:21:03.0747630Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+2026-10-22T11:21:03.0755226Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/traefik/traefik/.git.path
+2026-10-22T11:21:03.0780588Z /home/runner/work/_temp/git-credentials-89fb08b5-93fb-4f20-a3b2-6452d30c5862.config
+2026-10-22T11:21:03.0790938Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/traefik/traefik/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-89fb08b5\-93fb\-4f20\-a3b2\-6452d30c5862\.config
+2026-10-22T11:21:03.0829806Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/traefik/traefik/.git/worktrees/*.path
+2026-10-22T11:21:03.0856729Z /home/runner/work/_temp/git-credentials-89fb08b5-93fb-4f20-a3b2-6452d30c5862.config
+2026-10-22T11:21:03.0866953Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/traefik/traefik/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-89fb08b5\-93fb\-4f20\-a3b2\-6452d30c5862\.config
+2026-10-22T11:21:03.0902114Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+2026-10-22T11:21:03.0927427Z /github/runner_temp/git-credentials-89fb08b5-93fb-4f20-a3b2-6452d30c5862.config
+2026-10-22T11:21:03.0936985Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-89fb08b5\-93fb\-4f20\-a3b2\-6452d30c5862\.config
+2026-10-22T11:21:03.0973354Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+2026-10-22T11:21:03.0998533Z /github/runner_temp/git-credentials-89fb08b5-93fb-4f20-a3b2-6452d30c5862.config
+2026-10-22T11:21:03.1006506Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-89fb08b5\-93fb\-4f20\-a3b2\-6452d30c5862\.config
+2026-10-22T11:21:03.1042724Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-10-22T11:21:03.1288291Z Removing credentials config '/home/runner/work/_temp/git-credentials-89fb08b5-93fb-4f20-a3b2-6452d30c5862.config'
+2026-10-22T11:21:03.1462304Z Cleaning up orphan processes

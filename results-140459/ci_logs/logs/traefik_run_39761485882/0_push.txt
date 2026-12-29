@@ -1,0 +1,1361 @@
+﻿2026-10-22T10:19:38.7286552Z Current runner version: '2.338.0'
+2026-10-22T10:19:38.7311225Z ##[group]Runner Image Provisioner
+2026-10-22T10:19:38.7312146Z Hosted Compute Agent
+2026-10-22T10:19:38.7312741Z Version: 20261012.601
+2026-10-22T10:19:38.7313839Z Commit: f3dc54e1fb89da6852db922499a0233137369e1d
+2026-10-22T10:19:38.7314662Z Build Date: 2026-10-12T17:48:21Z
+2026-10-22T10:19:38.7315397Z Worker ID: {cb6d64ec-7fdb-4056-ad71-7f0ca1316097}
+2026-10-22T10:19:38.7316177Z Region: eastus
+2026-10-22T10:19:38.7316759Z Cloud: Azure
+2026-10-22T10:19:38.7317332Z ##[endgroup]
+2026-10-22T10:19:38.7318849Z ##[group]Operating System
+2026-10-22T10:19:38.7319589Z Ubuntu
+2026-10-22T10:19:38.7320220Z 24.04.5
+2026-10-22T10:19:38.7320746Z LTS
+2026-10-22T10:19:38.7321238Z ##[endgroup]
+2026-10-22T10:19:38.7321850Z ##[group]Runner Image
+2026-10-22T10:19:38.7322473Z Image: ubuntu-24.04
+2026-10-22T10:19:38.7323074Z Version: 20261012.334.1
+2026-10-22T10:19:38.7324683Z Included Software: https://github.com/actions/runner-images/blob/ubuntu24/20261012.334/images/ubuntu/Ubuntu2404-Readme.md
+2026-10-22T10:19:38.7326367Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu24%2F20261012.334
+2026-10-22T10:19:38.7327467Z ##[endgroup]
+2026-10-22T10:19:38.7328723Z ##[group]GITHUB_TOKEN Permissions
+2026-10-22T10:19:38.7330902Z Contents: read
+2026-10-22T10:19:38.7331645Z Metadata: read
+2026-10-22T10:19:38.7332260Z Packages: write
+2026-10-22T10:19:38.7332804Z ##[endgroup]
+2026-10-22T10:19:38.7335553Z Secret source: Actions
+2026-10-22T10:19:38.7336511Z Cache mode: write
+2026-10-22T10:19:38.7337551Z Prepare workflow directory
+2026-10-22T10:19:38.7725082Z Prepare all required actions
+2026-10-22T10:19:38.7772888Z Getting action download info
+2026-10-22T10:19:39.0169895Z Download action repository 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+2026-10-22T10:19:39.0967316Z Download action repository 'docker/login-action@dbcb813823bdd20940b903addbd779551569679f' (SHA:dbcb813823bdd20940b903addbd779551569679f)
+2026-10-22T10:19:39.2827112Z Download action repository 'docker/setup-qemu-action@96fe6ef7f33517b61c61be40b68a1882f3264fb8' (SHA:96fe6ef7f33517b61c61be40b68a1882f3264fb8)
+2026-10-22T10:19:39.4286880Z Download action repository 'docker/setup-buildx-action@37fe631027851001ddb9b187196cc803df7f5f0e' (SHA:37fe631027851001ddb9b187196cc803df7f5f0e)
+2026-10-22T10:19:39.5871597Z Download action repository 'crazy-max/ghaction-github-runtime@04d248b84655b509d8c44dc1d6f990c879747487' (SHA:04d248b84655b509d8c44dc1d6f990c879747487)
+2026-10-22T10:19:39.7994188Z Complete job name: push
+2026-10-22T10:19:39.8818868Z ##[group]Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+2026-10-22T10:19:39.8820068Z with:
+2026-10-22T10:19:39.8820559Z   fetch-depth: 0
+2026-10-22T10:19:39.8821069Z   filter: tree:0
+2026-10-22T10:19:39.8821572Z   repository: artex-io/traefik
+2026-10-22T10:19:39.8825800Z   token: ***
+2026-10-22T10:19:39.8826311Z   ssh-strict: true
+2026-10-22T10:19:39.8826793Z   ssh-user: git
+2026-10-22T10:19:39.8827385Z   persist-credentials: true
+2026-10-22T10:19:39.8827936Z   clean: true
+2026-10-22T10:19:39.8828447Z   sparse-checkout-cone-mode: true
+2026-10-22T10:19:39.8829226Z   fetch-tags: false
+2026-10-22T10:19:39.8829908Z   show-progress: true
+2026-10-22T10:19:39.8830556Z   lfs: false
+2026-10-22T10:19:39.8831164Z   submodules: false
+2026-10-22T10:19:39.8831760Z   set-safe-directory: true
+2026-10-22T10:19:39.8832388Z   allow-unsafe-pr-checkout: false
+2026-10-22T10:19:39.8833739Z env:
+2026-10-22T10:19:39.8834342Z   GO_VERSION: 1.26
+2026-10-22T10:19:39.8835050Z   CGO_ENABLED: 0
+2026-10-22T10:19:39.8835704Z ##[endgroup]
+2026-10-22T10:19:39.9798777Z Syncing repository: artex-io/traefik
+2026-10-22T10:19:39.9800874Z ##[group]Getting Git version info
+2026-10-22T10:19:39.9801887Z Working directory is '/home/runner/work/traefik/traefik'
+2026-10-22T10:19:39.9803596Z [command]/usr/bin/git version
+2026-10-22T10:19:39.9857365Z git version 2.55.0
+2026-10-22T10:19:39.9879152Z ##[endgroup]
+2026-10-22T10:19:39.9888873Z Temporarily overriding HOME='/home/runner/work/_temp/d931dfc1-2f7c-40a4-8475-8b8c42b6251a' before making global git config changes
+2026-10-22T10:19:39.9893764Z Adding repository directory to the temporary git global config as a safe directory
+2026-10-22T10:19:39.9895216Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/traefik/traefik
+2026-10-22T10:19:39.9952671Z Deleting the contents of '/home/runner/work/traefik/traefik'
+2026-10-22T10:19:39.9956582Z ##[group]Determining repository object format
+2026-10-22T10:19:39.9959167Z ##[endgroup]
+2026-10-22T10:19:39.9961228Z ##[group]Initializing the repository
+2026-10-22T10:19:39.9963521Z [command]/usr/bin/git init /home/runner/work/traefik/traefik
+2026-10-22T10:19:40.0047294Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-10-22T10:19:40.0049392Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-10-22T10:19:40.0052383Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-10-22T10:19:40.0054934Z hint: call:
+2026-10-22T10:19:40.0056511Z hint:
+2026-10-22T10:19:40.0058092Z hint: 	git config --global init.defaultBranch <name>
+2026-10-22T10:19:40.0060238Z hint:
+2026-10-22T10:19:40.0062200Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-10-22T10:19:40.0065113Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-10-22T10:19:40.0067321Z hint:
+2026-10-22T10:19:40.0068849Z hint: 	git branch -m <name>
+2026-10-22T10:19:40.0069979Z hint:
+2026-10-22T10:19:40.0071694Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-10-22T10:19:40.0073954Z Initialized empty Git repository in /home/runner/work/traefik/traefik/.git/
+2026-10-22T10:19:40.0078683Z [command]/usr/bin/git remote add origin https://github.com/artex-io/traefik
+2026-10-22T10:19:40.0107794Z ##[endgroup]
+2026-10-22T10:19:40.0109635Z ##[group]Disabling automatic garbage collection
+2026-10-22T10:19:40.0111131Z [command]/usr/bin/git config --local gc.auto 0
+2026-10-22T10:19:40.0138807Z ##[endgroup]
+2026-10-22T10:19:40.0140204Z ##[group]Setting up auth
+2026-10-22T10:19:40.0140926Z Removing SSH command configuration
+2026-10-22T10:19:40.0143885Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-10-22T10:19:40.0172886Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-10-22T10:19:40.0487493Z Removing HTTP extra header
+2026-10-22T10:19:40.0492156Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-10-22T10:19:40.0521270Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-10-22T10:19:40.0728825Z Removing includeIf entries pointing to credentials config files
+2026-10-22T10:19:40.0740742Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-10-22T10:19:40.0775599Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-10-22T10:19:40.0987750Z [command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-40acf49c-c672-451a-b9ab-5deddd037bb2.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-10-22T10:19:40.1022382Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/traefik/traefik/.git.path /home/runner/work/_temp/git-credentials-40acf49c-c672-451a-b9ab-5deddd037bb2.config
+2026-10-22T10:19:40.1056660Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/traefik/traefik/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-40acf49c-c672-451a-b9ab-5deddd037bb2.config
+2026-10-22T10:19:40.1087177Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-40acf49c-c672-451a-b9ab-5deddd037bb2.config
+2026-10-22T10:19:40.1115705Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-40acf49c-c672-451a-b9ab-5deddd037bb2.config
+2026-10-22T10:19:40.1143970Z ##[endgroup]
+2026-10-22T10:19:40.1145203Z ##[group]Fetching the repository
+2026-10-22T10:19:40.1149962Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --filter=tree:0 origin +refs/heads/*:refs/remotes/origin/* +refs/tags/*:refs/tags/*
+2026-10-22T10:19:40.5654352Z From https://github.com/artex-io/traefik
+2026-10-22T10:19:40.5656202Z  * [new branch]      dependabot/go_modules/go_modules-6b971a9d7e -> origin/dependabot/go_modules/go_modules-6b971a9d7e
+2026-10-22T10:19:40.5659022Z  * [new branch]      dependabot/npm_and_yarn/webui/npm_and_yarn-ec947913ff -> origin/dependabot/npm_and_yarn/webui/npm_and_yarn-ec947913ff
+2026-10-22T10:19:40.5660626Z  * [new branch]      dependabot/pip/docs/pip-d9bbda99d0 -> origin/dependabot/pip/docs/pip-d9bbda99d0
+2026-10-22T10:19:40.5661745Z  * [new branch]      master            -> origin/master
+2026-10-22T10:19:40.5662571Z  * [new branch]      master-artex      -> origin/master-artex
+2026-10-22T10:19:40.5663986Z  * [new branch]      master-artex-v3.7 -> origin/master-artex-v3.7
+2026-10-22T10:19:40.5665345Z  * [new branch]      master-artex-v3.8 -> origin/master-artex-v3.8
+2026-10-22T10:19:40.5666204Z  * [new branch]      test-3-6-7        -> origin/test-3-6-7
+2026-10-22T10:19:40.5667106Z  * [new tag]         v0.0.0-artex      -> v0.0.0-artex
+2026-10-22T10:19:40.5667872Z  * [new tag]         v0.0.1-artex      -> v0.0.1-artex
+2026-10-22T10:19:40.5668650Z  * [new tag]         v0.0.2-artex      -> v0.0.2-artex
+2026-10-22T10:19:40.5669624Z  * [new tag]         v0.0.3-artex      -> v0.0.3-artex
+2026-10-22T10:19:40.5670438Z  * [new tag]         v0.0.4-artex      -> v0.0.4-artex
+2026-10-22T10:19:40.5671212Z  * [new tag]         v3.6.7-artex      -> v3.6.7-artex
+2026-10-22T10:19:40.5671984Z  * [new tag]         v3.6.7.1-artex    -> v3.6.7.1-artex
+2026-10-22T10:19:40.5672785Z  * [new tag]         v3.7.12-artex     -> v3.7.12-artex
+2026-10-22T10:19:40.5701527Z  * [new tag]         v3.7.16-artex     -> v3.7.16-artex
+2026-10-22T10:19:40.5703856Z [command]/usr/bin/git tag --list v3.7.16-artex
+2026-10-22T10:19:40.5704813Z v3.7.16-artex
+2026-10-22T10:19:40.5707520Z [command]/usr/bin/git rev-parse refs/tags/v3.7.16-artex^{commit}
+2026-10-22T10:19:40.5725857Z 4168182a2ed79c84e8d719ecee5be463966ab424
+2026-10-22T10:19:40.5730249Z ##[endgroup]
+2026-10-22T10:19:40.5731306Z ##[group]Determining the checkout info
+2026-10-22T10:19:40.5732257Z ##[endgroup]
+2026-10-22T10:19:40.5735241Z [command]/usr/bin/git sparse-checkout disable
+2026-10-22T10:19:40.5780592Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-10-22T10:19:40.5807754Z ##[group]Checking out the ref
+2026-10-22T10:19:40.5810900Z [command]/usr/bin/git checkout --progress --force refs/tags/v3.7.16-artex
+2026-10-22T10:19:41.8228912Z Updating files:   2% (46/2298)
+2026-10-22T10:19:41.8317175Z Updating files:   3% (69/2298)
+2026-10-22T10:19:41.8334156Z Updating files:   4% (92/2298)
+2026-10-22T10:19:41.8350405Z Updating files:   5% (115/2298)
+2026-10-22T10:19:41.8370830Z Updating files:   6% (138/2298)
+2026-10-22T10:19:41.8396941Z Updating files:   7% (161/2298)
+2026-10-22T10:19:41.8414760Z Updating files:   8% (184/2298)
+2026-10-22T10:19:41.8430233Z Updating files:   9% (207/2298)
+2026-10-22T10:19:41.8452920Z Updating files:  10% (230/2298)
+2026-10-22T10:19:41.8471626Z Updating files:  11% (253/2298)
+2026-10-22T10:19:41.8487370Z Updating files:  12% (276/2298)
+2026-10-22T10:19:41.8507100Z Updating files:  13% (299/2298)
+2026-10-22T10:19:41.8517275Z Updating files:  14% (322/2298)
+2026-10-22T10:19:41.8566873Z Updating files:  15% (345/2298)
+2026-10-22T10:19:41.8576082Z Updating files:  16% (368/2298)
+2026-10-22T10:19:41.8584121Z Updating files:  17% (391/2298)
+2026-10-22T10:19:41.8592987Z Updating files:  18% (414/2298)
+2026-10-22T10:19:41.8672803Z Updating files:  19% (437/2298)
+2026-10-22T10:19:41.8701717Z Updating files:  20% (460/2298)
+2026-10-22T10:19:41.8711761Z Updating files:  21% (483/2298)
+2026-10-22T10:19:41.8720447Z Updating files:  22% (506/2298)
+2026-10-22T10:19:41.8730637Z Updating files:  23% (529/2298)
+2026-10-22T10:19:41.8742707Z Updating files:  24% (552/2298)
+2026-10-22T10:19:41.8758686Z Updating files:  25% (575/2298)
+2026-10-22T10:19:41.8767257Z Updating files:  26% (598/2298)
+2026-10-22T10:19:41.8780317Z Updating files:  27% (621/2298)
+2026-10-22T10:19:41.8794386Z Updating files:  28% (644/2298)
+2026-10-22T10:19:41.8808390Z Updating files:  29% (667/2298)
+2026-10-22T10:19:41.8816682Z Updating files:  30% (690/2298)
+2026-10-22T10:19:41.8825186Z Updating files:  31% (713/2298)
+2026-10-22T10:19:41.8833862Z Updating files:  32% (736/2298)
+2026-10-22T10:19:41.8848174Z Updating files:  33% (759/2298)
+2026-10-22T10:19:41.8866585Z Updating files:  34% (782/2298)
+2026-10-22T10:19:41.8884189Z Updating files:  35% (805/2298)
+2026-10-22T10:19:41.8899443Z Updating files:  36% (828/2298)
+2026-10-22T10:19:41.8916673Z Updating files:  37% (851/2298)
+2026-10-22T10:19:41.8934332Z Updating files:  38% (874/2298)
+2026-10-22T10:19:41.8949347Z Updating files:  39% (897/2298)
+2026-10-22T10:19:41.8964248Z Updating files:  40% (920/2298)
+2026-10-22T10:19:41.8981379Z Updating files:  41% (943/2298)
+2026-10-22T10:19:41.8994108Z Updating files:  42% (966/2298)
+2026-10-22T10:19:41.9009423Z Updating files:  43% (989/2298)
+2026-10-22T10:19:41.9034807Z Updating files:  44% (1012/2298)
+2026-10-22T10:19:41.9048165Z Updating files:  45% (1035/2298)
+2026-10-22T10:19:41.9064298Z Updating files:  46% (1058/2298)
+2026-10-22T10:19:41.9075828Z Updating files:  47% (1081/2298)
+2026-10-22T10:19:41.9086759Z Updating files:  48% (1104/2298)
+2026-10-22T10:19:41.9094170Z Updating files:  49% (1127/2298)
+2026-10-22T10:19:41.9102437Z Updating files:  50% (1149/2298)
+2026-10-22T10:19:41.9109997Z Updating files:  51% (1172/2298)
+2026-10-22T10:19:41.9118388Z Updating files:  52% (1195/2298)
+2026-10-22T10:19:41.9126559Z Updating files:  53% (1218/2298)
+2026-10-22T10:19:41.9138736Z Updating files:  54% (1241/2298)
+2026-10-22T10:19:41.9149038Z Updating files:  55% (1264/2298)
+2026-10-22T10:19:41.9160080Z Updating files:  56% (1287/2298)
+2026-10-22T10:19:41.9173503Z Updating files:  57% (1310/2298)
+2026-10-22T10:19:41.9183366Z Updating files:  58% (1333/2298)
+2026-10-22T10:19:41.9197409Z Updating files:  59% (1356/2298)
+2026-10-22T10:19:41.9221499Z Updating files:  60% (1379/2298)
+2026-10-22T10:19:41.9234391Z Updating files:  61% (1402/2298)
+2026-10-22T10:19:41.9242349Z Updating files:  62% (1425/2298)
+2026-10-22T10:19:41.9250871Z Updating files:  63% (1448/2298)
+2026-10-22T10:19:41.9259878Z Updating files:  64% (1471/2298)
+2026-10-22T10:19:41.9267806Z Updating files:  65% (1494/2298)
+2026-10-22T10:19:41.9274952Z Updating files:  66% (1517/2298)
+2026-10-22T10:19:41.9309284Z Updating files:  67% (1540/2298)
+2026-10-22T10:19:41.9317349Z Updating files:  68% (1563/2298)
+2026-10-22T10:19:41.9325328Z Updating files:  69% (1586/2298)
+2026-10-22T10:19:41.9333520Z Updating files:  70% (1609/2298)
+2026-10-22T10:19:41.9342088Z Updating files:  71% (1632/2298)
+2026-10-22T10:19:41.9350696Z Updating files:  72% (1655/2298)
+2026-10-22T10:19:41.9359105Z Updating files:  73% (1678/2298)
+2026-10-22T10:19:41.9377039Z Updating files:  74% (1701/2298)
+2026-10-22T10:19:41.9385142Z Updating files:  75% (1724/2298)
+2026-10-22T10:19:41.9392683Z Updating files:  76% (1747/2298)
+2026-10-22T10:19:41.9400947Z Updating files:  77% (1770/2298)
+2026-10-22T10:19:41.9421642Z Updating files:  78% (1793/2298)
+2026-10-22T10:19:41.9436085Z Updating files:  79% (1816/2298)
+2026-10-22T10:19:41.9445711Z Updating files:  80% (1839/2298)
+2026-10-22T10:19:41.9455033Z Updating files:  81% (1862/2298)
+2026-10-22T10:19:41.9469317Z Updating files:  82% (1885/2298)
+2026-10-22T10:19:41.9484365Z Updating files:  83% (1908/2298)
+2026-10-22T10:19:41.9501873Z Updating files:  84% (1931/2298)
+2026-10-22T10:19:41.9517420Z Updating files:  85% (1954/2298)
+2026-10-22T10:19:41.9535161Z Updating files:  86% (1977/2298)
+2026-10-22T10:19:41.9551084Z Updating files:  87% (2000/2298)
+2026-10-22T10:19:41.9564750Z Updating files:  88% (2023/2298)
+2026-10-22T10:19:41.9576544Z Updating files:  89% (2046/2298)
+2026-10-22T10:19:41.9595325Z Updating files:  90% (2069/2298)
+2026-10-22T10:19:41.9612270Z Updating files:  91% (2092/2298)
+2026-10-22T10:19:41.9627393Z Updating files:  92% (2115/2298)
+2026-10-22T10:19:41.9639749Z Updating files:  93% (2138/2298)
+2026-10-22T10:19:41.9651265Z Updating files:  94% (2161/2298)
+2026-10-22T10:19:41.9663062Z Updating files:  95% (2184/2298)
+2026-10-22T10:19:41.9675762Z Updating files:  96% (2207/2298)
+2026-10-22T10:19:41.9686602Z Updating files:  97% (2230/2298)
+2026-10-22T10:19:41.9696869Z Updating files:  98% (2253/2298)
+2026-10-22T10:19:41.9718656Z Updating files:  99% (2276/2298)
+2026-10-22T10:19:41.9720508Z Updating files: 100% (2298/2298)
+2026-10-22T10:19:41.9722290Z Updating files: 100% (2298/2298), done.
+2026-10-22T10:19:41.9753591Z Note: switching to 'refs/tags/v3.7.16-artex'.
+2026-10-22T10:19:41.9754849Z 
+2026-10-22T10:19:41.9756139Z You are in 'detached HEAD' state. You can look around, make experimental
+2026-10-22T10:19:41.9759364Z changes and commit them, and you can discard any commits you make in this
+2026-10-22T10:19:41.9762437Z state without impacting any branches by switching back to a branch.
+2026-10-22T10:19:41.9764548Z 
+2026-10-22T10:19:41.9765821Z If you want to create a new branch to retain commits you create, you may
+2026-10-22T10:19:41.9768745Z do so (now or later) by using -c with the switch command. Example:
+2026-10-22T10:19:41.9770011Z 
+2026-10-22T10:19:41.9770452Z   git switch -c <new-branch-name>
+2026-10-22T10:19:41.9771194Z 
+2026-10-22T10:19:41.9771597Z Or undo this operation with:
+2026-10-22T10:19:41.9772503Z 
+2026-10-22T10:19:41.9773089Z   git switch -
+2026-10-22T10:19:41.9774143Z 
+2026-10-22T10:19:41.9775672Z Turn off this advice by setting config variable advice.detachedHead to false
+2026-10-22T10:19:41.9777057Z 
+2026-10-22T10:19:41.9777940Z HEAD is now at 4168182 Apply artex-io customizations on Traefik v3.7.16 (stable)
+2026-10-22T10:19:41.9781953Z ##[endgroup]
+2026-10-22T10:19:41.9817646Z [command]/usr/bin/git log -1 --format=%H
+2026-10-22T10:19:41.9842511Z 4168182a2ed79c84e8d719ecee5be463966ab424
+2026-10-22T10:19:42.0151954Z ##[group]Run docker/login-action@dbcb813823bdd20940b903addbd779551569679f
+2026-10-22T10:19:42.0153972Z with:
+2026-10-22T10:19:42.0154758Z   registry: ghcr.io
+2026-10-22T10:19:42.0155640Z   username: nicolartex
+2026-10-22T10:19:42.0165744Z   password: ***
+2026-10-22T10:19:42.0166625Z   logout: true
+2026-10-22T10:19:42.0167448Z env:
+2026-10-22T10:19:42.0168206Z   GO_VERSION: 1.26
+2026-10-22T10:19:42.0169052Z   CGO_ENABLED: 0
+2026-10-22T10:19:42.0169889Z ##[endgroup]
+2026-10-22T10:19:42.2273342Z Logging into ghcr.io...
+2026-10-22T10:19:42.4577888Z Login Succeeded!
+2026-10-22T10:19:42.4729342Z ##[group]Run docker/setup-qemu-action@96fe6ef7f33517b61c61be40b68a1882f3264fb8
+2026-10-22T10:19:42.4729778Z with:
+2026-10-22T10:19:42.4730001Z   image: docker.io/tonistiigi/binfmt:latest
+2026-10-22T10:19:42.4730279Z   platforms: all
+2026-10-22T10:19:42.4730479Z   reset: false
+2026-10-22T10:19:42.4730671Z   cache-image: true
+2026-10-22T10:19:42.4730870Z env:
+2026-10-22T10:19:42.4731046Z   GO_VERSION: 1.26
+2026-10-22T10:19:42.4731240Z   CGO_ENABLED: 0
+2026-10-22T10:19:42.4731432Z ##[endgroup]
+2026-10-22T10:19:42.6101021Z ##[group]Docker info
+2026-10-22T10:19:42.6142931Z [command]/usr/bin/docker version
+2026-10-22T10:19:42.6360994Z Client: Docker Engine - Community
+2026-10-22T10:19:42.6363941Z  Version:           28.0.4
+2026-10-22T10:19:42.6364416Z  API version:       1.48
+2026-10-22T10:19:42.6364877Z  Go version:        go1.23.7
+2026-10-22T10:19:42.6365301Z  Git commit:        b8034c0
+2026-10-22T10:19:42.6365729Z  Built:             Tue Mar 25 15:07:16 2025
+2026-10-22T10:19:42.6366295Z  OS/Arch:           linux/amd64
+2026-10-22T10:19:42.6367032Z  Context:           default
+2026-10-22T10:19:42.6367291Z 
+2026-10-22T10:19:42.6367656Z Server: Docker Engine - Community
+2026-10-22T10:19:42.6368156Z  Engine:
+2026-10-22T10:19:42.6368492Z   Version:          28.0.4
+2026-10-22T10:19:42.6369000Z   API version:      1.48 (minimum version 1.24)
+2026-10-22T10:19:42.6369574Z   Go version:       go1.23.7
+2026-10-22T10:19:42.6370037Z   Git commit:       6430e49
+2026-10-22T10:19:42.6370512Z   Built:            Tue Mar 25 15:07:16 2025
+2026-10-22T10:19:42.6371063Z   OS/Arch:          linux/amd64
+2026-10-22T10:19:42.6371541Z   Experimental:     false
+2026-10-22T10:19:42.6371980Z  containerd:
+2026-10-22T10:19:42.6372366Z   Version:          v2.4.1
+2026-10-22T10:19:42.6372913Z   GitCommit:        f2551031d7276a770f65f98c9b52e57e7dad07e8
+2026-10-22T10:19:42.6373770Z  runc:
+2026-10-22T10:19:42.6374191Z   Version:          1.5.2
+2026-10-22T10:19:42.6374681Z   GitCommit:        v1.5.2-0-g29dd3dc2
+2026-10-22T10:19:42.6375207Z  docker-init:
+2026-10-22T10:19:42.6375609Z   Version:          0.19.0
+2026-10-22T10:19:42.6376083Z   GitCommit:        de40ad0
+2026-10-22T10:19:42.6419598Z [command]/usr/bin/docker info
+2026-10-22T10:19:42.8612994Z Client: Docker Engine - Community
+2026-10-22T10:19:42.8614002Z  Version:    28.0.4
+2026-10-22T10:19:42.8614439Z  Context:    default
+2026-10-22T10:19:42.8617167Z  Debug Mode: false
+2026-10-22T10:19:42.8617426Z  Plugins:
+2026-10-22T10:19:42.8617665Z   buildx: Docker Buildx (Docker Inc.)
+2026-10-22T10:19:42.8617969Z     Version:  v0.38.0
+2026-10-22T10:19:42.8618284Z     Path:     /usr/libexec/docker/cli-plugins/docker-buildx
+2026-10-22T10:19:42.8618674Z   compose: Docker Compose (Docker Inc.)
+2026-10-22T10:19:42.8618979Z     Version:  v2.38.2
+2026-10-22T10:19:42.8619286Z     Path:     /usr/libexec/docker/cli-plugins/docker-compose
+2026-10-22T10:19:42.8619554Z 
+2026-10-22T10:19:42.8619657Z Server:
+2026-10-22T10:19:42.8619856Z  Containers: 0
+2026-10-22T10:19:42.8620072Z   Running: 0
+2026-10-22T10:19:42.8620336Z   Paused: 0
+2026-10-22T10:19:42.8620542Z   Stopped: 0
+2026-10-22T10:19:42.8620751Z  Images: 6
+2026-10-22T10:19:42.8620958Z  Server Version: 28.0.4
+2026-10-22T10:19:42.8621207Z  Storage Driver: overlay2
+2026-10-22T10:19:42.8621464Z   Backing Filesystem: extfs
+2026-10-22T10:19:42.8621736Z   Supports d_type: true
+2026-10-22T10:19:42.8621984Z   Using metacopy: false
+2026-10-22T10:19:42.8622229Z   Native Overlay Diff: false
+2026-10-22T10:19:42.8622485Z   userxattr: false
+2026-10-22T10:19:42.8622715Z  Logging Driver: json-file
+2026-10-22T10:19:42.8622970Z  Cgroup Driver: systemd
+2026-10-22T10:19:42.8623543Z  Cgroup Version: 2
+2026-10-22T10:19:42.8623766Z  Plugins:
+2026-10-22T10:19:42.8623949Z   Volume: local
+2026-10-22T10:19:42.8624202Z   Network: bridge host ipvlan macvlan null overlay
+2026-10-22T10:19:42.8624611Z   Log: awslogs fluentd gcplogs gelf journald json-file local splunk syslog
+2026-10-22T10:19:42.8624983Z  Swarm: inactive
+2026-10-22T10:19:42.8625545Z  Runtimes: io.containerd.runc.v2 runc
+2026-10-22T10:19:42.8625821Z  Default Runtime: runc
+2026-10-22T10:19:42.8626040Z  Init Binary: docker-init
+2026-10-22T10:19:42.8626331Z  containerd version: f2551031d7276a770f65f98c9b52e57e7dad07e8
+2026-10-22T10:19:42.8626672Z  runc version: v1.5.2-0-g29dd3dc2
+2026-10-22T10:19:42.8626923Z  init version: de40ad0
+2026-10-22T10:19:42.8627133Z  Security Options:
+2026-10-22T10:19:42.8627329Z   apparmor
+2026-10-22T10:19:42.8627510Z   seccomp
+2026-10-22T10:19:42.8627699Z    Profile: builtin
+2026-10-22T10:19:42.8627899Z   cgroupns
+2026-10-22T10:19:42.8628091Z  Kernel Version: 6.17.0-1022-azure
+2026-10-22T10:19:42.8628354Z  Operating System: Ubuntu 24.04.5 LTS
+2026-10-22T10:19:42.8628612Z  OSType: linux
+2026-10-22T10:19:42.8628811Z  Architecture: x86_64
+2026-10-22T10:19:42.8629016Z  CPUs: 4
+2026-10-22T10:19:42.8629202Z  Total Memory: 15.62GiB
+2026-10-22T10:19:42.8629414Z  Name: runnervm8k3b6
+2026-10-22T10:19:42.8629637Z  ID: 6134b6ae-8eb1-4f62-889e-a360c80bcfbf
+2026-10-22T10:19:42.8629919Z  Docker Root Dir: /var/lib/docker
+2026-10-22T10:19:42.8630297Z  Debug Mode: false
+2026-10-22T10:19:42.8630545Z  Username: githubactions
+2026-10-22T10:19:42.8630776Z  Experimental: false
+2026-10-22T10:19:42.8630983Z  Insecure Registries:
+2026-10-22T10:19:42.8636934Z   ::1/128
+2026-10-22T10:19:42.8637273Z   127.0.0.0/8
+2026-10-22T10:19:42.8637632Z  Live Restore Enabled: false
+2026-10-22T10:19:42.8637923Z 
+2026-10-22T10:19:42.8641009Z ##[endgroup]
+2026-10-22T10:19:42.8641714Z ##[group]Pulling binfmt Docker image
+2026-10-22T10:19:42.9429389Z [command]/usr/bin/docker pull docker.io/tonistiigi/binfmt:latest
+2026-10-22T10:19:43.1723697Z latest: Pulling from tonistiigi/binfmt
+2026-10-22T10:19:43.2549697Z 56685a25fbf3: Pulling fs layer
+2026-10-22T10:19:43.2550855Z 0c46aa6e9c41: Pulling fs layer
+2026-10-22T10:19:43.3238475Z 0c46aa6e9c41: Verifying Checksum
+2026-10-22T10:19:43.3239089Z 0c46aa6e9c41: Download complete
+2026-10-22T10:19:43.3987037Z 56685a25fbf3: Download complete
+2026-10-22T10:19:43.7654709Z 56685a25fbf3: Pull complete
+2026-10-22T10:19:43.8673402Z 0c46aa6e9c41: Pull complete
+2026-10-22T10:19:43.8709727Z Digest: sha256:400a4873b838d1b89194d982c45e5fb3cda4593fbfd7e08a02e76b03b21166f0
+2026-10-22T10:19:43.8725060Z Status: Downloaded newer image for tonistiigi/binfmt:latest
+2026-10-22T10:19:43.8733554Z docker.io/tonistiigi/binfmt:latest
+2026-10-22T10:19:43.8781863Z [command]/usr/bin/docker save -o /home/runner/work/_temp/docker-actions-toolkit-uAQuEJ/749e64100d3fa0c09bdbc8a02e4fb9cb3ee64266f7f661c98371040689abacb3.tar docker.io/tonistiigi/binfmt:latest
+2026-10-22T10:19:44.2452299Z Copying /home/runner/work/_temp/docker-actions-toolkit-uAQuEJ/749e64100d3fa0c09bdbc8a02e4fb9cb3ee64266f7f661c98371040689abacb3.tar to /home/runner/.docker/.cache/images/docker.io--tonistiigi--binfmt/latest/linux-x64/image.tar
+2026-10-22T10:19:44.3067102Z Image cached to /home/runner/.docker/.cache/images/docker.io--tonistiigi--binfmt/latest/linux-x64/image.tar
+2026-10-22T10:19:44.3068131Z ##[endgroup]
+2026-10-22T10:19:44.3068501Z ##[group]Image info
+2026-10-22T10:19:44.3084675Z [command]/usr/bin/docker image inspect docker.io/tonistiigi/binfmt:latest
+2026-10-22T10:19:44.4432907Z [
+2026-10-22T10:19:44.4433623Z     {
+2026-10-22T10:19:44.4434275Z         "Id": "sha256:15935d0512bf0a8e5afa1df990d971cf97a619ede08fa60f2d5966a62de6d6b7",
+2026-10-22T10:19:44.4435116Z         "RepoTags": [
+2026-10-22T10:19:44.4435533Z             "tonistiigi/binfmt:latest"
+2026-10-22T10:19:44.4436008Z         ],
+2026-10-22T10:19:44.4436355Z         "RepoDigests": [
+2026-10-22T10:19:44.4437175Z             "tonistiigi/binfmt@sha256:400a4873b838d1b89194d982c45e5fb3cda4593fbfd7e08a02e76b03b21166f0"
+2026-10-22T10:19:44.4438077Z         ],
+2026-10-22T10:19:44.4438430Z         "Parent": "",
+2026-10-22T10:19:44.4438871Z         "Comment": "buildkit.dockerfile.v0",
+2026-10-22T10:19:44.4439429Z         "Created": "2026-06-05T19:12:02.167333037Z",
+2026-10-22T10:19:44.4439968Z         "DockerVersion": "",
+2026-10-22T10:19:44.4440402Z         "Author": "",
+2026-10-22T10:19:44.4441182Z         "Config": {
+2026-10-22T10:19:44.4441572Z             "Hostname": "",
+2026-10-22T10:19:44.4441991Z             "Domainname": "",
+2026-10-22T10:19:44.4442428Z             "User": "",
+2026-10-22T10:19:44.4442798Z             "AttachStdin": false,
+2026-10-22T10:19:44.4443439Z             "AttachStdout": false,
+2026-10-22T10:19:44.4443894Z             "AttachStderr": false,
+2026-10-22T10:19:44.4444305Z             "Tty": false,
+2026-10-22T10:19:44.4444669Z             "OpenStdin": false,
+2026-10-22T10:19:44.4445060Z             "StdinOnce": false,
+2026-10-22T10:19:44.4445427Z             "Env": [
+2026-10-22T10:19:44.4445992Z                 "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+2026-10-22T10:19:44.4446665Z                 "QEMU_PRESERVE_ARGV0=1"
+2026-10-22T10:19:44.4447093Z             ],
+2026-10-22T10:19:44.4447412Z             "Cmd": null,
+2026-10-22T10:19:44.4447759Z             "Image": "",
+2026-10-22T10:19:44.4448095Z             "Volumes": {
+2026-10-22T10:19:44.4448481Z                 "/tmp": {}
+2026-10-22T10:19:44.4449111Z             },
+2026-10-22T10:19:44.4449448Z             "WorkingDir": "/",
+2026-10-22T10:19:44.4449852Z             "Entrypoint": [
+2026-10-22T10:19:44.4450264Z                 "/usr/bin/binfmt"
+2026-10-22T10:19:44.4450621Z             ],
+2026-10-22T10:19:44.4450815Z             "OnBuild": null,
+2026-10-22T10:19:44.4451043Z             "Labels": null
+2026-10-22T10:19:44.4451258Z         },
+2026-10-22T10:19:44.4451458Z         "Architecture": "amd64",
+2026-10-22T10:19:44.4451702Z         "Os": "linux",
+2026-10-22T10:19:44.4451911Z         "Size": 85304497,
+2026-10-22T10:19:44.4452138Z         "GraphDriver": {
+2026-10-22T10:19:44.4452356Z             "Data": {
+2026-10-22T10:19:44.4452849Z                 "LowerDir": "/var/lib/docker/overlay2/e560bda45cf7d9546ec0dff06ee05495b49f0d2448bfb8107db73dd189dca713/diff",
+2026-10-22T10:19:44.4454037Z                 "MergedDir": "/var/lib/docker/overlay2/cec8aff3fe3bd0055b63a2409e1907af0b2244607672e0a6ac9d3c11e2316db3/merged",
+2026-10-22T10:19:44.4455104Z                 "UpperDir": "/var/lib/docker/overlay2/cec8aff3fe3bd0055b63a2409e1907af0b2244607672e0a6ac9d3c11e2316db3/diff",
+2026-10-22T10:19:44.4456222Z                 "WorkDir": "/var/lib/docker/overlay2/cec8aff3fe3bd0055b63a2409e1907af0b2244607672e0a6ac9d3c11e2316db3/work"
+2026-10-22T10:19:44.4456730Z             },
+2026-10-22T10:19:44.4456929Z             "Name": "overlay2"
+2026-10-22T10:19:44.4457158Z         },
+2026-10-22T10:19:44.4457337Z         "RootFS": {
+2026-10-22T10:19:44.4457540Z             "Type": "layers",
+2026-10-22T10:19:44.4457762Z             "Layers": [
+2026-10-22T10:19:44.4458112Z                 "sha256:c747b796d990a647df062f87e24f1ef5e4a90a312cd9c4ae8b7d09667d57befb",
+2026-10-22T10:19:44.4458654Z                 "sha256:6d831b0f477d9df7afe18e5a65c97e8084fef8fe10c2930b65f728ab68d0bb5b"
+2026-10-22T10:19:44.4459322Z             ]
+2026-10-22T10:19:44.4459620Z         },
+2026-10-22T10:19:44.4459834Z         "Metadata": {
+2026-10-22T10:19:44.4460139Z             "LastTagTime": "0001-01-01T00:00:00Z"
+2026-10-22T10:19:44.4460495Z         }
+2026-10-22T10:19:44.4460674Z     }
+2026-10-22T10:19:44.4460847Z ]
+2026-10-22T10:19:44.4461334Z ##[endgroup]
+2026-10-22T10:19:44.4461686Z ##[group]Binfmt version
+2026-10-22T10:19:44.4473336Z [command]/usr/bin/docker run --rm --privileged docker.io/tonistiigi/binfmt:latest --version
+2026-10-22T10:19:44.8461914Z binfmt/e29e7d7 qemu/v10.2.3 go/1.26.4
+2026-10-22T10:19:44.9194636Z ##[endgroup]
+2026-10-22T10:19:44.9195315Z ##[group]Installing QEMU static binaries
+2026-10-22T10:19:44.9211411Z [command]/usr/bin/docker run --rm --privileged docker.io/tonistiigi/binfmt:latest --install all
+2026-10-22T10:19:45.0436563Z installing: arm64 OK
+2026-10-22T10:19:45.0437446Z installing: riscv64 OK
+2026-10-22T10:19:45.0437854Z installing: mips64 OK
+2026-10-22T10:19:45.0438521Z installing: arm OK
+2026-10-22T10:19:45.0438903Z installing: s390x OK
+2026-10-22T10:19:45.0439645Z installing: ppc64le OK
+2026-10-22T10:19:45.0440054Z installing: mips64le OK
+2026-10-22T10:19:45.0441054Z installing: loong64 OK
+2026-10-22T10:19:45.0636125Z {
+2026-10-22T10:19:45.0636550Z   "supported": [
+2026-10-22T10:19:45.0636931Z     "linux/amd64",
+2026-10-22T10:19:45.0637273Z     "linux/amd64/v2",
+2026-10-22T10:19:45.0637621Z     "linux/amd64/v3",
+2026-10-22T10:19:45.0637840Z     "linux/arm64",
+2026-10-22T10:19:45.0638274Z     "linux/riscv64",
+2026-10-22T10:19:45.0638487Z     "linux/ppc64le",
+2026-10-22T10:19:45.0638706Z     "linux/s390x",
+2026-10-22T10:19:45.0638908Z     "linux/386",
+2026-10-22T10:19:45.0639198Z     "linux/mips64le",
+2026-10-22T10:19:45.0639568Z     "linux/mips64",
+2026-10-22T10:19:45.0639911Z     "linux/loong64",
+2026-10-22T10:19:45.0640275Z     "linux/arm/v7",
+2026-10-22T10:19:45.0640836Z     "linux/arm/v6"
+2026-10-22T10:19:45.0641167Z   ],
+2026-10-22T10:19:45.0641479Z   "emulators": [
+2026-10-22T10:19:45.0641932Z     "llvm-16-runtime.binfmt",
+2026-10-22T10:19:45.0642261Z     "llvm-17-runtime.binfmt",
+2026-10-22T10:19:45.0642636Z     "llvm-18-runtime.binfmt",
+2026-10-22T10:19:45.0643719Z     "python3.12",
+2026-10-22T10:19:45.0644110Z     "qemu-aarch64",
+2026-10-22T10:19:45.0644447Z     "qemu-arm",
+2026-10-22T10:19:45.0645106Z     "qemu-loongarch64",
+2026-10-22T10:19:45.0659709Z     "qemu-mips64",
+2026-10-22T10:19:45.0659997Z     "qemu-mips64el",
+2026-10-22T10:19:45.0660231Z     "qemu-ppc64le",
+2026-10-22T10:19:45.0660478Z     "qemu-riscv64",
+2026-10-22T10:19:45.0660806Z     "qemu-s390x"
+2026-10-22T10:19:45.0661006Z   ]
+2026-10-22T10:19:45.0661179Z }
+2026-10-22T10:19:45.1256424Z ##[endgroup]
+2026-10-22T10:19:45.1257145Z ##[group]Extracting available platforms
+2026-10-22T10:19:45.3183641Z linux/amd64,linux/amd64/v2,linux/amd64/v3,linux/arm64,linux/riscv64,linux/ppc64le,linux/s390x,linux/386,linux/mips64le,linux/mips64,linux/loong64,linux/arm/v7,linux/arm/v6
+2026-10-22T10:19:45.3185681Z ##[endgroup]
+2026-10-22T10:19:45.3328871Z ##[group]Run docker/setup-buildx-action@37fe631027851001ddb9b187196cc803df7f5f0e
+2026-10-22T10:19:45.3329323Z with:
+2026-10-22T10:19:45.3329822Z   driver-opts: image=moby/buildkit:v0.32.2@sha256:28a898719c18a33f4e8000685287fa36fd0dd9560c6440227d3a732d79bb41d8
+network=host
+
+2026-10-22T10:19:45.3330407Z   driver: docker-container
+2026-10-22T10:19:45.3330631Z   use: true
+2026-10-22T10:19:45.3330817Z   keep-state: false
+2026-10-22T10:19:45.3331021Z   cache-binary: true
+2026-10-22T10:19:45.3331225Z   cleanup: true
+2026-10-22T10:19:45.3331411Z env:
+2026-10-22T10:19:45.3331587Z   GO_VERSION: 1.26
+2026-10-22T10:19:45.3331784Z   CGO_ENABLED: 0
+2026-10-22T10:19:45.3331987Z ##[endgroup]
+2026-10-22T10:19:45.5172994Z ##[group]Docker info
+2026-10-22T10:19:45.5194979Z [command]/usr/bin/docker version
+2026-10-22T10:19:45.5382052Z Client: Docker Engine - Community
+2026-10-22T10:19:45.5394028Z  Version:           28.0.4
+2026-10-22T10:19:45.5394621Z  API version:       1.48
+2026-10-22T10:19:45.5395092Z  Go version:        go1.23.7
+2026-10-22T10:19:45.5395501Z  Git commit:        b8034c0
+2026-10-22T10:19:45.5395916Z  Built:             Tue Mar 25 15:07:16 2025
+2026-10-22T10:19:45.5396404Z  OS/Arch:           linux/amd64
+2026-10-22T10:19:45.5396804Z  Context:           default
+2026-10-22T10:19:45.5397055Z 
+2026-10-22T10:19:45.5397220Z Server: Docker Engine - Community
+2026-10-22T10:19:45.5397639Z  Engine:
+2026-10-22T10:19:45.5397947Z   Version:          28.0.4
+2026-10-22T10:19:45.5398436Z   API version:      1.48 (minimum version 1.24)
+2026-10-22T10:19:45.5398946Z   Go version:       go1.23.7
+2026-10-22T10:19:45.5399342Z   Git commit:       6430e49
+2026-10-22T10:19:45.5399751Z   Built:            Tue Mar 25 15:07:16 2025
+2026-10-22T10:19:45.5400223Z   OS/Arch:          linux/amd64
+2026-10-22T10:19:45.5400496Z   Experimental:     false
+2026-10-22T10:19:45.5400721Z  containerd:
+2026-10-22T10:19:45.5400918Z   Version:          v2.4.1
+2026-10-22T10:19:45.5401211Z   GitCommit:        f2551031d7276a770f65f98c9b52e57e7dad07e8
+2026-10-22T10:19:45.5401514Z  runc:
+2026-10-22T10:19:45.5401701Z   Version:          1.5.2
+2026-10-22T10:19:45.5401938Z   GitCommit:        v1.5.2-0-g29dd3dc2
+2026-10-22T10:19:45.5402201Z  docker-init:
+2026-10-22T10:19:45.5402412Z   Version:          0.19.0
+2026-10-22T10:19:45.5402639Z   GitCommit:        de40ad0
+2026-10-22T10:19:45.5445451Z [command]/usr/bin/docker info
+2026-10-22T10:19:45.6046058Z Client: Docker Engine - Community
+2026-10-22T10:19:45.6047428Z  Version:    28.0.4
+2026-10-22T10:19:45.6058123Z  Context:    default
+2026-10-22T10:19:45.6058950Z  Debug Mode: false
+2026-10-22T10:19:45.6059559Z  Plugins:
+2026-10-22T10:19:45.6059911Z   buildx: Docker Buildx (Docker Inc.)
+2026-10-22T10:19:45.6060359Z     Version:  v0.38.0
+2026-10-22T10:19:45.6060832Z     Path:     /usr/libexec/docker/cli-plugins/docker-buildx
+2026-10-22T10:19:45.6061416Z   compose: Docker Compose (Docker Inc.)
+2026-10-22T10:19:45.6061866Z     Version:  v2.38.2
+2026-10-22T10:19:45.6062349Z     Path:     /usr/libexec/docker/cli-plugins/docker-compose
+2026-10-22T10:19:45.6062736Z 
+2026-10-22T10:19:45.6062817Z Server:
+2026-10-22T10:19:45.6062996Z  Containers: 0
+2026-10-22T10:19:45.6063477Z   Running: 0
+2026-10-22T10:19:45.6063994Z   Paused: 0
+2026-10-22T10:19:45.6064173Z   Stopped: 0
+2026-10-22T10:19:45.6064395Z  Images: 7
+2026-10-22T10:19:45.6064724Z  Server Version: 28.0.4
+2026-10-22T10:19:45.6065107Z  Storage Driver: overlay2
+2026-10-22T10:19:45.6065504Z   Backing Filesystem: extfs
+2026-10-22T10:19:45.6065898Z   Supports d_type: true
+2026-10-22T10:19:45.6066267Z   Using metacopy: false
+2026-10-22T10:19:45.6066636Z   Native Overlay Diff: false
+2026-10-22T10:19:45.6067029Z   userxattr: false
+2026-10-22T10:19:45.6067377Z  Logging Driver: json-file
+2026-10-22T10:19:45.6067768Z  Cgroup Driver: systemd
+2026-10-22T10:19:45.6068130Z  Cgroup Version: 2
+2026-10-22T10:19:45.6068409Z  Plugins:
+2026-10-22T10:19:45.6068591Z   Volume: local
+2026-10-22T10:19:45.6068842Z   Network: bridge host ipvlan macvlan null overlay
+2026-10-22T10:19:45.6069621Z   Log: awslogs fluentd gcplogs gelf journald json-file local splunk syslog
+2026-10-22T10:19:45.6070017Z  Swarm: inactive
+2026-10-22T10:19:45.6070248Z  Runtimes: runc io.containerd.runc.v2
+2026-10-22T10:19:45.6070618Z  Default Runtime: runc
+2026-10-22T10:19:45.6070901Z  Init Binary: docker-init
+2026-10-22T10:19:45.6071198Z  containerd version: f2551031d7276a770f65f98c9b52e57e7dad07e8
+2026-10-22T10:19:45.6071681Z  runc version: v1.5.2-0-g29dd3dc2
+2026-10-22T10:19:45.6071932Z  init version: de40ad0
+2026-10-22T10:19:45.6072152Z  Security Options:
+2026-10-22T10:19:45.6072506Z   apparmor
+2026-10-22T10:19:45.6072690Z   seccomp
+2026-10-22T10:19:45.6072867Z    Profile: builtin
+2026-10-22T10:19:45.6073057Z   cgroupns
+2026-10-22T10:19:45.6073719Z  Kernel Version: 6.17.0-1022-azure
+2026-10-22T10:19:45.6074003Z  Operating System: Ubuntu 24.04.5 LTS
+2026-10-22T10:19:45.6074267Z  OSType: linux
+2026-10-22T10:19:45.6074487Z  Architecture: x86_64
+2026-10-22T10:19:45.6074807Z  CPUs: 4
+2026-10-22T10:19:45.6075005Z  Total Memory: 15.62GiB
+2026-10-22T10:19:45.6075220Z  Name: runnervm8k3b6
+2026-10-22T10:19:45.6075471Z  ID: 6134b6ae-8eb1-4f62-889e-a360c80bcfbf
+2026-10-22T10:19:45.6075839Z  Docker Root Dir: /var/lib/docker
+2026-10-22T10:19:45.6076085Z  Debug Mode: false
+2026-10-22T10:19:45.6076327Z  Username: githubactions
+2026-10-22T10:19:45.6076614Z  Experimental: false
+2026-10-22T10:19:45.6076821Z  Insecure Registries:
+2026-10-22T10:19:45.6077071Z   ::1/128
+2026-10-22T10:19:45.6077337Z   127.0.0.0/8
+2026-10-22T10:19:45.6077536Z  Live Restore Enabled: false
+2026-10-22T10:19:45.6077688Z 
+2026-10-22T10:19:45.6078809Z ##[endgroup]
+2026-10-22T10:19:45.6677399Z ##[group]Buildx version
+2026-10-22T10:19:45.6700822Z [command]/usr/bin/docker buildx version
+2026-10-22T10:19:45.7174468Z github.com/docker/buildx v0.38.0 0dbe87f36ed472fe36b6796c3f70b4210a731fc5
+2026-10-22T10:19:45.7203467Z ##[endgroup]
+2026-10-22T10:19:45.7350072Z ##[group]Inspecting default docker context
+2026-10-22T10:19:45.7487010Z [
+2026-10-22T10:19:45.7487376Z   {
+2026-10-22T10:19:45.7487728Z     "Name": "default",
+2026-10-22T10:19:45.7488148Z     "Metadata": {},
+2026-10-22T10:19:45.7488527Z     "Endpoints": {
+2026-10-22T10:19:45.7488887Z       "docker": {
+2026-10-22T10:19:45.7489312Z         "Host": "unix:///var/run/docker.sock",
+2026-10-22T10:19:45.7489835Z         "SkipTLSVerify": false
+2026-10-22T10:19:45.7490271Z       }
+2026-10-22T10:19:45.7490578Z     },
+2026-10-22T10:19:45.7490920Z     "TLSMaterial": {},
+2026-10-22T10:19:45.7491323Z     "Storage": {
+2026-10-22T10:19:45.7491734Z       "MetadataPath": "<IN MEMORY>",
+2026-10-22T10:19:45.7492233Z       "TLSPath": "<IN MEMORY>"
+2026-10-22T10:19:45.7492659Z     }
+2026-10-22T10:19:45.7492983Z   }
+2026-10-22T10:19:45.7493521Z ]
+2026-10-22T10:19:45.7494272Z ##[endgroup]
+2026-10-22T10:19:45.7494991Z ##[group]Creating a new builder instance
+2026-10-22T10:19:45.8781059Z [command]/usr/bin/docker buildx create --name builder-067a51df-32c7-45a0-9642-16c83da1dfef --driver docker-container --driver-opt image=moby/buildkit:v0.32.2@sha256:28a898719c18a33f4e8000685287fa36fd0dd9560c6440227d3a732d79bb41d8 --driver-opt network=host --buildkitd-flags --allow-insecure-entitlement security.insecure --allow-insecure-entitlement network.host --use
+2026-10-22T10:19:45.9315847Z builder-067a51df-32c7-45a0-9642-16c83da1dfef
+2026-10-22T10:19:45.9348345Z ##[endgroup]
+2026-10-22T10:19:45.9349043Z ##[group]Booting builder
+2026-10-22T10:19:45.9379698Z [command]/usr/bin/docker buildx inspect --bootstrap --builder builder-067a51df-32c7-45a0-9642-16c83da1dfef
+2026-10-22T10:19:45.9873740Z #1 [internal] booting buildkit
+2026-10-22T10:19:46.1384421Z #1 pulling image moby/buildkit:v0.32.2@sha256:28a898719c18a33f4e8000685287fa36fd0dd9560c6440227d3a732d79bb41d8
+2026-10-22T10:19:47.8680472Z #1 pulling image moby/buildkit:v0.32.2@sha256:28a898719c18a33f4e8000685287fa36fd0dd9560c6440227d3a732d79bb41d8 1.9s done
+2026-10-22T10:19:48.0221200Z #1 creating container buildx_buildkit_builder-067a51df-32c7-45a0-9642-16c83da1dfef0
+2026-10-22T10:19:48.2221331Z #1 creating container buildx_buildkit_builder-067a51df-32c7-45a0-9642-16c83da1dfef0 0.4s done
+2026-10-22T10:19:48.2491188Z #1 DONE 2.2s
+2026-10-22T10:19:48.2773576Z Name:          builder-067a51df-32c7-45a0-9642-16c83da1dfef
+2026-10-22T10:19:48.2774396Z Driver:        docker-container
+2026-10-22T10:19:48.2775183Z Last Activity: 2026-10-22 10:19:45 +0000 UTC
+2026-10-22T10:19:48.2775979Z 
+2026-10-22T10:19:48.2776262Z Nodes:
+2026-10-22T10:19:48.2776855Z Name:                  builder-067a51df-32c7-45a0-9642-16c83da1dfef0
+2026-10-22T10:19:48.2777656Z Endpoint:              unix:///var/run/docker.sock
+2026-10-22T10:19:48.2778318Z Driver Options:        image="moby/buildkit:v0.32.2@sha256:28a898719c18a33f4e8000685287fa36fd0dd9560c6440227d3a732d79bb41d8" network="host"
+2026-10-22T10:19:48.2778927Z Status:                running
+2026-10-22T10:19:48.2779468Z BuildKit daemon flags: --allow-insecure-entitlement security.insecure --allow-insecure-entitlement network.host
+2026-10-22T10:19:48.2780175Z BuildKit version:      v0.32.2
+2026-10-22T10:19:48.2780960Z Platforms:             linux/amd64, linux/amd64/v2, linux/amd64/v3, linux/arm64, linux/riscv64, linux/ppc64le, linux/s390x, linux/386, linux/mips64le, linux/mips64, linux/loong64, linux/arm/v7, linux/arm/v6
+2026-10-22T10:19:48.2781739Z Labels:
+2026-10-22T10:19:48.2782000Z  org.mobyproject.buildkit.worker.executor:         oci
+2026-10-22T10:19:48.2782430Z  org.mobyproject.buildkit.worker.hostname:         runnervm8k3b6
+2026-10-22T10:19:48.2782857Z  org.mobyproject.buildkit.worker.network:          host
+2026-10-22T10:19:48.2783582Z  org.mobyproject.buildkit.worker.oci.process-mode: sandbox
+2026-10-22T10:19:48.2784027Z  org.mobyproject.buildkit.worker.selinux.enabled:  false
+2026-10-22T10:19:48.2784439Z  org.mobyproject.buildkit.worker.snapshotter:      overlayfs
+2026-10-22T10:19:48.2784782Z GC Policy rule#0:
+2026-10-22T10:19:48.2784991Z  All:            false
+2026-10-22T10:19:48.2785335Z  Filters:        type==source.local type==exec.cachemount type==source.git.checkout
+2026-10-22T10:19:48.2785745Z  Keep Duration:  48h0m0s
+2026-10-22T10:19:48.2785970Z  Max Used Space: 488.3MiB
+2026-10-22T10:19:48.2786188Z GC Policy rule#1:
+2026-10-22T10:19:48.2786380Z  All:            false
+2026-10-22T10:19:48.2786593Z  Keep Duration:  1440h0m0s
+2026-10-22T10:19:48.2786821Z  Reserved Space: 9.313GiB
+2026-10-22T10:19:48.2787041Z  Max Used Space: 93.13GiB
+2026-10-22T10:19:48.2787379Z  Min Free Space: 27.01GiB
+2026-10-22T10:19:48.2787595Z GC Policy rule#2:
+2026-10-22T10:19:48.2787786Z  All:            false
+2026-10-22T10:19:48.2787991Z  Reserved Space: 9.313GiB
+2026-10-22T10:19:48.2788206Z  Max Used Space: 93.13GiB
+2026-10-22T10:19:48.2788421Z  Min Free Space: 27.01GiB
+2026-10-22T10:19:48.2788631Z GC Policy rule#3:
+2026-10-22T10:19:48.2788855Z  All:            true
+2026-10-22T10:19:48.2789063Z  Reserved Space: 9.313GiB
+2026-10-22T10:19:48.2789292Z  Max Used Space: 93.13GiB
+2026-10-22T10:19:48.2789513Z  Min Free Space: 27.01GiB
+2026-10-22T10:19:48.2848246Z ##[endgroup]
+2026-10-22T10:19:48.3650931Z ##[group]Inspect builder
+2026-10-22T10:19:48.3651883Z {
+2026-10-22T10:19:48.3652196Z   "nodes": [
+2026-10-22T10:19:48.3652526Z     {
+2026-10-22T10:19:48.3652952Z       "name": "builder-067a51df-32c7-45a0-9642-16c83da1dfef0",
+2026-10-22T10:19:48.3655283Z       "endpoint": "unix:///var/run/docker.sock",
+2026-10-22T10:19:48.3656176Z       "driver-opts": [
+2026-10-22T10:19:48.3657018Z         "image=moby/buildkit:v0.32.2@sha256:28a898719c18a33f4e8000685287fa36fd0dd9560c6440227d3a732d79bb41d8",
+2026-10-22T10:19:48.3658708Z         "network=host"
+2026-10-22T10:19:48.3659092Z       ],
+2026-10-22T10:19:48.3659427Z       "status": "running",
+2026-10-22T10:19:48.3660224Z       "buildkitd-flags": "--allow-insecure-entitlement security.insecure --allow-insecure-entitlement network.host",
+2026-10-22T10:19:48.3660885Z       "buildkit": "v0.32.2",
+2026-10-22T10:19:48.3663540Z       "platforms": "linux/amd64,linux/amd64/v2,linux/amd64/v3,linux/arm64,linux/riscv64,linux/ppc64le,linux/s390x,linux/386,linux/mips64le,linux/mips64,linux/loong64,linux/arm/v7,linux/arm/v6",
+2026-10-22T10:19:48.3664667Z       "features": {
+2026-10-22T10:19:48.3665011Z         "Automatically load images to the Docker Engine image store": true,
+2026-10-22T10:19:48.3665436Z         "Cache export": true,
+2026-10-22T10:19:48.3665735Z         "Direct push": true,
+2026-10-22T10:19:48.3665976Z         "Docker exporter": true,
+2026-10-22T10:19:48.3666257Z         "Multi-platform build": true,
+2026-10-22T10:19:48.3666538Z         "OCI exporter": true
+2026-10-22T10:19:48.3666756Z       },
+2026-10-22T10:19:48.3666932Z       "labels": {
+2026-10-22T10:19:48.3667195Z         "org.mobyproject.buildkit.worker.executor": "oci",
+2026-10-22T10:19:48.3667653Z         "org.mobyproject.buildkit.worker.hostname": "runnervm8k3b6",
+2026-10-22T10:19:48.3668129Z         "org.mobyproject.buildkit.worker.network": "host",
+2026-10-22T10:19:48.3668601Z         "org.mobyproject.buildkit.worker.oci.process-mode": "sandbox",
+2026-10-22T10:19:48.3669102Z         "org.mobyproject.buildkit.worker.selinux.enabled": "false",
+2026-10-22T10:19:48.3669552Z         "org.mobyproject.buildkit.worker.snapshotter": "overlayfs"
+2026-10-22T10:19:48.3669926Z       },
+2026-10-22T10:19:48.3670108Z       "gcPolicy": [
+2026-10-22T10:19:48.3670326Z         {
+2026-10-22T10:19:48.3670529Z           "all": false,
+2026-10-22T10:19:48.3670773Z           "filter": [
+2026-10-22T10:19:48.3671115Z             "type==source.local type==exec.cachemount type==source.git.checkout"
+2026-10-22T10:19:48.3671479Z           ],
+2026-10-22T10:19:48.3671702Z           "keepDuration": "48h0m0s",
+2026-10-22T10:19:48.3671961Z           "maxUsedSpace": "488.3MiB"
+2026-10-22T10:19:48.3672194Z         },
+2026-10-22T10:19:48.3672384Z         {
+2026-10-22T10:19:48.3672576Z           "all": false,
+2026-10-22T10:19:48.3672836Z           "keepDuration": "1440h0m0s",
+2026-10-22T10:19:48.3674779Z           "reservedSpace": "9.313GiB",
+2026-10-22T10:19:48.3675153Z           "maxUsedSpace": "93.13GiB",
+2026-10-22T10:19:48.3675459Z           "minFreeSpace": "27.01GiB"
+2026-10-22T10:19:48.3675729Z         },
+2026-10-22T10:19:48.3675929Z         {
+2026-10-22T10:19:48.3676140Z           "all": false,
+2026-10-22T10:19:48.3676392Z           "reservedSpace": "9.313GiB",
+2026-10-22T10:19:48.3676689Z           "maxUsedSpace": "93.13GiB",
+2026-10-22T10:19:48.3676973Z           "minFreeSpace": "27.01GiB"
+2026-10-22T10:19:48.3677248Z         },
+2026-10-22T10:19:48.3677428Z         {
+2026-10-22T10:19:48.3677632Z           "all": true,
+2026-10-22T10:19:48.3677900Z           "reservedSpace": "9.313GiB",
+2026-10-22T10:19:48.3678193Z           "maxUsedSpace": "93.13GiB",
+2026-10-22T10:19:48.3678474Z           "minFreeSpace": "27.01GiB"
+2026-10-22T10:19:48.3678734Z         }
+2026-10-22T10:19:48.3678926Z       ]
+2026-10-22T10:19:48.3679105Z     }
+2026-10-22T10:19:48.3679298Z   ],
+2026-10-22T10:19:48.3679565Z   "name": "builder-067a51df-32c7-45a0-9642-16c83da1dfef",
+2026-10-22T10:19:48.3679936Z   "driver": "docker-container",
+2026-10-22T10:19:48.3680268Z   "lastActivity": "2026-10-22T10:19:45.000Z"
+2026-10-22T10:19:48.3680609Z }
+2026-10-22T10:19:48.3681093Z ##[endgroup]
+2026-10-22T10:19:48.3681615Z ##[group]BuildKit version
+2026-10-22T10:19:48.3681928Z builder-067a51df-32c7-45a0-9642-16c83da1dfef0: v0.32.2
+2026-10-22T10:19:48.3682644Z ##[endgroup]
+2026-10-22T10:19:48.3812081Z ##[group]Run crazy-max/ghaction-github-runtime@04d248b84655b509d8c44dc1d6f990c879747487
+2026-10-22T10:19:48.3812540Z with:
+2026-10-22T10:19:48.3815171Z   github-token: ***
+2026-10-22T10:19:48.3815389Z env:
+2026-10-22T10:19:48.3815572Z   GO_VERSION: 1.26
+2026-10-22T10:19:48.3815771Z   CGO_ENABLED: 0
+2026-10-22T10:19:48.3815966Z ##[endgroup]
+2026-10-22T10:19:48.4569922Z ACTIONS_RUNNER_RETURN_JOB_RESULT_FOR_HOSTED=1
+2026-10-22T10:19:48.4576481Z ACTIONS_RUNNER_ACTION_ARCHIVE_CACHE=/opt/actionarchivecache
+2026-10-22T10:19:48.4577899Z ACTIONS_RUNTIME_URL=https://pipelinesghubeus6.actions.githubusercontent.com/CzRuloNY15TSPq17nVDGXh4a3rJ4p8ogBfe1u9ueCmqmWalkok/
+2026-10-22T10:19:48.4660064Z ACTIONS_RUNTIME_TOKEN=***
+2026-10-22T10:19:48.4661064Z ACTIONS_CACHE_URL=https://artifactcache.actions.githubusercontent.com/CzRuloNY15TSPq17nVDGXh4a3rJ4p8ogBfe1u9ueCmqmWalkok/
+2026-10-22T10:19:48.4662464Z ACTIONS_RESULTS_URL=https://results-receiver.actions.githubusercontent.com/
+2026-10-22T10:19:48.4663543Z ACTIONS_CACHE_SERVICE_V2=True
+2026-10-22T10:19:48.4663992Z ACTIONS_CACHE_MODE=write
+2026-10-22T10:19:48.4664382Z ACTIONS_ORCHESTRATION_ID=b7486578-44cf-81ba-916d-37e2db2df009.push.__default
+2026-10-22T10:19:48.4711939Z ##[group]Run make build-multi-arch-image DOCKER_BUILDX_ARGS=--load
+2026-10-22T10:19:48.4712518Z [36;1mmake build-multi-arch-image DOCKER_BUILDX_ARGS=--load[0m
+2026-10-22T10:19:48.4964229Z shell: /usr/bin/bash -e {0}
+2026-10-22T10:19:48.4964534Z env:
+2026-10-22T10:19:48.4964758Z   GO_VERSION: 1.26
+2026-10-22T10:19:48.4965005Z   CGO_ENABLED: 0
+2026-10-22T10:19:48.4965287Z   ACTIONS_RUNNER_RETURN_JOB_RESULT_FOR_HOSTED: 1
+2026-10-22T10:19:48.4965751Z   ACTIONS_RUNNER_ACTION_ARCHIVE_CACHE: /opt/actionarchivecache
+2026-10-22T10:19:48.4966653Z   ACTIONS_RUNTIME_URL: https://pipelinesghubeus6.actions.githubusercontent.com/CzRuloNY15TSPq17nVDGXh4a3rJ4p8ogBfe1u9ueCmqmWalkok/
+2026-10-22T10:19:48.5020450Z   ACTIONS_RUNTIME_TOKEN: ***
+2026-10-22T10:19:48.5021088Z   ACTIONS_CACHE_URL: https://artifactcache.actions.githubusercontent.com/CzRuloNY15TSPq17nVDGXh4a3rJ4p8ogBfe1u9ueCmqmWalkok/
+2026-10-22T10:19:48.5021883Z   ACTIONS_RESULTS_URL: https://results-receiver.actions.githubusercontent.com/
+2026-10-22T10:19:48.5022315Z   ACTIONS_CACHE_SERVICE_V2: True
+2026-10-22T10:19:48.5022562Z   ACTIONS_CACHE_MODE: write
+2026-10-22T10:19:48.5022918Z   ACTIONS_ORCHESTRATION_ID: b7486578-44cf-81ba-916d-37e2db2df009.push.__default
+2026-10-22T10:19:48.5023417Z ##[endgroup]
+2026-10-22T10:19:49.1328461Z go: downloading go1.26.0 (linux/amd64)
+2026-10-22T10:19:52.8265284Z docker buildx build --label org.opencontainers.image.title=Traefik --label org.opencontainers.image.description="A modern reverse-proxy" --label org.opencontainers.image.url="https://github.com/artex-io/traefik" --label org.opencontainers.image.source="https://github.com/artex-io/traefik" --label org.opencontainers.image.revision=4168182a2ed79c84e8d719ecee5be463966ab424 --label org.opencontainers.image.version=v3.7.16-artex --label org.opencontainers.image.created=2026-10-22T10:19:52Z --load -t "ghcr.io/artex-io/traefik" \
+2026-10-22T10:19:52.8267517Z 	--cache-to=type=local,dest=/tmp/.buildx-cache \
+2026-10-22T10:19:52.8267886Z 	--cache-from=type=local,src=/tmp/.buildx-cache \
+2026-10-22T10:19:52.8268200Z 	--platform="linux/arm64" \
+2026-10-22T10:19:52.8268447Z 	-f buildx.Dockerfile .
+2026-10-22T10:19:53.4980687Z #0 building with "builder-067a51df-32c7-45a0-9642-16c83da1dfef" instance using docker-container driver
+2026-10-22T10:19:53.4991571Z 
+2026-10-22T10:19:53.4991869Z #1 [internal] load build definition from buildx.Dockerfile
+2026-10-22T10:19:53.4992407Z #1 transferring dockerfile: 2.39kB done
+2026-10-22T10:19:53.4992769Z #1 DONE 0.0s
+2026-10-22T10:19:53.4992916Z 
+2026-10-22T10:19:53.4993118Z #2 [auth] library/node:pull token for registry-1.docker.io
+2026-10-22T10:19:53.4993748Z #2 DONE 0.0s
+2026-10-22T10:19:53.4993874Z 
+2026-10-22T10:19:53.4994032Z #3 [auth] library/golang:pull token for registry-1.docker.io
+2026-10-22T10:19:53.4994685Z #3 DONE 0.0s
+2026-10-22T10:19:53.4994805Z 
+2026-10-22T10:19:53.4995282Z #4 [internal] load metadata for docker.io/library/golang:1.26-alpine@sha256:5cb67f19c5e7994dcb80c074f7cfca8aeeada45bbdca035f73df269cefdcce61
+2026-10-22T10:19:53.6343737Z #4 ...
+2026-10-22T10:19:53.6344242Z 
+2026-10-22T10:19:53.6345627Z #5 [internal] load metadata for docker.io/library/node:24.22.1-alpine3.24@sha256:06d7adf3e0ef61a13f1d28682726366f97a15aa1888c934d3ecec86c33918b53
+2026-10-22T10:19:53.6346916Z #5 DONE 0.3s
+2026-10-22T10:19:53.7383023Z 
+2026-10-22T10:19:53.7386976Z #4 [internal] load metadata for docker.io/library/golang:1.26-alpine@sha256:5cb67f19c5e7994dcb80c074f7cfca8aeeada45bbdca035f73df269cefdcce61
+2026-10-22T10:19:53.7388527Z #4 DONE 0.3s
+2026-10-22T10:19:53.7389200Z 
+2026-10-22T10:19:53.7389644Z #6 [internal] load .dockerignore
+2026-10-22T10:19:53.7390439Z #6 transferring context: 84B done
+2026-10-22T10:19:53.7390930Z #6 DONE 0.0s
+2026-10-22T10:19:53.7391287Z 
+2026-10-22T10:19:53.7391845Z #7 [webui 1/7] FROM docker.io/library/node:24.22.1-alpine3.24@sha256:06d7adf3e0ef61a13f1d28682726366f97a15aa1888c934d3ecec86c33918b53
+2026-10-22T10:19:53.7394212Z #7 resolve docker.io/library/node:24.22.1-alpine3.24@sha256:06d7adf3e0ef61a13f1d28682726366f97a15aa1888c934d3ecec86c33918b53 done
+2026-10-22T10:19:53.7395899Z #7 sha256:109c2f814f468711ac666fb9494ce76528e972ee8636468ad822267a0af959e5 443B / 443B 0.0s done
+2026-10-22T10:19:53.8622370Z #7 sha256:f0a5c9e3ce7dcc7fca3a816f70b3d42bc5324066b627223af466eff9030e171f 1.26MB / 1.26MB 0.0s done
+2026-10-22T10:19:53.8624952Z #7 sha256:7b229517ed222597277036d94892173207d01a731ab3a88eeb1de2e963a2c788 3.85MB / 3.85MB 0.1s done
+2026-10-22T10:19:53.8626351Z #7 extracting sha256:7b229517ed222597277036d94892173207d01a731ab3a88eeb1de2e963a2c788
+2026-10-22T10:19:53.8627717Z #7 sha256:15577f11e05afbda845cbd2903e55f0a3da41dc2a576435999474e7a2654651b 30.41MB / 57.37MB 0.2s
+2026-10-22T10:19:53.9724596Z #7 extracting sha256:7b229517ed222597277036d94892173207d01a731ab3a88eeb1de2e963a2c788 0.2s done
+2026-10-22T10:19:54.0825392Z #7 sha256:15577f11e05afbda845cbd2903e55f0a3da41dc2a576435999474e7a2654651b 57.37MB / 57.37MB 0.3s done
+2026-10-22T10:19:54.0839251Z #7 extracting sha256:15577f11e05afbda845cbd2903e55f0a3da41dc2a576435999474e7a2654651b
+2026-10-22T10:19:54.8644084Z #7 ...
+2026-10-22T10:19:54.8644547Z 
+2026-10-22T10:19:54.8644831Z #8 [internal] load build context
+2026-10-22T10:19:54.8645335Z #8 transferring context: 51.23MB 1.0s done
+2026-10-22T10:19:54.8645809Z #8 DONE 1.1s
+2026-10-22T10:19:55.0134674Z 
+2026-10-22T10:19:55.0135785Z #9 [gobuild  1/12] FROM docker.io/library/golang:1.26-alpine@sha256:5cb67f19c5e7994dcb80c074f7cfca8aeeada45bbdca035f73df269cefdcce61
+2026-10-22T10:19:55.0137512Z #9 resolve docker.io/library/golang:1.26-alpine@sha256:5cb67f19c5e7994dcb80c074f7cfca8aeeada45bbdca035f73df269cefdcce61 done
+2026-10-22T10:19:55.0139094Z #9 sha256:ead54485711a8318109d68e0c427563205ddb40a8b984863417df291b31b0f04 126B / 126B 0.0s done
+2026-10-22T10:19:55.0140478Z #9 sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1 32B / 32B 0.0s done
+2026-10-22T10:19:55.0142921Z #9 sha256:4ad7415f7583ac3d07f7d1729bf3d726c87ae7575b1c7c3df2d4b1259a864818 244.49kB / 244.49kB 0.0s done
+2026-10-22T10:19:55.0144441Z #9 sha256:f64d732997a02e45cca29ef334d56f89f7599c8937c2617b6467edd19bc037d6 67.35MB / 67.35MB 0.3s done
+2026-10-22T10:19:55.0145654Z #9 extracting sha256:4ad7415f7583ac3d07f7d1729bf3d726c87ae7575b1c7c3df2d4b1259a864818 0.1s done
+2026-10-22T10:19:55.0146734Z #9 extracting sha256:f64d732997a02e45cca29ef334d56f89f7599c8937c2617b6467edd19bc037d6
+2026-10-22T10:19:55.5858268Z #9 ...
+2026-10-22T10:19:55.5858593Z 
+2026-10-22T10:19:55.5859384Z #7 [webui 1/7] FROM docker.io/library/node:24.22.1-alpine3.24@sha256:06d7adf3e0ef61a13f1d28682726366f97a15aa1888c934d3ecec86c33918b53
+2026-10-22T10:19:55.5860800Z #7 extracting sha256:15577f11e05afbda845cbd2903e55f0a3da41dc2a576435999474e7a2654651b 1.6s done
+2026-10-22T10:19:55.7748048Z #7 DONE 1.9s
+2026-10-22T10:19:55.7748660Z 
+2026-10-22T10:19:55.7749453Z #7 [webui 1/7] FROM docker.io/library/node:24.22.1-alpine3.24@sha256:06d7adf3e0ef61a13f1d28682726366f97a15aa1888c934d3ecec86c33918b53
+2026-10-22T10:19:55.7750928Z #7 extracting sha256:f0a5c9e3ce7dcc7fca3a816f70b3d42bc5324066b627223af466eff9030e171f 0.0s done
+2026-10-22T10:19:55.7752123Z #7 extracting sha256:109c2f814f468711ac666fb9494ce76528e972ee8636468ad822267a0af959e5 done
+2026-10-22T10:19:55.7752943Z #7 DONE 2.0s
+2026-10-22T10:19:55.7753401Z 
+2026-10-22T10:19:55.7753653Z #10 [webui 2/7] RUN npm upgrade --global yarn
+2026-10-22T10:19:56.7133133Z #10 1.088 
+2026-10-22T10:19:56.7134346Z #10 1.088 changed 1 package in 916ms
+2026-10-22T10:19:56.8663788Z #10 1.088 
+2026-10-22T10:19:56.8664674Z #10 1.088 15 packages are looking for funding
+2026-10-22T10:19:56.8665308Z #10 1.088   run `npm fund` for details
+2026-10-22T10:19:56.8666011Z #10 1.091 npm notice
+2026-10-22T10:19:56.8666758Z #10 1.091 npm notice New major version of npm available! 11.19.1 -> 12.2.1
+2026-10-22T10:19:56.8667660Z #10 1.091 npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.1
+2026-10-22T10:19:56.8668384Z #10 1.091 npm notice To update run: npm install -g npm@12.2.1
+2026-10-22T10:19:56.8668866Z #10 1.091 npm notice
+2026-10-22T10:19:58.0585651Z #10 ...
+2026-10-22T10:19:58.0585953Z 
+2026-10-22T10:19:58.0586589Z #9 [gobuild  1/12] FROM docker.io/library/golang:1.26-alpine@sha256:5cb67f19c5e7994dcb80c074f7cfca8aeeada45bbdca035f73df269cefdcce61
+2026-10-22T10:19:58.0587615Z #9 extracting sha256:f64d732997a02e45cca29ef334d56f89f7599c8937c2617b6467edd19bc037d6 4.0s done
+2026-10-22T10:19:58.0588144Z #9 DONE 4.4s
+2026-10-22T10:19:58.2544502Z 
+2026-10-22T10:19:58.2545587Z #9 [gobuild  1/12] FROM docker.io/library/golang:1.26-alpine@sha256:5cb67f19c5e7994dcb80c074f7cfca8aeeada45bbdca035f73df269cefdcce61
+2026-10-22T10:19:58.2547129Z #9 extracting sha256:ead54485711a8318109d68e0c427563205ddb40a8b984863417df291b31b0f04 0.0s done
+2026-10-22T10:19:58.2548366Z #9 extracting sha256:4f4fb700ef54461cfa02571ae0db9a0dc1e0cdb5577484a6d75e68dc38e8acc1 done
+2026-10-22T10:19:58.2548973Z #9 DONE 4.5s
+2026-10-22T10:19:58.2549106Z 
+2026-10-22T10:19:58.2549294Z #11 [gobuild  2/12] WORKDIR /go/src/github.com/traefik/traefik
+2026-10-22T10:19:58.5561897Z #11 ...
+2026-10-22T10:19:58.5562265Z 
+2026-10-22T10:19:58.5563063Z #10 [webui 2/7] RUN npm upgrade --global yarn
+2026-10-22T10:19:58.5566582Z #10 DONE 2.9s
+2026-10-22T10:19:58.6811428Z 
+2026-10-22T10:19:58.6812399Z #12 [webui 3/7] WORKDIR /src/webui/
+2026-10-22T10:19:58.6813016Z #12 DONE 0.1s
+2026-10-22T10:19:58.6814235Z 
+2026-10-22T10:19:58.6814555Z #11 [gobuild  2/12] WORKDIR /go/src/github.com/traefik/traefik
+2026-10-22T10:19:58.8493221Z #11 DONE 0.6s
+2026-10-22T10:19:58.8494480Z 
+2026-10-22T10:19:58.8494891Z #13 [gobuild  3/12] COPY go.mod .
+2026-10-22T10:19:58.8495401Z #13 DONE 0.0s
+2026-10-22T10:19:58.8495647Z 
+2026-10-22T10:19:58.8496511Z #14 [webui 4/7] COPY ./webui/package.json ./webui/yarn.lock ./webui/.yarnrc.yml ./
+2026-10-22T10:19:58.8497165Z #14 DONE 0.0s
+2026-10-22T10:19:58.8497342Z 
+2026-10-22T10:19:58.8497724Z #15 [gobuild  4/12] COPY pkg/config/dynamic/ext/go.mod /go/src/github.com/traefik/traefik/pkg/config/dynamic/ext/go.mod
+2026-10-22T10:19:58.8498261Z #15 DONE 0.0s
+2026-10-22T10:19:58.8498375Z 
+2026-10-22T10:19:58.8498484Z #16 [gobuild  5/12] COPY go.sum .
+2026-10-22T10:19:58.8498723Z #16 DONE 0.0s
+2026-10-22T10:19:58.8498827Z 
+2026-10-22T10:19:58.8498922Z #17 [webui 5/7] RUN yarn install
+2026-10-22T10:19:58.8499425Z #17 0.148 ! Corepack is about to download https://repo.yarnpkg.com/4.18.0/packages/yarnpkg-cli/bin/yarn.js
+2026-10-22T10:19:59.8001900Z #17 1.098 ➤ YN0000: · Yarn 4.18.0
+2026-10-22T10:19:59.9629037Z #17 1.112 ➤ YN0000: ┌ Resolution step
+2026-10-22T10:20:00.0314266Z #17 1.330 ➤ YN0000: └ Completed in 0s 218ms
+2026-10-22T10:20:00.1836280Z #17 1.331 ➤ YN0000: ┌ Fetch step
+2026-10-22T10:20:06.7550399Z #17 8.054 ➤ YN0013: │ 688 packages were added to the project (+ 344.44 MiB).
+2026-10-22T10:20:06.7551844Z #17 8.054 ➤ YN0000: └ Completed in 6s 722ms
+2026-10-22T10:20:06.9572913Z #17 8.105 ➤ YN0000: ┌ Link step
+2026-10-22T10:20:08.7577362Z #17 ...
+2026-10-22T10:20:08.7577758Z 
+2026-10-22T10:20:08.7580604Z #18 [gobuild  6/12] RUN go mod download
+2026-10-22T10:20:16.0915224Z #18 ...
+2026-10-22T10:20:16.0915567Z 
+2026-10-22T10:20:16.0915807Z #17 [webui 5/7] RUN yarn install
+2026-10-22T10:20:16.0916965Z #17 17.39 ➤ YN0004: │ msw@npm:2.7.3 [2a603] lists build scripts, but all build scripts have been disabled.
+2026-10-22T10:20:16.2036656Z #17 17.39 ➤ YN0004: │ unrs-resolver@npm:1.11.1 lists build scripts, but all build scripts have been disabled.
+2026-10-22T10:20:16.2037726Z #17 17.39 ➤ YN0000: └ Completed in 9s 285ms
+2026-10-22T10:20:16.2038432Z #17 17.50 ➤ YN0000: · Done with warnings in 16s 404ms
+2026-10-22T10:20:20.0407299Z #17 DONE 21.3s
+2026-10-22T10:20:20.0409138Z 
+2026-10-22T10:20:20.0409316Z #18 [gobuild  6/12] RUN go mod download
+2026-10-22T10:20:20.1944779Z #18 ...
+2026-10-22T10:20:20.1945222Z 
+2026-10-22T10:20:20.1945479Z #19 [webui 6/7] COPY ./webui/ ./
+2026-10-22T10:20:21.3533024Z #19 DONE 1.3s
+2026-10-22T10:20:21.3533312Z 
+2026-10-22T10:20:21.3533905Z #18 [gobuild  6/12] RUN go mod download
+2026-10-22T10:20:21.5049201Z #18 ...
+2026-10-22T10:20:21.5049464Z 
+2026-10-22T10:20:21.5049952Z #20 [webui 7/7] RUN yarn build
+2026-10-22T10:20:22.2502873Z #20 0.895 vite v8.2.2 building client environment for production...
+2026-10-22T10:20:22.4159166Z #20 0.908 transforming...
+2026-10-22T10:20:22.5112253Z #20 ...
+2026-10-22T10:20:22.5112507Z 
+2026-10-22T10:20:22.5112674Z #18 [gobuild  6/12] RUN go mod download
+2026-10-22T10:20:22.5113317Z #18 DONE 23.8s
+2026-10-22T10:20:22.6337390Z 
+2026-10-22T10:20:22.6338297Z #20 [webui 7/7] RUN yarn build
+2026-10-22T10:20:22.6339136Z #20 1.279 ✓ 1116 modules transformed.
+2026-10-22T10:20:22.8733431Z #20 1.367 rendering chunks...
+2026-10-22T10:20:22.8834934Z #20 1.528 computing gzip size...
+2026-10-22T10:20:23.1164957Z #20 1.544 static/index.html                                     0.91 kB │ gzip:   0.51 kB
+2026-10-22T10:20:23.1165937Z #20 1.544 static/assets/scriptVerificationWorker-C9wwA5Qa.js   15.77 kB
+2026-10-22T10:20:23.1166972Z #20 1.544 static/assets/index-DTNwt7ba.js                     984.25 kB │ gzip: 325.97 kB
+2026-10-22T10:20:23.1167668Z #20 1.544 
+2026-10-22T10:20:23.1168071Z #20 1.545 ✓ built in 647ms
+2026-10-22T10:20:23.1168490Z #20 1.546 [plugin builtin:vite-reporter] 
+2026-10-22T10:20:23.1169133Z #20 1.546 (!) Some chunks are larger than 500 kB after minification. Consider:
+2026-10-22T10:20:23.1169898Z #20 1.546 - Using dynamic import() to code-split the application
+2026-10-22T10:20:23.1171122Z #20 1.546 - Use build.rolldownOptions.output.codeSplitting to improve chunking: https://rolldown.rs/reference/OutputOptions.codeSplitting
+2026-10-22T10:20:23.1172455Z #20 1.546 - Adjust chunk size limit for this warning via build.chunkSizeWarningLimit.
+2026-10-22T10:20:23.1173353Z #20 DONE 1.6s
+2026-10-22T10:20:23.1173564Z 
+2026-10-22T10:20:23.1174574Z #21 [gobuild  7/12] RUN apk --update upgrade     && apk --no-cache --no-progress add make git mercurial bash gcc musl-dev curl tar ca-certificates tzdata libcap     && update-ca-certificates
+2026-10-22T10:20:24.0356326Z #21 1.523 OK: 8415 KiB in 17 packages
+2026-10-22T10:20:24.3484996Z #21 1.836 ( 1/52) Installing ncurses-terminfo-base (6.6_p20260516-r0)
+2026-10-22T10:20:24.4590471Z #21 1.843 ( 2/52) Installing libncursesw (6.6_p20260516-r0)
+2026-10-22T10:20:24.4591184Z #21 1.849 ( 3/52) Installing readline (8.3.3-r1)
+2026-10-22T10:20:24.4591794Z #21 1.854 ( 4/52) Installing bash (5.3.9-r1)
+2026-10-22T10:20:24.4592402Z #21 1.867   Executing bash-5.3.9-r1.post-install
+2026-10-22T10:20:24.4592917Z #21 1.871 ( 5/52) Installing brotli-libs (1.2.1-r0)
+2026-10-22T10:20:24.4593644Z #21 1.879 ( 6/52) Installing c-ares (1.34.9-r0)
+2026-10-22T10:20:24.4593968Z #21 1.883 ( 7/52) Installing libunistring (1.4.2-r0)
+2026-10-22T10:20:24.4594435Z #21 1.895 ( 8/52) Installing libidn2 (2.3.8-r0)
+2026-10-22T10:20:24.4594782Z #21 1.899 ( 9/52) Installing nghttp2-libs (1.70.0-r0)
+2026-10-22T10:20:24.4595420Z #21 1.903 (10/52) Installing libpsl (0.21.5-r3)
+2026-10-22T10:20:24.4595726Z #21 1.906 (11/52) Installing zstd-libs (1.5.7-r2)
+2026-10-22T10:20:24.4596028Z #21 1.914 (12/52) Installing libcurl (8.22.0-r0)
+2026-10-22T10:20:24.4596328Z #21 1.921 (13/52) Installing curl (8.22.0-r0)
+2026-10-22T10:20:24.4596615Z #21 1.947 (14/52) Installing libgcc (15.2.0-r5)
+2026-10-22T10:20:24.5626192Z #21 1.951 (15/52) Installing jansson (2.15.0-r0)
+2026-10-22T10:20:24.5627230Z #21 1.954 (16/52) Installing libstdc++ (15.2.0-r5)
+2026-10-22T10:20:24.5627827Z #21 1.969 (17/52) Installing binutils (2.45.1-r1)
+2026-10-22T10:20:24.5628177Z #21 2.031 (18/52) Installing libgcc-static (15.2.0-r5)
+2026-10-22T10:20:24.5628813Z #21 2.050 (19/52) Installing libgomp (15.2.0-r5)
+2026-10-22T10:20:24.7504858Z #21 2.055 (20/52) Installing libatomic (15.2.0-r5)
+2026-10-22T10:20:24.7505791Z #21 2.058 (21/52) Installing gmp (6.3.0-r4)
+2026-10-22T10:20:24.7506177Z #21 2.063 (22/52) Installing isl26 (0.26-r2)
+2026-10-22T10:20:24.7506594Z #21 2.078 (23/52) Installing mpfr4 (4.2.2-r0)
+2026-10-22T10:20:24.7506973Z #21 2.084 (24/52) Installing mpc1 (1.3.1-r1)
+2026-10-22T10:20:24.7507339Z #21 2.088 (25/52) Installing gcc (15.2.0-r5)
+2026-10-22T10:20:25.4345280Z #21 2.922 (26/52) Installing libexpat (2.9.0-r0)
+2026-10-22T10:20:25.5384671Z #21 2.926 (27/52) Installing pcre2 (10.49-r0)
+2026-10-22T10:20:25.5385581Z #21 2.933 (28/52) Installing git (2.54.0-r0)
+2026-10-22T10:20:25.5386176Z #21 2.992 (29/52) Installing git-init-template (2.54.0-r0)
+2026-10-22T10:20:25.5386754Z #21 2.996 (30/52) Installing libcap2 (2.78-r0)
+2026-10-22T10:20:25.5387337Z #21 2.999 (31/52) Installing libcap-getcap (2.78-r0)
+2026-10-22T10:20:25.5387708Z #21 3.002 (32/52) Installing libcap-setcap (2.78-r0)
+2026-10-22T10:20:25.5388051Z #21 3.004 (33/52) Installing libcap-utils (2.78-r0)
+2026-10-22T10:20:25.5388507Z #21 3.007 (34/52) Installing libcap (2.78-r0)
+2026-10-22T10:20:25.5388807Z #21 3.007 (35/52) Installing make (4.4.1-r4)
+2026-10-22T10:20:25.5389092Z #21 3.012 (36/52) Installing libbz2 (1.0.8-r6)
+2026-10-22T10:20:25.5389410Z #21 3.016 (37/52) Installing libffi (3.5.2-r1)
+2026-10-22T10:20:25.5389688Z #21 3.019 (38/52) Installing gdbm (1.26-r0)
+2026-10-22T10:20:25.5389976Z #21 3.022 (39/52) Installing xz-libs (5.8.4-r0)
+2026-10-22T10:20:25.5390293Z #21 3.026 (40/52) Installing mpdecimal (4.0.1-r0)
+2026-10-22T10:20:25.7106337Z #21 3.030 (41/52) Installing libpanelw (6.6_p20260516-r0)
+2026-10-22T10:20:25.7107066Z #21 3.033 (42/52) Installing sqlite-libs (3.53.4-r0)
+2026-10-22T10:20:25.7107672Z #21 3.048 (43/52) Installing python3 (3.14.8-r0)
+2026-10-22T10:20:25.7334448Z #21 3.221 (44/52) Installing python3-pycache-pyc0 (3.14.8-r0)
+2026-10-22T10:20:25.8495242Z #21 3.337 (45/52) Installing pyc (3.14.8-r0)
+2026-10-22T10:20:25.8495972Z #21 3.337 (46/52) Installing mercurial-pyc (7.2.4-r0)
+2026-10-22T10:20:25.9608449Z #21 3.448 (47/52) Installing python3-pyc (3.14.8-r0)
+2026-10-22T10:20:25.9609119Z #21 3.448 (48/52) Installing mercurial (7.2.4-r0)
+2026-10-22T10:20:26.0677231Z #21 3.555 (49/52) Installing musl-dev (1.2.6-r3)
+2026-10-22T10:20:26.1851428Z #21 3.612 (50/52) Installing acl-libs (2.3.2-r1)
+2026-10-22T10:20:26.1852085Z #21 3.615 (51/52) Installing tar (1.35-r5)
+2026-10-22T10:20:26.1852671Z #21 3.621 (52/52) Installing tzdata (2026e-r0)
+2026-10-22T10:20:26.1853448Z #21 3.673 Executing busybox-1.37.0-r31.trigger
+2026-10-22T10:20:26.3450974Z #21 3.682 OK: 269.6 MiB in 69 packages
+2026-10-22T10:20:26.7445549Z #21 DONE 4.2s
+2026-10-22T10:20:26.8960585Z 
+2026-10-22T10:20:26.8961180Z #22 [gobuild  8/12] COPY . .
+2026-10-22T10:20:27.1292609Z #22 DONE 0.4s
+2026-10-22T10:20:27.3689382Z 
+2026-10-22T10:20:27.3690160Z #23 [gobuild  9/12] RUN rm -rf static/
+2026-10-22T10:20:27.3690782Z #23 DONE 0.1s
+2026-10-22T10:20:27.3690994Z 
+2026-10-22T10:20:27.3691359Z #24 [gobuild 10/12] COPY --from=webui /src/webui/static/ ./webui/static/
+2026-10-22T10:20:27.3692051Z #24 DONE 0.0s
+2026-10-22T10:20:27.3692259Z 
+2026-10-22T10:20:27.3695065Z #25 [gobuild 11/12] RUN if [ "arm64" = "amd64" ]; then         VERSION="$(git describe --tags --always)" GOOS=linux GOARCH=arm64 GOAMD64= make binary;     elif [ "arm64" = "arm" ]; then         VERSION="$(git describe --tags --always)" GOOS=linux GOARCH=arm64 GOARM= make binary;     elif [ "arm64" = "arm64" ]; then         VERSION="$(git describe --tags --always)" GOOS=linux GOARCH=arm64 GOARM64= make binary;     else         echo "Unsupported architecture: arm64"; exit 1;     fi
+2026-10-22T10:20:27.4432606Z #25 0.225 mkdir -p dist
+2026-10-22T10:20:27.5957134Z #25 0.226 SHA: v3.7.16-artex cheddar 2026-10-22_10:20:27AM
+2026-10-22T10:20:27.5958150Z #25 0.227 CGO_ENABLED=0 GOGC= GOOS=linux GOARCH=arm64 GOARM= GOARM64= GOAMD64= go build  -ldflags "-s -w \
+2026-10-22T10:20:27.5959294Z #25 0.227     -X github.com/traefik/traefik/v3/pkg/version.Version=v3.7.16-artex \
+2026-10-22T10:20:27.5960215Z #25 0.227     -X github.com/traefik/traefik/v3/pkg/version.Codename=cheddar \
+2026-10-22T10:20:27.5961186Z #25 0.227     -X github.com/traefik/traefik/v3/pkg/version.BuildDate=2026-10-22_10:20:27AM" \
+2026-10-22T10:20:27.5962202Z #25 0.227     -installsuffix nocgo -o "./dist/linux/arm64//traefik" ./cmd/traefik
+2026-10-22T10:24:01.8068722Z #25 DONE 214.6s
+2026-10-22T10:24:01.9594590Z 
+2026-10-22T10:24:01.9595686Z #26 [gobuild 12/12] RUN setcap cap_net_bind_service=+ep "dist/linux/arm64/traefik"
+2026-10-22T10:24:02.2010146Z #26 DONE 0.4s
+2026-10-22T10:24:02.4192373Z 
+2026-10-22T10:24:02.4193947Z #27 [stage-2 1/6] COPY --from=gobuild /usr/share/zoneinfo /usr/share/zoneinfo
+2026-10-22T10:24:02.6617494Z #27 DONE 0.1s
+2026-10-22T10:24:02.6617855Z 
+2026-10-22T10:24:02.6618477Z #28 [stage-2 2/6] COPY --from=gobuild /etc/ssl/certs/ca-certificates.crt /etc/ssl/certs/
+2026-10-22T10:24:02.6619422Z #28 DONE 0.0s
+2026-10-22T10:24:02.6619619Z 
+2026-10-22T10:24:02.6619879Z #29 [stage-2 3/6] COPY --from=gobuild /etc/passwd /etc/passwd
+2026-10-22T10:24:02.6620415Z #29 DONE 0.0s
+2026-10-22T10:24:02.6620595Z 
+2026-10-22T10:24:02.6620832Z #30 [stage-2 4/6] COPY --from=gobuild /etc/group /etc/group
+2026-10-22T10:24:02.6621373Z #30 DONE 0.0s
+2026-10-22T10:24:02.6621546Z 
+2026-10-22T10:24:02.6621812Z #31 [stage-2 5/6] COPY --from=gobuild /etc/services /etc/services
+2026-10-22T10:24:02.6622346Z #31 DONE 0.0s
+2026-10-22T10:24:02.6622522Z 
+2026-10-22T10:24:02.6622891Z #32 [stage-2 6/6] COPY --from=gobuild /go/src/github.com/traefik/traefik/dist/linux/arm64/traefik /
+2026-10-22T10:24:02.7070818Z #32 DONE 0.2s
+2026-10-22T10:24:02.8592892Z 
+2026-10-22T10:24:02.8593366Z #33 exporting to docker image format
+2026-10-22T10:24:02.8594250Z #33 exporting layers
+2026-10-22T10:24:06.5476760Z #33 exporting layers 3.8s done
+2026-10-22T10:24:06.7028319Z #33 exporting manifest sha256:342044330d3ae342ea2fe84a21bb5398db101a1b7adcff0499c6fb5a884b47ba done
+2026-10-22T10:24:06.7029083Z #33 exporting config sha256:2b2e2f0ef55abb6518628ba902c57c6415545f68712568d5fd05c309cb42f5cf done
+2026-10-22T10:24:06.7029756Z #33 sending tarball
+2026-10-22T10:24:07.9002882Z #33 sending tarball 1.2s done
+2026-10-22T10:24:07.9005934Z #33 DONE 5.0s
+2026-10-22T10:24:07.9009352Z 
+2026-10-22T10:24:07.9010664Z #34 importing to docker
+2026-10-22T10:24:07.9013903Z #34 loading layer 9a4fe1caf34f 155.93kB / 155.93kB 0.9s done
+2026-10-22T10:24:07.9014990Z #34 loading layer d1a69262105b 104.53kB / 104.53kB 0.8s done
+2026-10-22T10:24:07.9016487Z #34 loading layer 84f2cadf4586 416B / 416B 0.8s done
+2026-10-22T10:24:07.9017724Z #34 loading layer ab429f807df4 412B / 412B 0.8s done
+2026-10-22T10:24:07.9019852Z #34 loading layer 7b27e667f4dd 5.52kB / 5.52kB 0.8s done
+2026-10-22T10:24:07.9023593Z #34 loading layer 45fe87171344 45.60MB / 45.60MB 0.8s done
+2026-10-22T10:24:07.9024426Z #34 DONE 0.9s
+2026-10-22T10:24:07.9025056Z 
+2026-10-22T10:24:07.9025179Z #35 exporting cache to client directory
+2026-10-22T10:24:07.9026332Z #35 preparing build cache for export done
+2026-10-22T10:24:07.9027050Z #35 sending cache export
+2026-10-22T10:24:07.9028138Z #35 writing layer sha256:8028cd0e19ba8faeb84cf07eaeeecd3e37f5bc38baaef9569cc5cc54ed96f4e2 0.0s done
+2026-10-22T10:24:07.9030205Z #35 writing layer sha256:39f74cb9c89e9cc526bf8e905fd79bb20c76cde3813c789a2d96aa3809439a3e 0.0s done
+2026-10-22T10:24:07.9032143Z #35 writing layer sha256:6734eef8df4d7d2303f897abc6c76d226268cf606a58cc6b8d9f43fea5efb498 0.0s done
+2026-10-22T10:24:07.9033740Z #35 writing layer sha256:295488ca07408671f63159091cc4e0832c23d2c18389c4dc4c779880df2c2418
+2026-10-22T10:24:07.9035639Z #35 writing layer sha256:83d5f3755b371a6c943ad92713fd9cf53cd87c83d913fb4ae8cc570db6479714 0.0s done
+2026-10-22T10:24:07.9036969Z #35 writing layer sha256:e65817c4f6783f6c568eabfd5fac8c30506e5da17884cb6cf2829d8acfd4e5b4 0.0s done
+2026-10-22T10:24:07.9891870Z #35 writing layer sha256:295488ca07408671f63159091cc4e0832c23d2c18389c4dc4c779880df2c2418 0.3s done
+2026-10-22T10:24:08.0161979Z #35 sending cache export 0.3s done
+2026-10-22T10:24:08.0163351Z #35 writing config sha256:0347f19312a6d59e789c8abdf5fe00990773f2f871382fae322c0ca7e4400fac done
+2026-10-22T10:24:08.0164734Z #35 writing cache image manifest sha256:76708108a9e039242be0c1fa4c67655995a2045458b7965a2f7c62c3903bb689 done
+2026-10-22T10:24:08.0165782Z #35 DONE 0.3s
+2026-10-22T10:24:08.0167510Z WARNING: local cache import at /tmp/.buildx-cache skipped due to err: could not read /tmp/.buildx-cache/index.json: open /tmp/.buildx-cache/index.json: no such file or directory
+2026-10-22T10:24:08.0274884Z ##[group]Run docker run --rm -v /var/run/docker.sock:/var/run/docker.sock \
+2026-10-22T10:24:08.0275447Z [36;1mdocker run --rm -v /var/run/docker.sock:/var/run/docker.sock \[0m
+2026-10-22T10:24:08.0276144Z [36;1m  -v "$PWD/.trivy":/policy aquasec/trivy:0.74.0@sha256:62b1e65e8869bc4b4c6aa4fa2b21595256c7c2f6018a9d9ad61caf87187c1969 image \[0m
+2026-10-22T10:24:08.0276802Z [36;1m  --severity CRITICAL,HIGH --ignore-unfixed \[0m
+2026-10-22T10:24:08.0277169Z [36;1m  --ignore-policy /policy/ignore-policy.rego \[0m
+2026-10-22T10:24:08.0277534Z [36;1m  --exit-code 1 ghcr.io/artex-io/traefik:latest[0m
+2026-10-22T10:24:08.0354602Z shell: /usr/bin/bash -e {0}
+2026-10-22T10:24:08.0354846Z env:
+2026-10-22T10:24:08.0355164Z   GO_VERSION: 1.26
+2026-10-22T10:24:08.0355376Z   CGO_ENABLED: 0
+2026-10-22T10:24:08.0355692Z   ACTIONS_RUNNER_RETURN_JOB_RESULT_FOR_HOSTED: 1
+2026-10-22T10:24:08.0356075Z   ACTIONS_RUNNER_ACTION_ARCHIVE_CACHE: /opt/actionarchivecache
+2026-10-22T10:24:08.0356909Z   ACTIONS_RUNTIME_URL: https://pipelinesghubeus6.actions.githubusercontent.com/CzRuloNY15TSPq17nVDGXh4a3rJ4p8ogBfe1u9ueCmqmWalkok/
+2026-10-22T10:24:08.0413662Z   ACTIONS_RUNTIME_TOKEN: ***
+2026-10-22T10:24:08.0414317Z   ACTIONS_CACHE_URL: https://artifactcache.actions.githubusercontent.com/CzRuloNY15TSPq17nVDGXh4a3rJ4p8ogBfe1u9ueCmqmWalkok/
+2026-10-22T10:24:08.0415230Z   ACTIONS_RESULTS_URL: https://results-receiver.actions.githubusercontent.com/
+2026-10-22T10:24:08.0415658Z   ACTIONS_CACHE_SERVICE_V2: True
+2026-10-22T10:24:08.0415903Z   ACTIONS_CACHE_MODE: write
+2026-10-22T10:24:08.0416260Z   ACTIONS_ORCHESTRATION_ID: b7486578-44cf-81ba-916d-37e2db2df009.push.__default
+2026-10-22T10:24:08.0416676Z ##[endgroup]
+2026-10-22T10:24:08.0615602Z Unable to find image 'aquasec/trivy:0.74.0@sha256:62b1e65e8869bc4b4c6aa4fa2b21595256c7c2f6018a9d9ad61caf87187c1969' locally
+2026-10-22T10:24:08.2085790Z docker.io/aquasec/trivy@sha256:62b1e65e8869bc4b4c6aa4fa2b21595256c7c2f6018a9d9ad61caf87187c1969: Pulling from aquasec/trivy
+2026-10-22T10:24:08.2769779Z 55afa1ecc21d: Already exists
+2026-10-22T10:24:08.2783019Z 0c664a59f299: Pulling fs layer
+2026-10-22T10:24:08.2784512Z 9b17763e725d: Pulling fs layer
+2026-10-22T10:24:08.2784993Z 99f1ca71a2b5: Pulling fs layer
+2026-10-22T10:24:08.3088083Z 99f1ca71a2b5: Download complete
+2026-10-22T10:24:08.3334973Z 0c664a59f299: Download complete
+2026-10-22T10:24:08.4662456Z 9b17763e725d: Verifying Checksum
+2026-10-22T10:24:08.4663436Z 9b17763e725d: Download complete
+2026-10-22T10:24:08.6065350Z 0c664a59f299: Pull complete
+2026-10-22T10:24:09.4084455Z 9b17763e725d: Pull complete
+2026-10-22T10:24:09.4168686Z 99f1ca71a2b5: Pull complete
+2026-10-22T10:24:09.4201479Z Digest: sha256:62b1e65e8869bc4b4c6aa4fa2b21595256c7c2f6018a9d9ad61caf87187c1969
+2026-10-22T10:24:09.4204961Z Status: Downloaded newer image for aquasec/trivy@sha256:62b1e65e8869bc4b4c6aa4fa2b21595256c7c2f6018a9d9ad61caf87187c1969
+2026-10-22T10:24:09.5992251Z 2026-10-22T10:24:09Z	INFO	[vulndb] Need to update DB
+2026-10-22T10:24:09.5993449Z 2026-10-22T10:24:09Z	INFO	[vulndb] Downloading vulnerability DB...
+2026-10-22T10:24:09.5994638Z 2026-10-22T10:24:09Z	INFO	[vulndb] Downloading artifact...	repo="mirror.gcr.io/aquasec/trivy-db:2"
+2026-10-22T10:24:14.6351390Z 44.16 MiB / 129.91 MiB [-------------------->_______________________________________] 34.00% ? p/s ?108.16 MiB / 129.91 MiB [------------------------------------------------->_________] 83.26% ? p/s ?129.91 MiB / 129.91 MiB [--------------------------------------------------------->] 100.00% ? p/s ?129.91 MiB / 129.91 MiB [------------------------------------------->] 100.00% 142.87 MiB p/s ETA 0s129.91 MiB / 129.91 MiB [------------------------------------------->] 100.00% 142.87 MiB p/s ETA 0s129.91 MiB / 129.91 MiB [------------------------------------------->] 100.00% 142.87 MiB p/s ETA 0s129.91 MiB / 129.91 MiB [------------------------------------------->] 100.00% 133.65 MiB p/s ETA 0s129.91 MiB / 129.91 MiB [------------------------------------------->] 100.00% 133.65 MiB p/s ETA 0s129.91 MiB / 129.91 MiB [------------------------------------------->] 100.00% 133.65 MiB p/s ETA 0s129.91 MiB / 129.91 MiB [------------------------------------------->] 100.00% 125.03 MiB p/s ETA 0s129.91 MiB / 129.91 MiB [------------------------------------------->] 100.00% 125.03 MiB p/s ETA 0s129.91 MiB / 129.91 MiB [------------------------------------------->] 100.00% 125.03 MiB p/s ETA 0s129.91 MiB / 129.91 MiB [------------------------------------------->] 100.00% 116.96 MiB p/s ETA 0s129.91 MiB / 129.91 MiB [------------------------------------------->] 100.00% 116.96 MiB p/s ETA 0s129.91 MiB / 129.91 MiB [------------------------------------------->] 100.00% 116.96 MiB p/s ETA 0s129.91 MiB / 129.91 MiB [------------------------------------------->] 100.00% 109.42 MiB p/s ETA 0s129.91 MiB / 129.91 MiB [------------------------------------------->] 100.00% 109.42 MiB p/s ETA 0s129.91 MiB / 129.91 MiB [------------------------------------------->] 100.00% 109.42 MiB p/s ETA 0s129.91 MiB / 129.91 MiB [------------------------------------------->] 100.00% 102.36 MiB p/s ETA 0s129.91 MiB / 129.91 MiB [------------------------------------------->] 100.00% 102.36 MiB p/s ETA 0s129.91 MiB / 129.91 MiB [-----------------------------------------------] 100.00% 32.93 MiB p/s 4.1s2026-10-22T10:24:14Z	INFO	[vulndb] Artifact successfully downloaded	repo="mirror.gcr.io/aquasec/trivy-db:2"
+2026-10-22T10:24:14.6364645Z 2026-10-22T10:24:14Z	INFO	[vuln] Vulnerability scanning is enabled
+2026-10-22T10:24:14.6365357Z 2026-10-22T10:24:14Z	INFO	[secret] Secret scanning is enabled
+2026-10-22T10:24:14.6366259Z 2026-10-22T10:24:14Z	INFO	[secret] If your scanning is slow, please try '--scanners vuln' to disable secret scanning
+2026-10-22T10:24:14.6367613Z 2026-10-22T10:24:14Z	INFO	[secret] Please see https://trivy.dev/docs/v0.74/guide/scanner/secret#recommendation for faster secret detection
+2026-10-22T10:24:18.2649792Z 2026-10-22T10:24:18Z	INFO	Number of language-specific files	num=1
+2026-10-22T10:24:18.2650638Z 2026-10-22T10:24:18Z	INFO	[gobinary] Detecting vulnerabilities...
+2026-10-22T10:24:18.2775837Z 2026-10-22T10:24:18Z	WARN	Using severities from other vendors for some vulnerabilities. Read https://trivy.dev/docs/v0.74/guide/scanner/vulnerability#severity-selection for details.
+2026-10-22T10:24:18.2953578Z 
+2026-10-22T10:24:18.2954009Z Report Summary
+2026-10-22T10:24:18.2954255Z 
+2026-10-22T10:24:18.2955173Z ┌─────────┬──────────┬─────────────────┬─────────┐
+2026-10-22T10:24:18.2955584Z │ Target  │   Type   │ Vulnerabilities │ Secrets │
+2026-10-22T10:24:18.2956085Z ├─────────┼──────────┼─────────────────┼─────────┤
+2026-10-22T10:24:18.2956978Z │ traefik │ gobinary │        0        │    -    │
+2026-10-22T10:24:18.2957377Z └─────────┴──────────┴─────────────────┴─────────┘
+2026-10-22T10:24:18.2957971Z Legend:
+2026-10-22T10:24:18.2958152Z - '-': Not scanned
+2026-10-22T10:24:18.2958387Z - '0': Clean (no security findings detected)
+2026-10-22T10:24:18.2958593Z 
+2026-10-22T10:24:18.2959087Z 
+2026-10-22T10:24:18.2959312Z 📣 [34mNotices:[0m
+2026-10-22T10:24:18.2959646Z   - Version 0.76.1 of Trivy is now available, current version is 0.74.0
+2026-10-22T10:24:18.2959931Z 
+2026-10-22T10:24:18.2960165Z To suppress version checks, run Trivy scans with the --skip-version-check flag
+2026-10-22T10:24:18.2960494Z 
+2026-10-22T10:24:18.5446668Z ##[group]Run make push-multi-arch-image
+2026-10-22T10:24:18.5447282Z [36;1mmake push-multi-arch-image[0m
+2026-10-22T10:24:18.5508055Z shell: /usr/bin/bash -e {0}
+2026-10-22T10:24:18.5508307Z env:
+2026-10-22T10:24:18.5508491Z   GO_VERSION: 1.26
+2026-10-22T10:24:18.5508689Z   CGO_ENABLED: 0
+2026-10-22T10:24:18.5508911Z   ACTIONS_RUNNER_RETURN_JOB_RESULT_FOR_HOSTED: 1
+2026-10-22T10:24:18.5509277Z   ACTIONS_RUNNER_ACTION_ARCHIVE_CACHE: /opt/actionarchivecache
+2026-10-22T10:24:18.5510019Z   ACTIONS_RUNTIME_URL: https://pipelinesghubeus6.actions.githubusercontent.com/CzRuloNY15TSPq17nVDGXh4a3rJ4p8ogBfe1u9ueCmqmWalkok/
+2026-10-22T10:24:18.5563080Z   ACTIONS_RUNTIME_TOKEN: ***
+2026-10-22T10:24:18.5563896Z   ACTIONS_CACHE_URL: https://artifactcache.actions.githubusercontent.com/CzRuloNY15TSPq17nVDGXh4a3rJ4p8ogBfe1u9ueCmqmWalkok/
+2026-10-22T10:24:18.5564645Z   ACTIONS_RESULTS_URL: https://results-receiver.actions.githubusercontent.com/
+2026-10-22T10:24:18.5565099Z   ACTIONS_CACHE_SERVICE_V2: True
+2026-10-22T10:24:18.5565350Z   ACTIONS_CACHE_MODE: write
+2026-10-22T10:24:18.5565704Z   ACTIONS_ORCHESTRATION_ID: b7486578-44cf-81ba-916d-37e2db2df009.push.__default
+2026-10-22T10:24:18.5566086Z ##[endgroup]
+2026-10-22T10:24:18.5930351Z docker buildx build --label org.opencontainers.image.title=Traefik --label org.opencontainers.image.description="A modern reverse-proxy" --label org.opencontainers.image.url="https://github.com/artex-io/traefik" --label org.opencontainers.image.source="https://github.com/artex-io/traefik" --label org.opencontainers.image.revision=4168182a2ed79c84e8d719ecee5be463966ab424 --label org.opencontainers.image.version=v3.7.16-artex --label org.opencontainers.image.created=2026-10-22T10:24:18Z -t "ghcr.io/artex-io/traefik" -t "ghcr.io/artex-io/traefik":v3.7.16-artex \
+2026-10-22T10:24:18.5932860Z 	--cache-to=type=local,dest=/tmp/.buildx-cache \
+2026-10-22T10:24:18.5933793Z 	--cache-from=type=local,src=/tmp/.buildx-cache \
+2026-10-22T10:24:18.5934213Z 	--platform="linux/arm64" \
+2026-10-22T10:24:18.5934466Z 	-f buildx.Dockerfile . \
+2026-10-22T10:24:18.5934691Z 	--push
+2026-10-22T10:24:18.8424970Z #0 building with "builder-067a51df-32c7-45a0-9642-16c83da1dfef" instance using docker-container driver
+2026-10-22T10:24:18.8427137Z 
+2026-10-22T10:24:18.8427701Z #1 [internal] load build definition from buildx.Dockerfile
+2026-10-22T10:24:18.8428959Z #1 transferring dockerfile: 2.39kB done
+2026-10-22T10:24:18.8429614Z #1 DONE 0.0s
+2026-10-22T10:24:18.8430017Z 
+2026-10-22T10:24:18.8430979Z #2 [internal] load metadata for docker.io/library/node:24.22.1-alpine3.24@sha256:06d7adf3e0ef61a13f1d28682726366f97a15aa1888c934d3ecec86c33918b53
+2026-10-22T10:24:18.8432240Z #2 DONE 0.0s
+2026-10-22T10:24:18.8432587Z 
+2026-10-22T10:24:18.8433792Z #3 [internal] load metadata for docker.io/library/golang:1.26-alpine@sha256:5cb67f19c5e7994dcb80c074f7cfca8aeeada45bbdca035f73df269cefdcce61
+2026-10-22T10:24:18.8435091Z #3 DONE 0.0s
+2026-10-22T10:24:18.8435443Z 
+2026-10-22T10:24:18.8435777Z #4 [internal] load .dockerignore
+2026-10-22T10:24:18.8436403Z #4 transferring context: 84B done
+2026-10-22T10:24:18.8436982Z #4 DONE 0.0s
+2026-10-22T10:24:18.8437322Z 
+2026-10-22T10:24:18.8437735Z #5 importing cache manifest from local:14594295817294805987
+2026-10-22T10:24:18.8438729Z #5 inferred cache manifest type: application/vnd.oci.image.manifest.v1+json done
+2026-10-22T10:24:18.8439610Z #5 DONE 0.0s
+2026-10-22T10:24:18.8439967Z 
+2026-10-22T10:24:18.8440855Z #6 [gobuild  1/12] FROM docker.io/library/golang:1.26-alpine@sha256:5cb67f19c5e7994dcb80c074f7cfca8aeeada45bbdca035f73df269cefdcce61
+2026-10-22T10:24:18.8443445Z #6 resolve docker.io/library/golang:1.26-alpine@sha256:5cb67f19c5e7994dcb80c074f7cfca8aeeada45bbdca035f73df269cefdcce61 done
+2026-10-22T10:24:18.8444685Z #6 DONE 0.0s
+2026-10-22T10:24:18.8445042Z 
+2026-10-22T10:24:18.8445890Z #7 [webui 1/7] FROM docker.io/library/node:24.22.1-alpine3.24@sha256:06d7adf3e0ef61a13f1d28682726366f97a15aa1888c934d3ecec86c33918b53
+2026-10-22T10:24:18.8447920Z #7 resolve docker.io/library/node:24.22.1-alpine3.24@sha256:06d7adf3e0ef61a13f1d28682726366f97a15aa1888c934d3ecec86c33918b53 done
+2026-10-22T10:24:18.8449142Z #7 DONE 0.0s
+2026-10-22T10:24:18.8449495Z 
+2026-10-22T10:24:18.8449812Z #8 [internal] load build context
+2026-10-22T10:24:19.0580176Z #8 transferring context: 193.25kB 0.1s done
+2026-10-22T10:24:19.0580769Z #8 DONE 0.1s
+2026-10-22T10:24:19.0581049Z 
+2026-10-22T10:24:19.0581578Z #9 [gobuild  9/12] RUN rm -rf static/
+2026-10-22T10:24:19.0582028Z #9 CACHED
+2026-10-22T10:24:19.0582145Z 
+2026-10-22T10:24:19.0582245Z #10 [webui 5/7] RUN yarn install
+2026-10-22T10:24:19.0582614Z #10 CACHED
+2026-10-22T10:24:19.0582790Z 
+2026-10-22T10:24:19.0582939Z #11 [gobuild  5/12] COPY go.sum .
+2026-10-22T10:24:19.0583634Z #11 CACHED
+2026-10-22T10:24:19.0583838Z 
+2026-10-22T10:24:19.0584197Z #12 [stage-2 1/6] COPY --from=gobuild /usr/share/zoneinfo /usr/share/zoneinfo
+2026-10-22T10:24:19.0584847Z #12 CACHED
+2026-10-22T10:24:19.0585033Z 
+2026-10-22T10:24:19.0585312Z #13 [stage-2 5/6] COPY --from=gobuild /etc/services /etc/services
+2026-10-22T10:24:19.0585910Z #13 CACHED
+2026-10-22T10:24:19.0586096Z 
+2026-10-22T10:24:19.0586222Z #14 [webui 6/7] COPY ./webui/ ./
+2026-10-22T10:24:19.0586463Z #14 CACHED
+2026-10-22T10:24:19.0586570Z 
+2026-10-22T10:24:19.0586761Z #15 [gobuild 10/12] COPY --from=webui /src/webui/static/ ./webui/static/
+2026-10-22T10:24:19.0587127Z #15 CACHED
+2026-10-22T10:24:19.0587236Z 
+2026-10-22T10:24:19.0587332Z #16 [gobuild  6/12] RUN go mod download
+2026-10-22T10:24:19.0587609Z #16 CACHED
+2026-10-22T10:24:19.0587711Z 
+2026-10-22T10:24:19.0587940Z #17 [webui 4/7] COPY ./webui/package.json ./webui/yarn.lock ./webui/.yarnrc.yml ./
+2026-10-22T10:24:19.0588345Z #17 CACHED
+2026-10-22T10:24:19.0588445Z 
+2026-10-22T10:24:19.0589919Z #18 [gobuild 11/12] RUN if [ "arm64" = "amd64" ]; then         VERSION="$(git describe --tags --always)" GOOS=linux GOARCH=arm64 GOAMD64= make binary;     elif [ "arm64" = "arm" ]; then         VERSION="$(git describe --tags --always)" GOOS=linux GOARCH=arm64 GOARM= make binary;     elif [ "arm64" = "arm64" ]; then         VERSION="$(git describe --tags --always)" GOOS=linux GOARCH=arm64 GOARM64= make binary;     else         echo "Unsupported architecture: arm64"; exit 1;     fi
+2026-10-22T10:24:19.0591528Z #18 CACHED
+2026-10-22T10:24:19.0591696Z 
+2026-10-22T10:24:19.0591814Z #19 [gobuild  8/12] COPY . .
+2026-10-22T10:24:19.0592128Z #19 CACHED
+2026-10-22T10:24:19.0592408Z 
+2026-10-22T10:24:19.0592676Z #20 [stage-2 2/6] COPY --from=gobuild /etc/ssl/certs/ca-certificates.crt /etc/ssl/certs/
+2026-10-22T10:24:19.0593403Z #20 CACHED
+2026-10-22T10:24:19.0593570Z 
+2026-10-22T10:24:19.0593812Z #21 [stage-2 4/6] COPY --from=gobuild /etc/group /etc/group
+2026-10-22T10:24:19.0594275Z #21 CACHED
+2026-10-22T10:24:19.0594444Z 
+2026-10-22T10:24:19.0609024Z #22 [gobuild  4/12] COPY pkg/config/dynamic/ext/go.mod /go/src/github.com/traefik/traefik/pkg/config/dynamic/ext/go.mod
+2026-10-22T10:24:19.0609770Z #22 CACHED
+2026-10-22T10:24:19.0609913Z 
+2026-10-22T10:24:19.0610118Z #23 [stage-2 3/6] COPY --from=gobuild /etc/passwd /etc/passwd
+2026-10-22T10:24:19.0610473Z #23 CACHED
+2026-10-22T10:24:19.0610581Z 
+2026-10-22T10:24:19.0611174Z #24 [gobuild  7/12] RUN apk --update upgrade     && apk --no-cache --no-progress add make git mercurial bash gcc musl-dev curl tar ca-certificates tzdata libcap     && update-ca-certificates
+2026-10-22T10:24:19.0611908Z #24 CACHED
+2026-10-22T10:24:19.0612020Z 
+2026-10-22T10:24:19.0612230Z #25 [gobuild 12/12] RUN setcap cap_net_bind_service=+ep "dist/linux/arm64/traefik"
+2026-10-22T10:24:19.0612928Z #25 CACHED
+2026-10-22T10:24:19.0613040Z 
+2026-10-22T10:24:19.0613446Z #26 [gobuild  2/12] WORKDIR /go/src/github.com/traefik/traefik
+2026-10-22T10:24:19.0613811Z #26 CACHED
+2026-10-22T10:24:19.0613911Z 
+2026-10-22T10:24:19.0614032Z #27 [webui 2/7] RUN npm upgrade --global yarn
+2026-10-22T10:24:19.0614306Z #27 CACHED
+2026-10-22T10:24:19.0614408Z 
+2026-10-22T10:24:19.0614505Z #28 [webui 7/7] RUN yarn build
+2026-10-22T10:24:19.0614730Z #28 CACHED
+2026-10-22T10:24:19.0614993Z 
+2026-10-22T10:24:19.0615091Z #29 [gobuild  3/12] COPY go.mod .
+2026-10-22T10:24:19.0615332Z #29 CACHED
+2026-10-22T10:24:19.0615438Z 
+2026-10-22T10:24:19.0615532Z #30 [webui 3/7] WORKDIR /src/webui/
+2026-10-22T10:24:19.0615772Z #30 CACHED
+2026-10-22T10:24:19.0615878Z 
+2026-10-22T10:24:19.0616157Z #31 [stage-2 6/6] COPY --from=gobuild /go/src/github.com/traefik/traefik/dist/linux/arm64/traefik /
+2026-10-22T10:24:19.0616595Z #31 CACHED
+2026-10-22T10:24:19.0616705Z 
+2026-10-22T10:24:19.0616812Z #32 exporting cache to client directory
+2026-10-22T10:24:19.0617100Z #32 preparing build cache for export done
+2026-10-22T10:24:19.0617382Z #32 sending cache export 0.0s done
+2026-10-22T10:24:19.0617835Z #32 writing layer sha256:8028cd0e19ba8faeb84cf07eaeeecd3e37f5bc38baaef9569cc5cc54ed96f4e2 done
+2026-10-22T10:24:19.0618477Z #32 writing layer sha256:39f74cb9c89e9cc526bf8e905fd79bb20c76cde3813c789a2d96aa3809439a3e done
+2026-10-22T10:24:19.0619104Z #32 writing layer sha256:6734eef8df4d7d2303f897abc6c76d226268cf606a58cc6b8d9f43fea5efb498 done
+2026-10-22T10:24:19.0619714Z #32 writing layer sha256:295488ca07408671f63159091cc4e0832c23d2c18389c4dc4c779880df2c2418 done
+2026-10-22T10:24:19.0620323Z #32 writing layer sha256:83d5f3755b371a6c943ad92713fd9cf53cd87c83d913fb4ae8cc570db6479714 done
+2026-10-22T10:24:19.0620943Z #32 writing layer sha256:e65817c4f6783f6c568eabfd5fac8c30506e5da17884cb6cf2829d8acfd4e5b4 done
+2026-10-22T10:24:19.0621563Z #32 writing config sha256:0347f19312a6d59e789c8abdf5fe00990773f2f871382fae322c0ca7e4400fac done
+2026-10-22T10:24:19.0622235Z #32 writing cache image manifest sha256:76708108a9e039242be0c1fa4c67655995a2045458b7965a2f7c62c3903bb689 done
+2026-10-22T10:24:19.0622746Z #32 DONE 0.0s
+2026-10-22T10:24:19.0622862Z 
+2026-10-22T10:24:19.0623006Z #33 [auth] artex-io/traefik:pull,push token for ghcr.io
+2026-10-22T10:24:19.0623666Z #33 DONE 0.0s
+2026-10-22T10:24:19.0623847Z 
+2026-10-22T10:24:19.0623947Z #34 exporting to image
+2026-10-22T10:24:19.0627937Z #34 exporting layers done
+2026-10-22T10:24:19.0628404Z #34 exporting manifest sha256:828ccc3ba01a655f8ccc1ee5db8e2a6e937f0f84709bdfdce23208b6d4141a6a done
+2026-10-22T10:24:19.0629114Z #34 exporting config sha256:9519d085173d15353e137741624b59d6dee6370a694e7ef62b5b188d32ba1d88 done
+2026-10-22T10:24:19.0629884Z #34 exporting attestation manifest sha256:865f7c6b0e28a29932d27a4ee88fff15f2fe514a1dda4fae788b05c25a1a0949 done
+2026-10-22T10:24:19.0630623Z #34 exporting manifest list sha256:380f94f4109a759cf78a2fc234971c5ee9a574f45ac2d9e663eaf373d4d48a95 done
+2026-10-22T10:24:19.0651844Z #34 pushing layers
+2026-10-22T10:24:21.4926656Z #34 pushing layers 2.6s done
+2026-10-22T10:24:21.4928478Z #34 pushing manifest for ghcr.io/artex-io/traefik:latest@sha256:380f94f4109a759cf78a2fc234971c5ee9a574f45ac2d9e663eaf373d4d48a95
+2026-10-22T10:24:22.8884613Z #34 pushing manifest for ghcr.io/artex-io/traefik:latest@sha256:380f94f4109a759cf78a2fc234971c5ee9a574f45ac2d9e663eaf373d4d48a95 1.4s done
+2026-10-22T10:24:23.2680023Z #34 pushing layers 0.4s done
+2026-10-22T10:24:23.2681411Z #34 pushing manifest for ghcr.io/artex-io/traefik:v3.7.16-artex@sha256:380f94f4109a759cf78a2fc234971c5ee9a574f45ac2d9e663eaf373d4d48a95
+2026-10-22T10:24:23.9479986Z #34 pushing manifest for ghcr.io/artex-io/traefik:v3.7.16-artex@sha256:380f94f4109a759cf78a2fc234971c5ee9a574f45ac2d9e663eaf373d4d48a95 0.7s done
+2026-10-22T10:24:23.9482020Z #34 DONE 5.1s
+2026-10-22T10:24:23.9834302Z Post job cleanup.
+2026-10-22T10:24:24.1644437Z ##[group]Removing builder
+2026-10-22T10:24:24.2509861Z [command]/usr/bin/docker buildx rm builder-067a51df-32c7-45a0-9642-16c83da1dfef
+2026-10-22T10:24:45.0989985Z builder-067a51df-32c7-45a0-9642-16c83da1dfef removed
+2026-10-22T10:24:45.1030646Z ##[endgroup]
+2026-10-22T10:24:45.1031435Z ##[group]Cleaning up certificates
+2026-10-22T10:24:45.1037002Z ##[endgroup]
+2026-10-22T10:24:45.1037579Z ##[group]Post cache
+2026-10-22T10:24:45.1038540Z State not set
+2026-10-22T10:24:45.1039055Z ##[endgroup]
+2026-10-22T10:24:45.1182602Z Post job cleanup.
+2026-10-22T10:24:45.2675217Z ##[group]Post cache
+2026-10-22T10:24:45.2678284Z Caching docker.io--tonistiigi--binfmt-latest-linux-x64 to GitHub Actions cache
+2026-10-22T10:24:45.2879580Z [command]/usr/bin/tar --posix -cf cache.tzst --exclude cache.tzst -P -C /home/runner/work/traefik/traefik --files-from manifest.txt --use-compress-program zstdmt
+2026-10-22T10:24:46.0380050Z Sent 32265037 of 32265037 (100.0%), 75.6 MBs/sec
+2026-10-22T10:24:46.1272714Z ##[endgroup]
+2026-10-22T10:24:46.1428405Z Post job cleanup.
+2026-10-22T10:24:46.3544853Z ##[group]Logout from ghcr.io
+2026-10-22T10:24:46.3584025Z [command]/usr/bin/docker logout ghcr.io
+2026-10-22T10:24:46.3714424Z Removing login credentials for ghcr.io
+2026-10-22T10:24:46.3740923Z ##[endgroup]
+2026-10-22T10:24:46.3741337Z ##[group]Post cache
+2026-10-22T10:24:46.3742606Z State not set
+2026-10-22T10:24:46.3743714Z ##[endgroup]
+2026-10-22T10:24:46.3915651Z Post job cleanup.
+2026-10-22T10:24:46.4739199Z [command]/usr/bin/git version
+2026-10-22T10:24:46.4784142Z git version 2.55.0
+2026-10-22T10:24:46.4819729Z Temporarily overriding HOME='/home/runner/work/_temp/86785176-acce-4a8b-9acf-de3949306ec2' before making global git config changes
+2026-10-22T10:24:46.4821002Z Adding repository directory to the temporary git global config as a safe directory
+2026-10-22T10:24:46.4826191Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/traefik/traefik
+2026-10-22T10:24:46.4857448Z Removing SSH command configuration
+2026-10-22T10:24:46.4863598Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-10-22T10:24:46.4898494Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-10-22T10:24:46.5117513Z Removing HTTP extra header
+2026-10-22T10:24:46.5122519Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-10-22T10:24:46.5157679Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-10-22T10:24:46.5373634Z Removing includeIf entries pointing to credentials config files
+2026-10-22T10:24:46.5378641Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-10-22T10:24:46.5406100Z includeif.gitdir:/home/runner/work/traefik/traefik/.git.path
+2026-10-22T10:24:46.5407201Z includeif.gitdir:/home/runner/work/traefik/traefik/.git/worktrees/*.path
+2026-10-22T10:24:46.5408180Z includeif.gitdir:/github/workspace/.git.path
+2026-10-22T10:24:46.5409029Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+2026-10-22T10:24:46.5416273Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/traefik/traefik/.git.path
+2026-10-22T10:24:46.5437164Z /home/runner/work/_temp/git-credentials-40acf49c-c672-451a-b9ab-5deddd037bb2.config
+2026-10-22T10:24:46.5446717Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/traefik/traefik/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-40acf49c\-c672\-451a\-b9ab\-5deddd037bb2\.config
+2026-10-22T10:24:46.5478536Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/traefik/traefik/.git/worktrees/*.path
+2026-10-22T10:24:46.5500373Z /home/runner/work/_temp/git-credentials-40acf49c-c672-451a-b9ab-5deddd037bb2.config
+2026-10-22T10:24:46.5509135Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/traefik/traefik/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-40acf49c\-c672\-451a\-b9ab\-5deddd037bb2\.config
+2026-10-22T10:24:46.5547316Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+2026-10-22T10:24:46.5567857Z /github/runner_temp/git-credentials-40acf49c-c672-451a-b9ab-5deddd037bb2.config
+2026-10-22T10:24:46.5575990Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-40acf49c\-c672\-451a\-b9ab\-5deddd037bb2\.config
+2026-10-22T10:24:46.5606010Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+2026-10-22T10:24:46.5626018Z /github/runner_temp/git-credentials-40acf49c-c672-451a-b9ab-5deddd037bb2.config
+2026-10-22T10:24:46.5642725Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-40acf49c\-c672\-451a\-b9ab\-5deddd037bb2\.config
+2026-10-22T10:24:46.5678033Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-10-22T10:24:46.5896383Z Removing credentials config '/home/runner/work/_temp/git-credentials-40acf49c-c672-451a-b9ab-5deddd037bb2.config'
+2026-10-22T10:24:46.6043035Z Cleaning up orphan processes

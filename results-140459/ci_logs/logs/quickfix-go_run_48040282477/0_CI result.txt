@@ -1,0 +1,39 @@
+﻿2026-12-08T10:32:42.3326429Z Current runner version: '2.338.2'
+2026-12-08T10:32:42.3359265Z ##[group]Runner Image Provisioner
+2026-12-08T10:32:42.3360822Z Hosted Compute Agent
+2026-12-08T10:32:42.3361829Z Version: 20261111.635
+2026-12-08T10:32:42.3362954Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-12-08T10:32:42.3364131Z Build Date: 2026-11-11T01:49:01Z
+2026-12-08T10:32:42.3365534Z Worker ID: {3dfe5c8f-0bd1-4a1e-a261-cbd079384ee6}
+2026-12-08T10:32:42.3366726Z Region: westus
+2026-12-08T10:32:42.3367626Z Cloud: Azure
+2026-12-08T10:32:42.3368582Z ##[endgroup]
+2026-12-08T10:32:42.3370460Z ##[group]Operating System
+2026-12-08T10:32:42.3371537Z Ubuntu
+2026-12-08T10:32:42.3372419Z 26.04.1
+2026-12-08T10:32:42.3373315Z LTS
+2026-12-08T10:32:42.3374199Z ##[endgroup]
+2026-12-08T10:32:42.3375321Z ##[group]Runner Image
+2026-12-08T10:32:42.3376417Z Image: ubuntu-26.04
+2026-12-08T10:32:42.3377351Z Version: 20261129.15.1
+2026-12-08T10:32:42.3379439Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261129.15/images/ubuntu/Ubuntu2604-Readme.md
+2026-12-08T10:32:42.3382042Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261129.15
+2026-12-08T10:32:42.3383726Z ##[endgroup]
+2026-12-08T10:32:42.3385702Z ##[group]GITHUB_TOKEN Permissions
+2026-12-08T10:32:42.3388450Z Contents: read
+2026-12-08T10:32:42.3389418Z Metadata: read
+2026-12-08T10:32:42.3390305Z ##[endgroup]
+2026-12-08T10:32:42.3393229Z Secret source: Actions
+2026-12-08T10:32:42.3394773Z Cache mode: write
+2026-12-08T10:32:42.3396184Z Prepare workflow directory
+2026-12-08T10:32:42.3846138Z Prepare all required actions
+2026-12-08T10:32:42.4002846Z Complete job name: CI result
+2026-12-08T10:32:42.5607541Z ##[group]Run for r in $RESULTS; do
+2026-12-08T10:32:42.5608595Z [36;1mfor r in $RESULTS; do[0m
+2026-12-08T10:32:42.5609830Z [36;1m  if [ "$r" != "success" ]; then echo "A required job ended with: $r"; exit 1; fi[0m
+2026-12-08T10:32:42.5611133Z [36;1mdone[0m
+2026-12-08T10:32:42.6049958Z shell: /usr/bin/bash -e {0}
+2026-12-08T10:32:42.6051224Z env:
+2026-12-08T10:32:42.6051920Z   RESULTS: success success
+2026-12-08T10:32:42.6052789Z ##[endgroup]
+2026-12-08T10:32:42.6527894Z Cleaning up orphan processes

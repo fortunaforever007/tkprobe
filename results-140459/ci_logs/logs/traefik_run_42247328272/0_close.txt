@@ -1,0 +1,57 @@
+﻿2026-11-06T15:54:10.6429535Z Current runner version: '2.338.2'
+2026-11-06T15:54:10.6450467Z ##[group]Runner Image Provisioner
+2026-11-06T15:54:10.6451171Z Hosted Compute Agent
+2026-11-06T15:54:10.6451765Z Version: 20261028.624
+2026-11-06T15:54:10.6452268Z Commit: 54898b74c23fde5556c9b3c3a2290865feef0dfe
+2026-11-06T15:54:10.6452894Z Build Date: 2026-10-28T21:51:42Z
+2026-11-06T15:54:10.6453450Z Worker ID: {c595d5d6-7b28-4384-9b5c-eef25d1ad29c}
+2026-11-06T15:54:10.6454033Z Region: westus2
+2026-11-06T15:54:10.6454539Z Cloud: Azure
+2026-11-06T15:54:10.6455115Z ##[endgroup]
+2026-11-06T15:54:10.6456273Z ##[group]Operating System
+2026-11-06T15:54:10.6456788Z Ubuntu
+2026-11-06T15:54:10.6457247Z 26.04.1
+2026-11-06T15:54:10.6457701Z LTS
+2026-11-06T15:54:10.6458156Z ##[endgroup]
+2026-11-06T15:54:10.6458641Z ##[group]Runner Image
+2026-11-06T15:54:10.6459138Z Image: ubuntu-26.04
+2026-11-06T15:54:10.6459632Z Version: 20261101.186.1
+2026-11-06T15:54:10.6460675Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261101.186/images/ubuntu/Ubuntu2604-Readme.md
+2026-11-06T15:54:10.6461933Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261101.186
+2026-11-06T15:54:10.6462752Z ##[endgroup]
+2026-11-06T15:54:10.6463703Z ##[group]GITHUB_TOKEN Permissions
+2026-11-06T15:54:10.6465324Z Metadata: read
+2026-11-06T15:54:10.6465809Z PullRequests: write
+2026-11-06T15:54:10.6466348Z ##[endgroup]
+2026-11-06T15:54:10.6468328Z Secret source: Actions
+2026-11-06T15:54:10.6469147Z Cache mode: read
+2026-11-06T15:54:10.6469834Z Prepare workflow directory
+2026-11-06T15:54:10.6733647Z Prepare all required actions
+2026-11-06T15:54:10.6811419Z Complete job name: close
+2026-11-06T15:54:10.7691978Z ##[group]Run gh pr comment "4" --body "## Pull Request Closed
+2026-11-06T15:54:10.7692919Z [36;1mgh pr comment "4" --body "## Pull Request Closed[0m
+2026-11-06T15:54:10.7693538Z [36;1m[0m
+2026-11-06T15:54:10.7694182Z [36;1mThank you for your contribution to Traefik![0m
+2026-11-06T15:54:10.7694800Z [36;1m[0m
+2026-11-06T15:54:10.7695702Z [36;1mUnfortunately, we are unable to accept pull requests originating from an organization fork. \[0m
+2026-11-06T15:54:10.7696840Z [36;1mWe rely on an automated bot to handle rebases and merges, and this workflow is not supported \[0m
+2026-11-06T15:54:10.7697899Z [36;1mfor pull requests coming from organization forks due to GitHub's permission model.[0m
+2026-11-06T15:54:10.7698681Z [36;1m[0m
+2026-11-06T15:54:10.7699263Z [36;1m**Please re-open this pull request from a personal fork instead.**[0m
+2026-11-06T15:54:10.7699941Z [36;1m[0m
+2026-11-06T15:54:10.7700434Z [36;1mSteps to do so:[0m
+2026-11-06T15:54:10.7701114Z [36;1m1. Fork the repository under your personal GitHub account.[0m
+2026-11-06T15:54:10.7701868Z [36;1m2. Push your changes to that personal fork.[0m
+2026-11-06T15:54:10.7702577Z [36;1m3. Open a new pull request from your personal fork.[0m
+2026-11-06T15:54:10.7703206Z [36;1m[0m
+2026-11-06T15:54:10.7703874Z [36;1mWe apologize for the inconvenience and look forward to your contribution!"[0m
+2026-11-06T15:54:10.7704575Z [36;1m[0m
+2026-11-06T15:54:10.7705167Z [36;1mgh pr close "4"[0m
+2026-11-06T15:54:10.8507143Z shell: /usr/bin/bash -e {0}
+2026-11-06T15:54:10.8508204Z env:
+2026-11-06T15:54:10.8513422Z   GH_TOKEN: ***
+2026-11-06T15:54:10.8514047Z   GH_REPO: artex-io/traefik
+2026-11-06T15:54:10.8514669Z ##[endgroup]
+2026-11-06T15:54:14.3091029Z https://github.com/artex-io/traefik/pull/4#issuecomment-6689096897
+2026-11-06T15:54:16.1937243Z ✓ Closed pull request artex-io/traefik#4 (Bump brotli, x/net, go-jose and compress)
+2026-11-06T15:54:16.2053485Z Cleaning up orphan processes

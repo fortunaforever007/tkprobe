@@ -1,0 +1,296 @@
+﻿2026-12-08T10:29:53.5866270Z Current runner version: '2.338.2'
+2026-12-08T10:29:53.5890696Z ##[group]Runner Image Provisioner
+2026-12-08T10:29:53.5891471Z Hosted Compute Agent
+2026-12-08T10:29:53.5891905Z Version: 20261111.635
+2026-12-08T10:29:53.5892430Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+2026-12-08T10:29:53.5893002Z Build Date: 2026-11-11T01:49:01Z
+2026-12-08T10:29:53.5893555Z Worker ID: {9881710b-a425-45a4-b121-a7802c2b4a77}
+2026-12-08T10:29:53.5894145Z Region: centralus
+2026-12-08T10:29:53.5894554Z Cloud: Azure
+2026-12-08T10:29:53.5894996Z ##[endgroup]
+2026-12-08T10:29:53.5896435Z ##[group]Operating System
+2026-12-08T10:29:53.5896950Z Ubuntu
+2026-12-08T10:29:53.5897362Z 26.04.1
+2026-12-08T10:29:53.5897757Z LTS
+2026-12-08T10:29:53.5898170Z ##[endgroup]
+2026-12-08T10:29:53.5898586Z ##[group]Runner Image
+2026-12-08T10:29:53.5899101Z Image: ubuntu-26.04
+2026-12-08T10:29:53.5899549Z Version: 20261129.15.1
+2026-12-08T10:29:53.5900491Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261129.15/images/ubuntu/Ubuntu2604-Readme.md
+2026-12-08T10:29:53.5901751Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261129.15
+2026-12-08T10:29:53.5902616Z ##[endgroup]
+2026-12-08T10:29:53.5903466Z ##[group]GITHUB_TOKEN Permissions
+2026-12-08T10:29:53.5905505Z Contents: read
+2026-12-08T10:29:53.5906303Z Metadata: read
+2026-12-08T10:29:53.5906759Z ##[endgroup]
+2026-12-08T10:29:53.5908524Z Secret source: Actions
+2026-12-08T10:29:53.5909251Z Cache mode: write
+2026-12-08T10:29:53.5910096Z Prepare workflow directory
+2026-12-08T10:29:53.6213999Z Prepare all required actions
+2026-12-08T10:29:53.6274212Z Getting action download info
+2026-12-08T10:29:53.8579820Z Download action repository 'actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1' (SHA:3d3c42e5aac5ba805825da76410c181273ba90b1)
+2026-12-08T10:29:53.9398810Z Download action repository 'actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5' (SHA:d8cbb8045d7f43706b9177cceb36c1f91a6644d5)
+2026-12-08T10:29:54.4167880Z Download action repository 'ruby/setup-ruby@7eaac3fe3108dfb746bef3a3c1a21344d57923c7' (SHA:7eaac3fe3108dfb746bef3a3c1a21344d57923c7)
+2026-12-08T10:29:54.7948105Z Complete job name: build (1.27, memory)
+2026-12-08T10:29:54.8755117Z ##[group]Run actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+2026-12-08T10:29:54.8756922Z with:
+2026-12-08T10:29:54.8757668Z   persist-credentials: false
+2026-12-08T10:29:54.8758554Z   repository: artex-io/quickfix-go
+2026-12-08T10:29:54.8766005Z   token: ***
+2026-12-08T10:29:54.8766724Z   ssh-strict: true
+2026-12-08T10:29:54.8767406Z   ssh-user: git
+2026-12-08T10:29:54.8768073Z   clean: true
+2026-12-08T10:29:54.8768763Z   sparse-checkout-cone-mode: true
+2026-12-08T10:29:54.8769567Z   fetch-depth: 1
+2026-12-08T10:29:54.8770278Z   fetch-tags: false
+2026-12-08T10:29:54.8770998Z   show-progress: true
+2026-12-08T10:29:54.8771738Z   lfs: false
+2026-12-08T10:29:54.8772380Z   submodules: false
+2026-12-08T10:29:54.8773062Z   set-safe-directory: true
+2026-12-08T10:29:54.8773904Z   allow-unsafe-pr-checkout: false
+2026-12-08T10:29:54.8774948Z ##[endgroup]
+2026-12-08T10:29:55.1286298Z Syncing repository: artex-io/quickfix-go
+2026-12-08T10:29:55.1289949Z ##[group]Getting Git version info
+2026-12-08T10:29:55.1291689Z Working directory is '/home/runner/work/quickfix-go/quickfix-go'
+2026-12-08T10:29:55.1294171Z [command]/usr/bin/git version
+2026-12-08T10:29:55.1295260Z git version 2.56.1
+2026-12-08T10:29:55.1299330Z ##[endgroup]
+2026-12-08T10:29:55.1307289Z Temporarily overriding HOME='/home/runner/work/_temp/aeb3babb-4402-43b1-91d0-a197c761e21b' before making global git config changes
+2026-12-08T10:29:55.1310152Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-08T10:29:55.1313060Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/quickfix-go/quickfix-go
+2026-12-08T10:29:55.1359321Z Deleting the contents of '/home/runner/work/quickfix-go/quickfix-go'
+2026-12-08T10:29:55.1362299Z ##[group]Determining repository object format
+2026-12-08T10:29:55.1365111Z ##[endgroup]
+2026-12-08T10:29:55.1367378Z ##[group]Initializing the repository
+2026-12-08T10:29:55.1369306Z [command]/usr/bin/git init /home/runner/work/quickfix-go/quickfix-go
+2026-12-08T10:29:55.1452384Z hint: Using 'master' as the name for the initial branch. This default branch name
+2026-12-08T10:29:55.1454342Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+2026-12-08T10:29:55.1456576Z hint: to use in all of your new repositories, which will suppress this warning,
+2026-12-08T10:29:55.1458061Z hint: call:
+2026-12-08T10:29:55.1458905Z hint:
+2026-12-08T10:29:55.1460256Z hint: 	git config --global init.defaultBranch <name>
+2026-12-08T10:29:55.1461765Z hint:
+2026-12-08T10:29:55.1463176Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+2026-12-08T10:29:55.1464898Z hint: 'development'. The just-created branch can be renamed via this command:
+2026-12-08T10:29:55.1466642Z hint:
+2026-12-08T10:29:55.1467533Z hint: 	git branch -m <name>
+2026-12-08T10:29:55.1468633Z hint:
+2026-12-08T10:29:55.1470158Z hint: Disable this message with "git config set advice.defaultBranchName false"
+2026-12-08T10:29:55.1472144Z Initialized empty Git repository in /home/runner/work/quickfix-go/quickfix-go/.git/
+2026-12-08T10:29:55.1475832Z [command]/usr/bin/git remote add origin https://github.com/artex-io/quickfix-go
+2026-12-08T10:29:55.1513366Z ##[endgroup]
+2026-12-08T10:29:55.1515021Z ##[group]Disabling automatic garbage collection
+2026-12-08T10:29:55.1516445Z [command]/usr/bin/git config --local gc.auto 0
+2026-12-08T10:29:55.1542561Z ##[endgroup]
+2026-12-08T10:29:55.1544140Z ##[group]Setting up auth
+2026-12-08T10:29:55.1545393Z Removing SSH command configuration
+2026-12-08T10:29:55.1547106Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-08T10:29:55.1569422Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-08T10:29:55.1900921Z Removing HTTP extra header
+2026-12-08T10:29:55.1905993Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-08T10:29:55.1930631Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-08T10:29:55.2138588Z Removing includeIf entries pointing to credentials config files
+2026-12-08T10:29:55.2142535Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-08T10:29:55.2172429Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-08T10:29:55.2375523Z [command]/usr/bin/git config --file /home/runner/work/_temp/git-credentials-ddb30da8-0684-48e4-8114-632dcfa0b757.config http.https://github.com/.extraheader AUTHORIZATION: basic ***
+2026-12-08T10:29:55.2408581Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/quickfix-go/quickfix-go/.git.path /home/runner/work/_temp/git-credentials-ddb30da8-0684-48e4-8114-632dcfa0b757.config
+2026-12-08T10:29:55.2436379Z [command]/usr/bin/git config --local includeIf.gitdir:/home/runner/work/quickfix-go/quickfix-go/.git/worktrees/*.path /home/runner/work/_temp/git-credentials-ddb30da8-0684-48e4-8114-632dcfa0b757.config
+2026-12-08T10:29:55.2465834Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git.path /github/runner_temp/git-credentials-ddb30da8-0684-48e4-8114-632dcfa0b757.config
+2026-12-08T10:29:55.2492640Z [command]/usr/bin/git config --local includeIf.gitdir:/github/workspace/.git/worktrees/*.path /github/runner_temp/git-credentials-ddb30da8-0684-48e4-8114-632dcfa0b757.config
+2026-12-08T10:29:55.2516255Z ##[endgroup]
+2026-12-08T10:29:55.2518129Z ##[group]Fetching the repository
+2026-12-08T10:29:55.2523458Z [command]/usr/bin/git -c protocol.version=2 fetch --no-tags --prune --no-recurse-submodules --depth=1 origin +baa57e543c771a68928a1d7892da3f59a4f9a1d6:refs/remotes/pull/8/merge
+2026-12-08T10:29:55.6550422Z From https://github.com/artex-io/quickfix-go
+2026-12-08T10:29:55.6552127Z  * [new ref]         baa57e543c771a68928a1d7892da3f59a4f9a1d6 -> pull/8/merge
+2026-12-08T10:29:55.6556053Z ##[endgroup]
+2026-12-08T10:29:55.6557707Z ##[group]Determining the checkout info
+2026-12-08T10:29:55.6559269Z ##[endgroup]
+2026-12-08T10:29:55.6562728Z [command]/usr/bin/git sparse-checkout disable
+2026-12-08T10:29:55.6621516Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+2026-12-08T10:29:55.6651475Z ##[group]Checking out the ref
+2026-12-08T10:29:55.6652273Z [command]/usr/bin/git checkout --progress --force refs/remotes/pull/8/merge
+2026-12-08T10:29:55.6863468Z Note: switching to 'refs/remotes/pull/8/merge'.
+2026-12-08T10:29:55.6864430Z 
+2026-12-08T10:29:55.6865807Z You are in 'detached HEAD' state. You can look around, make experimental
+2026-12-08T10:29:55.6867217Z changes and commit them, and you can discard any commits you make in this
+2026-12-08T10:29:55.6868298Z state without impacting any branches by switching back to a branch.
+2026-12-08T10:29:55.6868762Z 
+2026-12-08T10:29:55.6869106Z If you want to create a new branch to retain commits you create, you may
+2026-12-08T10:29:55.6869975Z do so (now or later) by using -c with the switch command. Example:
+2026-12-08T10:29:55.6870434Z 
+2026-12-08T10:29:55.6870773Z   git switch -c <new-branch-name>
+2026-12-08T10:29:55.6871223Z 
+2026-12-08T10:29:55.6871614Z Or undo this operation with:
+2026-12-08T10:29:55.6872036Z 
+2026-12-08T10:29:55.6872292Z   git switch -
+2026-12-08T10:29:55.6872628Z 
+2026-12-08T10:29:55.6872992Z Turn off this advice by setting config variable advice.detachedHead to false
+2026-12-08T10:29:55.6873497Z 
+2026-12-08T10:29:55.6873999Z HEAD is now at baa57e5 Merge ec13b353aa773c75e3e34b27fb2f3fd4bfa3d90e into 7cf005c4c281609c8c68d6ff69a09e9d0e8d6580
+2026-12-08T10:29:55.6876461Z ##[endgroup]
+2026-12-08T10:29:55.6911215Z [command]/usr/bin/git log -1 --format=%H
+2026-12-08T10:29:55.6932639Z baa57e543c771a68928a1d7892da3f59a4f9a1d6
+2026-12-08T10:29:55.6940358Z ##[group]Removing auth
+2026-12-08T10:29:55.6941253Z Removing SSH command configuration
+2026-12-08T10:29:55.6943793Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-08T10:29:55.6968583Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-08T10:29:55.7180249Z Removing HTTP extra header
+2026-12-08T10:29:55.7182823Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-08T10:29:55.7209981Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-08T10:29:55.7412806Z Removing includeIf entries pointing to credentials config files
+2026-12-08T10:29:55.7415496Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-08T10:29:55.7436807Z includeif.gitdir:/home/runner/work/quickfix-go/quickfix-go/.git.path
+2026-12-08T10:29:55.7437958Z includeif.gitdir:/home/runner/work/quickfix-go/quickfix-go/.git/worktrees/*.path
+2026-12-08T10:29:55.7438896Z includeif.gitdir:/github/workspace/.git.path
+2026-12-08T10:29:55.7440557Z includeif.gitdir:/github/workspace/.git/worktrees/*.path
+2026-12-08T10:29:55.7444517Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/quickfix-go/quickfix-go/.git.path
+2026-12-08T10:29:55.7462763Z /home/runner/work/_temp/git-credentials-ddb30da8-0684-48e4-8114-632dcfa0b757.config
+2026-12-08T10:29:55.7472753Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/quickfix-go/quickfix-go/.git.path \/home\/runner\/work\/_temp\/git\-credentials\-ddb30da8\-0684\-48e4\-8114\-632dcfa0b757\.config
+2026-12-08T10:29:55.7500669Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/home/runner/work/quickfix-go/quickfix-go/.git/worktrees/*.path
+2026-12-08T10:29:55.7519776Z /home/runner/work/_temp/git-credentials-ddb30da8-0684-48e4-8114-632dcfa0b757.config
+2026-12-08T10:29:55.7532412Z [command]/usr/bin/git config --local --unset includeif.gitdir:/home/runner/work/quickfix-go/quickfix-go/.git/worktrees/*.path \/home\/runner\/work\/_temp\/git\-credentials\-ddb30da8\-0684\-48e4\-8114\-632dcfa0b757\.config
+2026-12-08T10:29:55.7561815Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git.path
+2026-12-08T10:29:55.7578913Z /github/runner_temp/git-credentials-ddb30da8-0684-48e4-8114-632dcfa0b757.config
+2026-12-08T10:29:55.7585443Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git.path \/github\/runner_temp\/git\-credentials\-ddb30da8\-0684\-48e4\-8114\-632dcfa0b757\.config
+2026-12-08T10:29:55.7613619Z [command]/usr/bin/git config --local --get-all includeif.gitdir:/github/workspace/.git/worktrees/*.path
+2026-12-08T10:29:55.7632376Z /github/runner_temp/git-credentials-ddb30da8-0684-48e4-8114-632dcfa0b757.config
+2026-12-08T10:29:55.7637548Z [command]/usr/bin/git config --local --unset includeif.gitdir:/github/workspace/.git/worktrees/*.path \/github\/runner_temp\/git\-credentials\-ddb30da8\-0684\-48e4\-8114\-632dcfa0b757\.config
+2026-12-08T10:29:55.7667133Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-08T10:29:55.7869444Z Removing credentials config '/home/runner/work/_temp/git-credentials-ddb30da8-0684-48e4-8114-632dcfa0b757.config'
+2026-12-08T10:29:55.7880079Z ##[endgroup]
+2026-12-08T10:29:55.8302866Z ##[group]Run actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5
+2026-12-08T10:29:55.8303504Z with:
+2026-12-08T10:29:55.8303935Z   go-version: 1.27
+2026-12-08T10:29:55.8304383Z   check-latest: false
+2026-12-08T10:29:55.8307292Z   token: ***
+2026-12-08T10:29:55.8307747Z   cache: true
+2026-12-08T10:29:55.8308183Z ##[endgroup]
+2026-12-08T10:29:55.9315472Z ##[group]Installed version
+2026-12-08T10:29:55.9316383Z Setup go version spec 1.27
+2026-12-08T10:29:55.9742651Z Found in cache @ /opt/hostedtoolcache/go/1.27.4/x64
+2026-12-08T10:29:55.9743456Z Added go to the path
+2026-12-08T10:29:55.9744055Z Successfully set up Go version 1.27
+2026-12-08T10:29:55.9745114Z ##[endgroup]
+2026-12-08T10:29:57.0244055Z [command]/opt/hostedtoolcache/go/1.27.4/x64/bin/go env GOMODCACHE
+2026-12-08T10:29:57.0272123Z [command]/opt/hostedtoolcache/go/1.27.4/x64/bin/go env GOCACHE
+2026-12-08T10:29:57.0294069Z /home/runner/go/pkg/mod
+2026-12-08T10:29:57.0313055Z /home/runner/.cache/go-build
+2026-12-08T10:29:57.1889266Z Cache hit for: setup-go-Linux-x64-ubuntu26-go-1.27.4-0b6e59555b158c9a25db47a23b24efebbfe81e53c07c0cef2560f292284a2229
+2026-12-08T10:29:57.4985754Z Received 7533 of 7533 (100.0%), 0.1 MBs/sec
+2026-12-08T10:29:57.4986154Z Cache Size: ~0 MB (7533 B)
+2026-12-08T10:29:57.5017012Z [command]/usr/bin/tar -xf /home/runner/work/_temp/d46293e9-b45a-4465-9a6b-aa6887e849d6/cache.tzst -P -C /home/runner/work/quickfix-go/quickfix-go --use-compress-program unzstd
+2026-12-08T10:29:57.5082837Z Cache restored successfully
+2026-12-08T10:29:57.5092179Z Cache restored from key: setup-go-Linux-x64-ubuntu26-go-1.27.4-0b6e59555b158c9a25db47a23b24efebbfe81e53c07c0cef2560f292284a2229
+2026-12-08T10:29:57.5117347Z go version go1.27.4 linux/amd64
+2026-12-08T10:29:57.5117558Z 
+2026-12-08T10:29:57.5117853Z ##[group]go env
+2026-12-08T10:29:57.5164260Z AR='ar'
+2026-12-08T10:29:57.5164603Z CC='gcc'
+2026-12-08T10:29:57.5164929Z CGO_CFLAGS='-O2 -g'
+2026-12-08T10:29:57.5165172Z CGO_CPPFLAGS=''
+2026-12-08T10:29:57.5165439Z CGO_CXXFLAGS='-O2 -g'
+2026-12-08T10:29:57.5166140Z CGO_ENABLED='1'
+2026-12-08T10:29:57.5166368Z CGO_FFLAGS='-O2 -g'
+2026-12-08T10:29:57.5166622Z CGO_LDFLAGS='-O2 -g'
+2026-12-08T10:29:57.5166857Z CXX='g++'
+2026-12-08T10:29:57.5167058Z GCCGO='gccgo'
+2026-12-08T10:29:57.5167552Z GO111MODULE=''
+2026-12-08T10:29:57.5167777Z GOAMD64='v1'
+2026-12-08T10:29:57.5168015Z GOARCH='amd64'
+2026-12-08T10:29:57.5168233Z GOAUTH='netrc'
+2026-12-08T10:29:57.5168474Z GOBIN='/home/runner/go/bin'
+2026-12-08T10:29:57.5168750Z GOCACHE='/home/runner/.cache/go-build'
+2026-12-08T10:29:57.5169061Z GOCACHEPROG=''
+2026-12-08T10:29:57.5169288Z GODEBUG=''
+2026-12-08T10:29:57.5169549Z GOENV='/home/runner/.config/go/env'
+2026-12-08T10:29:57.5169828Z GOEXE=''
+2026-12-08T10:29:57.5170021Z GOEXPERIMENT=''
+2026-12-08T10:29:57.5170234Z GOFIPS140='off'
+2026-12-08T10:29:57.5170443Z GOFLAGS=''
+2026-12-08T10:29:57.5171128Z GOGCCFLAGS='-fPIC -m64 -pthread -Wl,--no-gc-sections -fmessage-length=0 -ffile-prefix-map=/tmp/go-build3762210315=/tmp/go-build -gno-record-gcc-switches'
+2026-12-08T10:29:57.5171798Z GOHOSTARCH='amd64'
+2026-12-08T10:29:57.5172039Z GOHOSTOS='linux'
+2026-12-08T10:29:57.5172278Z GOINSECURE=''
+2026-12-08T10:29:57.5172698Z GOMOD='/home/runner/work/quickfix-go/quickfix-go/go.mod'
+2026-12-08T10:29:57.5173174Z GOMODCACHE='/home/runner/go/pkg/mod'
+2026-12-08T10:29:57.5173482Z GONOPROXY=''
+2026-12-08T10:29:57.5173718Z GONOSUMDB=''
+2026-12-08T10:29:57.5173959Z GOOS='linux'
+2026-12-08T10:29:57.5174195Z GOPACKAGESDRIVER=''
+2026-12-08T10:29:57.5174435Z GOPATH='/home/runner/go'
+2026-12-08T10:29:57.5174703Z GOPRIVATE=''
+2026-12-08T10:29:57.5174986Z GOPROXY='https://proxy.golang.org,direct'
+2026-12-08T10:29:57.5175412Z GOROOT='/opt/hostedtoolcache/go/1.27.4/x64'
+2026-12-08T10:29:57.5175897Z GOSUMDB='sum.golang.org'
+2026-12-08T10:29:57.5176146Z GOTELEMETRY='local'
+2026-12-08T10:29:57.5176485Z GOTELEMETRYDIR='/home/runner/.config/go/telemetry'
+2026-12-08T10:29:57.5176788Z GOTMPDIR=''
+2026-12-08T10:29:57.5176985Z GOTOOLCHAIN='local'
+2026-12-08T10:29:57.5177618Z GOTOOLDIR='/opt/hostedtoolcache/go/1.27.4/x64/pkg/tool/linux_amd64'
+2026-12-08T10:29:57.5178058Z GOVCS=''
+2026-12-08T10:29:57.5178280Z GOVERSION='go1.27.4'
+2026-12-08T10:29:57.5178505Z GOWORK=''
+2026-12-08T10:29:57.5178721Z PKG_CONFIG='pkg-config'
+2026-12-08T10:29:57.5178897Z 
+2026-12-08T10:29:57.5179238Z ##[endgroup]
+2026-12-08T10:29:57.5309915Z ##[group]Run ruby/setup-ruby@7eaac3fe3108dfb746bef3a3c1a21344d57923c7
+2026-12-08T10:29:57.5310255Z with:
+2026-12-08T10:29:57.5310433Z   ruby-version: 3.4
+2026-12-08T10:29:57.5310639Z   bundler-cache: false
+2026-12-08T10:29:57.5312811Z   token: ***
+2026-12-08T10:29:57.5312982Z env:
+2026-12-08T10:29:57.5313328Z   GOTOOLCHAIN: local
+2026-12-08T10:29:57.5313519Z ##[endgroup]
+2026-12-08T10:29:57.6768066Z ##[group]Modifying PATH
+2026-12-08T10:29:57.6768507Z Entries added to PATH to use selected Ruby:
+2026-12-08T10:29:57.6769841Z   /opt/hostedtoolcache/Ruby/3.4.13/x64/bin
+2026-12-08T10:29:57.6773965Z ##[endgroup]
+2026-12-08T10:29:57.6774369Z ##[group]Print Ruby version
+2026-12-08T10:29:57.6844696Z [command]/opt/hostedtoolcache/Ruby/3.4.13/x64/bin/ruby --version
+2026-12-08T10:29:58.0399147Z ruby 3.4.13 (2026-11-19 revision 48857d6f2e) +PRISM [x86_64-linux]
+2026-12-08T10:29:58.0415869Z Took   0.36 seconds
+2026-12-08T10:29:58.0416703Z ##[endgroup]
+2026-12-08T10:29:58.0417359Z ##[group]Installing Bundler
+2026-12-08T10:29:58.0421038Z Using Bundler shipped with ruby-3.4.13
+2026-12-08T10:29:58.0426506Z Took   0.00 seconds
+2026-12-08T10:29:58.0427021Z ##[endgroup]
+2026-12-08T10:29:58.0526436Z ##[group]Run if [ -z "$FIX_TEST" ] && [ -z "$STORE_TYPE" ]; then make build-src && make test-ci; fi
+2026-12-08T10:29:58.0526953Z [36;1mif [ -z "$FIX_TEST" ] && [ -z "$STORE_TYPE" ]; then make build-src && make test-ci; fi[0m
+2026-12-08T10:29:58.0551605Z shell: /usr/bin/bash -e {0}
+2026-12-08T10:29:58.0551818Z env:
+2026-12-08T10:29:58.0551982Z   GOTOOLCHAIN: local
+2026-12-08T10:29:58.0552147Z   FIX_TEST: 
+2026-12-08T10:29:58.0552310Z   STORE_TYPE: memory
+2026-12-08T10:29:58.0552473Z ##[endgroup]
+2026-12-08T10:29:58.0644194Z ##[group]Run if [ -n "$FIX_TEST" ] && [ -n "$STORE_TYPE" ]; then make generate-ci && make build && make "$FIX_TEST"; fi
+2026-12-08T10:29:58.0644717Z [36;1mif [ -n "$FIX_TEST" ] && [ -n "$STORE_TYPE" ]; then make generate-ci && make build && make "$FIX_TEST"; fi[0m
+2026-12-08T10:29:58.0664811Z shell: /usr/bin/bash -e {0}
+2026-12-08T10:29:58.0665050Z env:
+2026-12-08T10:29:58.0665254Z   GOTOOLCHAIN: local
+2026-12-08T10:29:58.0665443Z   GO111MODULE: on
+2026-12-08T10:29:58.0665795Z   FIX_TEST: 
+2026-12-08T10:29:58.0665960Z   STORE_TYPE: memory
+2026-12-08T10:29:58.0666132Z ##[endgroup]
+2026-12-08T10:29:58.0770490Z Post job cleanup.
+2026-12-08T10:29:58.1719112Z [command]/opt/hostedtoolcache/go/1.27.4/x64/bin/go env GOMODCACHE
+2026-12-08T10:29:58.1765794Z [command]/opt/hostedtoolcache/go/1.27.4/x64/bin/go env GOCACHE
+2026-12-08T10:29:58.1789089Z /home/runner/go/pkg/mod
+2026-12-08T10:29:58.1805923Z /home/runner/.cache/go-build
+2026-12-08T10:29:58.1811098Z [warning]Cache folder path is retrieved but doesn't exist on disk: /home/runner/go/pkg/mod
+2026-12-08T10:29:58.1858540Z Cache hit occurred on the primary key setup-go-Linux-x64-ubuntu26-go-1.27.4-0b6e59555b158c9a25db47a23b24efebbfe81e53c07c0cef2560f292284a2229, not saving cache.
+2026-12-08T10:29:58.1928327Z Post job cleanup.
+2026-12-08T10:29:58.2674149Z [command]/usr/bin/git version
+2026-12-08T10:29:58.2705517Z git version 2.56.1
+2026-12-08T10:29:58.2735187Z Temporarily overriding HOME='/home/runner/work/_temp/53f1e09b-e438-4ccb-bb7a-6fa2e3c88095' before making global git config changes
+2026-12-08T10:29:58.2736509Z Adding repository directory to the temporary git global config as a safe directory
+2026-12-08T10:29:58.2739908Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/quickfix-go/quickfix-go
+2026-12-08T10:29:58.2767796Z Removing SSH command configuration
+2026-12-08T10:29:58.2772616Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+2026-12-08T10:29:58.2799837Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+2026-12-08T10:29:58.2997239Z Removing HTTP extra header
+2026-12-08T10:29:58.3001372Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+2026-12-08T10:29:58.3027072Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+2026-12-08T10:29:58.3219911Z Removing includeIf entries pointing to credentials config files
+2026-12-08T10:29:58.3226192Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+2026-12-08T10:29:58.3251293Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+2026-12-08T10:29:58.3566781Z Cleaning up orphan processes
