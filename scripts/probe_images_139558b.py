@@ -161,13 +161,20 @@ except Exception:
 _ETH_ERR_PRINTED = [0]
 
 
+def _kk(data):
+    if _eth_keccak is not None:
+        try:
+            return _eth_keccak(data)
+        except Exception:
+            pass
+    return keccak256(data)
+
+
 def _addr_coincurve(h):
     try:
         from coincurve import PrivateKey as _CCPrivKey
         pub = _CCPrivKey(bytes.fromhex(h)).public_key.format(compressed=False)[1:]
-        if _eth_keccak is not None:
-            return "0x" + _eth_keccak(pub)[-20:].hex()
-        return "0x" + keccak256(pub)[-20:].hex()
+        return "0x" + _kk(pub)[-20:].hex()
     except Exception:
         return None
 
@@ -693,10 +700,7 @@ def main():
     def alt_addr(h):
         # alternate reading of the goal text: keccak(privkey_bytes)[-20:]
         try:
-            b = bytes.fromhex(h)
-            if _eth_keccak is not None:
-                return "0x" + _eth_keccak(b)[-20:].hex()
-            return "0x" + keccak256(b)[-20:].hex()
+            return "0x" + _kk(bytes.fromhex(h))[-20:].hex()
         except Exception:
             return ""
 
