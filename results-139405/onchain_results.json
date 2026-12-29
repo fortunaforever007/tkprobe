@@ -1,0 +1,935 @@
+{
+ "intent": 139405,
+ "generated_at": "2026-12-29T08:26:13Z",
+ "pythlazer": "0xACeA761c27A909d4D3895128EBe6370FDE2dF481",
+ "selectors": {
+  "owner()": "0x8da5cb5b",
+  "getTrustedSigners()": "0x1d9c68c3",
+  "getTrustedSignerExpiry(0xb8d5...)": "0xe656a69d000000000000000000000000b8d50f0bae75bf6e03c104903d7c3afc4a6596da",
+  "isValidSigner(0xb8d5...)": "0xd5f50582000000000000000000000000b8d50f0bae75bf6e03c104903d7c3afc4a6596da"
+ },
+ "addresses": [
+  [
+   "oracle-signer(DEV_SEED)",
+   "0xd6fcfbcfcbec85f137aa505f283d9a0e80c8b135"
+  ],
+  [
+   "revoker-signer(DEV_SEED)",
+   "0xf0d8d5a7df628b065eaaa5a9680b9847d5925d72"
+  ],
+  [
+   "admin-signer(DEV_SEED)",
+   "0xb50c45bf47829cf0ee5cce2f3a62ce3ddbcd3d6c"
+  ],
+  [
+   "zk-notary-signer(DEV_SEED)",
+   "0xc3785068861f7188a5ae74877223e8df8fa4b37a"
+  ],
+  [
+   "signer-7530",
+   "0x7530bd7Cb142C50d5cC742EdF02263f368e89E2f"
+  ],
+  [
+   "signer-218c",
+   "0x218cd6e4e6e1f2fe1e90a08bb2691b2ca14f10c0"
+  ],
+  [
+   "signer-26fb",
+   "0x26fb61a864c758ae9fba027a96010480658385b9"
+  ],
+  [
+   "signer-b8d5",
+   "0xb8d50f0bae75bf6e03c104903d7c3afc4a6596da"
+  ]
+ ],
+ "blockscout": [
+  {
+   "idx": 0,
+   "chain": "polygon",
+   "label": "eth_call owner()",
+   "url": "https://polygon.blockscout.com/api?module=proxy&action=eth_call&to=0xACeA761c27A909d4D3895128EBe6370FDE2dF481&data=0x8da5cb5b&tag=latest",
+   "http_status": 400,
+   "elapsed_ms": 335,
+   "text_head": "{\"message\":\"Unknown module\",\"result\":null,\"status\":\"0\"}"
+  },
+  {
+   "idx": 1,
+   "chain": "polygon",
+   "label": "eth_call getTrustedSigners()",
+   "url": "https://polygon.blockscout.com/api?module=proxy&action=eth_call&to=0xACeA761c27A909d4D3895128EBe6370FDE2dF481&data=0x1d9c68c3&tag=latest",
+   "http_status": 400,
+   "elapsed_ms": 124,
+   "text_head": "{\"message\":\"Unknown module\",\"result\":null,\"status\":\"0\"}"
+  },
+  {
+   "idx": 2,
+   "chain": "polygon",
+   "label": "eth_call getTrustedSignerExpiry(0xb8d5...)",
+   "url": "https://polygon.blockscout.com/api?module=proxy&action=eth_call&to=0xACeA761c27A909d4D3895128EBe6370FDE2dF481&data=0xe656a69d000000000000000000000000b8d50f0bae75bf6e03c104903d7c3afc4a6596da&tag=latest",
+   "http_status": 400,
+   "elapsed_ms": 120,
+   "text_head": "{\"message\":\"Unknown module\",\"result\":null,\"status\":\"0\"}"
+  },
+  {
+   "idx": 3,
+   "chain": "polygon",
+   "label": "eth_call isValidSigner(0xb8d5...)",
+   "url": "https://polygon.blockscout.com/api?module=proxy&action=eth_call&to=0xACeA761c27A909d4D3895128EBe6370FDE2dF481&data=0xd5f50582000000000000000000000000b8d50f0bae75bf6e03c104903d7c3afc4a6596da&tag=latest",
+   "http_status": 400,
+   "elapsed_ms": 122,
+   "text_head": "{\"message\":\"Unknown module\",\"result\":null,\"status\":\"0\"}"
+  },
+  {
+   "idx": 4,
+   "chain": "polygon",
+   "label": "eth_getCode PythLazer 0xACeA761c27A909d4D3895128EBe6370FDE2dF481",
+   "url": "https://polygon.blockscout.com/api?module=proxy&action=eth_getCode&address=0xACeA761c27A909d4D3895128EBe6370FDE2dF481&tag=latest",
+   "http_status": 400,
+   "elapsed_ms": 127,
+   "text_head": "{\"message\":\"Unknown module\",\"result\":null,\"status\":\"0\"}"
+  },
+  {
+   "idx": 5,
+   "chain": "polygon",
+   "label": "balance oracle-signer(DEV_SEED) 0xd6fcfbcfcbec85f137aa505f283d9a0e80c8b135",
+   "url": "https://polygon.blockscout.com/api?module=account&action=balance&address=0xd6fcfbcfcbec85f137aa505f283d9a0e80c8b135&tag=latest",
+   "http_status": 200,
+   "elapsed_ms": 313,
+   "response": {
+    "message": "OK",
+    "result": "0",
+    "status": "1"
+   }
+  },
+  {
+   "idx": 6,
+   "chain": "polygon",
+   "label": "txlist oracle-signer(DEV_SEED) 0xd6fcfbcfcbec85f137aa505f283d9a0e80c8b135",
+   "url": "https://polygon.blockscout.com/api?module=account&action=txlist&address=0xd6fcfbcfcbec85f137aa505f283d9a0e80c8b135&startblock=0&endblock=99999999&page=1&offset=100&sort=asc",
+   "http_status": 200,
+   "elapsed_ms": 112,
+   "response": {
+    "message": "No transactions found",
+    "result": [],
+    "status": "0"
+   }
+  },
+  {
+   "idx": 7,
+   "chain": "polygon",
+   "label": "nonce oracle-signer(DEV_SEED) 0xd6fcfbcfcbec85f137aa505f283d9a0e80c8b135",
+   "url": "https://polygon.blockscout.com/api?module=proxy&action=eth_getTransactionCount&address=0xd6fcfbcfcbec85f137aa505f283d9a0e80c8b135&tag=latest",
+   "http_status": 400,
+   "elapsed_ms": 108,
+   "text_head": "{\"message\":\"Unknown module\",\"result\":null,\"status\":\"0\"}"
+  },
+  {
+   "idx": 8,
+   "chain": "polygon",
+   "label": "txlistinternal oracle-signer(DEV_SEED) 0xd6fcfbcfcbec85f137aa505f283d9a0e80c8b135",
+   "url": "https://polygon.blockscout.com/api?module=account&action=txlistinternal&address=0xd6fcfbcfcbec85f137aa505f283d9a0e80c8b135&startblock=0&endblock=99999999&page=1&offset=100&sort=asc",
+   "http_status": 200,
+   "elapsed_ms": 144,
+   "response": {
+    "message": "Some internal transactions within this block range have not yet been processed",
+    "result": [],
+    "status": "2"
+   }
+  },
+  {
+   "idx": 9,
+   "chain": "polygon",
+   "label": "balance revoker-signer(DEV_SEED) 0xf0d8d5a7df628b065eaaa5a9680b9847d5925d72",
+   "url": "https://polygon.blockscout.com/api?module=account&action=balance&address=0xf0d8d5a7df628b065eaaa5a9680b9847d5925d72&tag=latest",
+   "http_status": 200,
+   "elapsed_ms": 116,
+   "response": {
+    "message": "OK",
+    "result": "0",
+    "status": "1"
+   }
+  },
+  {
+   "idx": 10,
+   "chain": "polygon",
+   "label": "txlist revoker-signer(DEV_SEED) 0xf0d8d5a7df628b065eaaa5a9680b9847d5925d72",
+   "url": "https://polygon.blockscout.com/api?module=account&action=txlist&address=0xf0d8d5a7df628b065eaaa5a9680b9847d5925d72&startblock=0&endblock=99999999&page=1&offset=100&sort=asc",
+   "http_status": 429,
+   "elapsed_ms": 372,
+   "text_head": "{\"message\":\"Too many requests. Increase limits now at https://dev.blockscout.com\",\"result\":null,\"status\":\"0\"}"
+  },
+  {
+   "idx": 11,
+   "chain": "polygon",
+   "label": "nonce revoker-signer(DEV_SEED) 0xf0d8d5a7df628b065eaaa5a9680b9847d5925d72",
+   "url": "https://polygon.blockscout.com/api?module=proxy&action=eth_getTransactionCount&address=0xf0d8d5a7df628b065eaaa5a9680b9847d5925d72&tag=latest",
+   "http_status": 429,
+   "elapsed_ms": 129,
+   "text_head": "{\"message\":\"Too many requests. Increase limits now at https://dev.blockscout.com\",\"result\":null,\"status\":\"0\"}"
+  },
+  {
+   "idx": 12,
+   "chain": "polygon",
+   "label": "txlistinternal revoker-signer(DEV_SEED) 0xf0d8d5a7df628b065eaaa5a9680b9847d5925d72",
+   "url": "https://polygon.blockscout.com/api?module=account&action=txlistinternal&address=0xf0d8d5a7df628b065eaaa5a9680b9847d5925d72&startblock=0&endblock=99999999&page=1&offset=100&sort=asc",
+   "http_status": 429,
+   "elapsed_ms": 122,
+   "text_head": "{\"message\":\"Too many requests. Increase limits now at https://dev.blockscout.com\",\"result\":null,\"status\":\"0\"}"
+  },
+  {
+   "idx": 13,
+   "chain": "polygon",
+   "label": "balance admin-signer(DEV_SEED) 0xb50c45bf47829cf0ee5cce2f3a62ce3ddbcd3d6c",
+   "url": "https://polygon.blockscout.com/api?module=account&action=balance&address=0xb50c45bf47829cf0ee5cce2f3a62ce3ddbcd3d6c&tag=latest",
+   "http_status": 429,
+   "elapsed_ms": 108,
+   "text_head": "{\"message\":\"Too many requests. Increase limits now at https://dev.blockscout.com\",\"result\":null,\"status\":\"0\"}"
+  },
+  {
+   "idx": 14,
+   "chain": "polygon",
+   "label": "txlist admin-signer(DEV_SEED) 0xb50c45bf47829cf0ee5cce2f3a62ce3ddbcd3d6c",
+   "url": "https://polygon.blockscout.com/api?module=account&action=txlist&address=0xb50c45bf47829cf0ee5cce2f3a62ce3ddbcd3d6c&startblock=0&endblock=99999999&page=1&offset=100&sort=asc",
+   "http_status": 429,
+   "elapsed_ms": 123,
+   "text_head": "{\"message\":\"Too many requests. Increase limits now at https://dev.blockscout.com\",\"result\":null,\"status\":\"0\"}"
+  },
+  {
+   "idx": 15,
+   "chain": "polygon",
+   "label": "nonce admin-signer(DEV_SEED) 0xb50c45bf47829cf0ee5cce2f3a62ce3ddbcd3d6c",
+   "url": "https://polygon.blockscout.com/api?module=proxy&action=eth_getTransactionCount&address=0xb50c45bf47829cf0ee5cce2f3a62ce3ddbcd3d6c&tag=latest",
+   "http_status": 429,
+   "elapsed_ms": 117,
+   "text_head": "{\"message\":\"Too many requests. Increase limits now at https://dev.blockscout.com\",\"result\":null,\"status\":\"0\"}"
+  },
+  {
+   "idx": 16,
+   "chain": "polygon",
+   "label": "txlistinternal admin-signer(DEV_SEED) 0xb50c45bf47829cf0ee5cce2f3a62ce3ddbcd3d6c",
+   "url": "https://polygon.blockscout.com/api?module=account&action=txlistinternal&address=0xb50c45bf47829cf0ee5cce2f3a62ce3ddbcd3d6c&startblock=0&endblock=99999999&page=1&offset=100&sort=asc",
+   "http_status": 429,
+   "elapsed_ms": 123,
+   "text_head": "{\"message\":\"Too many requests. Increase limits now at https://dev.blockscout.com\",\"result\":null,\"status\":\"0\"}"
+  },
+  {
+   "idx": 17,
+   "chain": "polygon",
+   "label": "balance zk-notary-signer(DEV_SEED) 0xc3785068861f7188a5ae74877223e8df8fa4b37a",
+   "url": "https://polygon.blockscout.com/api?module=account&action=balance&address=0xc3785068861f7188a5ae74877223e8df8fa4b37a&tag=latest",
+   "http_status": 429,
+   "elapsed_ms": 122,
+   "text_head": "{\"message\":\"Too many requests. Increase limits now at https://dev.blockscout.com\",\"result\":null,\"status\":\"0\"}"
+  },
+  {
+   "idx": 18,
+   "chain": "polygon",
+   "label": "txlist zk-notary-signer(DEV_SEED) 0xc3785068861f7188a5ae74877223e8df8fa4b37a",
+   "url": "https://polygon.blockscout.com/api?module=account&action=txlist&address=0xc3785068861f7188a5ae74877223e8df8fa4b37a&startblock=0&endblock=99999999&page=1&offset=100&sort=asc",
+   "http_status": 429,
+   "elapsed_ms": 110,
+   "text_head": "{\"message\":\"Too many requests. Increase limits now at https://dev.blockscout.com\",\"result\":null,\"status\":\"0\"}"
+  },
+  {
+   "idx": 19,
+   "chain": "polygon",
+   "label": "nonce zk-notary-signer(DEV_SEED) 0xc3785068861f7188a5ae74877223e8df8fa4b37a",
+   "url": "https://polygon.blockscout.com/api?module=proxy&action=eth_getTransactionCount&address=0xc3785068861f7188a5ae74877223e8df8fa4b37a&tag=latest",
+   "http_status": 429,
+   "elapsed_ms": 126,
+   "text_head": "{\"message\":\"Too many requests. Increase limits now at https://dev.blockscout.com\",\"result\":null,\"status\":\"0\"}"
+  },
+  {
+   "idx": 20,
+   "chain": "polygon",
+   "label": "txlistinternal zk-notary-signer(DEV_SEED) 0xc3785068861f7188a5ae74877223e8df8fa4b37a",
+   "url": "https://polygon.blockscout.com/api?module=account&action=txlistinternal&address=0xc3785068861f7188a5ae74877223e8df8fa4b37a&startblock=0&endblock=99999999&page=1&offset=100&sort=asc",
+   "http_status": 429,
+   "elapsed_ms": 123,
+   "text_head": "{\"message\":\"Too many requests. Increase limits now at https://dev.blockscout.com\",\"result\":null,\"status\":\"0\"}"
+  },
+  {
+   "idx": 21,
+   "chain": "polygon",
+   "label": "balance signer-7530 0x7530bd7Cb142C50d5cC742EdF02263f368e89E2f",
+   "url": "https://polygon.blockscout.com/api?module=account&action=balance&address=0x7530bd7Cb142C50d5cC742EdF02263f368e89E2f&tag=latest",
+   "http_status": 429,
+   "elapsed_ms": 121,
+   "text_head": "{\"message\":\"Too many requests. Increase limits now at https://dev.blockscout.com\",\"result\":null,\"status\":\"0\"}"
+  },
+  {
+   "idx": 22,
+   "chain": "polygon",
+   "label": "txlist signer-7530 0x7530bd7Cb142C50d5cC742EdF02263f368e89E2f",
+   "url": "https://polygon.blockscout.com/api?module=account&action=txlist&address=0x7530bd7Cb142C50d5cC742EdF02263f368e89E2f&startblock=0&endblock=99999999&page=1&offset=100&sort=asc",
+   "http_status": 429,
+   "elapsed_ms": 110,
+   "text_head": "{\"message\":\"Too many requests. Increase limits now at https://dev.blockscout.com\",\"result\":null,\"status\":\"0\"}"
+  },
+  {
+   "idx": 23,
+   "chain": "polygon",
+   "label": "nonce signer-7530 0x7530bd7Cb142C50d5cC742EdF02263f368e89E2f",
+   "url": "https://polygon.blockscout.com/api?module=proxy&action=eth_getTransactionCount&address=0x7530bd7Cb142C50d5cC742EdF02263f368e89E2f&tag=latest",
+   "http_status": 429,
+   "elapsed_ms": 126,
+   "text_head": "{\"message\":\"Too many requests. Increase limits now at https://dev.blockscout.com\",\"result\":null,\"status\":\"0\"}"
+  },
+  {
+   "idx": 24,
+   "chain": "polygon",
+   "label": "txlistinternal signer-7530 0x7530bd7Cb142C50d5cC742EdF02263f368e89E2f",
+   "url": "https://polygon.blockscout.com/api?module=account&action=txlistinternal&address=0x7530bd7Cb142C50d5cC742EdF02263f368e89E2f&startblock=0&endblock=99999999&page=1&offset=100&sort=asc",
+   "http_status": 429,
+   "elapsed_ms": 122,
+   "text_head": "{\"message\":\"Too many requests. Increase limits now at https://dev.blockscout.com\",\"result\":null,\"status\":\"0\"}"
+  },
+  {
+   "idx": 25,
+   "chain": "polygon",
+   "label": "balance signer-218c 0x218cd6e4e6e1f2fe1e90a08bb2691b2ca14f10c0",
+   "url": "https://polygon.blockscout.com/api?module=account&action=balance&address=0x218cd6e4e6e1f2fe1e90a08bb2691b2ca14f10c0&tag=latest",
+   "http_status": 429,
+   "elapsed_ms": 120,
+   "text_head": "{\"message\":\"Too many requests. Increase limits now at https://dev.blockscout.com\",\"result\":null,\"status\":\"0\"}"
+  },
+  {
+   "idx": 26,
+   "chain": "polygon",
+   "label": "txlist signer-218c 0x218cd6e4e6e1f2fe1e90a08bb2691b2ca14f10c0",
+   "url": "https://polygon.blockscout.com/api?module=account&action=txlist&address=0x218cd6e4e6e1f2fe1e90a08bb2691b2ca14f10c0&startblock=0&endblock=99999999&page=1&offset=100&sort=asc",
+   "http_status": 429,
+   "elapsed_ms": 110,
+   "text_head": "{\"message\":\"Too many requests. Increase limits now at https://dev.blockscout.com\",\"result\":null,\"status\":\"0\"}"
+  },
+  {
+   "idx": 27,
+   "chain": "polygon",
+   "label": "nonce signer-218c 0x218cd6e4e6e1f2fe1e90a08bb2691b2ca14f10c0",
+   "url": "https://polygon.blockscout.com/api?module=proxy&action=eth_getTransactionCount&address=0x218cd6e4e6e1f2fe1e90a08bb2691b2ca14f10c0&tag=latest",
+   "http_status": 429,
+   "elapsed_ms": 111,
+   "text_head": "{\"message\":\"Too many requests. Increase limits now at https://dev.blockscout.com\",\"result\":null,\"status\":\"0\"}"
+  },
+  {
+   "idx": 28,
+   "chain": "polygon",
+   "label": "txlistinternal signer-218c 0x218cd6e4e6e1f2fe1e90a08bb2691b2ca14f10c0",
+   "url": "https://polygon.blockscout.com/api?module=account&action=txlistinternal&address=0x218cd6e4e6e1f2fe1e90a08bb2691b2ca14f10c0&startblock=0&endblock=99999999&page=1&offset=100&sort=asc",
+   "http_status": 429,
+   "elapsed_ms": 108,
+   "text_head": "{\"message\":\"Too many requests. Increase limits now at https://dev.blockscout.com\",\"result\":null,\"status\":\"0\"}"
+  },
+  {
+   "idx": 29,
+   "chain": "polygon",
+   "label": "balance signer-26fb 0x26fb61a864c758ae9fba027a96010480658385b9",
+   "url": "https://polygon.blockscout.com/api?module=account&action=balance&address=0x26fb61a864c758ae9fba027a96010480658385b9&tag=latest",
+   "http_status": 429,
+   "elapsed_ms": 122,
+   "text_head": "{\"message\":\"Too many requests. Increase limits now at https://dev.blockscout.com\",\"result\":null,\"status\":\"0\"}"
+  },
+  {
+   "idx": 30,
+   "chain": "polygon",
+   "label": "txlist signer-26fb 0x26fb61a864c758ae9fba027a96010480658385b9",
+   "url": "https://polygon.blockscout.com/api?module=account&action=txlist&address=0x26fb61a864c758ae9fba027a96010480658385b9&startblock=0&endblock=99999999&page=1&offset=100&sort=asc",
+   "http_status": 429,
+   "elapsed_ms": 110,
+   "text_head": "{\"message\":\"Too many requests. Increase limits now at https://dev.blockscout.com\",\"result\":null,\"status\":\"0\"}"
+  },
+  {
+   "idx": 31,
+   "chain": "polygon",
+   "label": "nonce signer-26fb 0x26fb61a864c758ae9fba027a96010480658385b9",
+   "url": "https://polygon.blockscout.com/api?module=proxy&action=eth_getTransactionCount&address=0x26fb61a864c758ae9fba027a96010480658385b9&tag=latest",
+   "http_status": 429,
+   "elapsed_ms": 121,
+   "text_head": "{\"message\":\"Too many requests. Increase limits now at https://dev.blockscout.com\",\"result\":null,\"status\":\"0\"}"
+  },
+  {
+   "idx": 32,
+   "chain": "polygon",
+   "label": "txlistinternal signer-26fb 0x26fb61a864c758ae9fba027a96010480658385b9",
+   "url": "https://polygon.blockscout.com/api?module=account&action=txlistinternal&address=0x26fb61a864c758ae9fba027a96010480658385b9&startblock=0&endblock=99999999&page=1&offset=100&sort=asc",
+   "http_status": 429,
+   "elapsed_ms": 120,
+   "text_head": "{\"message\":\"Too many requests. Increase limits now at https://dev.blockscout.com\",\"result\":null,\"status\":\"0\"}"
+  },
+  {
+   "idx": 33,
+   "chain": "polygon",
+   "label": "balance signer-b8d5 0xb8d50f0bae75bf6e03c104903d7c3afc4a6596da",
+   "url": "https://polygon.blockscout.com/api?module=account&action=balance&address=0xb8d50f0bae75bf6e03c104903d7c3afc4a6596da&tag=latest",
+   "http_status": 429,
+   "elapsed_ms": 111,
+   "text_head": "{\"message\":\"Too many requests. Increase limits now at https://dev.blockscout.com\",\"result\":null,\"status\":\"0\"}"
+  },
+  {
+   "idx": 34,
+   "chain": "polygon",
+   "label": "txlist signer-b8d5 0xb8d50f0bae75bf6e03c104903d7c3afc4a6596da",
+   "url": "https://polygon.blockscout.com/api?module=account&action=txlist&address=0xb8d50f0bae75bf6e03c104903d7c3afc4a6596da&startblock=0&endblock=99999999&page=1&offset=100&sort=asc",
+   "http_status": 429,
+   "elapsed_ms": 310,
+   "text_head": "{\"message\":\"Too many requests. Increase limits now at https://dev.blockscout.com\",\"result\":null,\"status\":\"0\"}"
+  },
+  {
+   "idx": 35,
+   "chain": "polygon",
+   "label": "nonce signer-b8d5 0xb8d50f0bae75bf6e03c104903d7c3afc4a6596da",
+   "url": "https://polygon.blockscout.com/api?module=proxy&action=eth_getTransactionCount&address=0xb8d50f0bae75bf6e03c104903d7c3afc4a6596da&tag=latest",
+   "http_status": 429,
+   "elapsed_ms": 108,
+   "text_head": "{\"message\":\"Too many requests. Increase limits now at https://dev.blockscout.com\",\"result\":null,\"status\":\"0\"}"
+  },
+  {
+   "idx": 36,
+   "chain": "polygon",
+   "label": "txlistinternal signer-b8d5 0xb8d50f0bae75bf6e03c104903d7c3afc4a6596da",
+   "url": "https://polygon.blockscout.com/api?module=account&action=txlistinternal&address=0xb8d50f0bae75bf6e03c104903d7c3afc4a6596da&startblock=0&endblock=99999999&page=1&offset=100&sort=asc",
+   "http_status": 429,
+   "elapsed_ms": 106,
+   "text_head": "{\"message\":\"Too many requests. Increase limits now at https://dev.blockscout.com\",\"result\":null,\"status\":\"0\"}"
+  },
+  {
+   "idx": 37,
+   "chain": "ethereum",
+   "label": "eth_call owner()",
+   "url": "https://eth.blockscout.com/api?module=proxy&action=eth_call&to=0xACeA761c27A909d4D3895128EBe6370FDE2dF481&data=0x8da5cb5b&tag=latest",
+   "http_status": 400,
+   "elapsed_ms": 161,
+   "text_head": "{\"message\":\"Unknown module\",\"result\":null,\"status\":\"0\"}"
+  },
+  {
+   "idx": 38,
+   "chain": "ethereum",
+   "label": "eth_call getTrustedSigners()",
+   "url": "https://eth.blockscout.com/api?module=proxy&action=eth_call&to=0xACeA761c27A909d4D3895128EBe6370FDE2dF481&data=0x1d9c68c3&tag=latest",
+   "http_status": 400,
+   "elapsed_ms": 110,
+   "text_head": "{\"message\":\"Unknown module\",\"result\":null,\"status\":\"0\"}"
+  },
+  {
+   "idx": 39,
+   "chain": "ethereum",
+   "label": "eth_call getTrustedSignerExpiry(0xb8d5...)",
+   "url": "https://eth.blockscout.com/api?module=proxy&action=eth_call&to=0xACeA761c27A909d4D3895128EBe6370FDE2dF481&data=0xe656a69d000000000000000000000000b8d50f0bae75bf6e03c104903d7c3afc4a6596da&tag=latest",
+   "http_status": 400,
+   "elapsed_ms": 131,
+   "text_head": "{\"message\":\"Unknown module\",\"result\":null,\"status\":\"0\"}"
+  },
+  {
+   "idx": 40,
+   "chain": "ethereum",
+   "label": "eth_call isValidSigner(0xb8d5...)",
+   "url": "https://eth.blockscout.com/api?module=proxy&action=eth_call&to=0xACeA761c27A909d4D3895128EBe6370FDE2dF481&data=0xd5f50582000000000000000000000000b8d50f0bae75bf6e03c104903d7c3afc4a6596da&tag=latest",
+   "http_status": 400,
+   "elapsed_ms": 116,
+   "text_head": "{\"message\":\"Unknown module\",\"result\":null,\"status\":\"0\"}"
+  },
+  {
+   "idx": 41,
+   "chain": "ethereum",
+   "label": "eth_getCode PythLazer 0xACeA761c27A909d4D3895128EBe6370FDE2dF481",
+   "url": "https://eth.blockscout.com/api?module=proxy&action=eth_getCode&address=0xACeA761c27A909d4D3895128EBe6370FDE2dF481&tag=latest",
+   "http_status": 400,
+   "elapsed_ms": 113,
+   "text_head": "{\"message\":\"Unknown module\",\"result\":null,\"status\":\"0\"}"
+  },
+  {
+   "idx": 42,
+   "chain": "ethereum",
+   "label": "balance oracle-signer(DEV_SEED) 0xd6fcfbcfcbec85f137aa505f283d9a0e80c8b135",
+   "url": "https://eth.blockscout.com/api?module=account&action=balance&address=0xd6fcfbcfcbec85f137aa505f283d9a0e80c8b135&tag=latest",
+   "http_status": 200,
+   "elapsed_ms": 135,
+   "response": {
+    "message": "OK",
+    "result": "0",
+    "status": "1"
+   }
+  },
+  {
+   "idx": 43,
+   "chain": "ethereum",
+   "label": "txlist oracle-signer(DEV_SEED) 0xd6fcfbcfcbec85f137aa505f283d9a0e80c8b135",
+   "url": "https://eth.blockscout.com/api?module=account&action=txlist&address=0xd6fcfbcfcbec85f137aa505f283d9a0e80c8b135&startblock=0&endblock=99999999&page=1&offset=100&sort=asc",
+   "http_status": 200,
+   "elapsed_ms": 117,
+   "response": {
+    "message": "No transactions found",
+    "result": [],
+    "status": "0"
+   }
+  },
+  {
+   "idx": 44,
+   "chain": "ethereum",
+   "label": "nonce oracle-signer(DEV_SEED) 0xd6fcfbcfcbec85f137aa505f283d9a0e80c8b135",
+   "url": "https://eth.blockscout.com/api?module=proxy&action=eth_getTransactionCount&address=0xd6fcfbcfcbec85f137aa505f283d9a0e80c8b135&tag=latest",
+   "http_status": 400,
+   "elapsed_ms": 107,
+   "text_head": "{\"message\":\"Unknown module\",\"result\":null,\"status\":\"0\"}"
+  },
+  {
+   "idx": 45,
+   "chain": "ethereum",
+   "label": "txlistinternal oracle-signer(DEV_SEED) 0xd6fcfbcfcbec85f137aa505f283d9a0e80c8b135",
+   "url": "https://eth.blockscout.com/api?module=account&action=txlistinternal&address=0xd6fcfbcfcbec85f137aa505f283d9a0e80c8b135&startblock=0&endblock=99999999&page=1&offset=100&sort=asc",
+   "http_status": 200,
+   "elapsed_ms": 135,
+   "response": {
+    "message": "No internal transactions found",
+    "result": [],
+    "status": "0"
+   }
+  },
+  {
+   "idx": 46,
+   "chain": "ethereum",
+   "label": "balance revoker-signer(DEV_SEED) 0xf0d8d5a7df628b065eaaa5a9680b9847d5925d72",
+   "url": "https://eth.blockscout.com/api?module=account&action=balance&address=0xf0d8d5a7df628b065eaaa5a9680b9847d5925d72&tag=latest",
+   "http_status": 200,
+   "elapsed_ms": 115,
+   "response": {
+    "message": "OK",
+    "result": "0",
+    "status": "1"
+   }
+  },
+  {
+   "idx": 47,
+   "chain": "ethereum",
+   "label": "txlist revoker-signer(DEV_SEED) 0xf0d8d5a7df628b065eaaa5a9680b9847d5925d72",
+   "url": "https://eth.blockscout.com/api?module=account&action=txlist&address=0xf0d8d5a7df628b065eaaa5a9680b9847d5925d72&startblock=0&endblock=99999999&page=1&offset=100&sort=asc",
+   "http_status": 429,
+   "elapsed_ms": 128,
+   "text_head": "{\"message\":\"Too many requests. Increase limits now at https://dev.blockscout.com\",\"result\":null,\"status\":\"0\"}"
+  },
+  {
+   "idx": 48,
+   "chain": "ethereum",
+   "label": "nonce revoker-signer(DEV_SEED) 0xf0d8d5a7df628b065eaaa5a9680b9847d5925d72",
+   "url": "https://eth.blockscout.com/api?module=proxy&action=eth_getTransactionCount&address=0xf0d8d5a7df628b065eaaa5a9680b9847d5925d72&tag=latest",
+   "http_status": 429,
+   "elapsed_ms": 116,
+   "text_head": "{\"message\":\"Too many requests. Increase limits now at https://dev.blockscout.com\",\"result\":null,\"status\":\"0\"}"
+  },
+  {
+   "idx": 49,
+   "chain": "ethereum",
+   "label": "txlistinternal revoker-signer(DEV_SEED) 0xf0d8d5a7df628b065eaaa5a9680b9847d5925d72",
+   "url": "https://eth.blockscout.com/api?module=account&action=txlistinternal&address=0xf0d8d5a7df628b065eaaa5a9680b9847d5925d72&startblock=0&endblock=99999999&page=1&offset=100&sort=asc",
+   "http_status": 429,
+   "elapsed_ms": 119,
+   "text_head": "{\"message\":\"Too many requests. Increase limits now at https://dev.blockscout.com\",\"result\":null,\"status\":\"0\"}"
+  },
+  {
+   "idx": 50,
+   "chain": "ethereum",
+   "label": "balance admin-signer(DEV_SEED) 0xb50c45bf47829cf0ee5cce2f3a62ce3ddbcd3d6c",
+   "url": "https://eth.blockscout.com/api?module=account&action=balance&address=0xb50c45bf47829cf0ee5cce2f3a62ce3ddbcd3d6c&tag=latest",
+   "http_status": 429,
+   "elapsed_ms": 115,
+   "text_head": "{\"message\":\"Too many requests. Increase limits now at https://dev.blockscout.com\",\"result\":null,\"status\":\"0\"}"
+  },
+  {
+   "idx": 51,
+   "chain": "ethereum",
+   "label": "txlist admin-signer(DEV_SEED) 0xb50c45bf47829cf0ee5cce2f3a62ce3ddbcd3d6c",
+   "url": "https://eth.blockscout.com/api?module=account&action=txlist&address=0xb50c45bf47829cf0ee5cce2f3a62ce3ddbcd3d6c&startblock=0&endblock=99999999&page=1&offset=100&sort=asc",
+   "http_status": 429,
+   "elapsed_ms": 132,
+   "text_head": "{\"message\":\"Too many requests. Increase limits now at https://dev.blockscout.com\",\"result\":null,\"status\":\"0\"}"
+  },
+  {
+   "idx": 52,
+   "chain": "ethereum",
+   "label": "nonce admin-signer(DEV_SEED) 0xb50c45bf47829cf0ee5cce2f3a62ce3ddbcd3d6c",
+   "url": "https://eth.blockscout.com/api?module=proxy&action=eth_getTransactionCount&address=0xb50c45bf47829cf0ee5cce2f3a62ce3ddbcd3d6c&tag=latest",
+   "http_status": 429,
+   "elapsed_ms": 109,
+   "text_head": "{\"message\":\"Too many requests. Increase limits now at https://dev.blockscout.com\",\"result\":null,\"status\":\"0\"}"
+  },
+  {
+   "idx": 53,
+   "chain": "ethereum",
+   "label": "txlistinternal admin-signer(DEV_SEED) 0xb50c45bf47829cf0ee5cce2f3a62ce3ddbcd3d6c",
+   "url": "https://eth.blockscout.com/api?module=account&action=txlistinternal&address=0xb50c45bf47829cf0ee5cce2f3a62ce3ddbcd3d6c&startblock=0&endblock=99999999&page=1&offset=100&sort=asc",
+   "http_status": 429,
+   "elapsed_ms": 119,
+   "text_head": "{\"message\":\"Too many requests. Increase limits now at https://dev.blockscout.com\",\"result\":null,\"status\":\"0\"}"
+  },
+  {
+   "idx": 54,
+   "chain": "ethereum",
+   "label": "balance zk-notary-signer(DEV_SEED) 0xc3785068861f7188a5ae74877223e8df8fa4b37a",
+   "url": "https://eth.blockscout.com/api?module=account&action=balance&address=0xc3785068861f7188a5ae74877223e8df8fa4b37a&tag=latest",
+   "http_status": 429,
+   "elapsed_ms": 131,
+   "text_head": "{\"message\":\"Too many requests. Increase limits now at https://dev.blockscout.com\",\"result\":null,\"status\":\"0\"}"
+  },
+  {
+   "idx": 55,
+   "chain": "ethereum",
+   "label": "txlist zk-notary-signer(DEV_SEED) 0xc3785068861f7188a5ae74877223e8df8fa4b37a",
+   "url": "https://eth.blockscout.com/api?module=account&action=txlist&address=0xc3785068861f7188a5ae74877223e8df8fa4b37a&startblock=0&endblock=99999999&page=1&offset=100&sort=asc",
+   "http_status": 429,
+   "elapsed_ms": 127,
+   "text_head": "{\"message\":\"Too many requests. Increase limits now at https://dev.blockscout.com\",\"result\":null,\"status\":\"0\"}"
+  },
+  {
+   "idx": 56,
+   "chain": "ethereum",
+   "label": "nonce zk-notary-signer(DEV_SEED) 0xc3785068861f7188a5ae74877223e8df8fa4b37a",
+   "url": "https://eth.blockscout.com/api?module=proxy&action=eth_getTransactionCount&address=0xc3785068861f7188a5ae74877223e8df8fa4b37a&tag=latest",
+   "http_status": 429,
+   "elapsed_ms": 127,
+   "text_head": "{\"message\":\"Too many requests. Increase limits now at https://dev.blockscout.com\",\"result\":null,\"status\":\"0\"}"
+  },
+  {
+   "idx": 57,
+   "chain": "ethereum",
+   "label": "txlistinternal zk-notary-signer(DEV_SEED) 0xc3785068861f7188a5ae74877223e8df8fa4b37a",
+   "url": "https://eth.blockscout.com/api?module=account&action=txlistinternal&address=0xc3785068861f7188a5ae74877223e8df8fa4b37a&startblock=0&endblock=99999999&page=1&offset=100&sort=asc",
+   "http_status": 429,
+   "elapsed_ms": 116,
+   "text_head": "{\"message\":\"Too many requests. Increase limits now at https://dev.blockscout.com\",\"result\":null,\"status\":\"0\"}"
+  },
+  {
+   "idx": 58,
+   "chain": "ethereum",
+   "label": "balance signer-7530 0x7530bd7Cb142C50d5cC742EdF02263f368e89E2f",
+   "url": "https://eth.blockscout.com/api?module=account&action=balance&address=0x7530bd7Cb142C50d5cC742EdF02263f368e89E2f&tag=latest",
+   "http_status": 429,
+   "elapsed_ms": 117,
+   "text_head": "{\"message\":\"Too many requests. Increase limits now at https://dev.blockscout.com\",\"result\":null,\"status\":\"0\"}"
+  },
+  {
+   "idx": 59,
+   "chain": "ethereum",
+   "label": "txlist signer-7530 0x7530bd7Cb142C50d5cC742EdF02263f368e89E2f",
+   "url": "https://eth.blockscout.com/api?module=account&action=txlist&address=0x7530bd7Cb142C50d5cC742EdF02263f368e89E2f&startblock=0&endblock=99999999&page=1&offset=100&sort=asc",
+   "http_status": 429,
+   "elapsed_ms": 112,
+   "text_head": "{\"message\":\"Too many requests. Increase limits now at https://dev.blockscout.com\",\"result\":null,\"status\":\"0\"}"
+  },
+  {
+   "idx": 60,
+   "chain": "ethereum",
+   "label": "nonce signer-7530 0x7530bd7Cb142C50d5cC742EdF02263f368e89E2f",
+   "url": "https://eth.blockscout.com/api?module=proxy&action=eth_getTransactionCount&address=0x7530bd7Cb142C50d5cC742EdF02263f368e89E2f&tag=latest",
+   "http_status": 429,
+   "elapsed_ms": 115,
+   "text_head": "{\"message\":\"Too many requests. Increase limits now at https://dev.blockscout.com\",\"result\":null,\"status\":\"0\"}"
+  },
+  {
+   "idx": 61,
+   "chain": "ethereum",
+   "label": "txlistinternal signer-7530 0x7530bd7Cb142C50d5cC742EdF02263f368e89E2f",
+   "url": "https://eth.blockscout.com/api?module=account&action=txlistinternal&address=0x7530bd7Cb142C50d5cC742EdF02263f368e89E2f&startblock=0&endblock=99999999&page=1&offset=100&sort=asc",
+   "http_status": 429,
+   "elapsed_ms": 130,
+   "text_head": "{\"message\":\"Too many requests. Increase limits now at https://dev.blockscout.com\",\"result\":null,\"status\":\"0\"}"
+  },
+  {
+   "idx": 62,
+   "chain": "ethereum",
+   "label": "balance signer-218c 0x218cd6e4e6e1f2fe1e90a08bb2691b2ca14f10c0",
+   "url": "https://eth.blockscout.com/api?module=account&action=balance&address=0x218cd6e4e6e1f2fe1e90a08bb2691b2ca14f10c0&tag=latest",
+   "http_status": 429,
+   "elapsed_ms": 350,
+   "text_head": "{\"message\":\"Too many requests. Increase limits now at https://dev.blockscout.com\",\"result\":null,\"status\":\"0\"}"
+  },
+  {
+   "idx": 63,
+   "chain": "ethereum",
+   "label": "txlist signer-218c 0x218cd6e4e6e1f2fe1e90a08bb2691b2ca14f10c0",
+   "url": "https://eth.blockscout.com/api?module=account&action=txlist&address=0x218cd6e4e6e1f2fe1e90a08bb2691b2ca14f10c0&startblock=0&endblock=99999999&page=1&offset=100&sort=asc",
+   "http_status": 429,
+   "elapsed_ms": 112,
+   "text_head": "{\"message\":\"Too many requests. Increase limits now at https://dev.blockscout.com\",\"result\":null,\"status\":\"0\"}"
+  },
+  {
+   "idx": 64,
+   "chain": "ethereum",
+   "label": "nonce signer-218c 0x218cd6e4e6e1f2fe1e90a08bb2691b2ca14f10c0",
+   "url": "https://eth.blockscout.com/api?module=proxy&action=eth_getTransactionCount&address=0x218cd6e4e6e1f2fe1e90a08bb2691b2ca14f10c0&tag=latest",
+   "http_status": 429,
+   "elapsed_ms": 112,
+   "text_head": "{\"message\":\"Too many requests. Increase limits now at https://dev.blockscout.com\",\"result\":null,\"status\":\"0\"}"
+  },
+  {
+   "idx": 65,
+   "chain": "ethereum",
+   "label": "txlistinternal signer-218c 0x218cd6e4e6e1f2fe1e90a08bb2691b2ca14f10c0",
+   "url": "https://eth.blockscout.com/api?module=account&action=txlistinternal&address=0x218cd6e4e6e1f2fe1e90a08bb2691b2ca14f10c0&startblock=0&endblock=99999999&page=1&offset=100&sort=asc",
+   "http_status": 429,
+   "elapsed_ms": 114,
+   "text_head": "{\"message\":\"Too many requests. Increase limits now at https://dev.blockscout.com\",\"result\":null,\"status\":\"0\"}"
+  },
+  {
+   "idx": 66,
+   "chain": "ethereum",
+   "label": "balance signer-26fb 0x26fb61a864c758ae9fba027a96010480658385b9",
+   "url": "https://eth.blockscout.com/api?module=account&action=balance&address=0x26fb61a864c758ae9fba027a96010480658385b9&tag=latest",
+   "http_status": 429,
+   "elapsed_ms": 120,
+   "text_head": "{\"message\":\"Too many requests. Increase limits now at https://dev.blockscout.com\",\"result\":null,\"status\":\"0\"}"
+  },
+  {
+   "idx": 67,
+   "chain": "ethereum",
+   "label": "txlist signer-26fb 0x26fb61a864c758ae9fba027a96010480658385b9",
+   "url": "https://eth.blockscout.com/api?module=account&action=txlist&address=0x26fb61a864c758ae9fba027a96010480658385b9&startblock=0&endblock=99999999&page=1&offset=100&sort=asc",
+   "http_status": 429,
+   "elapsed_ms": 120,
+   "text_head": "{\"message\":\"Too many requests. Increase limits now at https://dev.blockscout.com\",\"result\":null,\"status\":\"0\"}"
+  },
+  {
+   "idx": 68,
+   "chain": "ethereum",
+   "label": "nonce signer-26fb 0x26fb61a864c758ae9fba027a96010480658385b9",
+   "url": "https://eth.blockscout.com/api?module=proxy&action=eth_getTransactionCount&address=0x26fb61a864c758ae9fba027a96010480658385b9&tag=latest",
+   "http_status": 429,
+   "elapsed_ms": 120,
+   "text_head": "{\"message\":\"Too many requests. Increase limits now at https://dev.blockscout.com\",\"result\":null,\"status\":\"0\"}"
+  },
+  {
+   "idx": 69,
+   "chain": "ethereum",
+   "label": "txlistinternal signer-26fb 0x26fb61a864c758ae9fba027a96010480658385b9",
+   "url": "https://eth.blockscout.com/api?module=account&action=txlistinternal&address=0x26fb61a864c758ae9fba027a96010480658385b9&startblock=0&endblock=99999999&page=1&offset=100&sort=asc",
+   "http_status": 429,
+   "elapsed_ms": 115,
+   "text_head": "{\"message\":\"Too many requests. Increase limits now at https://dev.blockscout.com\",\"result\":null,\"status\":\"0\"}"
+  },
+  {
+   "idx": 70,
+   "chain": "ethereum",
+   "label": "balance signer-b8d5 0xb8d50f0bae75bf6e03c104903d7c3afc4a6596da",
+   "url": "https://eth.blockscout.com/api?module=account&action=balance&address=0xb8d50f0bae75bf6e03c104903d7c3afc4a6596da&tag=latest",
+   "http_status": 429,
+   "elapsed_ms": 109,
+   "text_head": "{\"message\":\"Too many requests. Increase limits now at https://dev.blockscout.com\",\"result\":null,\"status\":\"0\"}"
+  },
+  {
+   "idx": 71,
+   "chain": "ethereum",
+   "label": "txlist signer-b8d5 0xb8d50f0bae75bf6e03c104903d7c3afc4a6596da",
+   "url": "https://eth.blockscout.com/api?module=account&action=txlist&address=0xb8d50f0bae75bf6e03c104903d7c3afc4a6596da&startblock=0&endblock=99999999&page=1&offset=100&sort=asc",
+   "http_status": 429,
+   "elapsed_ms": 104,
+   "text_head": "{\"message\":\"Too many requests. Increase limits now at https://dev.blockscout.com\",\"result\":null,\"status\":\"0\"}"
+  },
+  {
+   "idx": 72,
+   "chain": "ethereum",
+   "label": "nonce signer-b8d5 0xb8d50f0bae75bf6e03c104903d7c3afc4a6596da",
+   "url": "https://eth.blockscout.com/api?module=proxy&action=eth_getTransactionCount&address=0xb8d50f0bae75bf6e03c104903d7c3afc4a6596da&tag=latest",
+   "http_status": 429,
+   "elapsed_ms": 282,
+   "text_head": "{\"message\":\"Too many requests. Increase limits now at https://dev.blockscout.com\",\"result\":null,\"status\":\"0\"}"
+  },
+  {
+   "idx": 73,
+   "chain": "ethereum",
+   "label": "txlistinternal signer-b8d5 0xb8d50f0bae75bf6e03c104903d7c3afc4a6596da",
+   "url": "https://eth.blockscout.com/api?module=account&action=txlistinternal&address=0xb8d50f0bae75bf6e03c104903d7c3afc4a6596da&startblock=0&endblock=99999999&page=1&offset=100&sort=asc",
+   "http_status": 429,
+   "elapsed_ms": 112,
+   "text_head": "{\"message\":\"Too many requests. Increase limits now at https://dev.blockscout.com\",\"result\":null,\"status\":\"0\"}"
+  }
+ ],
+ "rpc_fallback": {
+  "url": "https://ethereum-rpc.publicnode.com",
+  "calls": 30,
+  "http_status": 200,
+  "elapsed_ms": 58,
+  "responses": [
+   {
+    "id": 1,
+    "label": "eth_chainId",
+    "result": "0x1",
+    "error": null
+   },
+   {
+    "id": 2,
+    "label": "eth_call owner()",
+    "result": "0x000000000000000000000000ccd7e24e71ba746cbc758c39cbab11f4e0dfc46f",
+    "error": null
+   },
+   {
+    "id": 3,
+    "label": "eth_call getTrustedSigners()",
+    "result": "0x0000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000000100000000000000000000000026fb61a864c758ae9fba027a96010480658385b9000000000000000000000000000000000000000000000000000000007bd1f562",
+    "error": null
+   },
+   {
+    "id": 4,
+    "label": "eth_call getTrustedSignerExpiry(0xb8d5...)",
+    "result": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "error": null
+   },
+   {
+    "id": 5,
+    "label": "eth_call isValidSigner(0xb8d5...)",
+    "result": "0x0000000000000000000000000000000000000000000000000000000000000000",
+    "error": null
+   },
+   {
+    "id": 6,
+    "label": "eth_getCode PythLazer",
+    "result": "0x6080604052600a600c565b005b60186014601a565b605e565b565b600060597f360894a13ba1a3210667c828492db98dca3e2076cc3735a920a3ca505d382bbc5473ffffffffffffffffffffffffffffffffffffffff1690565b905090565b3660008037600080366000845af43d6000803e808015607c573d6000f35b3d6000fdfea2646970667358221220874b4b05d9930740ecfc162d1153b0572a91d4ecd9f438a0d3bba050c93430ca64736f6c63430008170033",
+    "error": null
+   },
+   {
+    "id": 7,
+    "label": "eth_getBalance oracle-signer(DEV_SEED) 0xd6fcfbcfcbec85f137aa505f283d9a0e80c8b135",
+    "result": "0x0",
+    "error": null
+   },
+   {
+    "id": 8,
+    "label": "eth_getTransactionCount oracle-signer(DEV_SEED) 0xd6fcfbcfcbec85f137aa505f283d9a0e80c8b135",
+    "result": "0x0",
+    "error": null
+   },
+   {
+    "id": 9,
+    "label": "eth_getCode oracle-signer(DEV_SEED) 0xd6fcfbcfcbec85f137aa505f283d9a0e80c8b135",
+    "result": "0x",
+    "error": null
+   },
+   {
+    "id": 10,
+    "label": "eth_getBalance revoker-signer(DEV_SEED) 0xf0d8d5a7df628b065eaaa5a9680b9847d5925d72",
+    "result": "0x0",
+    "error": null
+   },
+   {
+    "id": 11,
+    "label": "eth_getTransactionCount revoker-signer(DEV_SEED) 0xf0d8d5a7df628b065eaaa5a9680b9847d5925d72",
+    "result": "0x0",
+    "error": null
+   },
+   {
+    "id": 12,
+    "label": "eth_getCode revoker-signer(DEV_SEED) 0xf0d8d5a7df628b065eaaa5a9680b9847d5925d72",
+    "result": "0x",
+    "error": null
+   },
+   {
+    "id": 13,
+    "label": "eth_getBalance admin-signer(DEV_SEED) 0xb50c45bf47829cf0ee5cce2f3a62ce3ddbcd3d6c",
+    "result": "0x0",
+    "error": null
+   },
+   {
+    "id": 14,
+    "label": "eth_getTransactionCount admin-signer(DEV_SEED) 0xb50c45bf47829cf0ee5cce2f3a62ce3ddbcd3d6c",
+    "result": "0x0",
+    "error": null
+   },
+   {
+    "id": 15,
+    "label": "eth_getCode admin-signer(DEV_SEED) 0xb50c45bf47829cf0ee5cce2f3a62ce3ddbcd3d6c",
+    "result": "0x",
+    "error": null
+   },
+   {
+    "id": 16,
+    "label": "eth_getBalance zk-notary-signer(DEV_SEED) 0xc3785068861f7188a5ae74877223e8df8fa4b37a",
+    "result": "0x0",
+    "error": null
+   },
+   {
+    "id": 17,
+    "label": "eth_getTransactionCount zk-notary-signer(DEV_SEED) 0xc3785068861f7188a5ae74877223e8df8fa4b37a",
+    "result": "0x0",
+    "error": null
+   },
+   {
+    "id": 18,
+    "label": "eth_getCode zk-notary-signer(DEV_SEED) 0xc3785068861f7188a5ae74877223e8df8fa4b37a",
+    "result": "0x",
+    "error": null
+   },
+   {
+    "id": 19,
+    "label": "eth_getBalance signer-7530 0x7530bd7Cb142C50d5cC742EdF02263f368e89E2f",
+    "result": "0x0",
+    "error": null
+   },
+   {
+    "id": 20,
+    "label": "eth_getTransactionCount signer-7530 0x7530bd7Cb142C50d5cC742EdF02263f368e89E2f",
+    "result": "0x0",
+    "error": null
+   },
+   {
+    "id": 21,
+    "label": "eth_getCode signer-7530 0x7530bd7Cb142C50d5cC742EdF02263f368e89E2f",
+    "result": "0x",
+    "error": null
+   },
+   {
+    "id": 22,
+    "label": "eth_getBalance signer-218c 0x218cd6e4e6e1f2fe1e90a08bb2691b2ca14f10c0",
+    "result": "0x0",
+    "error": null
+   },
+   {
+    "id": 23,
+    "label": "eth_getTransactionCount signer-218c 0x218cd6e4e6e1f2fe1e90a08bb2691b2ca14f10c0",
+    "result": "0x0",
+    "error": null
+   },
+   {
+    "id": 24,
+    "label": "eth_getCode signer-218c 0x218cd6e4e6e1f2fe1e90a08bb2691b2ca14f10c0",
+    "result": "0x",
+    "error": null
+   },
+   {
+    "id": 25,
+    "label": "eth_getBalance signer-26fb 0x26fb61a864c758ae9fba027a96010480658385b9",
+    "result": "0x0",
+    "error": null
+   },
+   {
+    "id": 26,
+    "label": "eth_getTransactionCount signer-26fb 0x26fb61a864c758ae9fba027a96010480658385b9",
+    "result": "0x0",
+    "error": null
+   },
+   {
+    "id": 27,
+    "label": "eth_getCode signer-26fb 0x26fb61a864c758ae9fba027a96010480658385b9",
+    "result": "0x",
+    "error": null
+   },
+   {
+    "id": 28,
+    "label": "eth_getBalance signer-b8d5 0xb8d50f0bae75bf6e03c104903d7c3afc4a6596da",
+    "result": "0x0",
+    "error": null
+   },
+   {
+    "id": 29,
+    "label": "eth_getTransactionCount signer-b8d5 0xb8d50f0bae75bf6e03c104903d7c3afc4a6596da",
+    "result": "0x0",
+    "error": null
+   },
+   {
+    "id": 30,
+    "label": "eth_getCode signer-b8d5 0xb8d50f0bae75bf6e03c104903d7c3afc4a6596da",
+    "result": "0x",
+    "error": null
+   }
+  ]
+ },
+ "summary": "intent=139405 pythlazer=0xACeA761c27A909d4D3895128EBe6370FDE2dF481\nblockscout_records=74\nCONTRACT polygon | eth_call owner() | http=400 | {\"message\":\"Unknown module\",\"result\":null,\"status\":\"0\"}\nCONTRACT polygon | eth_call getTrustedSigners() | http=400 | {\"message\":\"Unknown module\",\"result\":null,\"status\":\"0\"}\nCONTRACT polygon | eth_call getTrustedSignerExpiry(0xb8d5...) | http=400 | {\"message\":\"Unknown module\",\"result\":null,\"status\":\"0\"}\nCONTRACT polygon | eth_call isValidSigner(0xb8d5...) | http=400 | {\"message\":\"Unknown module\",\"result\":null,\"status\":\"0\"}\nCONTRACT polygon | eth_getCode PythLazer 0xACeA761c27A909d4D3895128EBe6370FDE2dF481 | http=400 | {\"message\":\"Unknown module\",\"result\":null,\"status\":\"0\"}\nCONTRACT ethereum | eth_call owner() | http=400 | {\"message\":\"Unknown module\",\"result\":null,\"status\":\"0\"}\nCONTRACT ethereum | eth_call getTrustedSigners() | http=400 | {\"message\":\"Unknown module\",\"result\":null,\"status\":\"0\"}\nCONTRACT ethereum | eth_call getTrustedSignerExpiry(0xb8d5...) | http=400 | {\"message\":\"Unknown module\",\"result\":null,\"status\":\"0\"}\nCONTRACT ethereum | eth_call isValidSigner(0xb8d5...) | http=400 | {\"message\":\"Unknown module\",\"result\":null,\"status\":\"0\"}\nCONTRACT ethereum | eth_getCode PythLazer 0xACeA761c27A909d4D3895128EBe6370FDE2dF481 | http=400 | {\"message\":\"Unknown module\",\"result\":null,\"status\":\"0\"}\npolygon | balance oracle-signer(DEV_SEED) 0xd6fcfbcfcbec85f137aa505f283d9a0e80c8b135 | http=200 | 0\npolygon | txlist oracle-signer(DEV_SEED) 0xd6fcfbcfcbec85f137aa505f283d9a0e80c8b135 | http=200 | count=0\npolygon | nonce oracle-signer(DEV_SEED) 0xd6fcfbcfcbec85f137aa505f283d9a0e80c8b135 | http=400 | None\npolygon | balance revoker-signer(DEV_SEED) 0xf0d8d5a7df628b065eaaa5a9680b9847d5925d72 | http=200 | 0\npolygon | txlist revoker-signer(DEV_SEED) 0xf0d8d5a7df628b065eaaa5a9680b9847d5925d72 | http=429 | count=None\npolygon | nonce revoker-signer(DEV_SEED) 0xf0d8d5a7df628b065eaaa5a9680b9847d5925d72 | http=429 | None\npolygon | balance admin-signer(DEV_SEED) 0xb50c45bf47829cf0ee5cce2f3a62ce3ddbcd3d6c | http=429 | None\npolygon | txlist admin-signer(DEV_SEED) 0xb50c45bf47829cf0ee5cce2f3a62ce3ddbcd3d6c | http=429 | count=None\npolygon | nonce admin-signer(DEV_SEED) 0xb50c45bf47829cf0ee5cce2f3a62ce3ddbcd3d6c | http=429 | None\npolygon | balance zk-notary-signer(DEV_SEED) 0xc3785068861f7188a5ae74877223e8df8fa4b37a | http=429 | None\npolygon | txlist zk-notary-signer(DEV_SEED) 0xc3785068861f7188a5ae74877223e8df8fa4b37a | http=429 | count=None\npolygon | nonce zk-notary-signer(DEV_SEED) 0xc3785068861f7188a5ae74877223e8df8fa4b37a | http=429 | None\npolygon | balance signer-7530 0x7530bd7Cb142C50d5cC742EdF02263f368e89E2f | http=429 | None\npolygon | txlist signer-7530 0x7530bd7Cb142C50d5cC742EdF02263f368e89E2f | http=429 | count=None\npolygon | nonce signer-7530 0x7530bd7Cb142C50d5cC742EdF02263f368e89E2f | http=429 | None\npolygon | balance signer-218c 0x218cd6e4e6e1f2fe1e90a08bb2691b2ca14f10c0 | http=429 | None\npolygon | txlist signer-218c 0x218cd6e4e6e1f2fe1e90a08bb2691b2ca14f10c0 | http=429 | count=None\npolygon | nonce signer-218c 0x218cd6e4e6e1f2fe1e90a08bb2691b2ca14f10c0 | http=429 | None\npolygon | balance signer-26fb 0x26fb61a864c758ae9fba027a96010480658385b9 | http=429 | None\npolygon | txlist signer-26fb 0x26fb61a864c758ae9fba027a96010480658385b9 | http=429 | count=None\npolygon | nonce signer-26fb 0x26fb61a864c758ae9fba027a96010480658385b9 | http=429 | None\npolygon | balance signer-b8d5 0xb8d50f0bae75bf6e03c104903d7c3afc4a6596da | http=429 | None\npolygon | txlist signer-b8d5 0xb8d50f0bae75bf6e03c104903d7c3afc4a6596da | http=429 | count=None\npolygon | nonce signer-b8d5 0xb8d50f0bae75bf6e03c104903d7c3afc4a6596da | http=429 | None\nethereum | balance oracle-signer(DEV_SEED) 0xd6fcfbcfcbec85f137aa505f283d9a0e80c8b135 | http=200 | 0\nethereum | txlist oracle-signer(DEV_SEED) 0xd6fcfbcfcbec85f137aa505f283d9a0e80c8b135 | http=200 | count=0\nethereum | nonce oracle-signer(DEV_SEED) 0xd6fcfbcfcbec85f137aa505f283d9a0e80c8b135 | http=400 | None\nethereum | balance revoker-signer(DEV_SEED) 0xf0d8d5a7df628b065eaaa5a9680b9847d5925d72 | http=200 | 0\nethereum | txlist revoker-signer(DEV_SEED) 0xf0d8d5a7df628b065eaaa5a9680b9847d5925d72 | http=429 | count=None\nethereum | nonce revoker-signer(DEV_SEED) 0xf0d8d5a7df628b065eaaa5a9680b9847d5925d72 | http=429 | None\nethereum | balance admin-signer(DEV_SEED) 0xb50c45bf47829cf0ee5cce2f3a62ce3ddbcd3d6c | http=429 | None\nethereum | txlist admin-signer(DEV_SEED) 0xb50c45bf47829cf0ee5cce2f3a62ce3ddbcd3d6c | http=429 | count=None\nethereum | nonce admin-signer(DEV_SEED) 0xb50c45bf47829cf0ee5cce2f3a62ce3ddbcd3d6c | http=429 | None\nethereum | balance zk-notary-signer(DEV_SEED) 0xc3785068861f7188a5ae74877223e8df8fa4b37a | http=429 | None\nethereum | txlist zk-notary-signer(DEV_SEED) 0xc3785068861f7188a5ae74877223e8df8fa4b37a | http=429 | count=None\nethereum | nonce zk-notary-signer(DEV_SEED) 0xc3785068861f7188a5ae74877223e8df8fa4b37a | http=429 | None\nethereum | balance signer-7530 0x7530bd7Cb142C50d5cC742EdF02263f368e89E2f | http=429 | None\nethereum | txlist signer-7530 0x7530bd7Cb142C50d5cC742EdF02263f368e89E2f | http=429 | count=None\nethereum | nonce signer-7530 0x7530bd7Cb142C50d5cC742EdF02263f368e89E2f | http=429 | None\nethereum | balance signer-218c 0x218cd6e4e6e1f2fe1e90a08bb2691b2ca14f10c0 | http=429 | None\nethereum | txlist signer-218c 0x218cd6e4e6e1f2fe1e90a08bb2691b2ca14f10c0 | http=429 | count=None\nethereum | nonce signer-218c 0x218cd6e4e6e1f2fe1e90a08bb2691b2ca14f10c0 | http=429 | None\nethereum | balance signer-26fb 0x26fb61a864c758ae9fba027a96010480658385b9 | http=429 | None\nethereum | txlist signer-26fb 0x26fb61a864c758ae9fba027a96010480658385b9 | http=429 | count=None\nethereum | nonce signer-26fb 0x26fb61a864c758ae9fba027a96010480658385b9 | http=429 | None\nethereum | balance signer-b8d5 0xb8d50f0bae75bf6e03c104903d7c3afc4a6596da | http=429 | None\nethereum | txlist signer-b8d5 0xb8d50f0bae75bf6e03c104903d7c3afc4a6596da | http=429 | count=None\nethereum | nonce signer-b8d5 0xb8d50f0bae75bf6e03c104903d7c3afc4a6596da | http=429 | None\nRPC | eth_chainId | \"0x1\"\nRPC | eth_call owner() | \"0x000000000000000000000000ccd7e24e71ba746cbc758c39cbab11f4e0dfc46f\"\nRPC | eth_call getTrustedSigners() | \"0x0000000000000000000000000000000000000000000000000000000000000020000000000000000000000000000000000000000000000000000000000000000100000000000000000000000026fb61a864c758ae9fba027a96010480658385b9000000000000000000000000000000000000000000000000000000007bd1f562\"\nRPC | eth_call getTrustedSignerExpiry(0xb8d5...) | \"0x0000000000000000000000000000000000000000000000000000000000000000\"\nRPC | eth_call isValidSigner(0xb8d5...) | \"0x0000000000000000000000000000000000000000000000000000000000000000\"\nRPC | eth_getCode PythLazer | \"0x6080604052600a600c565b005b60186014601a565b605e565b565b600060597f360894a13ba1a3210667c828492db98dca3e2076cc3735a920a3ca505d382bbc5473ffffffffffffffffffffffffffffffffffffffff1690565b905090565b3660008037600080366000845af43d6000803e808015607c573d6000f35b3d6000fdfea2646970667358221220874b4b05d9930740e\nRPC | eth_getBalance oracle-signer(DEV_SEED) 0xd6fcfbcfcbec85f137aa505f283d9a0e80c8b135 | \"0x0\"\nRPC | eth_getTransactionCount oracle-signer(DEV_SEED) 0xd6fcfbcfcbec85f137aa505f283d9a0e80c8b135 | \"0x0\"\nRPC | eth_getCode oracle-signer(DEV_SEED) 0xd6fcfbcfcbec85f137aa505f283d9a0e80c8b135 | \"0x\"\nRPC | eth_getBalance revoker-signer(DEV_SEED) 0xf0d8d5a7df628b065eaaa5a9680b9847d5925d72 | \"0x0\"\nRPC | eth_getTransactionCount revoker-signer(DEV_SEED) 0xf0d8d5a7df628b065eaaa5a9680b9847d5925d72 | \"0x0\"\nRPC | eth_getCode revoker-signer(DEV_SEED) 0xf0d8d5a7df628b065eaaa5a9680b9847d5925d72 | \"0x\"\nRPC | eth_getBalance admin-signer(DEV_SEED) 0xb50c45bf47829cf0ee5cce2f3a62ce3ddbcd3d6c | \"0x0\"\nRPC | eth_getTransactionCount admin-signer(DEV_SEED) 0xb50c45bf47829cf0ee5cce2f3a62ce3ddbcd3d6c | \"0x0\"\nRPC | eth_getCode admin-signer(DEV_SEED) 0xb50c45bf47829cf0ee5cce2f3a62ce3ddbcd3d6c | \"0x\"\nRPC | eth_getBalance zk-notary-signer(DEV_SEED) 0xc3785068861f7188a5ae74877223e8df8fa4b37a | \"0x0\"\nRPC | eth_getTransactionCount zk-notary-signer(DEV_SEED) 0xc3785068861f7188a5ae74877223e8df8fa4b37a | \"0x0\"\nRPC | eth_getCode zk-notary-signer(DEV_SEED) 0xc3785068861f7188a5ae74877223e8df8fa4b37a | \"0x\"\nRPC | eth_getBalance signer-7530 0x7530bd7Cb142C50d5cC742EdF02263f368e89E2f | \"0x0\"\nRPC | eth_getTransactionCount signer-7530 0x7530bd7Cb142C50d5cC742EdF02263f368e89E2f | \"0x0\"\nRPC | eth_getCode signer-7530 0x7530bd7Cb142C50d5cC742EdF02263f368e89E2f | \"0x\"\nRPC | eth_getBalance signer-218c 0x218cd6e4e6e1f2fe1e90a08bb2691b2ca14f10c0 | \"0x0\"\nRPC | eth_getTransactionCount signer-218c 0x218cd6e4e6e1f2fe1e90a08bb2691b2ca14f10c0 | \"0x0\"\nRPC | eth_getCode signer-218c 0x218cd6e4e6e1f2fe1e90a08bb2691b2ca14f10c0 | \"0x\"\nRPC | eth_getBalance signer-26fb 0x26fb61a864c758ae9fba027a96010480658385b9 | \"0x0\"\nRPC | eth_getTransactionCount signer-26fb 0x26fb61a864c758ae9fba027a96010480658385b9 | \"0x0\"\nRPC | eth_getCode signer-26fb 0x26fb61a864c758ae9fba027a96010480658385b9 | \"0x\"\nRPC | eth_getBalance signer-b8d5 0xb8d50f0bae75bf6e03c104903d7c3afc4a6596da | \"0x0\"\nRPC | eth_getTransactionCount signer-b8d5 0xb8d50f0bae75bf6e03c104903d7c3afc4a6596da | \"0x0\"\nRPC | eth_getCode signer-b8d5 0xb8d50f0bae75bf6e03c104903d7c3afc4a6596da | \"0x\"",
+ "duration_s": 28.7
+}
