@@ -1,0 +1,46 @@
+intent 140377 sourcegraph relay
+requests: 41
+V sourcegraph_search_sg_ORACLE_SIGNER_PRIVATE_KEY_fork_arch status=200 nbytes=3010 matchCount=0 n_matches=0 done=True skipped=['backend-missing'] err=None
+V sourcegraph_search_sg_ORACLE_SIGNER_PRIVATE_KEY_selectfile status=200 nbytes=2328 matchCount=0 n_matches=0 done=True skipped=[] err=None
+V sourcegraph_search_sg_ORACLE_SIGNER status=200 nbytes=42521 matchCount=21 n_matches=11 done=True skipped=['shard-match-limit', 'backend-missing', 'repository-fork', 'excluded-archive'] err=None
+   MATCH [{"type": "content", "repository": "github.com/0sec-labs/0security", "path": "packages/0verse/tests/test_research_feedback.py", "commit": "31f11338537a8a2e8ab495d632f992a7f274b03c", "lineMatches": [{"line": "def test_untrusted_oracle_signer_cannot_create_learning(tmp_path: Path) -> None:", "preview": ""}], "chunkMatches": 0}, {"type": "content", "repository": "github.com/base/bridge", "path": "solana/programs/bridge/src/common/instructions/initialize.rs", "commit": "2bbfe1f67dbae98c5072ab97bb52ba15dd9e2e33", "lineMatches": [{"line": "    fn test_initialize_base_oracle_signer_count_exceeds_array_len_fails() {", "preview": ""}], "chunkMatches": 0}, {"type": "content", "repository": "github.com/base/bridge", "path": "solana/programs/bridge/src/common/instructions/config/base_oracle_signers.rs", "commit": "2bbfe1f67dbae98c5072ab97bb52ba15dd9e2e33", "lineMatches": [{"line": "pub fn set_oracle_signers_handler(", "preview": ""}, {"line": "    fn test_set_oracle_signers_with_upgrade_authority_succeeds() {", "preview": ""}, {"line": "    fn test_set_oracle_signers_with_guardian_fails() {", "preview": ""}], "chunkMatches": 0}, {"type": "content", "repository": "github.com/base/bridge", "path
+V sourcegraph_search_sg_signer_env status=403 nbytes=5622 err=None
+V sourcegraph_search_sg_signer_env_proxy_r.jina.ai status=200 nbytes=1766 err=None
+V sourcegraph_search_sg_deployments_production status=200 nbytes=175413 matchCount=100 n_matches=37 done=True skipped=['shard-match-limit', 'backend-missing', 'repository-fork', 'excluded-archive'] err=None
+   MATCH [{"type": "content", "repository": "github.com/elastic/kibana", "path": "x-pack/platform/plugins/shared/inference/server/chat_complete/adapters/openai/openai_adapter.test.ts", "commit": "85924c56ce9f01dd84bb5860c359ce9c98eb946a", "lineMatches": [{"line": "              'https://my-resource.openai.azure.com/openai/deployments/production-chat/chat/completions?api-version=2026-06-01',", "preview": ""}], "chunkMatches": 0}, {"type": "content", "repository": "github.com/promptfoo/promptfoo", "path": "test/providers/openai/gpt6.test.ts", "commit": "15b41af8dd509410adedaa17012ab16168fdcf3a", "lineMatches": [{"line": "    expect(new URL(url).pathname).toBe('/openai/deployments/production/chat/completions');", "preview": ""}], "chunkMatches": 0}, {"type": "content", "repository": "github.com/juspay/hyperswitch", "path": "scripts/add_connector.sh", "commit": "58365c0c0f1941c98efa51701d3b8ed96fe7694f", "lineMatches": [{"line": "sed -i'' -e \"s|$previous_connector.base_url \\(.*\\)|$previous_connector.base_url \\1\\n${payment_gateway}.base_url = \\\"$base_url\\\"|\" config/development.toml config/docker_compose.toml config/config.example.toml config/deployments/integration_test.toml config/dep
+V sourcegraph_search_sg_deployments_production_signer_env status=403 nbytes=5732 err=None
+V sourcegraph_search_sg_deployments_production_signer_env_proxy_r.jina.ai status=200 nbytes=1835 err=None
+V sourcegraph_search_sg_artex_oracle_signer_fork_arch status=200 nbytes=4412 matchCount=0 n_matches=0 done=True skipped=['shard-match-limit'] err=None
+V sourcegraph_search_sg_artex_io_oracle_signer status=200 nbytes=10764 matchCount=0 n_matches=0 done=True skipped=['repository-fork', 'excluded-archive'] err=None
+V sourcegraph_search_sg_repo_artex_oracle_signer status=200 nbytes=249 matchCount=0 n_matches=0 done=True skipped=[] err=None
+V sourcegraph_search_sg_repo_artex_oracle_signer_fork_arch status=200 nbytes=250 matchCount=0 n_matches=0 done=True skipped=[] err=None
+V sourcegraph_search_sg_repo_artex_io_oracle_signer_fork_arch status=200 nbytes=250 matchCount=0 n_matches=0 done=True skipped=[] err=None
+V sourcegraph_view status=404 nbytes=14499 err=None
+V sourcegraph_view_proxy_r.jina.ai status=200 nbytes=271 err=None
+V sourcegraph_view status=404 nbytes=14499 err=None
+V sourcegraph_view_proxy_r.jina.ai status=200 nbytes=331 err=None
+V sourcegraph_view status=404 nbytes=14499 err=None
+V sourcegraph_view_proxy_r.jina.ai status=200 nbytes=341 err=None
+V sourcegraph_view status=404 nbytes=14499 err=None
+V sourcegraph_view_proxy_r.jina.ai status=200 nbytes=353 err=None
+V sourcegraph_view status=404 nbytes=14499 err=None
+V sourcegraph_view_proxy_r.jina.ai status=200 nbytes=351 err=None
+V sourcegraph_view status=404 nbytes=14499 err=None
+V sourcegraph_view_proxy_r.jina.ai status=200 nbytes=360 err=None
+V sourcegraph_view status=404 nbytes=14499 err=None
+V sourcegraph_view_proxy_r.jina.ai status=200 nbytes=348 err=None
+V sourcegraph_view status=404 nbytes=14499 err=None
+V sourcegraph_view_proxy_r.jina.ai status=200 nbytes=277 err=None
+V sourcegraph_view status=404 nbytes=14499 err=None
+V sourcegraph_view_proxy_r.jina.ai status=200 nbytes=337 err=None
+V sourcegraph_view status=404 nbytes=14499 err=None
+V sourcegraph_view_proxy_r.jina.ai status=200 nbytes=357 err=None
+V sourcegraph_view status=404 nbytes=14499 err=None
+V sourcegraph_view_proxy_r.jina.ai status=200 nbytes=366 err=None
+V sourcegraph_gql_repo_artex status=200 nbytes=156 err=None
+V sourcegraph_gql_repo_artex_io status=200 nbytes=156 err=None
+V sourcegraph_gql_tree_artex status=200 nbytes=28 err=None
+V sourcegraph_gql_tree_artex_io status=200 nbytes=28 err=None
+V search_grepapp_control status=429 nbytes=164 err=None
+V search_grepapp_control_proxy_r.jina.ai status=200 nbytes=275 err=None
+hits: 35 pem_hits: 0 addr_mentions: 0 candidates: 0 keyhits: 0
