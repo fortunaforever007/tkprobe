@@ -1,0 +1,128 @@
+{
+ "intent": 140388,
+ "round": "d",
+ "generated_at": "2026-12-29T04:20:12Z",
+ "discovered": [],
+ "host_attempts": [
+  {
+   "url": "https://rpc.blast.io",
+   "http": null,
+   "err": "URLError(gaierror(-2, 'Name or service not known'))",
+   "raw": "",
+   "block": null
+  },
+  {
+   "url": "https://rpc.ankr.com/blast",
+   "http": 403,
+   "err": "HTTPError",
+   "raw": "{\"error\":\"message: API key is not allowed to access blockchain, json-rpc code: -32052, rest code: 403\"}",
+   "block": null
+  },
+  {
+   "url": "https://blast.drpc.org",
+   "http": 400,
+   "err": "HTTPError",
+   "raw": "{\"id\":3,\"jsonrpc\":\"2.0\",\"error\":{\"message\":\"chain is not available on free plan, please upgrade to paid plan\",\"code\":35}}",
+   "block": null
+  },
+  {
+   "url": "https://blast-rpc.publicnode.com",
+   "http": 403,
+   "err": "HTTPError",
+   "raw": "unsupported platform\n",
+   "block": null
+  },
+  {
+   "url": "https://blastl2-mainnet.public.blastapi.io",
+   "http": 403,
+   "err": "HTTPError",
+   "raw": "{\n  \"jsonrpc\": \"2.0\",\n  \"id\": null,\n  \"error\": {\n    \"code\": -32000,\n    \"message\": \"Blast API is no longer available. Please update your integration to use Alchemy's API instead: https://alchemy.com\"",
+   "block": null
+  },
+  {
+   "url": "https://blast-mainnet.public.blastapi.io",
+   "http": null,
+   "err": "URLError(gaierror(-5, 'No address associated with hostname'))",
+   "raw": "",
+   "block": null
+  },
+  {
+   "url": "https://blast.blockpi.network/v1/rpc/public",
+   "http": null,
+   "err": "URLError(ConnectionRefusedError(111, 'Connection refused'))",
+   "raw": "",
+   "block": null
+  },
+  {
+   "url": "https://blast.api.onfinality.io/public",
+   "http": null,
+   "err": "URLError(gaierror(-2, 'Name or service not known'))",
+   "raw": "",
+   "block": null
+  },
+  {
+   "url": "https://1rpc.io/blast",
+   "http": 400,
+   "err": "HTTPError",
+   "raw": "unknown network",
+   "block": null
+  },
+  {
+   "url": "https://blast-mainnet.gateway.tenderly.co",
+   "http": 404,
+   "err": "HTTPError",
+   "raw": "",
+   "block": null
+  },
+  {
+   "url": "https://blast.gateway.tenderly.co",
+   "http": 404,
+   "err": "HTTPError",
+   "raw": "",
+   "block": null
+  },
+  {
+   "url": "https://blast.llamarpc.com",
+   "http": null,
+   "err": "URLError(gaierror(-2, 'Name or service not known'))",
+   "raw": "",
+   "block": null
+  },
+  {
+   "url": "https://blast-mainnet.g.alchemy.com/v2/demo",
+   "http": null,
+   "err": "URLError(gaierror(-2, 'Name or service not known'))",
+   "raw": "",
+   "block": null
+  }
+ ],
+ "host_used": null,
+ "results": {},
+ "sources": {
+  "https://chainlist.org/rpcs.json": {
+   "http": 200,
+   "len": 2472959,
+   "head": "[\n  {\n    \"name\": \"Ethereum Mainnet\",\n    \"chain\": \"ETH\",\n    \"icon\": \"ethereum\",\n    \"rpc\": [\n      {\n        \"url\": \"h"
+  },
+  "https://raw.githubusercontent.com/DefiLlama/chainlist/main/constants/extraRpcs.js": {
+   "http": 200,
+   "len": 427552,
+   "head": "export const privacyStatement = {\n  xrpc:\n    \"XRPC.CL operates zero-log public RPC endpoints on sovereign infrastructur"
+  }
+ },
+ "rpc_candidates": [
+  "https://rpc.blast.io",
+  "https://rpc.ankr.com/blast",
+  "https://blast.drpc.org",
+  "https://blast-rpc.publicnode.com",
+  "https://blastl2-mainnet.public.blastapi.io",
+  "https://blast-mainnet.public.blastapi.io",
+  "https://blast.blockpi.network/v1/rpc/public",
+  "https://blast.api.onfinality.io/public",
+  "https://1rpc.io/blast",
+  "https://blast-mainnet.gateway.tenderly.co",
+  "https://blast.gateway.tenderly.co",
+  "https://blast.llamarpc.com",
+  "https://blast-mainnet.g.alchemy.com/v2/demo"
+ ]
+}

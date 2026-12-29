@@ -1,0 +1,24 @@
+FETCH https://chainlist.org/rpcs.json http=200 len=2472959
+FETCH https://raw.githubusercontent.com/DefiLlama/chainlist/main/constants/extraRpcs.js http=200 len=427552
+parse_err Expecting value: line 1 column 1 (char 0)
+CANDIDATES 13: ['https://rpc.blast.io', 'https://rpc.ankr.com/blast', 'https://blast.drpc.org', 'https://blast-rpc.publicnode.com', 'https://blastl2-mainnet.public.blastapi.io', 'https://blast-mainnet.public.blastapi.io', 'https://blast.blockpi.network/v1/rpc/public', 'https://blast.api.onfinality.io/public', 'https://1rpc.io/blast', 'https://blast-mainnet.gateway.tenderly.co', 'https://blast.gateway.tenderly.co', 'https://blast.llamarpc.com', 'https://blast-mainnet.g.alchemy.com/v2/demo']
+BLOCK https://rpc.blast.io http=None block=None err=URLError(gaierror(-2, 'Name or service not known')) raw=
+BLOCK https://rpc.ankr.com/blast http=403 block=None err=HTTPError raw={"error":"message: API key is not allowed to access blockchain, json-rpc code: -32052, res
+BLOCK https://blast.drpc.org http=400 block=None err=HTTPError raw={"id":3,"jsonrpc":"2.0","error":{"message":"chain is not available on free plan, please up
+BLOCK https://blast-rpc.publicnode.com http=403 block=None err=HTTPError raw=unsupported platform
+
+BLOCK https://blastl2-mainnet.public.blastapi.io http=403 block=None err=HTTPError raw={
+  "jsonrpc": "2.0",
+  "id": null,
+  "error": {
+    "code": -32000,
+    "message": "Blast
+BLOCK https://blast-mainnet.public.blastapi.io http=None block=None err=URLError(gaierror(-5, 'No address associated with hostname')) raw=
+BLOCK https://blast.blockpi.network/v1/rpc/public http=None block=None err=URLError(ConnectionRefusedError(111, 'Connection refused')) raw=
+BLOCK https://blast.api.onfinality.io/public http=None block=None err=URLError(gaierror(-2, 'Name or service not known')) raw=
+BLOCK https://1rpc.io/blast http=400 block=None err=HTTPError raw=unknown network
+BLOCK https://blast-mainnet.gateway.tenderly.co http=404 block=None err=HTTPError raw=
+BLOCK https://blast.gateway.tenderly.co http=404 block=None err=HTTPError raw=
+BLOCK https://blast.llamarpc.com http=None block=None err=URLError(gaierror(-2, 'Name or service not known')) raw=
+BLOCK https://blast-mainnet.g.alchemy.com/v2/demo http=None block=None err=URLError(gaierror(-2, 'Name or service not known')) raw=
+BLAST-UNAVAILABLE after 13 hosts
