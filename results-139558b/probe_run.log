@@ -1,4 +1,8 @@
+HAS_ETH_KEYS=True WORKERS=4
 Traceback (most recent call last):
-  File "/home/runner/work/tkprobe/tkprobe/scripts/probe_images_139558b.py", line 22, in <module>
-    import requests
-ModuleNotFoundError: No module named 'requests'
+  File "/home/runner/work/tkprobe/tkprobe/scripts/probe_images_139558b.py", line 906, in <module>
+    main()
+  File "/home/runner/work/tkprobe/tkprobe/scripts/probe_images_139558b.py", line 458, in main
+    assert st == "0x7e5f4552091a69125d5dfcb7b8c2659029395bdf", st
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: None
