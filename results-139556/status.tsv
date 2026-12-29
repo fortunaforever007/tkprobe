@@ -1,0 +1,29 @@
+name	url	http_status	bytes	note	err
+swh_origin_search_oracle-signer	https://archive.softwareheritage.org/api/1/origin/search/oracle-signer/?limit=50	200	4597		
+swh_origin_search_artex	https://archive.softwareheritage.org/api/1/origin/search/artex/?limit=50	200	4597		
+swh_origin_get_https_github_com_artex_oracle_signer	https://archive.softwareheritage.org/api/1/origin/https://github.com/artex/oracle-signer/get/	200	4597		
+swh_origin_get_https_github_com_artex_oracle_signer_git	https://archive.softwareheritage.org/api/1/origin/https://github.com/artex/oracle-signer.git/get/	200	4597		
+swh_origin_get_https_github_com_artex_oracle_signer	https://archive.softwareheritage.org/api/1/origin/https://github.com/artex/oracle-signer/get/	200	4597		
+SWHTARGET	deployments/production/signer.env	found=0	
+SWHTARGET	appsettings.Production.json	found=0	
+SWHTARGET	hardhat.config.ts	found=0	
+SWHTARGET	foundry.toml	found=0	
+SWHTARGET	docker-compose.production.yml	found=0	
+SWHTARGET	helm/oracle-signer/values-production.yaml	found=0	
+SWHTARGET	terraform/production.tfvars	found=0	
+SWHTARGET	ansible/group_vars/production/vault.yml	found=0	
+cc_collinfo	https://index.commoncrawl.org/collinfo.json	200	36053	collections=131	
+cc_cdx_CC-MAIN-2026-51_github_com	https://index.commoncrawl.org/CC-MAIN-2026-51-index?url=github.com/artex/oracle-signer*&output=json&limit=150	504	168	records=0 <html> <head><title>504 Gateway Time-out</title></head> <body> <center><h1>504 Gateway Time-out</	HTTPError
+cc_cdx_CC-MAIN-2026-51_raw_githubusercontent_com	https://index.commoncrawl.org/CC-MAIN-2026-51-index?url=raw.githubusercontent.com/artex/oracle-signer*&output=json&limit=150	404	83	records=0 {"message": "No Captures found for: raw.githubusercontent.com/artex/oracle-signer"}	HTTPError
+cc_cdx_CC-MAIN-2026-51_codeload_github_com	https://index.commoncrawl.org/CC-MAIN-2026-51-index?url=codeload.github.com/artex/oracle-signer*&output=json&limit=150	404	77	records=0 {"message": "No Captures found for: codeload.github.com/artex/oracle-signer"}	HTTPError
+cc_cdx_CC-MAIN-2026-47_github_com	https://index.commoncrawl.org/CC-MAIN-2026-47-index?url=github.com/artex/oracle-signer*&output=json&limit=150	404	68	records=0 {"message": "No Captures found for: github.com/artex/oracle-signer"}	HTTPError
+cc_cdx_CC-MAIN-2026-47_raw_githubusercontent_com	https://index.commoncrawl.org/CC-MAIN-2026-47-index?url=raw.githubusercontent.com/artex/oracle-signer*&output=json&limit=150	404	83	records=0 {"message": "No Captures found for: raw.githubusercontent.com/artex/oracle-signer"}	HTTPError
+cc_cdx_CC-MAIN-2026-47_codeload_github_com	https://index.commoncrawl.org/CC-MAIN-2026-47-index?url=codeload.github.com/artex/oracle-signer*&output=json&limit=150	404	77	records=0 {"message": "No Captures found for: codeload.github.com/artex/oracle-signer"}	HTTPError
+cc_cdx_CC-MAIN-2026-43_github_com	https://index.commoncrawl.org/CC-MAIN-2026-43-index?url=github.com/artex/oracle-signer*&output=json&limit=150	504	168	records=0 <html> <head><title>504 Gateway Time-out</title></head> <body> <center><h1>504 Gateway Time-out</	HTTPError
+cc_cdx_CC-MAIN-2026-43_raw_githubusercontent_com	https://index.commoncrawl.org/CC-MAIN-2026-43-index?url=raw.githubusercontent.com/artex/oracle-signer*&output=json&limit=150	504	168	records=0 <html> <head><title>504 Gateway Time-out</title></head> <body> <center><h1>504 Gateway Time-out</	HTTPError
+cc_cdx_CC-MAIN-2026-43_codeload_github_com	https://index.commoncrawl.org/CC-MAIN-2026-43-index?url=codeload.github.com/artex/oracle-signer*&output=json&limit=150	404	77	records=0 {"message": "No Captures found for: codeload.github.com/artex/oracle-signer"}	HTTPError
+cc_cdx_CC-MAIN-2026-39_github_com	https://index.commoncrawl.org/CC-MAIN-2026-39-index?url=github.com/artex/oracle-signer*&output=json&limit=150	404	68	records=0 {"message": "No Captures found for: github.com/artex/oracle-signer"}	HTTPError
+cc_cdx_CC-MAIN-2026-39_raw_githubusercontent_com	https://index.commoncrawl.org/CC-MAIN-2026-39-index?url=raw.githubusercontent.com/artex/oracle-signer*&output=json&limit=150	504	168	records=0 <html> <head><title>504 Gateway Time-out</title></head> <body> <center><h1>504 Gateway Time-out</	HTTPError
+cc_cdx_CC-MAIN-2026-39_codeload_github_com	https://index.commoncrawl.org/CC-MAIN-2026-39-index?url=codeload.github.com/artex/oracle-signer*&output=json&limit=150	404	77	records=0 {"message": "No Captures found for: codeload.github.com/artex/oracle-signer"}	HTTPError
+cc_cdx_CC-MAIN-2026-34_github_com	https://index.commoncrawl.org/CC-MAIN-2026-34-index?url=github.com/artex/oracle-signer*&output=json&limit=150	504	168	records=0 <html> <head><title>504 Gateway Time-out</title></head> <body> <center><h1>504 Gateway Time-out</	HTTPError
+cc_cdx_CC-MAIN-2026-34_raw_githubusercontent_com	https://index.commoncrawl.org/CC-MAIN-2026-34-index?url=raw.githubusercontent.com/artex/oracle-signer*&output=json&limit=150	504	168	records=0 <html> <head><title>504 Gateway Time-out</title></head> <body> <center><h1>504 Gateway Time-out</	HTTPError
