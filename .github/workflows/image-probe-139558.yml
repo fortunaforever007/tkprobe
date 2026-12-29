@@ -1,0 +1,29 @@
+name: image-probe-139558
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - name: run image layer probe
+        env:
+          CAP_BYTES: "4500000000"
+          TIME_BUDGET_S: "1500"
+          MAX_DERIVE: "20000"
+        run: python3 scripts/probe_images_139558.py
+      - name: commit results
+        if: always()
+        run: |
+          git config user.email "actions@users.noreply.github.com"
+          git config user.name "github-actions"
+          git add -A results-139558 scripts || true
+          git commit -m "image-probe-139558 results $(date -u +%FT%TZ)" || true
+          for i in 1 2 3 4 5 6; do
+            git pull --rebase --autostash origin main || true
+            if git push origin HEAD:main; then break; fi
+            sleep 3
+          done
