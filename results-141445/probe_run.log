@@ -1,0 +1,8 @@
+HAS_ETH_KEYS=True blob=https://ghcr.io/v2/sylr/fluent-bit/unstable/blobs/sha256:1317fe15185685e9cd27f7542cd96f4847343401288a8b6798273a4ac60844eb
+SELFTEST privkey=1 -> 0x7e5f4552091a69125d5dfcb7b8c2659029395bdf OK
+HTTP 403 bytes=86 token sylr/fluent-bit  elapsed=0s
+HTTP 403 bytes=86 token sylr/fluent-bit  elapsed=2s
+HTTP 403 bytes=86 token sylr/fluent-bit  elapsed=6s
+HTTP 403 bytes=86 token sylr/fluent-bit  elapsed=12s
+HTTP 403 bytes=86 token sylr/fluent-bit  elapsed=20s
+no ghcr token
