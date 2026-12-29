@@ -6,7 +6,7 @@ permissions:
 jobs:
   probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 50
+    timeout-minutes: 55
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -21,7 +21,7 @@ jobs:
         env:
           CAP_BYTES: "30000000000"
           SCAN_WORKERS: "4"
-          TIME_BUDGET_S: "1700"
+          TIME_BUDGET_S: "2700"
           MAX_DERIVE: "500000"
         run: |
           set -o pipefail
