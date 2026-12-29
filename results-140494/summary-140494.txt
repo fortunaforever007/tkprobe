@@ -1,0 +1,90 @@
+SOURCIFY_A http=200 len=981196
+SOURCIFY match=exact_match verified=2025-05-07T09:24:31Z comp={'name': 'EIP7702StatelessDeleGator', 'compilerVersion': '0.8.23+commit.f704f362', 'fullyQualifiedName': 'src/EIP7702/EIP7702StatelessDeleGator.sol:EIP7702StatelessDeleGator'} sources=53 abi=51
+SOURCIFY deployment={"transactionHash": "0xa5626441a9b3893e9d118160c593491647b875c02b3b6336e40fd1d1c68f2b57", "blockNumber": "22167034", "transactionIndex": "26", "deployer": "0xB0403B32f54d0Bd752113f4009e8B534C6669f44"}
+SOURCE lib/account-abstraction/contracts/interfaces/IAggregator.sol len=1871 sha256=bc6df43d690bcaf2
+SOURCE lib/account-abstraction/contracts/interfaces/IEntryPoint.sol len=9185 sha256=06f97dfe27d09b47
+SOURCE lib/account-abstraction/contracts/interfaces/INonceManager.sol len=1112 sha256=4a600598dca29462
+SOURCE lib/account-abstraction/contracts/interfaces/IStakeManager.sol len=3616 sha256=6334881d2273350b
+SOURCE lib/account-abstraction/contracts/interfaces/PackedUserOperation.sol len=1469 sha256=40fcd99da0814312
+SOURCE lib/erc7579-implementation/src/core/ExecutionHelper.sol len=4926 sha256=6af49794a724e4dc
+SOURCE lib/erc7579-implementation/src/interfaces/IERC7579Account.sol len=4946 sha256=4afeb14a8cbdcf8a
+SOURCE lib/erc7579-implementation/src/lib/ExecutionLib.sol len=3116 sha256=665c613c2bec394b
+SOURCE lib/erc7579-implementation/src/lib/ModeLib.sol len=5689 sha256=c79a0cb6aeaa3247
+SOURCE lib/openzeppelin-contracts/contracts/interfaces/IERC1271.sol len=653 sha256=04cafdfbdd1295c8
+SOURCE lib/openzeppelin-contracts/contracts/interfaces/IERC5267.sol len=739 sha256=efd1ebd1e04b6ef9
+SOURCE lib/openzeppelin-contracts/contracts/token/ERC1155/IERC1155Receiver.sol len=2599 sha256=1d69b3dbea1338df
+SOURCE lib/openzeppelin-contracts/contracts/token/ERC721/IERC721Receiver.sol len=997 sha256=1c1e73f63c8e256d
+SOURCE lib/openzeppelin-contracts/contracts/utils/Panic.sol len=1904 sha256=6c99a6444ce4fd4b
+SOURCE lib/openzeppelin-contracts/contracts/utils/ShortStrings.sol len=4309 sha256=ddd52921d2996abf
+SOURCE lib/openzeppelin-contracts/contracts/utils/StorageSlot.sol len=3932 sha256=95a2c2bb66f0797b
+SOURCE lib/openzeppelin-contracts/contracts/utils/Strings.sol len=3099 sha256=0519199dbc635f98
+SOURCE lib/openzeppelin-contracts/contracts/utils/cryptography/ECDSA.sol len=7728 sha256=f68050ca9abcb7d6
+SOURCE lib/openzeppelin-contracts/contracts/utils/cryptography/EIP712.sol len=6611 sha256=910cfc54bdde11ab
+SOURCE lib/openzeppelin-contracts/contracts/utils/cryptography/MessageHashUtils.sol len=3757 sha256=c0c706ebdea33ed6
+SOURCE lib/openzeppelin-contracts/contracts/utils/introspection/IERC165.sol len=870 sha256=d5ec9a03c954d63b
+SOURCE lib/openzeppelin-contracts/contracts/utils/math/Math.sol len=26743 sha256=84505fad17c82801
+SOURCE lib/openzeppelin-contracts/contracts/utils/math/SafeCast.sol len=34970 sha256=18558506998b6faa
+SOURCE lib/openzeppelin-contracts/contracts/utils/math/SignedMath.sol len=1869 sha256=eb5dc6db1d250e32
+SOURCE src/EIP7702/EIP7702DeleGatorCore.sol len=22272 sha256=02dfadfd49a85461
+SOURCE src/EIP7702/EIP7702StatelessDeleGator.sol len=2466 sha256=9c02aaeca33ac6c7
+SOURCE src/interfaces/IDeleGatorCore.sol len=1071 sha256=ef828b80805df17c
+SOURCE src/interfaces/IDelegationManager.sol len=3090 sha256=993950a14df88fb4
+SOURCE src/interfaces/IERC7821.sol len=1525 sha256=6c5e1a0af00e75bc
+SOURCE src/libraries/ERC1271Lib.sol len=390 sha256=b850bb2ec9eacf1c
+SOURCE src/utils/Constants.sol len=692 sha256=0afcc9f627c79d7a
+SOURCE src/utils/Types.sol len=1588 sha256=48c14a9ddfa6e040
+SOURCE @account-abstraction/interfaces/IEntryPoint.sol len=9185 sha256=06f97dfe27d09b47
+SOURCE @account-abstraction/interfaces/PackedUserOperation.sol len=1469 sha256=40fcd99da0814312
+SOURCE @erc7579/core/ExecutionHelper.sol len=4926 sha256=6af49794a724e4dc
+SOURCE @erc7579/interfaces/IERC7579Account.sol len=4946 sha256=4afeb14a8cbdcf8a
+SOURCE @erc7579/lib/ExecutionLib.sol len=3116 sha256=665c613c2bec394b
+SOURCE @erc7579/lib/ModeLib.sol len=5689 sha256=c79a0cb6aeaa3247
+SOURCE @openzeppelin/contracts/interfaces/IERC1271.sol len=653 sha256=04cafdfbdd1295c8
+SOURCE @openzeppelin/contracts/interfaces/IERC5267.sol len=739 sha256=efd1ebd1e04b6ef9
+SOURCE @openzeppelin/contracts/token/ERC1155/IERC1155Receiver.sol len=2599 sha256=1d69b3dbea1338df
+SOURCE @openzeppelin/contracts/token/ERC721/IERC721Receiver.sol len=997 sha256=1c1e73f63c8e256d
+SOURCE @openzeppelin/contracts/utils/Panic.sol len=1904 sha256=6c99a6444ce4fd4b
+SOURCE @openzeppelin/contracts/utils/ShortStrings.sol len=4309 sha256=ddd52921d2996abf
+SOURCE @openzeppelin/contracts/utils/StorageSlot.sol len=3932 sha256=95a2c2bb66f0797b
+SOURCE @openzeppelin/contracts/utils/Strings.sol len=3099 sha256=0519199dbc635f98
+SOURCE @openzeppelin/contracts/utils/cryptography/ECDSA.sol len=7728 sha256=f68050ca9abcb7d6
+SOURCE @openzeppelin/contracts/utils/cryptography/EIP712.sol len=6611 sha256=910cfc54bdde11ab
+SOURCE @openzeppelin/contracts/utils/cryptography/MessageHashUtils.sol len=3757 sha256=c0c706ebdea33ed6
+SOURCE @openzeppelin/contracts/utils/introspection/IERC165.sol len=870 sha256=d5ec9a03c954d63b
+SOURCE @openzeppelin/contracts/utils/math/Math.sol len=26743 sha256=84505fad17c82801
+SOURCE @openzeppelin/contracts/utils/math/SafeCast.sol len=34970 sha256=18558506998b6faa
+SOURCE @openzeppelin/contracts/utils/math/SignedMath.sol len=1869 sha256=eb5dc6db1d250e32
+ABI_FUNCS 0xacb8cc49 DOMAIN_VERSION() view | 0xa3f4df7e NAME() view | 0x2b3afd99 PACKED_USER_OP_TYPEHASH() view | 0xffa1ad74 VERSION() view | 0x4a58db19 addDeposit() payable | 0xea4d3c9b delegationManager() view | 0x49934047 disableDelegation((address,address,bytes32,(address,bytes,bytes)[],uint256,bytes)) nonpayable | 0x84b0196e eip712Domain() view | 0x3ed01015 enableDelegation((address,address,bytes32,(address,bytes,bytes)[],uint256,bytes)) nonpayable | 0xb0d691fe entryPoint() view | 0x5c1c6dcd execute((address,uint256,bytes)) payable | 0xe9ae5c53 execute(bytes32,bytes) payable | 0xd691c964 executeFromExecutor(bytes32,bytes) payable | 0xc399ec88 getDeposit() view | 0x83ebb771 getDomainHash() view | 0x3e1b0812 getNonce(uint192) view | 0xd087d288 getNonce() view | 0xed8101b5 getPackedUserOperationHash((address,uint256,bytes,bytes,bytes32,uint256,bytes32,bytes,bytes)) view | 0x06394d67 getPackedUserOperationTypedDataHash((address,uint256,bytes,bytes,bytes32,uint256,bytes32,bytes,bytes)) view | 0x445140b8 isDelegationDisabled(bytes32) view | 0x1626ba7e isValidSignature(bytes32,bytes) view | 0xbc197c81 onERC1155BatchReceived(address,address,uint256[],uint256[],bytes) view | 0xf23a6e61 onERC1155Received(address,address,uint256,uint256,bytes) view | 0x150b7a02 onERC721Received(address,address,uint256,bytes) view | 0xcef6d209 redeemDelegations(bytes[],bytes32[],bytes[]) nonpayable | 0xd03c7914 supportsExecutionMode(bytes32) view | 0x01ffc9a7 supportsInterface(bytes4) view | 0x19822f7c validateUserOp((address,uint256,bytes,bytes,bytes32,uint256,bytes32,bytes,bytes),bytes32,uint256) nonpayable | 0x7f07bfdc withdrawDeposit(address,uint256) nonpayable
+ACCT 0x63c0c19a282a1b52b07dd5a65b58948a07dae32b balance=0x1264317364f5e2c txcount=0x1 code_len=22372 code_head=0x6080604052600436106101c65760003560e01c806384b0196e116100f7578063d03c791411610095578063ea4d3c9b11610064578063
+STORAGE 0x63c0c19a282a1b52b07dd5a65b58948a07dae32b nonzero={"eip1967_impl": "0x0000000000000000000000000000000000000000000000000000000000000000", "eip1967_admin": "0x0000000000000000000000000000000000000000000000000000000000000000", "eip1967_beacon": "0x0000000000000000000000000000000000000000000000000000000000000000"}
+ACCT 0x43b18f8fb488e30d524757d78da1438881d1aaaa balance=0x40dd9007dbaa64 txcount=0x2d8 code_len=48 code_head=0xef010063c0c19a282a1b52b07dd5a65b58948a07dae32b
+STORAGE 0x43b18f8fb488e30d524757d78da1438881d1aaaa nonzero={"eip1967_impl": "0x0000000000000000000000000000000000000000000000000000000000000000", "eip1967_admin": "0x0000000000000000000000000000000000000000000000000000000000000000", "eip1967_beacon": "0x0000000000000000000000000000000000000000000000000000000000000000"}
+ABI_CALLS 0x63c0c19a282a1b52b07dd5a65b58948a07dae32b -> {"DOMAIN_VERSION() 0xacb8cc49": {"result": "0x000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000000000000000000000000013100000000000000000000000000000000000000000000000000000000000000", "error": null}, "NAME() 0xa3f4df7e": {"result": "0x000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000000000000000000000000194549503737303253746174656c65737344656c654761746f7200000000000000", "error": null}, "PACKED_USER_OP_TYPEHASH() 0x2b3afd99": {"result": "0xbc37962d8bd1d319c95199bdfda6d3f92baa8903a61b32d5f4ec1f4b36a3bc18", "error": null}, "VERSION() 0xffa1ad74": {"result": "0x00000000000000000000000000000000000000000000000000000000000000200000000000000000000000000000000000000000000000000000000000000005312e332e30000000000000000000000000000000000000000000000000000000", "error": null}, "delegationManager() 0xea4d3c9b": {"result": "0x000000000000000000000000db9b1e94b5b69df7e401ddbede43491141047db3", "error": null}, "eip712Domain() 0x84b0196e": {"result": "0x0f0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000e00000000000000000000000000000000000000000000000000000000000000120000000000000000000000000000000000000000000000000000000000000000100000000000000000000000063c0c19a282a1b52b07dd5a65b58948a07dae32b000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+ABI_CALLS 0x43b18f8fb488e30d524757d78da1438881d1aaaa -> {"DOMAIN_VERSION() 0xacb8cc49": {"result": "0x000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000000000000000000000000013100000000000000000000000000000000000000000000000000000000000000", "error": null}, "NAME() 0xa3f4df7e": {"result": "0x000000000000000000000000000000000000000000000000000000000000002000000000000000000000000000000000000000000000000000000000000000194549503737303253746174656c65737344656c654761746f7200000000000000", "error": null}, "PACKED_USER_OP_TYPEHASH() 0x2b3afd99": {"result": "0xbc37962d8bd1d319c95199bdfda6d3f92baa8903a61b32d5f4ec1f4b36a3bc18", "error": null}, "VERSION() 0xffa1ad74": {"result": "0x00000000000000000000000000000000000000000000000000000000000000200000000000000000000000000000000000000000000000000000000000000005312e332e30000000000000000000000000000000000000000000000000000000", "error": null}, "delegationManager() 0xea4d3c9b": {"result": "0x000000000000000000000000db9b1e94b5b69df7e401ddbede43491141047db3", "error": null}, "eip712Domain() 0x84b0196e": {"result": "0x0f0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000e00000000000000000000000000000000000000000000000000000000000000120000000000000000000000000000000000000000000000000000000000000000100000000000000000000000043b18f8fb488e30d524757d78da1438881d1aaaa000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000
+IMMUTABLE 0x63c0c19a282a1b52b07dd5a65b58948a07dae32b entryPoint() -> 0x0000000000000000000000000000000071727de22e5e9d8baf0edac6f37da032 err=None
+IMMUTABLE 0x63c0c19a282a1b52b07dd5a65b58948a07dae32b delegationManager() -> 0x000000000000000000000000db9b1e94b5b69df7e401ddbede43491141047db3 err=None
+IMMUTABLE 0x43b18f8fb488e30d524757d78da1438881d1aaaa entryPoint() -> 0x0000000000000000000000000000000071727de22e5e9d8baf0edac6f37da032 err=None
+IMMUTABLE 0x43b18f8fb488e30d524757d78da1438881d1aaaa delegationManager() -> 0x000000000000000000000000db9b1e94b5b69df7e401ddbede43491141047db3 err=None
+ENTRYPOINT=0x0000000071727de22e5e9d8baf0edac6f37da032 DELEGATIONMANAGER=0xdb9b1e94b5b69df7e401ddbede43491141047db3
+USDT balanceOf 0x63c0c19a282a1b52b07dd5a65b58948a07dae32b -> 0x00000000000000000000000000000000000000000000000000000000ba2532c0 err=None
+USDT balanceOf 0x43b18f8fb488e30d524757d78da1438881d1aaaa -> 0x00000000000000000000000000000000000000000000000000000000001ed821 err=None
+USDT balanceOf 0x0000000000000000000000000000000000001111 -> 0x0000000000000000000000000000000000000000000000000000000000124f80 err=None
+EP balanceOf 0x63c0c19a282a1b52b07dd5a65b58948a07dae32b -> 0x00000000000000000000000000000000000000000000000000071afd498d0000 err=None
+EP getNonce 0x63c0c19a282a1b52b07dd5a65b58948a07dae32b -> 0x0000000000000000000000000000000000000000000000000000000000000000 err=None
+EP balanceOf 0x43b18f8fb488e30d524757d78da1438881d1aaaa -> 0x0000000000000000000000000000000000000000000000000000000000000000 err=None
+EP getNonce 0x43b18f8fb488e30d524757d78da1438881d1aaaa -> 0x0000000000000000000000000000000000000000000000000000000000000000 err=None
+SIM exec_struct_from_attacker_0x63c0c19a to=0x63c0c19a282a1b52b07dd5a65b58948a07dae32b from=0x0000000000000000000000000000000000001111 -> result= err={"code": 3, "message": "execution reverted", "data": "0x0796d945"}
+SIM exec_struct_from_entrypoint_0x63c0c19a to=0x63c0c19a282a1b52b07dd5a65b58948a07dae32b from=0x0000000071727de22e5e9d8baf0edac6f37da032 -> result=0x err=null
+SIM exec_struct_from_delegationManager_0x63c0c19a to=0x63c0c19a282a1b52b07dd5a65b58948a07dae32b from=0xdb9b1e94b5b69df7e401ddbede43491141047db3 -> result= err={"code": 3, "message": "execution reverted", "data": "0x0796d945"}
+SIM exec_mode_from_attacker_0x63c0c19a to=0x63c0c19a282a1b52b07dd5a65b58948a07dae32b from=0x0000000000000000000000000000000000001111 -> result= err={"code": 3, "message": "execution reverted", "data": "0x0796d945"}
+SIM exec_mode_from_entrypoint_0x63c0c19a to=0x63c0c19a282a1b52b07dd5a65b58948a07dae32b from=0x0000000071727de22e5e9d8baf0edac6f37da032 -> result=0x err=null
+SIM isValidSignature_zerosig_0x63c0c19a to=0x63c0c19a282a1b52b07dd5a65b58948a07dae32b from=0x0000000000000000000000000000000000001111 -> result= err={"code": 3, "message": "execution reverted", "data": "0x9f03a026"}
+SIM supportsInterface_0x63c0c19a to=0x63c0c19a282a1b52b07dd5a65b58948a07dae32b from=0x0000000000000000000000000000000000001111 -> result= err={"code": 3, "message": "execution reverted", "data": "0x9f03a026"}
+SIM exec_struct_from_attacker_0x43b18f8f to=0x43b18f8fb488e30d524757d78da1438881d1aaaa from=0x0000000000000000000000000000000000001111 -> result= err={"code": 3, "message": "execution reverted", "data": "0x0796d945"}
+SIM exec_struct_from_entrypoint_0x43b18f8f to=0x43b18f8fb488e30d524757d78da1438881d1aaaa from=0x0000000071727de22e5e9d8baf0edac6f37da032 -> result=0x err=null
+SIM exec_struct_from_delegationManager_0x43b18f8f to=0x43b18f8fb488e30d524757d78da1438881d1aaaa from=0xdb9b1e94b5b69df7e401ddbede43491141047db3 -> result= err={"code": 3, "message": "execution reverted", "data": "0x0796d945"}
+SIM exec_mode_from_attacker_0x43b18f8f to=0x43b18f8fb488e30d524757d78da1438881d1aaaa from=0x0000000000000000000000000000000000001111 -> result= err={"code": 3, "message": "execution reverted", "data": "0x0796d945"}
+SIM exec_mode_from_entrypoint_0x43b18f8f to=0x43b18f8fb488e30d524757d78da1438881d1aaaa from=0x0000000071727de22e5e9d8baf0edac6f37da032 -> result=0x err=null
+SIM isValidSignature_zerosig_0x43b18f8f to=0x43b18f8fb488e30d524757d78da1438881d1aaaa from=0x0000000000000000000000000000000000001111 -> result= err={"code": 3, "message": "execution reverted", "data": "0xf645eedf"}
+SIM supportsInterface_0x43b18f8f to=0x43b18f8fb488e30d524757d78da1438881d1aaaa from=0x0000000000000000000000000000000000001111 -> result=0x0000000000000000000000000000000000000000000000000000000000000001 err=null
+CREATION_TX sourcify tx=0xa5626441a9b3893e9d118160c593491647b875c02b3b6336e40fd1d1c68f2b57 from=0xb0403b32f54d0bd752113f4009e8b534c6669f44 to=0x4e59b44847b379578588920ca78fbf26c0b4956c block=0x1523dfa input_len=25634
