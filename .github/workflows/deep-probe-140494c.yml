@@ -1,0 +1,17 @@
+name: deep-probe-140494c
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/deep_probe_140494c.py
+      - run: |
+          git config user.name probe-bot
+          git config user.email probe-bot@users.noreply.github.com
+          git add results-140494/probe7_140494c.json results-140494/summary-140494c.txt || true
+          git commit -m "results 140494c" || true
+          git push || true
